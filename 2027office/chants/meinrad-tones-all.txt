@@ -1,0 +1,47 @@
+% Tone 1, 4 lines (starting pitch A)
+(c4) (hr) (g) (f) (g) (:) (gr) (f) (g) (h) (:) (fr) (g) (f) (:) (gr) (e) (c) (d) (::)
+
+% Tone 1, 6 lines (starting pitch A)
+(c4) (hr) (g) (f) (g) (:) (gr) (f) (g) (h) (:) (ixir) (g) (i) (h) (:) (jr) (h) (f) (g) (:) <alt>5 line omit</alt>(fr) (g) (f) (:) (gr) (e) (c) (d) (::)
+
+% Tone 2, 4 lines (starting pitch F)
+(f3) (fr) (e) (f) (:) (hr) (g) (f) (g) (:) (hr) (g) (h) (i) (:) (gr) (e) (f) (::)
+
+% Tone 2, 6 lines (starting pitch F)
+(f3) (fr) (e) (f) (:) (hr) (g) (f) (g) (:) (hr) (g) (h) (i) (:) (hr) (f) (h) (g) (:) <alt>5 line omit</alt>(fr) (c) (e) (f) (:) (gr) (e) (f) (::)
+
+% Tone 3, 4 lines (starting pitch A)
+(c4) (ir) (j) (i) (:) (jr) (i) (h) (i) (:) (gr) (h) (g) (:) (hr) (g) (f) (e) (::)
+
+% Tone 3, 6 lines (starting pitch A)
+(c4) (ir) (j) (i) (:) (jr) (i) (h) (i) (:) (kr) (j) (h) (i) (:) (jr) (h) (j) (i) (:) <alt>5 line omit</alt>(gr) (h) (g) (:) (hr) (g) (f) (e) (::)
+
+% Tone 4, 4 lines (starting pitch A)
+(c4) (hr) (e) (g) (h) (:) (ir) (g) (h) (:) (jr) (i) (h) (i) (:) (hr) (g) (h) (e) (::)
+
+% Tone 4, 6 lines (starting pitch A)
+(c4) (hr) (e) (g) (h) (:) (ir) (g) (h) (:) (gr) (f) (h) (g) (:) (gr) (i) (h) (:) <alt>5 line omit</alt>(jr) (i) (h) (i) (:) (hr) (g) (h) (e) (::)
+
+% Tone 5, 4 lines (starting pitch A)
+(c3) (hr) (f) (h) (:) (ir) (h) (f) (h) (:) (fr) (e) (f) (h) (:) (fr) (e) (f) (d) (::)
+
+% Tone 5, 6 lines (starting pitch A)
+(c3) (hr) (f) (h) (:) (ir) (h) (f) (h) (:) (dr) (e) (f) (:) (gxgr) (f) (g) (e) (:) <alt>5 line omit</alt>(fr) (e) (f) (h) (:) (fr) (e) (f) (d) (::)
+
+% Tone 6, 4 lines (starting pitch F)
+(c4) (fr) (e) (d) (f) (:) (fr) (e) (f) (g) (:) (hr) (g) (ixi) (h) (:) (hr) (g) (h) (f) (::)
+
+% Tone 6, 6 lines (starting pitch F)
+(c4) (fr) (e) (d) (f) (:) (fr) (e) (f) (g) (:) <alt>5 line omit</alt>(hr) (g) (ixi) (h) (:) (hr) (g) (h) (f) (:) (dr) (c) (d) (f) (:) (hr) (g) (h) (f) (::)
+
+% Tone 7, 4 lines (starting pitch A)
+(c3) (ir) (g) (i) (:) (kr) (j) (h) (i) (:) (hr) (g) (f) (g) (:) (hr) (f) (g) (e) (::)
+
+% Tone 7, 6 lines (starting pitch A)
+(c3) (ir) (g) (i) (:) (kr) (j) (h) (i) (:) (jr) (i) (h) (:) (hr) (j) (i) (:) <alt>5 line omit</alt>(hr) (g) (f) (g) (:) (hr) (f) (g) (e) (::)
+
+% Tone 8, 4 lines (starting pitch F)
+(c4) (gr) (e) (f) (g) (:) (hr) (g) (h) (:) (hr) (f) (h) (j) (:) (hr) (i) (g) (::)
+
+% Tone 8, 6 lines (starting pitch F)
+(c4) (gr) (e) (f) (g) (:) (hr) (g) (h) (:) <alt>5 line omit</alt>(hr) (f) (h) (j) (:) (jr) (h) (g) (:) (hr) (j) (k) (j) (:) (jr) (k) (g) (::)

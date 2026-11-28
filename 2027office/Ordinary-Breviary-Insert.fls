@@ -191,8 +191,5 @@ OUTPUT Ordinary-Breviary-Insert.out
 INPUT ./tmp-gre/chants/english--ordinary--o_lord-6_1_0.gtex
 INPUT /usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT ./tmp-gre/chants/english--ordinary--o_god-smaller-format-6_1_0.gtex
-INPUT ./tmp-gre/chants/english--ordinary--final_blessing_roman_missal--solemn-6_1_0.gtex
-INPUT ./tmp-gre/chants/english--ordinary--dismissal_in_absence_of_a_priest-6_1_0.gtex
-INPUT ./tmp-gre/chants/english--ordinary--let_us_bless--icel-6_1_0.gtex
 INPUT ./Ordinary-Breviary-Insert.aux
 INPUT ./Ordinary-Breviary-Insert.out

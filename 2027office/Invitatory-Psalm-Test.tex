@@ -1,0 +1,209 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+ \fancypagestyle{plain}{ %
+\fancyhf{} % remove everything
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}}
+
+
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part} {\normalfont\Huge\sc\center}{\thechapter}{1em}{}
+\titleformat{\chapter} {\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section} {\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection} {\normalfont\Large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[noautomatic,nonewpage]{imakeidx}
+
+
+\makeindex[name=incipit,title=Index]
+\indexsetup{level=\section,toclevel=section,noclearpage}
+
+\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Vesperale O.P. 2017}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+
+
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+%%Combination
+
+%\pagestyle{plain}
+\chapter{Ordinary}
+
+
+\subsubsection{Psalm 95}	\paragraph{An invitation to praise God}
+
+\vspace{5pt}
+\textit{Encourage one another daily while it is still today (Heb 3:13).}
+\vspace{5pt}
+
+\gabcsnippet{(c4) (hr) (g) (f) (g) (:) (gr) (f) (g) (h) (:) (fr) (g) (f) (:) (gr) (e) (c) (d) (::)}
+
+\noindent Come, let us ring out our joy \uline{to} the \textsc{Lord};~\GreStar{}~\nopagebreak
+
+hail the \uline{rock} who saves us.
+
+\noindent Let us come into his presence, giv\uline{ing} thanks;~\GreStar{}~\nopagebreak
+
+let us hail him with a \uline{song} of praise.
+
+\vspace{5pt}
+
+\gabcsnippet{(c4) (hr) (g) (f) (g) (:) (gr) (f) (g) (h) (:) (ixir) (g) (i) (h) (:) (jr) (h) (f) (g) (:) (fr) (g) (f) (:) (gr) (e) (c) (d) (::)}
+
+\noindent A mighty God \uline{is} the \textsc{Lord},~\GreStar{}~\nopagebreak
+
+a great king a\uline{bove} all gods.
+
+\noindent In his hand are the depths \uline{of} the earth;~\GreStar{}~\nopagebreak
+
+the heights of the moun\uline{tains} are his.
+
+\noindent To him belongs the sea, for \uline{he} made it,~\GreStar{}~\nopagebreak
+
+and the dry land that he shaped \uline{by} his hand.
+
+\vspace{5pt}
+
+\gabcsnippet{(c4) (hr) (g) (f) (g) (:) (gr) (f) (g) (h) (:) (fr) (g) (f) (:) (gr) (e) (c) (d) (::)}
+
+\noindent O come; let us bow \uline{and} bend low.~\GreStar{}~\nopagebreak
+
+Let us kneel before the \uline{\textsc{Lord}} who made us,
+
+\noindent for he is our God, and we \uline{the} people,~\GreStar{}~\nopagebreak
+
+the people of his pasture, the flock \uline{of} his hand.
+
+\vspace{5pt}
+
+\noindent O that today you would listen \uline{to} his voice!~†~\nopagebreak
+
+“Harden not your hearts as at Meribah,~\GreStar{}~\nopagebreak
+
+as on that day at Massah \uline{in} the desert
+
+\noindent when your forebears put me to \uline{the} test;~\GreStar{}~\nopagebreak
+
+when they tried me, though they \uline{saw} my work.
+
+\vspace{5pt}
+
+\noindent For forty years I abhorred that \uline{gen}eration,~†~\nopagebreak
+
+and I said, ‘Their heart goes astray;~\GreStar{}~\nopagebreak
+
+this people does not \uline{know} my ways.’
+
+\noindent Then I took an oath in \uline{my} anger,~\GreStar{}~\nopagebreak
+
+‘Never shall they en\uline{ter} my rest.’”
+
+\vspace{5pt}
+
+\noindent Glory be to the Father, and \uline{to} the Son,~\GreStar{}~\nopagebreak
+
+and to the \uline{Ho}ly Spirit,
+
+\noindent as it was in the beginning, is now, and ever \uline{shall} be,~\GreStar{}~\nopagebreak
+
+world without \uline{end.} Amen.
+
+  \end{document}

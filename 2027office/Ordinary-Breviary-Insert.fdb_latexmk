@@ -1,5 +1,5 @@
 # Fdb version 4
-["lualatex"] 1795532071.77307 "Ordinary-Breviary-Insert.tex" "Ordinary-Breviary-Insert.pdf" "Ordinary-Breviary-Insert" 1795532077.87545 0
+["lualatex"] 1795904317.08046 "Ordinary-Breviary-Insert.tex" "Ordinary-Breviary-Insert.pdf" "Ordinary-Breviary-Insert" 1795904322.16005 0
   "/Users/vitruvius/Library/Fonts/MinionPro-Regular-Modified.otf" 1467987590 223372 0c6371826096254eb5b7a4e1f234a155 ""
   "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-hole.luc" 1786908769.63839 719542 544e2d9e4e0d5e3576cd82be9e21c75b ""
   "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-hollow.luc" 1786908769.57842 715133 1a5fb7052cba232d7d19d02f93ded16d ""
@@ -175,14 +175,11 @@
   "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-symbols.lua" 1740755419 2169 1a5ea99207ccce7b4fc1a5e8b40476f9 ""
   "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-symbols.tex" 1740755419 8175 669047636f082431750e5f63cf34b573 ""
   "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex.lua" 1740755419 68213 4ed1bb219adf6e45c2f148ed3192e4c8 ""
-  "Ordinary-Breviary-Insert.aux" 1795532077.77073 1764 c7277b09ab6af3b4df6c3434fe2f7474 "lualatex"
-  "Ordinary-Breviary-Insert.gaux" 1795531702.29756 1320 a91ee21f14140197c1368c83a3178ee6 ""
-  "Ordinary-Breviary-Insert.out" 1795532077.77131 84 f7a837e0a69fddfa8ccfc645b88c8e66 "lualatex"
-  "Ordinary-Breviary-Insert.tex" 1795532063.26415 7506 def133dbf4572bdec7c6b81b56672f6c ""
-  "incipit.ind" 1795531330.66455 0 d41d8cd98f00b204e9800998ecf8427e "makeindex incipit.idx"
-  "tmp-gre/chants/english--ordinary--dismissal_in_absence_of_a_priest-6_1_0.gtex" 1795520925.47826 7338 cf5589e8abd63f9e7b3f8628bfbf336e ""
-  "tmp-gre/chants/english--ordinary--final_blessing_roman_missal--solemn-6_1_0.gtex" 1795521282.45432 12965 33a77f06bb006dc00ed7b16527fc2889 ""
-  "tmp-gre/chants/english--ordinary--let_us_bless--icel-6_1_0.gtex" 1795521275.64181 3552 cbfe92d90a5ab0e1c40e9f248eeb1c72 ""
+  "Ordinary-Breviary-Insert.aux" 1795904322.05515 858 ae9dad70bd45467ce3d181bd79752d80 "lualatex"
+  "Ordinary-Breviary-Insert.gaux" 1795904316.96995 646 373252b3641011760f01995a9cdd5619 ""
+  "Ordinary-Breviary-Insert.out" 1795904322.05562 84 f7a837e0a69fddfa8ccfc645b88c8e66 "lualatex"
+  "Ordinary-Breviary-Insert.tex" 1795904308.45371 5516 d803c30c52904b9c68c341b8506568a0 ""
+  "incipit.ind" 1795902959.63386 0 d41d8cd98f00b204e9800998ecf8427e "makeindex incipit.idx"
   "tmp-gre/chants/english--ordinary--o_god-smaller-format-6_1_0.gtex" 1795531557.47942 18474 215ff524098e674134800749b3dc4df8 ""
   "tmp-gre/chants/english--ordinary--o_lord-6_1_0.gtex" 1795520915.95122 5094 90af0ab540cc5e7aab7e7799449c1f36 ""
   (generated)
@@ -192,8 +189,8 @@
   "Ordinary-Breviary-Insert.pdf"
   "incipit.idx"
   (rewritten before read)
-["makeindex incipit.idx"] 1795531330.59668 "incipit.idx" "incipit.ind" "incipit" 1795532077.87528 0
-  "incipit.idx" 1795532074.9014 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
+["makeindex incipit.idx"] 1795531330.59668 "incipit.idx" "incipit.ind" "incipit" 1795904322.15994 0
+  "incipit.idx" 1795904320.46589 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
   (generated)
   "incipit.ilg"
   "incipit.ind"

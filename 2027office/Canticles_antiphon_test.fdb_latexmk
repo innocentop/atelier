@@ -1,5 +1,5 @@
 # Fdb version 4
-["lualatex"] 1793463736.41531 "Canticles_antiphon_test.tex" "Canticles_antiphon_test.pdf" "Canticles_antiphon_test" 1793463743.01025 0
+["lualatex"] 1795892551.13773 "Canticles_antiphon_test.tex" "Canticles_antiphon_test.pdf" "Canticles_antiphon_test" 1795892558.01462 0
   "/Users/vitruvius/Library/Fonts/MinionPro-Regular-Modified.otf" 1467987590 223372 0c6371826096254eb5b7a4e1f234a155 ""
   "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-hole.luc" 1786908769.63839 719542 544e2d9e4e0d5e3576cd82be9e21c75b ""
   "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-hollow.luc" 1786908769.57842 715133 1a5fb7052cba232d7d19d02f93ded16d ""
@@ -14,8 +14,18 @@
   "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-boldit.luc" 1786908774.12202 597509 225bd776fc85fc389d8473f12a314ca2 ""
   "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-it.luc" 1786908773.74107 601262 f3d872b654ed8012bd168a9617505172 ""
   "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-regular-modified.luc" 1786908773.02834 511319 00b73ec23dd8bb464899178837624e95 ""
-  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc" 1786908772.48129 1019 d47c7e3e2c7b8783b739e8f976dca078 ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc" 1794162725.16174 1061 be11ba158ffc29126322fab015dc6e80 ""
   "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz" 1786908769.36689 437509 e14b7343d19f4558e117ebe6abc606a7 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmex10.tfm" 1136768653 992 662f679a0b3d2d53c1b94050fdaa3f50 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi10.tfm" 1136768653 1528 abec98dbc43e172678c11b3b9031252a ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi6.tfm" 1136768653 1512 f21f83efb36853c0b70002322c1ab3ad ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi8.tfm" 1136768653 1520 eccf95517727cb11801f4f1aee3a21b4 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr10.tfm" 1136768653 1296 45809c5a464d5f32c8f98ba97c1bb47f ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr6.tfm" 1136768653 1300 b62933e007d01cfd073f79b963c01526 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr8.tfm" 1136768653 1292 21c1c5bfeaebccffdb478fd231a0997d ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm" 1136768653 1124 6c73e740cf17375f03eec0ee63599741 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm" 1136768653 1116 933a60c408fc0a863a92debe84b2d294 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1136768653 1120 8b7d695260f3cff42e636090a8002094 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/latex-fonts/lasy6.tfm" 1136768653 520 4889cce2180234b97cad636b6039c722 ""
   "/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/local/texlive/2026/texmf-dist/tex/generic/babel-english/english.ldf" 1496785618 7008 9ff5fdcc865b01beca2b0fe4a46231d4 ""
@@ -174,11 +184,11 @@
   "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-symbols.lua" 1740755419 2169 1a5ea99207ccce7b4fc1a5e8b40476f9 ""
   "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-symbols.tex" 1740755419 8175 669047636f082431750e5f63cf34b573 ""
   "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex.lua" 1740755419 68213 4ed1bb219adf6e45c2f148ed3192e4c8 ""
-  "Canticles_antiphon_test.aux" 1793463742.91599 1707 7623bd278f896305c6a684e0b88e7208 "lualatex"
-  "Canticles_antiphon_test.gaux" 1793463736.31701 1704 4508553f8faedd8c8d8465d6be709916 ""
-  "Canticles_antiphon_test.out" 1793463742.91654 872 5d1593f498d8543301538776e5a3a6c5 "lualatex"
-  "Canticles_antiphon_test.tex" 1793463726.34668 5700 aa1735c2abf77d05e521a06f5c6c0b91 ""
-  "incipit.ind" 1793463729.91989 0 d41d8cd98f00b204e9800998ecf8427e "makeindex incipit.idx"
+  "Canticles_antiphon_test.aux" 1795892557.91635 1937 d42524f9fd93558d51d25514eee9379e "lualatex"
+  "Canticles_antiphon_test.gaux" 1795892445.58512 2112 1327d3c35afd5a91b0255d11ba3cf2b5 ""
+  "Canticles_antiphon_test.out" 1795892557.91693 873 8f1e41b3b170887840860e00ba41ebbe "lualatex"
+  "Canticles_antiphon_test.tex" 1795892547.8434 6227 bb98505879ba4fabc25976ffafe4b391 ""
+  "incipit.ind" 1795892489.12964 0 d41d8cd98f00b204e9800998ecf8427e "makeindex incipit.idx"
   (generated)
   "Canticles_antiphon_test.aux"
   "Canticles_antiphon_test.log"
@@ -186,8 +196,8 @@
   "Canticles_antiphon_test.pdf"
   "incipit.idx"
   (rewritten before read)
-["makeindex incipit.idx"] 1793463729.84499 "incipit.idx" "incipit.ind" "incipit" 1793463743.01015 0
-  "incipit.idx" 1793463739.48835 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
+["makeindex incipit.idx"] 1795892489.05471 "incipit.idx" "incipit.ind" "incipit" 1795892558.01451 0
+  "incipit.idx" 1795892554.25543 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
   (generated)
   "incipit.ilg"
   "incipit.ind"

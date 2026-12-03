@@ -1,0 +1,253 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+ \fancypagestyle{plain}{ %
+\fancyhf{} % remove everything
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}}
+
+
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part} {\normalfont\Huge\sc\center}{\thechapter}{1em}{}
+\titleformat{\chapter} {\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section} {\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection} {\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[noautomatic,nonewpage]{imakeidx}
+
+
+\makeindex[name=incipit,title=Index]
+\indexsetup{level=\section,toclevel=section,noclearpage}
+
+\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Invitatory Antiphons}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+
+
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+%%Combination
+
+\pagestyle{fancy}
+
+\chapter{Invitatory}
+\section{Invitatory Psalm}
+\clearpage
+\subsection{Mode I (Psalm 95)}
+\input{psalms/psalm095english-Mode1}
+\clearpage
+
+\subsection{Mode II (Psalm 95)}
+\input{psalms/psalm095english-Mode2}
+\clearpage
+
+\subsection{Mode III (Psalm 95)}
+\input{psalms/psalm095english-Mode3}
+\clearpage
+
+\subsection{Mode IV (Psalm 95)}
+\input{psalms/psalm095english-Mode4}
+\clearpage
+
+\subsection{Mode V (Psalm 95)}
+\input{psalms/psalm095english-Mode5}
+\clearpage
+
+\subsection{Mode VI (Psalm 95)}
+\input{psalms/psalm095english-Mode6}
+\clearpage
+
+\subsection{Mode VII (Psalm 95)}
+\input{psalms/psalm095english-Mode7}
+\clearpage
+
+\subsection{Mode VIII (Psalm 95)}
+\input{psalms/psalm095english-Mode8}
+\clearpage
+
+\section{Invitatory Antiphons}
+\section{Proper of Time}
+\subsection{Lent. Until Saturday of the Fifth Week}
+\greannotation{IV}\grecommentary{Cf. Hebrews 2:18}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--christ_the_lord_was_tempted--meinrad4}
+\paragraph{Alternative}\greannotation{III}\grecommentary{Psalm 95:7–8}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--o_that_today--meinrad3}
+\subsection{Holy Week}
+\greannotation{IV}\grecommentary{Cf. Hebrews 2:18}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--christ_the_lord_was_tempted--meinrad4}
+\subsection{Friday of the Passion of the Lord (Good Friday)}
+\greannotation{IV}\grecommentary{Cf. Revelation 5:9; 1 Peter 1:18–19}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_christ_the_son_of_god--meinrad4}
+\subsection{Holy Saturday}
+\greannotation{IV}\grecommentary{Cf. 1 Corinthians 15:3–4}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--christ_the_lord_suffered--meinrad4}
+\subsection{Easter. Up to the Ascension of the Lord}
+\greannotation{VI}\grecommentary{Luke 24:34}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--the_lord_is_truly--smith}
+\paragraph{Alternative}\greannotation{VI}\grecommentary{Luke 24:34}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--the_lord_is_truly--meinrad6}
+\subsection{The Ascension of the Lord}
+\greannotation{V}\grecommentary{Cf. Acts 1:9–11}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--alleluia_christ_the--meinrad5}
+\subsection{Sixth Week of Easter}
+\greannotation{VI}\grecommentary{Cf. John 14:26}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--christ_the_lord_has--meinrad6}
+\subsection{Pentecost Sunday}
+\greannotation{V}\grecommentary{Cf. Wisdom 1:7}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--alleluia_the_spirit--meinrad5}
+\clearpage
+\section{Proper of Saints}
+\subsection{February 22: The Chair of Saint Peter the Apostle}
+\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--the_lord_is_the--meinrad6}
+\subsection{March 19: Saint Joseph, Spouse of the Blessed Virgin Mary}
+\paragraph{Lent}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--on_the_solemnity--meinrad2}
+\paragraph{Easter Time}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--on_the_solemnity_alleluia--meinrad2}
+\subsection{March 25: The Annunciation of the Lord}
+\paragraph{Lent}\greannotation{IV}\grecommentary{Cf. John 1:14}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--the_word_was--meinrad4}
+\paragraph{Easter Time}\greannotation{VI}\grecommentary{Cf. John 1:14}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--the_word_was--meinrad6}
+\subsection{April 25: Saint Mark, Evangelist}
+\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--it_is_the--meinrad6}
+\subsection{May 1: Saint Joseph the Worker}
+\greannotation{V}\grecommentary{Cf. Matthew 13:55}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--christ_the_lord_was_pleased--meinrad5}
+\subsection{May 31: The Visitation of the Blessed Virgin Mary}
+\greannotation{II}\grecommentary{Cf. Psalm 95:1}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--as_we_celebrate--meinrad2}
+\subsection{June 11: Saint Barnabas, Apostle}
+\greannotation{VI}\grecommentary{Cf. Acts 13:1–2}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--through_prophets_and--meinrad6}
+\clearpage
+\section{Commons}
+\subsection{Common of the Dedication of a Church}
+\paragraph{Lent}\greannotation{VII}\grecommentary{Cf. Ephesians 5:25–27; Revelation 21:2}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--in_the_church--meinrad7}
+\paragraph{Easter Time}\greannotation{VII}\grecommentary{Cf. Ephesians 5:25–27; Revelation 21:2}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--in_the_church_alleluia--meinrad7}
+\paragraph{Alternative (Lent)}\greannotation{IV}\grecommentary{Cf. Ephesians 5:25}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--christ_has_loved--meinrad4}
+\paragraph{Alternative (Easter Time)}\greannotation{IV}\grecommentary{Cf. Ephesians 5:25}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--christ_has_loved_alleluia--meinrad4}
+\subsection{Common of the Blessed Virgin Mary}
+\paragraph{Lent}\greannotation{V}\grecommentary{Cf. Mark 6:3}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_christ_the_son_of_mary--meinrad5}
+\paragraph{Easter Time}\greannotation{V}\grecommentary{Cf. Mark 6:3}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_christ_the_son_of_mary_alleluia--meinrad5}
+\paragraph{Alternative (Lent)}\greannotation{II}\grecommentary{Cf. Psalm 95:1}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--celebrating_the_feast--meinrad2}
+\paragraph{Alternative (Easter Time)}\greannotation{II}\grecommentary{Cf. Psalm 95:1}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--celebrating_the_feast_alleluia--meinrad2}
+\subsection{Common of Apostles}
+\paragraph{Lent}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--the_lord_is_the--meinrad6}
+\paragraph{Easter Time}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--alleluia_come_let--meinrad6}
+\subsection{For Several Martyrs}
+\paragraph{Lent}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lord_the_king_of_martyrs--meinrad1}
+\paragraph{Easter Time}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lord_the_king_of_martyrs--meinrad6}
+\subsection{For One Martyr}
+\paragraph{Lent}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lord_the_king_of_martyrs--meinrad1}
+\paragraph{Easter Time}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lord_the_king_of_martyrs--meinrad6}
+\subsection{Common of Pastors}
+\paragraph{Lent}\greannotation{II}\grecommentary{Cf. 1 Peter 5:4}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_christ_the_chief--meinrad2}
+\paragraph{Easter Time}\greannotation{VI}\grecommentary{Cf. 1 Peter 5:4}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_christ_the_chief--meinrad6}
+\subsection{Common of Doctors of the Church}
+\paragraph{Lent}\greannotation{IV}\grecommentary{Cf. Sirach 1:5}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lord_the_fount--meinrad4}
+\paragraph{Easter Time}\greannotation{VI}\grecommentary{Cf. Sirach 1:5}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lord_the_fount--meinrad6}
+\subsection{Common of Virgins}
+\paragraph{Lent}\greannotation{V}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lord_the_king_of_virgins--meinrad5}
+\paragraph{Easter Time}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lord_the_king_of_virgins--meinrad6}
+\paragraph{Alternative (Lent)}\greannotation{III}\grecommentary{Cf. Revelation 14:4}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lamb--meinrad3}
+\paragraph{Alternative (Easter Time)}\greannotation{VI}\grecommentary{Cf. Revelation 14:4}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_lamb--meinrad6}
+\subsection{Common of Holy Men}
+\paragraph{Lent}\greannotation{IV}\grecommentary{Cf. Psalm 68:36}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--god_is_wonderful--meinrad4}
+\paragraph{Easter Time}\greannotation{VI}\grecommentary{Cf. Psalm 68:36}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--god_is_wonderful--meinrad6}
+\paragraph{Alternative (Lent)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--let_us_praise--meinrad1}
+\paragraph{Alternative (Easter Time)}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--let_us_praise--meinrad6}
+\subsection{Common of Holy Women}
+\paragraph{Lent}\greannotation{IV}\grecommentary{Cf. Psalm 68:36}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--god_is_wonderful--meinrad4}
+\paragraph{Easter Time}\greannotation{VI}\grecommentary{Cf. Psalm 68:36}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--god_is_wonderful--meinrad6}
+\paragraph{Alternative (Lent)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--let_us_praise--meinrad1}
+\paragraph{Alternative (Easter Time)}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--let_us_praise--meinrad6}
+\subsection{For Religious}
+\paragraph{Lent}\greannotation{IV}\grecommentary{Cf. Psalm 68:36}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--god_is_wonderful--meinrad4}
+\paragraph{Easter Time}\greannotation{VI}\grecommentary{Cf. Psalm 68:36}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--god_is_wonderful--meinrad6}
+\paragraph{Alternative (Lent)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--let_us_praise--meinrad1}
+\paragraph{Alternative (Easter Time)}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--let_us_praise--meinrad6}
+\section{Office for the Dead}
+\greannotation{VI}\grecommentary{Cf. Luke 20:38}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--an--invitatory--come_let_us_adore_the_king--meinrad6}
+
+
+  \end{document}

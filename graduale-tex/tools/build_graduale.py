@@ -19,7 +19,7 @@ For each Mass listed in the manifest it:
   4. writes build/masses.json, which lists every Mass and chant with its
      part, incipit, mode, scripture reference, Latin text (from the GABC),
      English translation (with the doxology added where the Latin has the
-     Glória Patri), PDF, GABC and zip.
+     Glória Patri, and the ℣./strophe breaks matched to the Latin), PDF, GABC and zip.
 
 The Mass .tex files are only read, never changed. A PDF is rebuilt only when its
 .tex file, 000_header.tex, 001_edited.tex or one of its .gabc scores is newer
@@ -196,6 +196,44 @@ def add_doxology(entry):
     entry["translation"] = (tr.rstrip() + "\n" + en) if tr else en
 
 
+# ---------------------------------------------------------------- lining up Latin and English
+
+def _split_numbered(text):
+    """'… allelúia. 2. Regem … 3. Angelus …' -> one line per numbered strophe, and the closing
+    Allelúia/Amen on a line of its own."""
+    text = re.sub(r"(?<=[.,;:!?])\s+(?=\d{1,2}\.\s)", "\n", text)
+    text = re.sub(r"(?<=[.!?])\s+((?:Amen\.\s*)?All[ée]l[úu]ia\.?)\s*$", r"\n\1", text)
+    return text
+
+
+# Chants whose Latin is sung in verses that the score does not mark: each verse starts with ℣.
+# on the website, before these words.
+VERSE_BREAKS = {
+    "Víctimæ Pascháli": ["Agnus redémit", "Mors et vita", "Dic nobis", "Sepúlcrum Christi",
+                         "Angélicos testes", "Surréxit Christus", "Scimus Christum"],
+}
+
+
+def align_texts(entry):
+    """Make the English break where the Latin breaks, so the website can set them side by side:
+    - an Alleluia's English gets "Alleluia." and the ℣. before its verse, as in the Latin;
+    - sequences and hymns numbered 2., 3., … in both languages get one line per strophe."""
+    latin, tr = entry.get("latin", ""), entry.get("translation", "")
+    if not tr:
+        return
+    if (entry.get("part", "").startswith("Alleluia") and latin.startswith("All")
+            and "℣" not in tr and not tr.lower().startswith("alleluia")):
+        tr = "Alleluia.\n℣. " + tr
+    for incipit, starts in VERSE_BREAKS.items():
+        if latin.startswith(incipit):
+            for w in starts:
+                latin = re.sub(r"\s+(?=%s)" % re.escape(w), "\n℣. ", latin, count=1)
+    num = r"[.,;:!?]\s+2\.\s"
+    if re.search(num, latin) and re.search(num, tr):
+        latin, tr = _split_numbered(latin), _split_numbered(tr)
+    entry["latin"], entry["translation"] = latin, tr
+
+
 # ---------------------------------------------------------------- building
 
 def newest(paths):
@@ -332,6 +370,7 @@ def main():
                     with open(gabc_src, encoding="utf-8") as f:
                         entry["latin"] = gabc_latin(f.read())
                     add_doxology(entry)
+                    align_texts(entry)
                 entry["pdf"] = pdf_rel[len("build/"):]
                 entry["gabc"] = gabc_rel[len("build/"):]
                 out_chants.append(entry)

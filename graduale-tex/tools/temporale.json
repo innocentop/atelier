@@ -1,0 +1,393 @@
+{
+  "title": "Graduale Novum Ordinis Prædicatorum",
+  "section": "temporale",
+  "seasons": [
+    {
+      "id": "advent",
+      "label": "Advent",
+      "masses": [
+        {
+          "slug": "advent-1",
+          "title": "1st Sunday of Advent",
+          "tex": "1_T.1_Advent1.tex"
+        },
+        {
+          "slug": "advent-2",
+          "title": "2nd Sunday of Advent",
+          "tex": "1_T.1_Advent2.tex"
+        },
+        {
+          "slug": "advent-3",
+          "title": "3rd Sunday of Advent",
+          "tex": "1_T.1_Advent3.tex"
+        },
+        {
+          "slug": "advent-4",
+          "title": "4th Sunday of Advent",
+          "tex": "1_T.1_Advent4.tex"
+        }
+      ]
+    },
+    {
+      "id": "christmas",
+      "label": "Christmas",
+      "masses": [
+        {
+          "slug": "christmas-vigil",
+          "title": "The Nativity of the Lord — Vigil Mass",
+          "tex": "1_T.2_Christmas_1_Vigil_Mass.tex"
+        },
+        {
+          "slug": "christmas-night",
+          "title": "The Nativity of the Lord — Mass during the Night",
+          "tex": "1_T.2_Christmas_2_Mass_during_the_Night.tex"
+        },
+        {
+          "slug": "christmas-dawn",
+          "title": "The Nativity of the Lord — Mass at Dawn",
+          "tex": "1_T.2_Christmas_3_Mass_at_Dawn.tex"
+        },
+        {
+          "slug": "christmas-day",
+          "title": "The Nativity of the Lord — Mass during the Day",
+          "tex": "1_T.2_Christmas_4_Mass_during_the_Day.tex"
+        },
+        {
+          "slug": "holy-family",
+          "title": "The Holy Family of Jesus, Mary and Joseph",
+          "tex": "1_T.3_Holy_Family.tex"
+        },
+        {
+          "slug": "mary-mother-of-god",
+          "title": "Mary, the Holy Mother of God",
+          "tex": "1_T.3_Mary_Mother_of_God_Jan_1.tex"
+        },
+        {
+          "slug": "epiphany",
+          "title": "The Epiphany of the Lord",
+          "tex": "1_T.4_Epiphany.tex"
+        },
+        {
+          "slug": "baptism-of-the-lord",
+          "title": "The Baptism of the Lord",
+          "tex": "1_T.4.1_Baptism_of_the_Lord.tex"
+        }
+      ]
+    },
+    {
+      "id": "lent",
+      "label": "Lent",
+      "masses": [
+        {
+          "slug": "ash-wednesday",
+          "title": "Ash Wednesday",
+          "tex": "1_T.5.0.Ash_Wednesday.tex"
+        },
+        {
+          "slug": "lent-1",
+          "title": "1st Sunday of Lent",
+          "tex": "1_T.5.1.Lent1.tex"
+        },
+        {
+          "slug": "lent-2",
+          "title": "2nd Sunday of Lent",
+          "tex": "1_T.5.2.Lent2.tex"
+        },
+        {
+          "slug": "lent-3",
+          "title": "3rd Sunday of Lent",
+          "tex": "1_T.5.3.Lent3.tex"
+        },
+        {
+          "slug": "lent-4",
+          "title": "4th Sunday of Lent",
+          "tex": "1_T.5.4.Lent4.tex"
+        },
+        {
+          "slug": "lent-5",
+          "title": "5th Sunday of Lent",
+          "tex": "1_T.5.5.Lent5.tex"
+        }
+      ]
+    },
+    {
+      "id": "holy-week",
+      "label": "Holy Week",
+      "masses": [
+        {
+          "slug": "palm-sunday",
+          "title": "Palm Sunday of the Passion of the Lord",
+          "tex": "1_T.6.1.Palm_Sunday.tex"
+        },
+        {
+          "slug": "holy-thursday",
+          "title": "Holy Thursday — Mass of the Lord’s Supper",
+          "tex": "1_T.6.5.Holy_Thursday.tex"
+        },
+        {
+          "slug": "good-friday",
+          "title": "Good Friday of the Passion of the Lord",
+          "tex": "1_T.6.6.Good_Friday.tex"
+        },
+        {
+          "slug": "easter-vigil",
+          "title": "The Easter Vigil in the Holy Night",
+          "tex": "1_T.7.0.Easter_Vigil.tex"
+        }
+      ]
+    },
+    {
+      "id": "easter",
+      "label": "Easter",
+      "masses": [
+        {
+          "slug": "easter-sunday",
+          "title": "Easter Sunday",
+          "tex": "1_T.7.1.Easter_Sunday.tex"
+        },
+        {
+          "slug": "easter-2",
+          "title": "2nd Sunday of Easter",
+          "tex": "1_T.7.2.Second_Sunday_of_Easter.tex"
+        },
+        {
+          "slug": "easter-3",
+          "title": "3rd Sunday of Easter",
+          "tex": "1_T.7.3.Third_Sunday_of_Easter.tex"
+        },
+        {
+          "slug": "easter-4",
+          "title": "4th Sunday of Easter",
+          "tex": "1_T.7.4.Fourth_Sunday_of_Easter.tex"
+        },
+        {
+          "slug": "easter-5",
+          "title": "5th Sunday of Easter",
+          "tex": "1_T.7.5.Fifth_Sunday_of_Easter.tex"
+        },
+        {
+          "slug": "easter-6",
+          "title": "6th Sunday of Easter",
+          "tex": "1_T.7.6.Sixth_Sunday_of_Easter.tex"
+        },
+        {
+          "slug": "ascension-vigil",
+          "title": "The Ascension of the Lord — Vigil Mass",
+          "tex": "1_T.7.6d.Vigil_of_the_Ascension.tex"
+        },
+        {
+          "slug": "ascension",
+          "title": "The Ascension of the Lord",
+          "tex": "1_T.7.6e.Ascension.tex"
+        },
+        {
+          "slug": "easter-7",
+          "title": "7th Sunday of Easter",
+          "tex": "1_T.7.7.Seventh_Sunday_of_Easter.tex"
+        },
+        {
+          "slug": "pentecost-vigil",
+          "title": "Pentecost — Vigil Mass",
+          "tex": "1_T.7.8.1.Vigil_of_Pentecost.tex"
+        },
+        {
+          "slug": "pentecost",
+          "title": "Pentecost Sunday",
+          "tex": "1_T.7.8.2.Pentecost.tex"
+        }
+      ]
+    },
+    {
+      "id": "ordinary-time",
+      "label": "Ordinary Time",
+      "masses": [
+        {
+          "slug": "ordinary-time-2",
+          "title": "2nd Sunday in Ordinary Time",
+          "tex": "1_02_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-3",
+          "title": "3rd Sunday in Ordinary Time",
+          "tex": "1_03_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-4",
+          "title": "4th Sunday in Ordinary Time",
+          "tex": "1_04_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-5",
+          "title": "5th Sunday in Ordinary Time",
+          "tex": "1_05_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-6",
+          "title": "6th Sunday in Ordinary Time",
+          "tex": "1_06_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-7",
+          "title": "7th Sunday in Ordinary Time",
+          "tex": "1_07_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-8",
+          "title": "8th Sunday in Ordinary Time",
+          "tex": "1_08_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-9",
+          "title": "9th Sunday in Ordinary Time",
+          "tex": "1_09_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-10",
+          "title": "10th Sunday in Ordinary Time",
+          "tex": "1_10_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-11",
+          "title": "11th Sunday in Ordinary Time",
+          "tex": "1_11_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-12",
+          "title": "12th Sunday in Ordinary Time",
+          "tex": "1_12_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-13",
+          "title": "13th Sunday in Ordinary Time",
+          "tex": "1_13_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-14",
+          "title": "14th Sunday in Ordinary Time",
+          "tex": "1_14_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-15",
+          "title": "15th Sunday in Ordinary Time",
+          "tex": "1_15_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-16",
+          "title": "16th Sunday in Ordinary Time",
+          "tex": "1_16_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-17",
+          "title": "17th Sunday in Ordinary Time",
+          "tex": "1_17_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-18",
+          "title": "18th Sunday in Ordinary Time",
+          "tex": "1_18_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-19",
+          "title": "19th Sunday in Ordinary Time",
+          "tex": "1_19_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-20",
+          "title": "20th Sunday in Ordinary Time",
+          "tex": "1_20_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-21",
+          "title": "21st Sunday in Ordinary Time",
+          "tex": "1_21_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-22",
+          "title": "22nd Sunday in Ordinary Time",
+          "tex": "1_22_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-23",
+          "title": "23rd Sunday in Ordinary Time",
+          "tex": "1_23_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-24",
+          "title": "24th Sunday in Ordinary Time",
+          "tex": "1_24_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-25",
+          "title": "25th Sunday in Ordinary Time",
+          "tex": "1_25_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-26",
+          "title": "26th Sunday in Ordinary Time",
+          "tex": "1_26_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-27",
+          "title": "27th Sunday in Ordinary Time",
+          "tex": "1_27_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-28",
+          "title": "28th Sunday in Ordinary Time",
+          "tex": "1_28_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-29",
+          "title": "29th Sunday in Ordinary Time",
+          "tex": "1_29_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-30",
+          "title": "30th Sunday in Ordinary Time",
+          "tex": "1_30_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-31",
+          "title": "31st Sunday in Ordinary Time",
+          "tex": "1_31_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-32",
+          "title": "32nd Sunday in Ordinary Time",
+          "tex": "1_32_Sunday.in.Ordinary.Time.tex"
+        },
+        {
+          "slug": "ordinary-time-33",
+          "title": "33rd Sunday in Ordinary Time",
+          "tex": "1_33_Sunday.in.Ordinary.Time.tex"
+        }
+      ]
+    },
+    {
+      "id": "solemnities",
+      "label": "Solemnities of the Lord",
+      "masses": [
+        {
+          "slug": "trinity",
+          "title": "The Most Holy Trinity",
+          "tex": "1_SD_Trinity.tex"
+        },
+        {
+          "slug": "corpus-christi",
+          "title": "The Most Holy Body and Blood of Christ",
+          "tex": "1_SD_Corpus_Christi_Ordinary_Form.tex"
+        },
+        {
+          "slug": "sacred-heart",
+          "title": "The Most Sacred Heart of Jesus",
+          "tex": "1_SD_Sacred_Heart.tex"
+        },
+        {
+          "slug": "christ-the-king",
+          "title": "Our Lord Jesus Christ, King of the Universe",
+          "tex": "1_SD_Christ_the_King.tex"
+        }
+      ]
+    }
+  ]
+}

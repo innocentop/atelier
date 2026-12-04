@@ -18,7 +18,8 @@ For each Mass listed in the manifest it:
   3. zips the Mass PDF with all its chant PDFs and scores -> build/zips/<slug>.zip
   4. writes build/masses.json, which lists every Mass and chant with its
      part, incipit, mode, scripture reference, Latin text (from the GABC),
-     English translation, PDF, GABC and zip.
+     English translation (with the doxology added where the Latin has the
+     Glória Patri), PDF, GABC and zip.
 
 The Mass .tex files are only read, never changed. A PDF is rebuilt only when its
 .tex file, 000_header.tex, 001_edited.tex or one of its .gabc scores is newer
@@ -174,6 +175,27 @@ def gabc_latin(text):
     return body
 
 
+# ---------------------------------------------------------------- the doxology
+
+DOXOLOGY_1 = "Glory be to the Father, and to the Son, and to the Holy Spirit."
+DOXOLOGY_2 = "As it was in the beginning, is now, and ever shall be, world without end. Amen."
+
+
+def add_doxology(entry):
+    """Where the Latin sings the Glória Patri, start it on its own line and add the English
+    doxology to the translation (the .tex translations stop before it)."""
+    latin = entry.get("latin", "")
+    m = re.search(r"Gl[óo]ria Patri", latin)
+    if not m:
+        return
+    entry["latin"] = (latin[:m.start()].rstrip() + "\n" + latin[m.start():]).lstrip("\n")
+    tr = entry.get("translation", "")
+    if "Glory be" in tr:
+        return
+    en = DOXOLOGY_1 + (" " + DOXOLOGY_2 if re.search(r"Sicut erat", latin[m.start():]) else "")
+    entry["translation"] = (tr.rstrip() + "\n" + en) if tr else en
+
+
 # ---------------------------------------------------------------- building
 
 def newest(paths):
@@ -309,6 +331,7 @@ def main():
                 if os.path.exists(gabc_src):
                     with open(gabc_src, encoding="utf-8") as f:
                         entry["latin"] = gabc_latin(f.read())
+                    add_doxology(entry)
                 entry["pdf"] = pdf_rel[len("build/"):]
                 entry["gabc"] = gabc_rel[len("build/"):]
                 out_chants.append(entry)

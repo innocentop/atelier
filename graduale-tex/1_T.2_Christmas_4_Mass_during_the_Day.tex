@@ -1,126 +1,7 @@
-\documentclass[11pt,twoside]{book}
-
-%%Page Size (rev. 08/19/2016)
-%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
-\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.3in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
-%% width of textblock = 324 pt / 4.5in
-%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+\input{000_header}
 
 
-%%Header (rev. 4/11/2011)
-\usepackage{fancyhdr}
- \pagestyle{fancy}
-\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
-\renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
- \fancyhf{}
-\fancyhead[LE,RO]{\thepage}
-\fancyhead[CE]{Graduale O.P.}
-\fancyhead[CO]{\leftmark}
- \fancypagestyle{plain}{ %
-\fancyhf{} % remove everything
-\renewcommand{\headrulewidth}{0pt} % remove lines as well
-\renewcommand{\footrulewidth}{0pt}}
-
-
-
-\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
-\usepackage{gregoriosyms}
-\gresetgregoriofont[op]{greciliae}
-
-
-
-
-%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
-
-\setcounter{secnumdepth}{-2}
-
-\usepackage[compact,nobottomtitles*]{titlesec}
-\titlespacing*{\part}{0pt}{*0}{*1}
-\titlespacing*{\chapter}{0pt}{*0}{*1}
-\titlespacing*{\section}{0pt}{*0}{*1}
-\titlespacing*{\subsubsection}{0pt}{*0}{*0}
-\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
-\titleformat{\part} {\normalfont\Huge\sc\center}{\thepart}{1em}{}
-\titleformat{\chapter} {\normalfont\huge\sc\center}{\thechapter}{1em}{}
-\titleformat{\section} {\normalfont\LARGE\sc\center}{\thesection}{1em}{}
-\titleformat{\subsection} {\normalfont\Large\sc\center}{\thesubsubsection}{1em}{}
-\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsubsection}{1em}{}
-
-\newcommand{\nocontentsline}[3]{}
-\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
-
-
-%%%
-
-%%Index (rev. December 11, 2013)
-\usepackage[noautomatic,nonewpage]{imakeidx}
-
-
-\makeindex[name=incipit,title=Index]
-\indexsetup{level=\section,toclevel=section,noclearpage}
-
-\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
-
-
-%%Table of Contents (rev. May 16, 2011)
-
-%\usepackage{multicol}
-%\usepackage{ifthen}
-%\usepackage[toc]{multitoc}
-
-%% General settings (rev. January 19, 2015)
-
-\usepackage{ulem}
-
-\usepackage[latin,english]{babel}
-\usepackage{lettrine}
-
-
-\usepackage{fontspec}
-
-\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
-
-
-%% Style for translation line
-\grechangestyle{translation}{\textnormal\selectfont}
-\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
-\grechangestyle{commentary}{\textnormal\selectfont}
-\gresetcustosalteration{invisible}
-
-
-
-%\grechangedim{annotationseparation}{0.1cm}{scalable}
-
-%\GreLoadSpaceConf{smith-four}
-
-\frenchspacing
-
-\usepackage{indentfirst} %%%indents first line after a section
-
-\usepackage{graphicx}
-%\usepackage{tocloft}
-
-%%Hyperref (rev. August 20, 2011)
-%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
-\usepackage{hyperref}
-\hypersetup{pdftitle={Graduale O.P. 2016}}
-\hypersetup{pdfauthor={Order of Preachers (\today)}}
-\hypersetup{pdfsubject={Liturgy}}
-\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
-
-\newlength{\drop}
-
-
-
-\begin{document}
-
-
-%%%Initial Matter within Body (20 May 2011)
-\raggedbottom
-\grechangedim{maxbaroffsettextleft}{0 cm}{scalable}
-
-
-\chapter[The Nativity of the Lord — Mass during the Day]{Graduale O.P.}
+\chapter[The Nativity of the Lord — Mass during the Day]{Graduale Novum\\Ordinis Prædicatorum}
 \section{The Nativity of the Lord}
 \subsection{At the Mass during the Day}
 
@@ -130,12 +11,12 @@
 
 
 %%Combination
-\subsubsection{Officium}  \greannotation{VII} \index[Officium]{Puer natus est} \label{Puer natus est (Officium)} \grecommentary[3pt]{Is 9:6; \Vbar. Ps 97:1} \gresetinitiallines{2} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel} \grechangestyle{initial}{\fontsize{120}{120}\selectfont} \gregorioscore{graduale-chants/in--puer_natus_est--dominican--id_5324} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \vspace{5pt} \par{A child is born to us, and a son is given to us, whose government is upon His shoulder; and His name shall be called the Angel of great counsel. \Vbar. Sing to the Lord a new song, for He has done wondrous things.} \newpage
-\subsubsection{Responsorium}  \greannotation{V} \index[Responsorium]{Viderunt omnes} \label{Viderunt omnes (Responsorium)} \grecommentary[3pt]{Ps 97:3, 4; \Vbar. 2} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/gr--viderunt_omnes--dominican--id_5602}  \vspace{5pt} \par{All the ends of the earth have seen the salvation of our God. Sing joyfully to God, all the earth. \Vbar. The Lord has made known His salvation; He has revealed His justice in the sight of the nations.} \newpage
-\subsubsection{Alleluia}  \greannotation{II} \index[Alleluia]{Dies sanctificatus} \label{Dies sanctificatus (Alleluia)} \grecommentary[3pt]{Ecclesia} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/al--dies_sanctificatus--dominican--id_6593}  \vspace{5pt} \par{A sanctified day has shone upon us; come, you nations, and adore the Lord; for today a great light has descended upon the earth.} \newpage
-\subsubsection{Sequentia}  \greannotation{VI} \index[Sequentia]{Laetabundus} \label{Laetabundus (Sequentia)} \grecommentary[7pt]{Ecclesia [Proprium O.P. 1985]} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.6cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/se--laetabundus_1985_version--dominican--id_4215}  \vspace{5pt} \par{\newpage Let the chorus of the faithful joyfully rejoice, alleluia. \par 2. The King of kings was brought forth from the womb of the undefiled: O wondrous thing. \par 3. The Angel of counsel is born of the Virgin: the sun from the star. \par 4. The sun knows no setting, the star ever shining, ever bright. \par 5. As the star brings forth its ray, so the Virgin brings forth her son, equal in form. \par 6. Neither the star by its ray, nor the mother by her son, is corrupted. \par 7. The tall cedar of Lebanon is fashioned into the hyssop, in our valley. \par 8. The Word, the being of the Most High, has deigned to become incarnate, taking on flesh. \par 9. Isaiah foretold it, the Synagogue remembers it, yet she never ceases to be bound. \par 10. If her own prophets she will not heed, let her believe those of the nations: in the verses of the Sibyl these things were predicted. \par 11. Unhappy man, make haste; believe even these things of old: why be condemned, you chosen ones? \par 12. Contemplate the newborn one whom the scriptures reveal, whom the child-bearing woman has begotten. Alleluia.} \newpage
-\subsubsection{Offertorium}  \greannotation{IV} \index[Offertorium]{Tui sunt cæli} \label{Tui sunt cæli (Offertorium)} \grecommentary[0pt]{Ps 88:12, 15} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/of--tui_sunt_caeli--dominican}  \vspace{5pt} \par{Yours are the heavens, and Yours is the earth; the world and the fullness thereof You have founded; justice and judgement are the preparation of Your throne.} \newpage
-\subsubsection{Communio}  \greannotation{I} \index[Communio]{Viderunt omnes} \label{Viderunt omnes (Communio)} \grecommentary[5pt]{Ps 97:3} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/co--viderunt_omnes--dominican--id_5158}  \vspace{5pt} \par{All the ends of the earth have seen the salvation of our God.} \newpage
+ \subsubsection{Officium}  \greannotation{VII} \index[Officium]{Puer natus est} \label{Puer natus est (Officium)} \grecommentary[3pt]{Is 9:6; \Vbar. Ps 97:1} \gresetinitiallines{2} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel} \grechangestyle{initial}{\fontsize{120}{120}\selectfont} \gregorioscore{graduale-chants/in--puer_natus_est--dominican--id_5324} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \vspace{5pt} \par{A child is born to us, and a son is given to us, whose government is upon his shoulder; and his name shall be called the Angel of great counsel. \Vbar. Sing to the Lord a new song, for he has done wondrous things.} \newpage
+ \subsubsection{Responsorium}  \greannotation{V} \index[Responsorium]{Viderunt omnes} \label{Viderunt omnes (Responsorium)} \grecommentary[3pt]{Ps 97:3, 4; \Vbar. 2} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/gr--viderunt_omnes--dominican--id_5602}  \vspace{5pt} \par{All the ends of the earth have seen the salvation of our God. Sing joyfully to God, all the earth. \Vbar. The Lord has made known his salvation; he has revealed his justice in the sight of the nations.} \newpage
+ \subsubsection{Alleluia}  \greannotation{II} \index[Alleluia]{Dies sanctificatus} \label{Dies sanctificatus (Alleluia)} \grecommentary[3pt]{Ecclesia} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/al--dies_sanctificatus--dominican--id_6593}  \vspace{5pt} \par{A sanctified day has shone upon us; come, you nations, and adore the Lord; for today a great light has descended upon the earth.} \newpage
+ \subsubsection{Sequentia}  \greannotation{VI} \index[Sequentia]{Laetabundus} \label{Laetabundus (Sequentia)} \grecommentary[7pt]{Ecclesia (\textit{Proprium O.P.} 1985)} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.6cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/se--laetabundus_1985_version--dominican--id_4215}  \vspace{5pt} \par{\newpage Let the chorus of the faithful joyfully rejoice, alleluia. \par 2. The King of kings was brought forth from the womb of the undefiled: O wondrous thing. \par 3. The Angel of counsel is born of the Virgin: the sun from the star. \par 4. The sun knows no setting, the star ever shining, ever bright. \par 5. As the star brings forth its ray, so the Virgin brings forth her son, equal in form. \par 6. Neither the star by its ray, nor the mother by her son, is corrupted. \par 7. The tall cedar of Lebanon is fashioned into the hyssop, in our valley. \par 8. The Word, the being of the Most High, has deigned to become incarnate, taking on flesh. \par 9. Isaiah foretold it, the Synagogue remembers it, yet she never ceases to be bound. \par 10. If her own prophets she will not heed, let her believe those of the nations: in the verses of the Sibyl these things were predicted. \par 11. Unhappy man, make haste; believe even these things of old: why be condemned, you chosen ones? \par 12. Contemplate the newborn one whom the scriptures reveal, whom the child-bearing woman has begotten. Alleluia.} \newpage
+ \subsubsection{Offertorium}  \greannotation{IV} \index[Offertorium]{Tui sunt cæli} \label{Tui sunt cæli (Offertorium)} \grecommentary[0pt]{Ps 88:12, 15} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/of--tui_sunt_caeli--dominican}  \vspace{5pt} \par{Yours are the heavens, and yours is the earth; the world and the fullness thereof you have founded; justice and judgement are the preparation of your throne.} \newpage
+ \subsubsection{Communio}  \greannotation{I} \index[Communio]{Viderunt omnes} \label{Viderunt omnes (Communio)} \grecommentary[5pt]{Ps 97:3} \gresetinitiallines{1} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \gregorioscore{graduale-chants/co--viderunt_omnes--dominican--id_5158}  \vspace{5pt} \par{All the ends of the earth have seen the salvation of our God.} \newpage
 
 
 

@@ -14,8 +14,11 @@ For each Mass listed in the manifest it:
   2. writes one small .tex file per chant (each chant line of the Mass file,
      with \\input{000_header} and a plain page style) and compiles it
                                      -> build/chants/<slug>/<nn>-<part>-<incipit>.pdf
-  3. writes build/masses.json, which lists every Mass and chant with its
-     part, incipit, mode, scripture reference, translation, GABC file and PDF.
+     and copies the chant's .gabc score beside it -> .../<nn>-<part>-<incipit>.gabc
+  3. zips the Mass PDF with all its chant PDFs and scores -> build/zips/<slug>.zip
+  4. writes build/masses.json, which lists every Mass and chant with its
+     part, incipit, mode, scripture reference, Latin text (from the GABC),
+     English translation, PDF, GABC and zip.
 
 The Mass .tex files are only read, never changed. A PDF is rebuilt only when its
 .tex file, 000_header.tex, 001_edited.tex or one of its .gabc scores is newer
@@ -32,6 +35,7 @@ import shutil
 import subprocess
 import sys
 import unicodedata
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -128,6 +132,48 @@ def parse_mass(path):
     return chants
 
 
+# ---------------------------------------------------------------- Latin text of a GABC score
+_ACC = {"\\'a": "á", "\\'e": "é", "\\'i": "í", "\\'o": "ó", "\\'u": "ú", "\\'y": "ý",
+        "\\'A": "Á", "\\'E": "É", "\\'I": "Í", "\\'O": "Ó", "\\'U": "Ú", "\\'Y": "Ý"}
+_SP = {"V/": "℣.", "R/": "℟.", "A/": "Ant.", "ae": "æ", "'ae": "ǽ", "'æ": "ǽ", "oe": "œ", "'oe": "œ́", "-": "", "*": "*", "+": "†"}
+
+
+def _verbatim(t):
+    for k, v in _ACC.items():
+        t = t.replace(k, v)
+    t = t.replace("\\Vbar.", "℣. ").replace("\\Rbar.", "℟. ").replace("\\Vbar", "℣").replace("\\Rbar", "℟")
+    t = re.sub(r"\\textsuperscript\{([^{}]*)\}", r"\1", t)
+    t = re.sub(r"\\[a-zA-Z]+\*?\{([^{}]*)\}", r"\1", t)
+    return re.sub(r"\\[a-zA-Z]+\*?", "", t)
+
+
+def gabc_latin(text):
+    """The sung Latin text of a GABC score, without notes or markup.
+    Verses (℣.) and responses (℟.) start new lines."""
+    lines = text.splitlines()
+    for i, l in enumerate(lines):
+        if l.strip() == "%%":
+            lines = lines[i + 1:]
+            break
+    body = "\n".join(l for l in lines if not l.lstrip().startswith("%"))
+    body = body.replace("\\Vbar.", "℣.").replace("\\Rbar.", "℟.")
+    body = re.sub(r"\([^()]*\)", "", body)               # notes
+    body = re.sub(r"\[[^\]]*\]", "", body)               # translations / above-staff text
+    body = re.sub(r"<alt>.*?</alt>", "", body, flags=re.S)
+    body = re.sub(r"<v>(.*?)</v>", lambda m: _verbatim(m.group(1)), body, flags=re.S)
+    body = re.sub(r"<sp>(.*?)</sp>", lambda m: _SP.get(m.group(1), m.group(1)), body)
+    body = re.sub(r"</?[a-z]+>", "", body)               # <i>, <sc>, <c>, <nlba> …
+    body = body.replace("{", "").replace("}", "")
+    body = re.sub(r"\s*\*\s*", " ", body)                # intonation asterisks
+    body = re.sub(r"\s+", " ", body).strip()
+    body = re.sub(r"\s+([.,;:!?])", r"\1", body)
+    body = re.sub(r"(℣|℟)\.?\s*\.", r"\1.", body)          # "<sp>V/</sp>." -> "℣."
+    body = re.sub(r"\s*(℣\.|℟\.)\s*", r"\n\1 ", body).strip()
+    # "ALlelúia", "AD te" (capitalised first syllable) -> "Allelúia", "Ad te"
+    body = re.sub(r"^([A-ZÆŒ])([A-ZÆŒ]+)(?=[a-záéíóúýæœǽ ,.:;])", lambda m: m.group(1) + m.group(2).lower(), body)
+    return body
+
+
 # ---------------------------------------------------------------- building
 
 def newest(paths):
@@ -160,6 +206,23 @@ def latexmk(tex_rel, outdir_rel, jobname, log):
     if not ok:
         log.append("FAILED: %s  (see %s/%s.log)" % (tex_rel, outdir_rel, jobname))
     return ok
+
+
+def make_zip(slug, mass_pdf_rel, chants, zip_rel):
+    """build/zips/<slug>.zip: the Mass PDF plus every chant's PDF and GABC, in a folder named <slug>."""
+    members = [os.path.join(ROOT, mass_pdf_rel)]
+    for c in chants:
+        members += [os.path.join(BUILD, c["pdf"]), os.path.join(BUILD, c["gabc"])]
+    members = [m for m in members if os.path.exists(m)]
+    zip_abs = os.path.join(ROOT, zip_rel)
+    if os.path.exists(zip_abs) and os.path.getmtime(zip_abs) >= newest(members):
+        return
+    os.makedirs(os.path.dirname(zip_abs), exist_ok=True)
+    tmp = zip_abs + ".tmp"
+    with zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as z:
+        for m in members:
+            z.write(m, slug + "/" + os.path.basename(m))
+    os.replace(tmp, zip_abs)
 
 
 def chant_tex(line):
@@ -234,8 +297,20 @@ def main():
                         jobs.append((tex_rel, rel_dir, name))
                     else:
                         skipped += 1
-                entry = {k: v for k, v in c.items() if k != "line" and v}
+                gabc_src = os.path.join(ROOT, c["gabc"])
+                gabc_rel = "%s/%s.gabc" % (rel_dir, name)
+                if selected and not a.no_compile and os.path.exists(gabc_src):
+                    os.makedirs(os.path.join(ROOT, rel_dir), exist_ok=True)
+                    dst = os.path.join(ROOT, gabc_rel)
+                    if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(gabc_src):
+                        shutil.copy2(gabc_src, dst)
+                entry = {k: v for k, v in c.items() if k not in ("line", "gabc") and v}
+                entry["source"] = c["gabc"]
+                if os.path.exists(gabc_src):
+                    with open(gabc_src, encoding="utf-8") as f:
+                        entry["latin"] = gabc_latin(f.read())
                 entry["pdf"] = pdf_rel[len("build/"):]
+                entry["gabc"] = gabc_rel[len("build/"):]
                 out_chants.append(entry)
 
             if jobs:
@@ -243,8 +318,12 @@ def main():
                 with ThreadPoolExecutor(max_workers=max(1, a.jobs)) as ex:
                     built += sum(ex.map(lambda j: latexmk(j[0], j[1], j[2], log), jobs))
 
+            zip_rel = "build/zips/%s.zip" % slug
+            if selected and not a.no_compile:
+                make_zip(slug, mass_pdf_rel, out_chants, zip_rel)
             out_masses.append({"slug": slug, "title": mass["title"], "tex": mass["tex"],
-                               "pdf": mass_pdf_rel[len("build/"):], "chants": out_chants})
+                               "pdf": mass_pdf_rel[len("build/"):], "zip": zip_rel[len("build/"):],
+                               "chants": out_chants})
         out_seasons.append({"id": season["id"], "label": season["label"], "masses": out_masses})
 
     os.makedirs(BUILD, exist_ok=True)

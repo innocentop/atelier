@@ -1,0 +1,208 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt, footskip=20pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+
+ \fancypagestyle{centernumber}{ %
+\fancyhf{} % remove everything
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+\fancypagestyle{plain}{%
+\fancyhf{}    %pagestyle definition
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+%%Blank page before new chapter
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\begin{center}
+\phantom{I gave you all the clues.}
+\end{center}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{1}
+
+%%Variation 1.9.18 3:45 pm
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part}{\normalfont\Huge\sc\center}{\thepart}{1em}{}
+\titleformat{\chapter}{\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section}{\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\fontsize{13}{15.6}\sc\center}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[nonewpage]{imakeidx}
+
+\makeindex[name=Antiphons,title=Antiphons,columns=1]
+\makeindex[name=Canticles,title=Canticles,columns=1]
+\makeindex[name=Hymns,title=Hymns,columns=1]
+\makeindex[name=Prayers,title=Prayers,columns=1]
+\makeindex[name=Psalms,title=Psalms,columns=1]
+\makeindex[name=Responsories,title=Responsories,columns=1]
+\makeindex[name=Varia,title=Varia,columns=1]
+
+\indexsetup{level=\section*,toclevel=section,noclearpage}
+
+%\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Compline O.P. 2027}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+
+
+%%%Initial Matter within Body (20 May 2011)
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+%%InitialPage
+\begin{titlepage}
+    \drop=0.1\textheight
+    \centering
+    \vspace*{\baselineskip}
+   % \rule{\textwidth}{1.6pt}\vspace*{-\baselineskip}\vspace*{2pt}
+    %\rule{\textwidth}{0.4pt}\\[\baselineskip]
+    {\fontsize{50pt}{50pt}\selectfont COMPLINE \\ \vspace{10pt} \large \textsc{with elements proper to the}\\\vspace{10pt} \fontsize{20pt}{20pt}\selectfont  \textsc{Order of Friars Preachers}
+   % \rule{\textwidth}{0.4pt}\vspace*{-\baselineskip}\vspace{3.2pt}
+    %\rule{\textwidth}{1.6pt}\\[\baselineskip]
+
+    \vspace*{100pt}
+
+    \begin{figure}[h]
+\centering
+      \includegraphics[width=1.75in]{op-shield.jpg} %
+    \end{figure}
+
+
+    \vfill
+    {\fontsize{13pt}{20pt}\selectfont \textsc{New York} \par \textsc{Province of St. Joseph} \par \scshape{2027} \par }}
+  \end{titlepage}
+
+%\pagestyle{empty}
+
+\thispagestyle{centernumber} \chapter{Psalter} \cleardoublepage
+\thispagestyle{centernumber} \section{Sunday or Solemnity after First Vespers}
+              \par \lettrine[lines=3]{O}{} Sacred Banquet, in which Christ is received: the memory of his Passion is renewed, the mind is filled with grace, and a pledge of future glory is given to us. \par \vspace{5pt} \Vbar. You have given them bread from heaven, \par \Rbar. Having all sweetness within it. \vspace{5pt} \par Let us pray. \par \lettrine[lines=2]{O}{} God, who in this wonderful Sacrament have left us a memorial of your Passion, grant us, we pray, so to revere the sacred mysteries of your Body and Blood that we may always experience in ourselves the fruits of your redemption. Who live and reign for ever and ever. \Rbar. Amen. \par \vspace{5pt}
+  \textit{Stand}  \index[Varia]{O God come to my assistance} \label{O God come to my assistance (Varia)} \grecommentary[0pt]{} \grechangestyle{initial}{\fontsize{1}{1}\selectfont} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.35cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--ordinary--o_god}
+ \subsubsection{Examination of Conscience} \textit{Kneel}            \par \lettrine[lines=3]{I}{} confess to Almighty God, to Blessed Mary ever-Virgin, to Blessed Dominic, our father, to all the saints, and to you, my brothers (and sisters), that I have sinned through my own fault, in my thoughts and in my words, in what I have done and in what I have failed to do. I beseech you to pray for me. \par \Vbar. May Almighty God have mercy on us, forgive us our sins, keep us safe and strengthen us in every good work, and bring us to everlasting life. \par \Rbar. Amen.
+ \subsubsection{Hymnus}  \greannotation{VIII} \index[Hymns]{Te lucis ante terminum (Sundays in Ordinary Time after First Vespers)} \label{Te lucis ante terminum (Sundays in Ordinary Time after First Vespers) (Hymnus)} \grecommentary[0pt]{} \grechangestyle{initial}{\fontsize{1}{1}\selectfont} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/hy--te_lucis--sunday--first-vespers}
+ \subsubsection{Seasonal Hymns (Latin)}             \input{varia/hymns--saturday_and_sunday--latin.tex}    \newpage
+ \subsubsection{Hymn}  \greannotation{VIII} \index[Hymns]{To you before the close of day (Sundays in Ordinary Time after First Vespers)} \label{To you before the close of day (Sundays in Ordinary Time after First Vespers) (Hymn)} \grecommentary[0pt]{} \grechangestyle{initial}{\fontsize{1}{1}\selectfont} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}   \gregorioscore{chants/hy--te_lucis--sunday--first-vespers.english}
+ \subsubsection{Seasonal Hymns (English)}             \input{varia/hymns--saturday_and_sunday--english.tex}    \newpage
+ \subsubsection{Antiphon}  \greannotation{VIII \textsc{g}} \index[Antiphons]{Have mercy} \label{Have mercy (Antiphon)} \grecommentary[0pt]{Ps 4:2} \grechangestyle{initial}{\fontsize{1}{1}\selectfont} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--an--have-mercy}  \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  \vspace{5pt} \hfill \textit{During the Easter Season:} Alleluia, p. \pageref{Alleluia, alleluia, alleluia (Psalm Antiphon)}.
+ \subsubsection{Psalm 4} \paragraph{Thanksgiving}  \index[Psalms]{Psalm 4} \label{Psalm 4 (Psalm)} \noindent \textit{The Lord has made wonderful the one whom he raised from the dead \linebreak \hspace*{0pt}\hfill \textit{(St Augustine).}}        \vspace{5pt} \par \input{psalms/psalm4-english-2027LOTH}    \newpage
+ \subsubsection{Antiphon}  \greannotation{T. Pereg.} \index[Antiphons]{O bless the Lord} \label{O bless the Lord (Antiphon)} \grecommentary[0pt]{Ps 134:2} \grechangestyle{initial}{\fontsize{1}{1}\selectfont} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--an--o_bless}  \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  \vspace{5pt} \hfill \textit{During the Easter Season, the second antiphon is omitted.}
+ \subsubsection{Psalm 134} \paragraph{Evening prayer in the Temple}  \index[Psalms]{Psalm 134} \label{Psalm 134 (Psalm)} \noindent \textit{Sing praise to our God, all you his servants, you who fear him, small and great \linebreak \hspace*{0pt}\hfill \textit{(Rv 19:5).}}        \vspace{5pt} \par \input{psalms/psalm134-english-2027LOTH}    \newpage
+ \subsubsection{\lectio{}{Reading}{Deuteronomy 6:4–7}}             \input{readings/Short_Reading_Deuteronomy.6.4-7.tex}
+
+
+ \subsubsection{Responsorium brevis}  \greannotation{IV} \index[Responsories]{In manus tuas} \label{In manus tuas (Responsorium brevis)} \grecommentary[0pt]{Ps 30:6} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/rb--in_manus}  \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+ \subsubsection{Short Responsory}  \greannotation{VI} \index[Responsories]{Into your hands} \label{Into your hands (Short Responsory)} \grecommentary[0pt]{Ps 30:6} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--rb--into_your_hands}  \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  \newpage
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{III a} \index[Antiphons]{Salva nos} \label{Salva nos (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Ecclesia} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--salva_nos--dominican}
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{III a} \index[Canticles]{Nunc dimittis 3a} \label{Nunc dimittis 3a (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis3a}
+ \subsubsection{Antiphon for the Canticle of Simeon}  \greannotation{III a} \index[Antiphons]{Protect us, Lord} \label{Protect us, Lord (Antiphon for the Canticle of Simeon)} \grecommentary[5pt]{Ecclesia} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{0pt}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--an--protect_us_lord}  \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+ \subsubsection{Canticle of Simeon: Lk 2:29-32} \paragraph{Christ is the light of the nations and the glory of Israel}  \index[Canticles]{Canticle of Simeon: Lk 2:29-32} \label{Canticle of Simeon: Lk 2:29-32 (Gospel Canticle)}         \vspace{5pt} \par \input{psalms/english--nunc_dimitis--Mode3.gabc}    \newpage
+
+ \subsubsection{Concluding Prayer}   \index[Prayers]{Visit us this night} \label{Visit us this night (Concluding Prayer)}         \input{prayers/or-compline-0-sunday_after_first_vespers}
+ \subsubsection{Concluding Prayer} \textit{On solemnities that do not occur on Sunday:}  \index[Prayers]{Lord, we beg you to visit this house} \label{Lord, we beg you to visit this house (Concluding Prayer)}         \input{prayers/or-compline-0-solemnities}
+ \subsubsection{Blessing}             \input{prayers/blessing-compline}    \newpage
+
+
+  \end{document}

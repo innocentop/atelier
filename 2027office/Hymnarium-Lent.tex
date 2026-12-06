@@ -1,0 +1,154 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+ \fancypagestyle{plain}{ %
+\fancyhf{} % remove everything
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}}
+
+
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part} {\normalfont\Huge\sc\center}{\thechapter}{1em}{}
+\titleformat{\chapter} {\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section} {\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection} {\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[noautomatic,nonewpage]{imakeidx}
+
+
+\makeindex[name=incipit,title=Index]
+\indexsetup{level=\section,toclevel=section,noclearpage}
+
+\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Vesperale O.P. 2017}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+
+
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+%%Combination
+ 
+\pagestyle{fancy}
+
+\chapter{Proper of Time}
+\section{Lent until Saturday of Week V}
+\subsection{Vespers (Sundays)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Loving_Maker_hear_the_prayers}\vspace{5pt} Text: \textit{Audi benigne}, Attributed to St. Gregory the Great, c. 540–604; Melody 15 (8 8 8 8).
+\subsection{Vespers (Weekdays)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Jesus_you_have_set_apart}\vspace{5pt} Text: \textit{Iesu quadragenariæ}, c. 10th c.; Melody 15 (8 8 8 8).
+\subsection{Office of Readings (Sundays)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--For_forty_days_the_circuit_runs}\vspace{5pt} Text: \textit{Ex more docti}, Attributed to St. Gregory the Great, c. 540–604; Melody 17 (8 8 8 8).
+\subsection{Office of Readings (Weekdays)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Behold_the_accepted_time_has_come}\vspace{5pt} Text: \textit{Nunc tempus}, c. 10th c.; Melody 17 (8 8 8 8).
+\subsection{Lauds (Sundays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_all_of_us_bow_down_in_prayer}\vspace{5pt} Text: \textit{Precemur omnes}, Attributed to St. Gregory the Great, c. 540–604; Melody 18 (8 8 8 8).
+\subsection{Lauds (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Sun_of_Justice_Christ_our_Lord}\vspace{5pt} Text: \textit{Iam Christe sol}, 6th c.; Melody 18 (8 8 8 8).
+\subsection{Terce (Sundays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_faith_in_God_by_which_we_live--sunday}\vspace{5pt} Text: \textit{Dei fide}, 8th c.; Melody 18 (8 8 8 8).
+\subsection{Terce (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_faith_in_God_by_which_we_live--weekdays}\vspace{5pt} Text: \textit{Dei fide}, 8th c.; Melody 13 (8 8 8 8).
+\subsection{Sext (Sundays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--May_Christ_as_he_ascends_the_Cross--sunday}\vspace{5pt} Text: \textit{Qua Christus hora}, 8th c.; Melody 18 (8 8 8 8).
+\subsection{Sext (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--May_Christ_as_he_ascends_the_Cross--weekdays}\vspace{5pt} Text: \textit{Qua Christus hora}, 8th c.; Melody 13 (8 8 8 8).
+\subsection{None (Sundays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Three_times_three_hours_a_sacred_sum--sunday}\vspace{5pt} Text: \textit{Ternis ter horis}, 8th c.; Melody 18 (8 8 8 8).
+\subsection{None (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Three_times_three_hours_a_sacred_sum--weekdays}\vspace{5pt} Text: \textit{Ternis ter horis}, 8th c.; Melody 13 (8 8 8 8).
+\section{Holy Week}
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_banners_of_the_King_go_forth--holy_week}\vspace{5pt} Text: \textit{Vexilla regis}, Venantius Fortunatus, c. 530–600; Melody 19 (8 8 8 8).
+\subsection{Office of Readings}\greannotation{III}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Sing_my_tongue_in_exultation}\vspace{5pt} Text: \textit{Pange lingua gloriosi prœlium}, Venantius Fortunatus, c. 530–600; Melody 20 (8 7 8 7 8 7).
+\subsection{Lauds}\greannotation{III}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--No_disgrace_was_too_abhorrent}\vspace{5pt} Text: \textit{En acetum}, Venantius Fortunatus, c. 530–600; Melody 20 (8 7 8 7 8 7).
+\subsection{Daytime Prayer}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_let_the_faithful_world_cry_out}\vspace{5pt} Text: \textit{Celsæ salutis}, 10th c.; Melody 13 (8 8 8 8).
+\section{Holy Thursday}
+\subsection{Vespers}\greannotation{V}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_sublime_memorial}\vspace{5pt} Text: \textit{O memoriale mortis}, Attributed to St. Thomas Aquinas, O.P., 1225–1274; Melody 87 (DOH) (11 11 11 11).
+\section{Good Friday}
+\subsection{Terce}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Save_us_Redeemer}\vspace{5pt} Text: \textit{Salva Redemptor}, c. 10th c.; Melody 23 (DOH) (12 12 12 12).
+
+
+  \end{document}

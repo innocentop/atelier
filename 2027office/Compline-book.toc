@@ -1,0 +1,51 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{Psalter}{5}{chapter*.2}%
+\contentsline {section}{Sunday or Solemnity after First Vespers}{7}{section*.3}%
+\contentsline {subsubsection}{Examination of Conscience}{7}{subsubsection*.4}%
+\contentsline {subsubsection}{Hymnus}{8}{subsubsection*.5}%
+\contentsline {subsubsection}{Seasonal Hymns (Latin)}{8}{subsubsection*.6}%
+\contentsline {subsubsection}{Hymn}{9}{subsubsection*.7}%
+\contentsline {subsubsection}{Seasonal Hymns (English)}{9}{subsubsection*.8}%
+\contentsline {subsubsection}{Antiphon}{10}{subsubsection*.9}%
+\contentsline {subsubsection}{Psalm 4}{10}{subsubsection*.10}%
+\contentsline {paragraph}{Thanksgiving}{10}{paragraph*.11}%
+\contentsline {subsubsection}{Antiphon}{11}{subsubsection*.12}%
+\contentsline {subsubsection}{Psalm 134}{11}{subsubsection*.13}%
+\contentsline {paragraph}{Evening prayer in the Temple}{11}{paragraph*.14}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Deuteronomy 6:4–7}}}}{12}{subsubsection*.15}%
+\contentsline {subsubsection}{Seasonal and Festal Responsories}{13}{subsubsection*.16}%
+\contentsline {subsubsection}{Seasonal and Festal Canticles}{13}{subsubsection*.17}%
+\contentsline {subsubsection}{Responsorium brevis}{14}{subsubsection*.18}%
+\contentsline {subsubsection}{Short Responsory}{15}{subsubsection*.19}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{16}{subsubsection*.20}%
+\contentsline {subsubsection}{Canticum Evangelicum}{16}{subsubsection*.21}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{16}{paragraph*.22}%
+\contentsline {subsubsection}{Antiphon for the Canticle of Simeon}{17}{subsubsection*.23}%
+\contentsline {subsubsection}{Gospel Canticle}{17}{subsubsection*.24}%
+\contentsline {subsubsection}{Prayer}{19}{subsubsection*.25}%
+\contentsline {subsubsection}{Prayer}{19}{subsubsection*.26}%
+\contentsline {subsubsection}{Blessing}{20}{subsubsection*.27}%
+\contentsline {section}{Sunday or Solemnity after Second Vespers}{21}{section*.28}%
+\contentsline {subsubsection}{Examination of Conscience}{21}{subsubsection*.29}%
+\contentsline {subsubsection}{Hymnus}{22}{subsubsection*.30}%
+\contentsline {subsubsection}{Hymn}{23}{subsubsection*.31}%
+\contentsline {subsubsection}{Antiphon}{24}{subsubsection*.32}%
+\contentsline {subsubsection}{Psalm 91}{24}{subsubsection*.33}%
+\contentsline {paragraph}{In the shelter of the Most High}{24}{paragraph*.34}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Rev 22:4–5}}}}{25}{subsubsection*.35}%
+\contentsline {subsubsection}{Seasonal and Festal Responsories}{25}{subsubsection*.36}%
+\contentsline {subsubsection}{Seasonal and Festal Canticles}{25}{subsubsection*.37}%
+\contentsline {subsubsection}{Responsorium brevis}{27}{subsubsection*.38}%
+\contentsline {subsubsection}{Short Responsory}{28}{subsubsection*.39}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{29}{subsubsection*.40}%
+\contentsline {subsubsection}{Canticum Evangelicum}{29}{subsubsection*.41}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{29}{paragraph*.42}%
+\contentsline {subsubsection}{Antiphon for the Canticle of Simeon}{30}{subsubsection*.43}%
+\contentsline {subsubsection}{Gospel Canticle}{30}{subsubsection*.44}%
+\contentsline {subsubsection}{Prayer}{32}{subsubsection*.45}%
+\contentsline {subsubsection}{Prayer}{32}{subsubsection*.46}%
+\contentsline {subsubsection}{Blessing}{33}{subsubsection*.47}%
+\contentsline {section}{Monday}{35}{section*.48}%
+\contentsline {subsubsection}{Examination of Conscience}{35}{subsubsection*.49}%
+\contentsline {subsubsection}{Hymnus}{36}{subsubsection*.50}%
+\contentsline {subsubsection}{Hymn}{37}{subsubsection*.51}%

@@ -1,24 +1,23 @@
 # Fdb version 4
-["lualatex"] 1796673438.52439 "Compline-test.tex" "Compline-test.pdf" "Compline-test" 1796673443.34408 0
-  "/Users/psmith13/Library/Fonts/MinionPro-Regular-Modified.otf" 1467987590 223372 0c6371826096254eb5b7a4e1f234a155 ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-hole.luc" 1785371356.01087 719546 c82e52486828bd472c0e2a31a2185c57 ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-hollow.luc" 1785371355.89206 715137 bffdcdd8e71bcbf004cab949c2caf3bf ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-op-hole.luc" 1785371361.90898 719563 45d0ce1b72e158b4a1241b5c742ebc93 ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-op-hollow.luc" 1785371361.79494 714763 1bdbb60d0c98cff8245fffcebe2b9e5a ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-op.luc" 1785371361.66782 743811 cc968ae665d169df67b6a7b1121fcd73 ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae.luc" 1785371355.77728 744097 d5f9695d1273d6dcaba5422759fade36 ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greextra.luc" 1785371356.08144 11938 5d46e8e4c892546a7bae6fddfe49c9bf ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-bold.luc" 1785371362.30716 128410 1ba271527a2b67439d43c045d339a34f ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-regular.luc" 1785371355.51453 127327 bb05cc850edf5447a76a9cb72263daaf ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-bold.luc" 1785371577.20085 508707 7c7e2d89a93c229d12c73ab5f655379a ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-boldit.luc" 1785371578.71851 597508 cf0b4ae755ade77ec39ded2c8de9687b ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-it.luc" 1785371577.96074 601261 b4f6f0e3feab632d7ff8f136dd6fd8fd ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-regular-modified.luc" 1785371362.94781 511318 440e040d7c226308e2febcb98af9517a ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc" 1785371824.37853 1047 f11a1e9c9b6340b4e51af9445a4d36fc ""
-  "/Users/psmith13/Library/texlive/2026/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz" 1785371576.57257 432908 23db27cefd53d5c848712724500511c9 ""
+["lualatex"] 1797112017.85413 "Compline-test.tex" "Compline-test.pdf" "Compline-test" 1797112022.43173 0
+  "/Users/vitruvius/Library/Fonts/MinionPro-It.otf" 1349117977 258056 8a95f9e772b95db44900d873454df194 ""
+  "/Users/vitruvius/Library/Fonts/MinionPro-Regular-Modified.otf" 1467987590 223372 0c6371826096254eb5b7a4e1f234a155 ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-hole.luc" 1786908769.63839 719542 544e2d9e4e0d5e3576cd82be9e21c75b ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-hollow.luc" 1786908769.57842 715133 1a5fb7052cba232d7d19d02f93ded16d ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-op-hole.luc" 1786908772.53368 719559 eba1ae7dc63573a5583dd1aa92cf648a ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-op-hollow.luc" 1786908772.47688 714759 a65c18feb2489bda064f9a7fe42d4c65 ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae-op.luc" 1786908772.42078 743807 aa3078a3e6a7ea6ed97ce2fb744bdfe1 ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greciliae.luc" 1786908769.52039 744093 23649b9d2b0cc11536670f85f7a1008b ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/greextra.luc" 1786908769.67092 11934 dd4213bef57b0071672440e5a3eb5ecf ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-bold.luc" 1786908772.71607 128410 1ba271527a2b67439d43c045d339a34f ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-regular.luc" 1786908769.40423 127327 bb05cc850edf5447a76a9cb72263daaf ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-bold.luc" 1786908773.36429 508708 135ef2a2c1969938ffe897031ca9ff87 ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-boldit.luc" 1786908774.12202 597509 225bd776fc85fc389d8473f12a314ca2 ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-it.luc" 1786908773.74107 601262 f3d872b654ed8012bd168a9617505172 ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/fonts/otl/minionpro-regular-modified.luc" 1786908773.02834 511319 00b73ec23dd8bb464899178837624e95 ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc" 1794162725.16174 1061 be11ba158ffc29126322fab015dc6e80 ""
+  "/Users/vitruvius/Library/texlive/2026/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz" 1786908769.36689 437509 e14b7343d19f4558e117ebe6abc606a7 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/public/latex-fonts/lasy6.tfm" 1136768653 520 4889cce2180234b97cad636b6039c722 ""
-  "/usr/local/texlive/2026/texmf-dist/fonts/truetype/public/gregoriotex/greciliae-op.ttf" 1740780507 1168580 2a6dfdf82ece022e6e11a92c3cbb5fa4 ""
-  "/usr/local/texlive/2026/texmf-dist/fonts/truetype/public/gregoriotex/greextra.ttf" 1739394318 24916 5ff517a922c8002a5d3f2784ce456a0e ""
   "/usr/local/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/local/texlive/2026/texmf-dist/tex/generic/babel-english/english.ldf" 1496785618 7008 9ff5fdcc865b01beca2b0fe4a46231d4 ""
   "/usr/local/texlive/2026/texmf-dist/tex/generic/babel-latin/latin.ldf" 1756476176 27478 949af9df2af1e0c724fd5f37779b5ceb ""
@@ -107,22 +106,7 @@
   "/usr/local/texlive/2026/texmf-dist/tex/latex/url/url.sty" 1388531844 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/xcolor/xcolor.sty" 1727642399 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/xkeyval/xkeyval.sty" 1762376337 5006 d7e899bb5d9717c7f214e9bc0284de7b ""
-  "/usr/local/texlive/2026/texmf-dist/tex/lualatex/gregoriotex/gregoriosyms.sty" 1740780507 2968 c2abe8170c8145c133a4317891e4d9dd ""
-  "/usr/local/texlive/2026/texmf-dist/tex/lualatex/gregoriotex/gregoriotex.sty" 1740780507 6592 1150e818d0890f8ef2a02a01e874d5f6 ""
   "/usr/local/texlive/2026/texmf-dist/tex/luatex/ctablestack/ctablestack.sty" 1443736950 1510 9c109bd1f6a9fc69b2f6096ee416d958 ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-chars.tex" 1740780507 8839 b3a20bb20b170a712a27cf251c73440d ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-common.tex" 1740780507 4683 4c73cce52444d058ab2d25bd188a6f9a ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-gsp-default.tex" 1740780507 25829 18fc2dde821663db5bff7d66a2da1eb2 ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-main.tex" 1740780507 69442 2a72a58aac09aae55f335a85091401fe ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-nabc.lua" 1740780507 18603 7faaa7c7cce28832a8a33beb8bdd1df1 ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-nabc.tex" 1740780507 2372 aaa3dabd4087d9fa8f1496505d6873d1 ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-signs.lua" 1740780507 24269 263d3123fa143b942717bc9d7c37476e ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-signs.tex" 1740780507 102781 6c1d2ec6f838721a3f7e394c3bef064e ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-spaces.tex" 1740780507 99529 22f350b27757eeb3fea10ad2441c31a3 ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-syllable.tex" 1740780507 64110 2bd6555a201369554d3de3dd3ee7f2ad ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-symbols.lua" 1740780507 2169 1a5ea99207ccce7b4fc1a5e8b40476f9 ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex-symbols.tex" 1740780507 8175 669047636f082431750e5f63cf34b573 ""
-  "/usr/local/texlive/2026/texmf-dist/tex/luatex/gregoriotex/gregoriotex.lua" 1740780507 68213 4ed1bb219adf6e45c2f148ed3192e4c8 ""
   "/usr/local/texlive/2026/texmf-dist/tex/luatex/lua-uni-algos/lua-uni-case.lua" 1756668036 1916 bc93b4a554f03a6a84c3692f1e89d9be ""
   "/usr/local/texlive/2026/texmf-dist/tex/luatex/lua-uni-algos/lua-uni-normalize.lua" 1756668036 21275 815062d444234db6ef353cd513d13173 ""
   "/usr/local/texlive/2026/texmf-dist/tex/luatex/lua-uni-algos/lua-uni-parse.lua" 1756668036 2308 aff4e1bb2614ef0261975c5391bf7f84 ""
@@ -170,21 +154,39 @@
   "/usr/local/texlive/2026/texmf-dist/tex/luatex/luaotfload/luaotfload-unicode.lua" 1740687098 7918 4272855a25780b80472f3b58edd95e33 ""
   "/usr/local/texlive/2026/texmf-dist/tex/luatex/luaotfload/luaotfload.lua" 1740687098 13566 16df94dd2de231b2bca0aaa0190941fe ""
   "/usr/local/texlive/2026/texmf-dist/tex/luatex/luatexbase/luatexbase.sty" 1443997592 10170 b1a2248f43cab899e3fe36f676176865 ""
-  "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1785370392 5573038 b99aad5e4898a9034e953632f940512b ""
+  "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1786908564 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/tex/generic/config/language.dat" 1774209518 6843 b47da19a8f71adfd0d5f143e53e45276 ""
   "/usr/local/texlive/2026/texmf-var/web2c/luahbtex/lualatex.fmt" 1774209566 5656314 899e889479224af2498ffb6faace451f ""
-  "Antiphons.ind" 1796673438.52194 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Antiphons.idx"
-  "Canticles.ind" 1796672354.85814 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Canticles.idx"
-  "Compline-test.aux" 1796673443.24734 520 11491040cf301ada0da47591efe688a2 "lualatex"
-  "Compline-test.gaux" 1796673438.0989 420 7e15ba8198e973d8e2ab566a58ed8fba ""
-  "Compline-test.out" 1796673442.06002 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
-  "Compline-test.tex" 1796673430.52295 4881 93f4c43be30ff45231f9557641866632 ""
-  "Hymns.ind" 1796672354.75838 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Hymns.idx"
-  "Prayers.ind" 1796673438.42042 88 6db63519bc8695a70d4af2cef95a42c6 "makeindex Prayers.idx"
-  "Psalms.ind" 1796673438.31776 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Psalms.idx"
-  "Responsories.ind" 1796672354.47825 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Responsories.idx"
-  "Varia.ind" 1796672354.39506 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Varia.idx"
-  "varia/or-compline-1-sunday_after_second_vespers.tex" 1796673357.62842 866 26e95ab3a43cd271f251206f5aa4511d ""
+  "/usr/local/texlive/texmf-local/fonts/truetype/public/gregoriotex/greciliae-op.ttf" 1740755420 1168580 2a6dfdf82ece022e6e11a92c3cbb5fa4 ""
+  "/usr/local/texlive/texmf-local/fonts/truetype/public/gregoriotex/greextra.ttf" 1740755420 24916 5ff517a922c8002a5d3f2784ce456a0e ""
+  "/usr/local/texlive/texmf-local/tex/lualatex/gregoriotex/gregoriosyms.sty" 1740755420 2968 c2abe8170c8145c133a4317891e4d9dd ""
+  "/usr/local/texlive/texmf-local/tex/lualatex/gregoriotex/gregoriotex.sty" 1740755420 6592 1150e818d0890f8ef2a02a01e874d5f6 ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-chars.tex" 1740755419 8839 b3a20bb20b170a712a27cf251c73440d ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-common.tex" 1740755419 4683 4c73cce52444d058ab2d25bd188a6f9a ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-gsp-default.tex" 1740755419 25829 18fc2dde821663db5bff7d66a2da1eb2 ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-main.tex" 1740755419 69442 2a72a58aac09aae55f335a85091401fe ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-nabc.lua" 1740755419 18603 7faaa7c7cce28832a8a33beb8bdd1df1 ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-nabc.tex" 1740755419 2372 aaa3dabd4087d9fa8f1496505d6873d1 ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-signs.lua" 1740755419 24269 263d3123fa143b942717bc9d7c37476e ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-signs.tex" 1740755419 102781 6c1d2ec6f838721a3f7e394c3bef064e ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-spaces.tex" 1740755419 99529 22f350b27757eeb3fea10ad2441c31a3 ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-syllable.tex" 1740755419 64110 2bd6555a201369554d3de3dd3ee7f2ad ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-symbols.lua" 1740755419 2169 1a5ea99207ccce7b4fc1a5e8b40476f9 ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-symbols.tex" 1740755419 8175 669047636f082431750e5f63cf34b573 ""
+  "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex.lua" 1740755419 68213 4ed1bb219adf6e45c2f148ed3192e4c8 ""
+  "Antiphons.ind" 1797111812.56379 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Antiphons.idx"
+  "Canticles.ind" 1797111812.46974 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Canticles.idx"
+  "Compline-test.aux" 1797112022.33064 698 939fda89fee71bb5a3a7bdfec1ce21df "lualatex"
+  "Compline-test.gaux" 1797112017.74368 672 1b7bc12d111f2a3674ff863b663db35a ""
+  "Compline-test.out" 1797112021.29561 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
+  "Compline-test.tex" 1797112010.59598 5759 1a46c2c097ab3240eda3631da47d8035 ""
+  "Hymns.ind" 1797111812.38401 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Hymns.idx"
+  "Prayers.ind" 1797111812.31161 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Prayers.idx"
+  "Psalms.ind" 1797111812.22998 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Psalms.idx"
+  "Responsories.ind" 1797111812.08662 122 f992b6f7ff8054d59bb567fbb2155bc1 "makeindex Responsories.idx"
+  "Varia.ind" 1797111811.97209 0 d41d8cd98f00b204e9800998ecf8427e "makeindex Varia.idx"
+  "tmp-gre/chants/english--rp--haec_dies--dominican--english-simple-6_1_0.gtex" 1797112017.34501 7310 1db0b2ac73b0d7e1e6158d970042fa57 ""
+  "tmp-gre/chants/rp--haec_dies--dominican-6_1_0.gtex" 1797111811.02856 14868 0e74023598bb7910b9c03143a77e07da ""
   (generated)
   "Antiphons.idx"
   "Canticles.idx"
@@ -198,44 +200,44 @@
   "Responsories.idx"
   "Varia.idx"
   (rewritten before read)
-["makeindex Antiphons.idx"] 1796673438.42147 "Antiphons.idx" "Antiphons.ind" "Antiphons" 1796673443.34404 0
-  "Antiphons.idx" 1796673441.79264 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
+["makeindex Antiphons.idx"] 1797111812.47061 "Antiphons.idx" "Antiphons.ind" "Antiphons" 1797112022.4317 0
+  "Antiphons.idx" 1797112021.02637 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
   (generated)
   "Antiphons.ilg"
   "Antiphons.ind"
   (rewritten before read)
-["makeindex Canticles.idx"] 1796672354.75928 "Canticles.idx" "Canticles.ind" "Canticles" 1796673443.34399 0
-  "Canticles.idx" 1796673441.79285 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
+["makeindex Canticles.idx"] 1797111812.38493 "Canticles.idx" "Canticles.ind" "Canticles" 1797112022.43167 0
+  "Canticles.idx" 1797112021.02658 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
   (generated)
   "Canticles.ilg"
   "Canticles.ind"
   (rewritten before read)
-["makeindex Hymns.idx"] 1796672354.66006 "Hymns.idx" "Hymns.ind" "Hymns" 1796673443.34395 0
-  "Hymns.idx" 1796673441.79306 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
+["makeindex Hymns.idx"] 1797111812.31255 "Hymns.idx" "Hymns.ind" "Hymns" 1797112022.43163 0
+  "Hymns.idx" 1797112021.02677 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
   (generated)
   "Hymns.ilg"
   "Hymns.ind"
   (rewritten before read)
-["makeindex Prayers.idx"] 1796673438.31887 "Prayers.idx" "Prayers.ind" "Prayers" 1796673443.34391 0
-  "Prayers.idx" 1796673443.24801 57 b9da953a571346020a2956a7d3e18d34 "lualatex"
+["makeindex Prayers.idx"] 1797111812.23095 "Prayers.idx" "Prayers.ind" "Prayers" 1797112022.4316 0
+  "Prayers.idx" 1797112021.02697 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
   (generated)
   "Prayers.ilg"
   "Prayers.ind"
   (rewritten before read)
-["makeindex Psalms.idx"] 1796673438.20915 "Psalms.idx" "Psalms.ind" "Psalms" 1796673443.34386 0
-  "Psalms.idx" 1796673441.79369 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
+["makeindex Psalms.idx"] 1797111812.08747 "Psalms.idx" "Psalms.ind" "Psalms" 1797112022.43156 0
+  "Psalms.idx" 1797112021.02716 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
   (generated)
   "Psalms.ilg"
   "Psalms.ind"
   (rewritten before read)
-["makeindex Responsories.idx"] 1796672354.39584 "Responsories.idx" "Responsories.ind" "Responsories" 1796673443.34375 0
-  "Responsories.idx" 1796673441.79392 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
+["makeindex Responsories.idx"] 1797111811.97318 "Responsories.idx" "Responsories.ind" "Responsories" 1797112022.43152 0
+  "Responsories.idx" 1797112022.33129 78 d88424ef3e4fcc6b16c4f8c7ea68b76a "lualatex"
   (generated)
   "Responsories.ilg"
   "Responsories.ind"
   (rewritten before read)
-["makeindex Varia.idx"] 1796672354.1196 "Varia.idx" "Varia.ind" "Varia" 1796673443.34365 0
-  "Varia.idx" 1796673441.79414 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
+["makeindex Varia.idx"] 1797111811.86952 "Varia.idx" "Varia.ind" "Varia" 1797112022.43141 0
+  "Varia.idx" 1797112021.02758 0 d41d8cd98f00b204e9800998ecf8427e "lualatex"
   (generated)
   "Varia.ilg"
   "Varia.ind"

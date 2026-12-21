@@ -1,5 +1,5 @@
 # Fdb version 4
-["lualatex"] 1797110829.44253 "Compline-book.tex" "Compline-book.pdf" "Compline-book" 1797110929.98806 2
+["lualatex"] 1797880913.85049 "Compline-book.tex" "Compline-book.pdf" "Compline-book" 1797881018.91918 2
   "/Users/vitruvius/Library/Fonts/MinionPro-Bold.otf" 1349117977 217028 b70a58eede7e7b52af9bcbf1969861ed ""
   "/Users/vitruvius/Library/Fonts/MinionPro-It.otf" 1349117977 258056 8a95f9e772b95db44900d873454df194 ""
   "/Users/vitruvius/Library/Fonts/MinionPro-Regular-Modified.otf" 1467987590 223372 0c6371826096254eb5b7a4e1f234a155 ""
@@ -187,18 +187,18 @@
   "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-symbols.lua" 1740755419 2169 1a5ea99207ccce7b4fc1a5e8b40476f9 ""
   "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex-symbols.tex" 1740755419 8175 669047636f082431750e5f63cf34b573 ""
   "/usr/local/texlive/texmf-local/tex/luatex/gregoriotex/gregoriotex.lua" 1740755419 68213 4ed1bb219adf6e45c2f148ed3192e4c8 ""
-  "Antiphons.ind" 1797110728.06824 792 5ef5822513331c979c0fcac57563cac0 "makeindex Antiphons.idx"
-  "Canticles.ind" 1797110727.98544 352 756c4dceca6cf5d79a494d658ec50b55 "makeindex Canticles.idx"
-  "Compline-book.aux" 1797110929.7322 27062 eb33e836c31da3b481f996ba4221e764 "lualatex"
-  "Compline-book.gaux" 1797110829.13814 28472 be344f5acbe54770741de0b15974bcf2 ""
-  "Compline-book.out" 1797110929.73425 1070 bbbca0916725a0038f5ac1f3e20f7104 "lualatex"
-  "Compline-book.tex" 1797110621.17553 57940 12bddf49997d18e445eca8c0341de632 ""
-  "Compline-book.toc" 1797110929.73463 11059 11f11d6be02e9ac23f22eeb26f276463 "lualatex"
-  "Hymns.ind" 1797110727.90106 758 c0d52fd01463ad17dfa38135994b4410 "makeindex Hymns.idx"
-  "Prayers.ind" 1797110727.81752 570 fb26147a119732c583892e8fd13dd137 "makeindex Prayers.idx"
-  "Psalms.ind" 1797110727.7253 346 28b9354e9a0a128feae2edd46d61abec "makeindex Psalms.idx"
-  "Responsories.ind" 1797110727.64021 316 5921f2a6e43e19d13673421b4901409a "makeindex Responsories.idx"
-  "Varia.ind" 1797110727.56381 351 e2c8e77fe8303c09ea7e2288219381d0 "makeindex Varia.idx"
+  "Antiphons.ind" 1797880913.84759 792 86ca9d6cbf68c3a4386663868be7b3f2 "makeindex Antiphons.idx"
+  "Canticles.ind" 1797880913.76021 352 39415f390f0d89bbea75a4a0a7fbf652 "makeindex Canticles.idx"
+  "Compline-book.aux" 1797881018.608 27060 789390aea67e474ea28741369503355c "lualatex"
+  "Compline-book.gaux" 1797880912.91664 29840 fe69220a3c37fb2c176b7a9d4efd603c ""
+  "Compline-book.out" 1797881018.61012 1070 bbbca0916725a0038f5ac1f3e20f7104 "lualatex"
+  "Compline-book.tex" 1797880676.1363 57938 4900d066f072d252fb087c5aad77550a ""
+  "Compline-book.toc" 1797881018.61048 11057 34be37e6d879d603aac6bad03de3bdc7 "lualatex"
+  "Hymns.ind" 1797880913.66602 758 c0d52fd01463ad17dfa38135994b4410 "makeindex Hymns.idx"
+  "Prayers.ind" 1797880913.56921 570 7d75c80d78a204439e1f61573d077e89 "makeindex Prayers.idx"
+  "Psalms.ind" 1797880913.46772 346 28b9354e9a0a128feae2edd46d61abec "makeindex Psalms.idx"
+  "Responsories.ind" 1797880913.37394 316 7fbe8a27be1ef98a861f9458331b98da "makeindex Responsories.idx"
+  "Varia.ind" 1797880913.28279 351 79c72397ac1f32d22c77f8052ce3dbd3 "makeindex Varia.idx"
   "chants/english--an--out_of_the_depths-psalmtone.gabc" 1797109043.55018 424 c24e4dfd0acc33ee2849cccf9edd51cf ""
   "chants/hy--te_lucis--sunday--second-vespers.english.gabc" 1797106376.438 974 7dbb6cd71cb1a5efa34cfdb3c5112ca1 ""
   "chants/hy--te_lucis--sunday--second-vespers.gabc" 1797106376.43922 851 41c71cac3bd73f175fc34a1cf673ae6f ""
@@ -237,13 +237,13 @@
   "tmp-gre/chants/hy--te_lucis--sunday--second-vespers.english-6_1_0.gtex" 1797110648.51991 32079 c47ca975e318cff3ad289e5f0931a8d7 ""
   "tmp-gre/chants/nunc_dimittis3a-6_1_0.gtex" 1796490150.73009 33438 0d764c32868c7f5fb341cb813c5abf08 ""
   "tmp-gre/chants/rb--in_manus-6_1_0.gtex" 1796490143.3347 26987 81798af03dda672c4aa329f2de613c5b ""
-  "varia/Short_Reading_1.Pt.5.8-9a.tex" 1796687224.44915 4 9e47a375213f8288a00e67149749b078 ""
-  "varia/Short_Reading_1.Th.5.23.tex" 1796687224.44922 4 9e47a375213f8288a00e67149749b078 ""
-  "varia/Short_Reading_1.Th.5.9-10.tex" 1796687224.44942 4 9e47a375213f8288a00e67149749b078 ""
-  "varia/Short_Reading_Deuteronomy.6.4-7.tex" 1796501830.85773 1092 fcae99a4224f92b66695d0aedab759c4 ""
-  "varia/Short_Reading_Eph.4.26-27.tex" 1796687224.44954 4 9e47a375213f8288a00e67149749b078 ""
-  "varia/Short_Reading_Jer.14.9.tex" 1796687224.44963 4 9e47a375213f8288a00e67149749b078 ""
-  "varia/Short_Reading_Rev.22.4-5.tex" 1796687224.44971 4 9e47a375213f8288a00e67149749b078 ""
+  "varia/Short_Reading_1.Pt.5.8-9a.tex" 1797875606.43746 504 42137500e21c13a9318cd102e0bb2196 ""
+  "varia/Short_Reading_1.Th.5.23.tex" 1797876057.40067 521 2191a438c66c78c7e1bc431e76158ae1 ""
+  "varia/Short_Reading_1.Th.5.9-10.tex" 1797875606.43677 558 d8de26511241168439dfe511ed2cf697 ""
+  "varia/Short_Reading_Deuteronomy.6.4-7.tex" 1797875774.03895 1133 07dc412b9ce69b036fb6f97bc2dda223 ""
+  "varia/Short_Reading_Eph.4.26-27.tex" 1797875606.43836 375 9a5a8304ffbfefbaaeaa9e4aa24bea0a ""
+  "varia/Short_Reading_Jer.14.9.tex" 1797880046.99283 354 4112bde3a5b38c206eac70761bf04a63 ""
+  "varia/Short_Reading_Rev.22.4-5.tex" 1797875606.43615 782 8fb3780d7ecc0435894a6712a02e48f2 ""
   "varia/canticles--saturday.tex" 1706018775.29787 1090 5ad041bb6e68635afac3396ad823d2f9 ""
   "varia/canticles--weekdays.tex" 1706018775.29805 823 0f3f41c5b43ac79eb197793a47e8a64e ""
   "varia/compline--i_confess.tex" 1796499069.5322 494 328240a0e85ed3330d58fc4e4ff5bbdc ""
@@ -276,44 +276,44 @@
   "Responsories.idx"
   "Varia.idx"
   (rewritten before read)
-["makeindex Antiphons.idx"] 1797110727.98623 "Antiphons.idx" "Antiphons.ind" "Antiphons" 1797110929.98802 0
-  "Antiphons.idx" 1797110929.73444 945 4091bdcf38e6bc38562949ae974c9b95 "lualatex"
+["makeindex Antiphons.idx"] 1797880913.76105 "Antiphons.idx" "Antiphons.ind" "Antiphons" 1797881018.91915 0
+  "Antiphons.idx" 1797881018.61034 945 e8359fbf18ce5347d463f2b94ed23ac9 "lualatex"
   (generated)
   "Antiphons.ilg"
   "Antiphons.ind"
   (rewritten before read)
-["makeindex Canticles.idx"] 1797110727.90177 "Canticles.idx" "Canticles.ind" "Canticles" 1797110929.98799 0
-  "Canticles.idx" 1797110929.73447 728 9c095a72899c81c6faed2376b3dbf91f "lualatex"
+["makeindex Canticles.idx"] 1797880913.66682 "Canticles.idx" "Canticles.ind" "Canticles" 1797881018.91911 0
+  "Canticles.idx" 1797881018.61036 728 6185ca4eb3917d259c899eb1c68d19a9 "lualatex"
   (generated)
   "Canticles.ilg"
   "Canticles.ind"
   (rewritten before read)
-["makeindex Hymns.idx"] 1797110727.81824 "Hymns.idx" "Hymns.ind" "Hymns" 1797110929.98795 0
-  "Hymns.idx" 1797110929.73451 1334 86b989d79758876e2bd06f22fc0f359e "lualatex"
+["makeindex Hymns.idx"] 1797880913.57004 "Hymns.idx" "Hymns.ind" "Hymns" 1797881018.91908 0
+  "Hymns.idx" 1797881018.61038 1334 86b989d79758876e2bd06f22fc0f359e "lualatex"
   (generated)
   "Hymns.ilg"
   "Hymns.ind"
   (rewritten before read)
-["makeindex Prayers.idx"] 1797110727.72606 "Prayers.idx" "Prayers.ind" "Prayers" 1797110929.98792 0
-  "Prayers.idx" 1797110929.73454 570 7a78126a62b0046bf757c73220b7a538 "lualatex"
+["makeindex Prayers.idx"] 1797880913.46851 "Prayers.idx" "Prayers.ind" "Prayers" 1797881018.91904 0
+  "Prayers.idx" 1797881018.6104 570 044e77b9e2ee2f41d618735fdc220a09 "lualatex"
   (generated)
   "Prayers.ilg"
   "Prayers.ind"
   (rewritten before read)
-["makeindex Psalms.idx"] 1797110727.6432 "Psalms.idx" "Psalms.ind" "Psalms" 1797110929.98788 0
-  "Psalms.idx" 1797110929.73456 339 48f3d3f5a7386f1a917572f7de1e47ee "lualatex"
+["makeindex Psalms.idx"] 1797880913.37472 "Psalms.idx" "Psalms.ind" "Psalms" 1797881018.91901 0
+  "Psalms.idx" 1797881018.61042 339 48f3d3f5a7386f1a917572f7de1e47ee "lualatex"
   (generated)
   "Psalms.ilg"
   "Psalms.ind"
   (rewritten before read)
-["makeindex Responsories.idx"] 1797110727.56457 "Responsories.idx" "Responsories.ind" "Responsories" 1797110929.98783 0
-  "Responsories.idx" 1797110929.73459 588 3e284a7d7c1f1d631977f3966f2b5a26 "lualatex"
+["makeindex Responsories.idx"] 1797880913.2835 "Responsories.idx" "Responsories.ind" "Responsories" 1797881018.91897 0
+  "Responsories.idx" 1797881018.61044 588 05cb30b25e91b8dbfd3f5db38bd019b3 "lualatex"
   (generated)
   "Responsories.ilg"
   "Responsories.ind"
   (rewritten before read)
-["makeindex Varia.idx"] 1797110727.49336 "Varia.idx" "Varia.ind" "Varia" 1797110929.98773 0
-  "Varia.idx" 1797110929.73461 727 4932c05155e26593c6c47275f6737898 "lualatex"
+["makeindex Varia.idx"] 1797880913.20864 "Varia.idx" "Varia.ind" "Varia" 1797881018.91887 0
+  "Varia.idx" 1797881018.61046 727 422519e29cdf7d1a3b8c8f36d7bbc069 "lualatex"
   (generated)
   "Varia.ilg"
   "Varia.ind"

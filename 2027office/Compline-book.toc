@@ -12,7 +12,7 @@
 \contentsline {subsubsection}{Antiphon}{11}{subsubsection*.12}%
 \contentsline {subsubsection}{Psalm 134}{11}{subsubsection*.13}%
 \contentsline {paragraph}{Evening prayer in the Temple}{11}{paragraph*.14}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Deuteronomy 6:4–7}}}}{12}{subsubsection*.15}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Dt 6:4–7}}}}{12}{subsubsection*.15}%
 \contentsline {subsubsection}{Seasonal and Festal Responsories}{13}{subsubsection*.16}%
 \contentsline {subsubsection}{Seasonal and Festal Canticles}{13}{subsubsection*.17}%
 \contentsline {subsubsection}{Responsorium brevis}{14}{subsubsection*.18}%
@@ -32,25 +32,25 @@
 \contentsline {subsubsection}{Psalm 91}{24}{subsubsection*.32}%
 \contentsline {paragraph}{In the shelter of the Most High}{24}{paragraph*.33}%
 \contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Rev 22:4–5}}}}{25}{subsubsection*.34}%
-\contentsline {subsubsection}{Seasonal and Festal Responsories}{26}{subsubsection*.35}%
-\contentsline {subsubsection}{Seasonal and Festal Canticles}{26}{subsubsection*.36}%
-\contentsline {subsubsection}{Responsorium brevis}{27}{subsubsection*.37}%
-\contentsline {subsubsection}{Short Responsory}{28}{subsubsection*.38}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{29}{subsubsection*.39}%
-\contentsline {subsubsection}{Canticum Evangelicum}{29}{subsubsection*.40}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{29}{paragraph*.41}%
-\contentsline {subsubsection}{Antiphon for the Canticle of Simeon}{30}{subsubsection*.42}%
-\contentsline {subsubsection}{Gospel Canticle}{30}{subsubsection*.43}%
-\contentsline {subsubsection}{Prayer}{32}{subsubsection*.44}%
-\contentsline {subsubsection}{Prayer}{32}{subsubsection*.45}%
-\contentsline {subsubsection}{Blessing}{33}{subsubsection*.46}%
+\contentsline {subsubsection}{Seasonal and Festal Responsories}{27}{subsubsection*.35}%
+\contentsline {subsubsection}{Seasonal and Festal Canticles}{27}{subsubsection*.36}%
+\contentsline {subsubsection}{Responsorium brevis}{28}{subsubsection*.37}%
+\contentsline {subsubsection}{Short Responsory}{29}{subsubsection*.38}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{30}{subsubsection*.39}%
+\contentsline {subsubsection}{Canticum Evangelicum}{30}{subsubsection*.40}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{30}{paragraph*.41}%
+\contentsline {subsubsection}{Antiphon for the Canticle of Simeon}{31}{subsubsection*.42}%
+\contentsline {subsubsection}{Gospel Canticle}{31}{subsubsection*.43}%
+\contentsline {subsubsection}{Prayer}{33}{subsubsection*.44}%
+\contentsline {subsubsection}{Prayer}{33}{subsubsection*.45}%
+\contentsline {subsubsection}{Blessing}{34}{subsubsection*.46}%
 \contentsline {section}{Monday}{35}{section*.47}%
 \contentsline {subsubsection}{Hymnus}{36}{subsubsection*.48}%
 \contentsline {subsubsection}{Hymn}{37}{subsubsection*.49}%
 \contentsline {subsubsection}{Antiphon}{38}{subsubsection*.50}%
 \contentsline {subsubsection}{Psalm 86}{38}{subsubsection*.51}%
 \contentsline {paragraph}{Prayer of the poor in distress}{38}{paragraph*.52}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {1 Th 5:9–10}}}}{40}{subsubsection*.53}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Cf. 1 Th 5:9–10}}}}{40}{subsubsection*.53}%
 \contentsline {subsubsection}{Seasonal and Festal Responsories}{41}{subsubsection*.54}%
 \contentsline {subsubsection}{Seasonal and Festal Canticles}{41}{subsubsection*.55}%
 \contentsline {subsubsection}{Responsorium brevis}{42}{subsubsection*.56}%
@@ -129,7 +129,7 @@
 \contentsline {subsubsection}{Antiphon}{90}{subsubsection*.129}%
 \contentsline {subsubsection}{Psalm 88}{90}{subsubsection*.130}%
 \contentsline {paragraph}{Prayer of one who is gravely ill}{90}{paragraph*.131}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Jer 14:9a}}}}{92}{subsubsection*.132}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Cf. Jer 14:9}}}}{92}{subsubsection*.132}%
 \contentsline {subsubsection}{Seasonal and Festal Responsories}{93}{subsubsection*.133}%
 \contentsline {subsubsection}{Seasonal and Festal Canticles}{93}{subsubsection*.134}%
 \contentsline {subsubsection}{Responsorium brevis}{94}{subsubsection*.135}%

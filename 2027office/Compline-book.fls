@@ -248,6 +248,9 @@ INPUT ./tmp-gre/chants/hy--te_lucis--sunday--second-vespers.english-6_1_0.gtex
 INPUT ./tmp-gre/chants/english--an--he_will_conceal-psalmtone-6_1_0.gtex
 INPUT ./psalms/psalm91-english-2027LOTH.tex
 INPUT ./varia/Short_Reading_Rev.22.4-5.tex
+OUTPUT Compline-book.gsnippet
+INPUT Compline-book.gtmp
+INPUT Compline-book.gsniplog
 INPUT ./varia/responsories--saturday.tex
 INPUT ./varia/canticles--saturday.tex
 INPUT ./tmp-gre/chants/rb--in_manus-6_1_0.gtex
@@ -272,6 +275,9 @@ INPUT ./tmp-gre/chants/hy--te_lucis--ferial.english-6_1_0.gtex
 INPUT ./tmp-gre/chants/english--an--you_lord_god--psalmtone-6_1_0.gtex
 INPUT ./psalms/psalm86-english-2027LOTH.tex
 INPUT ./varia/Short_Reading_1.Th.5.9-10.tex
+OUTPUT Compline-book.gsnippet
+INPUT Compline-book.gtmp
+INPUT Compline-book.gsniplog
 INPUT ./varia/responsories--m-t-w.tex
 INPUT ./varia/canticles--weekdays.tex
 INPUT ./tmp-gre/chants/rb--in_manus-6_1_0.gtex
@@ -293,6 +299,9 @@ INPUT ./tmp-gre/chants/hy--te_lucis--ferial.english-6_1_0.gtex
 INPUT ./tmp-gre/chants/english--an--do_not_hide-psalmtone-6_1_0.gtex
 INPUT ./psalms/psalm143-english-2027LOTH.tex
 INPUT ./varia/Short_Reading_1.Pt.5.8-9a.tex
+OUTPUT Compline-book.gsnippet
+INPUT Compline-book.gtmp
+INPUT Compline-book.gsniplog
 INPUT ./varia/responsories--m-t-w.tex
 INPUT ./varia/canticles--weekdays.tex
 INPUT ./tmp-gre/chants/rb--in_manus-6_1_0.gtex
@@ -316,6 +325,9 @@ INPUT ./psalms/psalm31-english-2027LOTH.tex
 INPUT ./tmp-gre/chants/english--an--out_of_the_depths-psalmtone-6_1_0.gtex
 INPUT ./psalms/psalm130-english-2027LOTH.tex
 INPUT ./varia/Short_Reading_Eph.4.26-27.tex
+OUTPUT Compline-book.gsnippet
+INPUT Compline-book.gtmp
+INPUT Compline-book.gsniplog
 INPUT ./varia/responsories--m-t-w.tex
 INPUT ./varia/canticles--weekdays.tex
 INPUT ./tmp-gre/chants/rb--in_manus-6_1_0.gtex
@@ -337,6 +349,9 @@ INPUT ./tmp-gre/chants/hy--te_lucis--ferial.english-6_1_0.gtex
 INPUT ./tmp-gre/chants/english--an--my_flesh-psalmtone-6_1_0.gtex
 INPUT ./psalms/psalm16-english-2027LOTH.tex
 INPUT ./varia/Short_Reading_1.Th.5.23.tex
+OUTPUT Compline-book.gsnippet
+INPUT Compline-book.gtmp
+INPUT Compline-book.gsniplog
 INPUT ./varia/responsories--th-fr.tex
 INPUT ./varia/canticles--weekdays.tex
 INPUT ./tmp-gre/chants/rb--in_manus-6_1_0.gtex
@@ -358,6 +373,9 @@ INPUT ./tmp-gre/chants/hy--te_lucis--ferial.english-6_1_0.gtex
 INPUT ./tmp-gre/chants/english--an--i_cry_before-psalmtone-6_1_0.gtex
 INPUT ./psalms/psalm88-english-2027LOTH.tex
 INPUT ./varia/Short_Reading_Jer.14.9.tex
+OUTPUT Compline-book.gsnippet
+INPUT Compline-book.gtmp
+INPUT Compline-book.gsniplog
 INPUT ./varia/responsories--th-fr.tex
 INPUT ./varia/canticles--weekdays.tex
 INPUT ./tmp-gre/chants/rb--in_manus-6_1_0.gtex

@@ -1,0 +1,189 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt, footskip=20pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+
+ \fancypagestyle{centernumber}{ %
+\fancyhf{} % remove everything
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+\fancypagestyle{plain}{%
+\fancyhf{}    %pagestyle definition
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+%%Blank page before new chapter
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\begin{center}
+\phantom{I gave you all the clues.}
+\end{center}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{1}
+
+%%Variation 1.9.18 3:45 pm
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part}{\normalfont\Huge\sc\center}{\thepart}{1em}{}
+\titleformat{\chapter}{\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section}{\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\fontsize{13}{15.6}\sc\center}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[nonewpage]{imakeidx}
+
+\makeindex[name=Antiphons,title=Antiphons,columns=1]
+\makeindex[name=Canticles,title=Canticles,columns=1]
+\makeindex[name=Hymns,title=Hymns,columns=1]
+\makeindex[name=Prayers,title=Prayers,columns=1]
+\makeindex[name=Psalms,title=Psalms,columns=1]
+\makeindex[name=Responsories,title=Responsories,columns=1]
+\makeindex[name=Varia,title=Varia,columns=1]
+
+\indexsetup{level=\section*,toclevel=section,noclearpage}
+
+%\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Compline O.P. 2027 -- Final Antiphons Test}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+
+
+%%%Initial Matter within Body (20 May 2011)
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+%%InitialPage
+
+\chapter{Final Antiphons} \newpage
+ \subsubsection{Antiphona} \vspace{-10pt} \greannotation{I} \index[Antiphons]{Salve Regina} \label{Salve Regina (Antiphona)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--salve_regina--dominican}    \newpage
+              \input{varia/marian--dignare_me--concede_nos--no_versicle_chant}    \newpage
+ \subsubsection{Antiphona}  \greannotation{VI} \index[Antiphons]{O Lumen} \label{O Lumen (Antiphona)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--o_lumen}
+              \input{varia/dominic--ora_pro_nobis--concede_quaesumus--no_versicle_chant}
+              \input{varia/final_antiphons--english}    \newpage
+\section{Litany of the Blessed Virgin Mary}
+   \greannotation{VI} \index[Varia]{Litany of the Blessed Virgin Mary} \label{Litany of the Blessed Virgin Mary ()}  \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \input{chants/misc.litaniae.bmv.tex}  \vspace{5pt} \textit{}
+\section{Seasonal Marian Antiphons}
+\subsection{Ordinary Time}
+ \subsubsection{Prosa}  \greannotation{VI} \index[Varia]{Inviolata} \label{Inviolata (Prosa)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.45cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/prosula--inviolata}  \vspace{5pt} \textit{You are inviolate, undefiled and chaste, Mary: You have been made the shining gate of heaven. O most dear and loving mother of Christ: receive our faithful offerings of praise. That our souls and bodies might be pure, we now entreat you with devoted hearts and mouths. By your sweet-sounding prayers may you grant us pardon for all time, O kind one, who alone has remained inviolate.}
+\subsection{Ordinary Time}
+ \subsubsection{Antiphona}  \greannotation{VII a} \index[Antiphons]{Sub tuum} \label{Sub tuum (Antiphona)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--sub_tuum--dominican}  \vspace{5pt} \textit{We fly to your patronage, O holy Mother of God, despise not our petitions in our necessities, but deliver us from all dangers, O blessed Virgin.}  \newpage
+\subsection{Ordinary Time}
+ \subsubsection{Antiphona}   \index[Antiphons]{Sub tuum (Slavonic)} \label{Sub tuum (Slavonic) (Antiphona)}         \begin{figure}[h!]\includegraphics[width=\textwidth]{chants/an--sub_tuum--slavonic.png}\centering\end{figure}  \vspace{5pt} \textit{}  \newpage
+\subsection{Advent}
+ \subsubsection{Antiphona Solemnis}  \greannotation{V} \index[Antiphons]{Alma Redemptoris (Solemn)} \label{Alma Redemptoris (Solemn) (Antiphona Solemnis)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--alma_redemptoris--solemn}  \vspace{5pt} \textit{Loving Mother of the Redeemer, who remain the open gate of heaven and star of the sea, come to the aid of the people who are falling yet striving to rise again. Virgin before and after, you received from Gabriel’s mouth that joyful Ave and, as nature marveled, gave birth to the Holy One, your Creator. Have mercy on us sinners.}  \newpage
+\subsection{Advent}
+ \subsubsection{Antiphona Simplex}  \greannotation{V} \index[Antiphons]{Alma Redemptoris (Simple)} \label{Alma Redemptoris (Simple) (Antiphona Simplex)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--alma_redemptoris--simple}  \vspace{5pt} \textit{Loving Mother of the Redeemer, who remain the open gate of heaven and star of the sea, come to the aid of the people who are falling yet striving to rise again. Virgin before and after, you received from Gabriel’s mouth that joyful Ave and, as nature marveled, gave birth to the Holy One, your Creator. Have mercy on us sinners.}  \newpage
+\subsection{Lent}
+ \subsubsection{Antiphona Solemnis}  \greannotation{VI} \index[Antiphons]{Ave Regina cælorum (Solemn)} \label{Ave Regina cælorum (Solemn) (Antiphona Solemnis)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--ave_regina--solemn}  \vspace{5pt} \textit{Hail, Queen of the heavens, hail, Lady of the Angels, hail, holy wellspring, from which light has dawned upon the world. Rejoice, O glorious one, beautiful beyond all others; be gracious, O fairest one, and always pray for us to Christ.}  \newpage
+\subsection{Lent}
+ \subsubsection{Antiphona Simplex}  \greannotation{VI} \index[Antiphons]{Ave Regina cælorum (Simple)} \label{Ave Regina cælorum (Simple) (Antiphona Simplex)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--ave_regina--simple}  \vspace{5pt} \textit{Hail, Queen of the heavens, hail, Lady of the Angels, hail, wellspring, hail, gate through which light has dawned upon the world. Rejoice, O glorious Virgin, beautiful beyond all others; be gracious, O fairest one, and pray for us to Christ.}  \newpage
+\subsection{Easter}
+ \subsubsection{Antiphona Solemnis}  \greannotation{VI} \index[Antiphons]{Regina cæli (Solemn)} \label{Regina cæli (Solemn) (Antiphona Solemnis)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangestyle{translation}{\fontsize{11}{11}\selectfont} \gregorioscore{chants/an--regina_caeli--solemn} \grechangestyle{translation}{\fontsize{10}{10}\it\selectfont} \vspace{5pt} \textit{Queen of heaven, rejoice, alleluia. For he whom you merited to bear, alleluia, has risen (ascended) as he said, alleluia. Pray to God for us, alleluia.}  \newpage
+\subsection{Easter}
+ \subsubsection{Antiphona Simplex}  \greannotation{VI} \index[Antiphons]{Regina cæli (Simple)} \label{Regina cæli (Simple) (Antiphona Simplex)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangestyle{translation}{\fontsize{11}{11}\selectfont} \gregorioscore{chants/an--regina_caeli--simple} \grechangestyle{translation}{\fontsize{10}{10}\it\selectfont} \vspace{5pt} \textit{Queen of heaven, rejoice, alleluia. For he whom you merited to bear, alleluia, has risen (ascended) as he said, alleluia. Pray to God for us, alleluia.}  \newpage
+\section{Chants in Honor of St. Dominic}
+ \subsubsection{Responsorium prolixa}  \greannotation{I} \index[Responsories]{O spem miram} \label{O spem miram (Responsorium prolixa)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.45cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/rp--o_spem_miram--tp_et_non_tp}  \vspace{5pt} \textit{O wonderful hope, which you gave to those who wept for you at the hour of your death, promising that after your death you would be helpful to your brethren! * Fulfill, Father, what you have said, and help us by your prayers. \Vbar. You shone on the bodies of the sick by so many miracles. Bring us the help of Christ to heal our sick souls. * Fulfill, Father, what you have said, and help us by your prayers.}
+ \subsubsection{Antiphona}  \greannotation{I} \index[Antiphons]{Magne Pater} \label{Magne Pater (Antiphona)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--magne_pater--compline}  \vspace{5pt} \textit{Great Father, holy Dominic, take us up with you at the hour of our death, and always watch over us lovingly here below.}
+ \subsubsection{Antiphona}  \greannotation{I} \index[Antiphons]{Pie Pater} \label{Pie Pater (Antiphona)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--pie_pater--compline}  \vspace{5pt} \textit{Loving Father Dominic, be mindful of your works. Stand before the supreme Judge on behalf of your company of poor brothers.}    
+
+\end{document}

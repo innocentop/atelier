@@ -1,0 +1,215 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt, footskip=20pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+
+ \fancypagestyle{centernumber}{ %
+\fancyhf{} % remove everything
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+\fancypagestyle{plain}{%
+\fancyhf{}    %pagestyle definition
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+%%Blank page before new chapter
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\begin{center}
+\phantom{I gave you all the clues.}
+\end{center}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{1}
+
+%%Variation 1.9.18 3:45 pm
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part}{\normalfont\Huge\sc\center}{\thepart}{1em}{}
+\titleformat{\chapter}{\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section}{\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\fontsize{13}{15.6}\sc\center}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[nonewpage]{imakeidx}
+
+\makeindex[name=Antiphons,title=Antiphons,columns=1]
+\makeindex[name=Canticles,title=Canticles,columns=1]
+\makeindex[name=Hymns,title=Hymns,columns=1]
+\makeindex[name=Prayers,title=Prayers,columns=1]
+\makeindex[name=Psalms,title=Psalms,columns=1]
+\makeindex[name=Responsories,title=Responsories,columns=1]
+\makeindex[name=Varia,title=Varia,columns=1]
+
+\indexsetup{level=\section*,toclevel=section,noclearpage}
+
+%\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Compline O.P. 2027 -- Seasonal and Festal Antiphons and Responsories Test}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+
+
+%%%Initial Matter within Body (20 May 2011)
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+%%InitialPage
+
+\chapter[Seasonal and Festal Antiphons and Responsories]{Seasonal and Festal\\Antiphons and Responsories} \newpage                  
+\thispagestyle{centernumber} \section{Christmas}                  
+\subsection{After First Vespers}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{VIII \textsc{g}} \index[Antiphons]{Ecce completa} \label{Ecce completa (Antiphona ad Nunc dimittis)} \grecommentary[0pt]{Cf. Lc 1:45} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--ecce_completa--dominican}  \vspace{5pt} \textit{Behold, all the things that were spoken by the angel concerning the Virgin Mary have been fulfilled.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{VIII \textsc{g}} \index[Canticles]{Nunc dimittis 8G} \label{Nunc dimittis 8G (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis8G}    
+\subsection{After Second Vespers and until Epiphany}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{V} \index[Antiphons]{Alleluia Verbum caro} \label{Alleluia Verbum caro (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Io 1:15} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--alleluia_verbum--dominican}  \vspace{5pt} \textit{Alleluia. The Word became flesh, alleluia, and dwelt among us, alleluia, alleluia.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{V} \index[Canticles]{Nunc dimittis V} \label{Nunc dimittis V (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis5}    \newpage
+\section{Epiphany}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{V} \index[Antiphons]{Alleluia Omnes de Saba} \label{Alleluia Omnes de Saba (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Is 60:6} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--alleluia_omnes_de_saba--dominican}  \vspace{5pt} \textit{Alleluia. All those from Sheba shall come, alleluia, bringing gold and frankincense, alleluia, alleluia.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{V} \index[Canticles]{Nunc dimittis V} \label{Nunc dimittis V (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis5}    \newpage
+\section{Lent}                  
+ \subsubsection{Responsorium prolixa} \textit{Weekdays of Lent} \greannotation{VIII} \index[Responsories]{In pace} \label{In pace (Responsorium prolixa)} \grecommentary[3pt]{Ps 4:9; \Vbar. Ps 131:4} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/rp--in_pace--dominican}  \vspace{5pt} \textit{In peace, true peace, I will lie down and rest. \Vbar. If I shall give sleep to my eyes, or slumber to my eyelids. \Rbar. I will lie down and rest. \Vbar. Glory to the Father, and to the Son, and to the Holy Spirit. \Rbar. In peace, true peace, I will lie down and rest.}  
+ \subsubsection{Responsorium prolixa} \textit{On Saturdays, Sundays, Solemnities, Feasts in Lent and during Holy Week} \vspace{5pt} \greannotation{IV} \index[Responsories]{Media vita} \label{Media vita (Responsorium prolixa)} \grecommentary[0pt]{Ecclesia; \Vbar. Ps 70:9} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/rp--media_vita--dominican}  \vspace{5pt} \textit{In the midst of life, we are in death. Whom shall we seek as a helper besides You, Lord, whose anger is justly enkindled because of our sins? Holy God, holy Mighty One, holy and merciful Savior, give us not over to bitter death. \Vbar. Do not reject us in our old age; when our strength fails do not forsake us, Lord. \Rbar. Holy God, holy Mighty One, holy and merciful Savior, give us not over to bitter death.}  
+ \subsubsection{Responsorium} \textit{During the Paschal Triduum} \greannotation{VIII} \index[Responsories]{Christus factus est} \label{Christus factus est (Responsorium)} \grecommentary[2pt]{Ph 2:8} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/misc.christus_factus}  \vspace{5pt} \textit{Christ for our sake became obedient unto death, even death on a cross.}  \newpage
+ \subsubsection{Antiphona ad Nunc dimittis} \textit{From the Saturday after Ash Wednesday through the Second Week of Lent} \greannotation{IV \textsc{e}} \index[Antiphons]{Evigila} \label{Evigila (Antiphona ad Nunc dimittis)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--evigila--dominican--compline}  \vspace{5pt} \textit{Watch over us, eternal Savior, that the wily tempter may not lay hold of us, for you have been made our helper for evermore.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{IV \textsc{e}} \index[Canticles]{Nunc dimittis IVE} \label{Nunc dimittis IVE (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis4E}    \newpage
+ \subsubsection{Antiphona ad Nunc dimittis} \textit{From the Third Week of Lent until the Paschal Triduum} \greannotation{III a} \index[Antiphons]{O Rex} \label{O Rex (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Ecclesia; cf. Ier 14:9} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--o_rex--dominican}  \vspace{5pt} \textit{O King, resplendent in the midst of your saints, ever worthy of praise yet surpassing all words: you, O Lord, are in our midst, and we are called by your holy name; do not forsake us, O Lord our God. On the day of judgment, O blessed King, may you deign to place us among your saints and chosen ones.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{III a} \index[Canticles]{Nunc dimittis IVE} \label{Nunc dimittis IVE (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis3a}    \newpage
+\section{Easter}                  
+\subsection{Easter Season}                  
+ \subsubsection{Psalm Antiphon}  \greannotation{VIII} \index[Antiphons]{Alleluia, alleluia, alleluia} \label{Alleluia, alleluia, alleluia (Psalm Antiphon)} \grecommentary[0pt]{} \grechangestyle{initial}{\fontsize{1}{1}\selectfont} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/an--alleluia3--compline}  \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+\subsection[Easter Sunday and throughout the Octave of Easter]{Easter Sunday\\and throughout the Octave of Easter}                  
+ \subsubsection{Responsorium Prolixa}  \greannotation{II} \index[Responsories]{Haec dies} \label{Haec dies (Responsorium Prolixa)} \grecommentary[0pt]{Ps 117:24} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/rp--haec_dies--dominican}  \vspace{5pt} \textit{This is the day the Lord has made; let us rejoice and be glad in it.}  
+ \subsubsection{Responsorium}  \greannotation{II} \index[Responsories]{This is the day} \label{This is the day (Responsorium)} \grecommentary[0pt]{Ps 117:24} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--rp--haec_dies--dominican--english-simple}  \vspace{5pt} \textit{}  
+\subsection{Throughout the season of Easter}                  
+ \subsubsection{Responsorium brevis}  \greannotation{IV} \index[Responsories]{In manus tuas ... alleluia} \label{In manus tuas ... alleluia (Responsorium brevis)} \grecommentary[0pt]{Cf. Ps 30:6} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/rb--in_manus_alleluia}  \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+ \subsubsection{Short Responsory}  \greannotation{VI} \index[Responsories]{Into your hands ... alleluia} \label{Into your hands ... alleluia (Short Responsory)} \grecommentary[0pt]{Cf. Ps 30:6} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--rb--into_your_hands_alleluia}  \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  \newpage
+\subsection{Easter until the Ascension}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{V} \index[Antiphons]{Alleluia Resurrexit} \label{Alleluia Resurrexit (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Cf. 1 Cor 15:12} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--alleluia_resurexit--dominican}  \vspace{5pt} \textit{Alleluia. The Lord has risen, alleluia, as he said to you, alleluia, alleluia.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{V} \index[Canticles]{Nunc dimittis V} \label{Nunc dimittis V (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis5}    
+\subsection{The Ascension until Pentecost}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{V} \index[Antiphons]{Alleluia Ascendens} \label{Alleluia Ascendens (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Io 15:26} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--alleluia_ascendens--dominican}  \vspace{5pt} \textit{Alleluia. When Christ ascended on high, alleluia, he led captivity captive, alleluia, alleluia.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{V} \index[Canticles]{Nunc dimittis V} \label{Nunc dimittis V (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis5}    
+\subsection{Pentecost}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{V} \index[Antiphons]{Alleluia Spiritus} \label{Alleluia Spiritus (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Io 15:26} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--alleluia_spiritus--dominican}  \vspace{5pt} \textit{Alleluia. The Spirit, the Counselor, alleluia, will teach you all things, \linebreak alleluia, alleluia.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{V} \index[Canticles]{Nunc dimittis V} \label{Nunc dimittis V (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis5}    
+\section{Solemnities and Feasts}                  
+\subsection{The Presentation of the Lord (February 2)}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{VII a} \index[Antiphons]{Nunc dimittis} \label{Nunc dimittis (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Lc 2:29–30} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--nunc_dimittis--dominican}  \vspace{5pt} \textit{Now, Lord, let your servant go in peace, for my eyes have seen your salvation.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{VII a} \index[Canticles]{Nunc dimittis VIIa} \label{Nunc dimittis VIIa (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis7a}    
+\subsection{The Annunciation of the Lord (March 25)}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{VIII c} \index[Antiphons]{Ecce ancilla Domini} \label{Ecce ancilla Domini (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Lc 1:38} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--ecce_ancilla--dominican}  \vspace{5pt} \textit{Behold, I am the handmaid of the Lord; let it be done to me according to your word.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{VIII c} \index[Canticles]{Nunc dimittis VIIIc} \label{Nunc dimittis VIIIc (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis8c}    
+\subsection{The Most Holy Body and Blood of Christ}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{V} \index[Antiphons]{Alleluia Panis} \label{Alleluia Panis (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Io 6:52} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--alleluia_panis--dominican}  \vspace{5pt} \textit{Alleluia. The bread which I shall give, alleluia, is my flesh for the life of the world, alleluia, alleluia.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{V} \index[Canticles]{Nunc dimittis V} \label{Nunc dimittis V (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis5}    
+\subsection{The Most Sacred Heart of Jesus}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{V} \index[Antiphons]{Alleluia Haurietis} \label{Alleluia Haurietis (Antiphona ad Nunc dimittis)} \grecommentary[3pt]{Is 12:3} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--alleluia_haurietis--dominican}  \vspace{5pt} \textit{Alleluia. With joy you will draw, alleluia, from the wells of salvation, \linebreak alleluia, alleluia.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{V} \index[Canticles]{Nunc dimittis V} \label{Nunc dimittis V (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis5}    
+\subsection{Solemnities and Feasts\\of the Blessed Virgin Mary}                  
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{VIII \textsc{g}} \index[Antiphons]{Corde et animo} \label{Corde et animo (Antiphona ad Nunc dimittis)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--corde_et_animo--dominican}  \vspace{5pt} \textit{With heart and mind let us sing glory to Christ on this sacred festival of the illustrious Mary, Mother of God.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{VIII \textsc{g}} \index[Canticles]{Nunc dimittis V} \label{Nunc dimittis V (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis8G}    
+ \subsubsection{Antiphona ad Nunc dimittis}  \greannotation{VII a} \index[Antiphons]{Sub tuum} \label{Sub tuum (Antiphona ad Nunc dimittis)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/an--sub_tuum--dominican}  \vspace{5pt} \textit{We fly to your protection, holy Mother of God. Do not despise our prayers in our needs, but ever deliver us from all dangers, O blessed Virgin.}  
+ \subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \greannotation{VII a} \index[Canticles]{Nunc dimittis VIIa} \label{Nunc dimittis VIIa (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel}   \gregorioscore{chants/nunc_dimittis7a}    
+                  
+                  
+
+\end{document}

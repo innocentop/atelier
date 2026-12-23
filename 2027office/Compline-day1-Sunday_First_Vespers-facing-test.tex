@@ -1,0 +1,294 @@
+% Facing-page (Latin / English) edition: Sunday or Solemnity after First Vespers
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt, footskip=20pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+
+ \fancypagestyle{centernumber}{ %
+\fancyhf{} % remove everything
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+\fancypagestyle{plain}{%
+\fancyhf{}    %pagestyle definition
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+%%Blank page before new chapter
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\begin{center}
+\phantom{I gave you all the clues.}
+\end{center}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{1}
+
+%%Variation 1.9.18 3:45 pm
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part}{\normalfont\Huge\sc\center}{\thepart}{1em}{}
+\titleformat{\chapter}{\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section}{\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\fontsize{13}{15.6}\sc\center}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[nonewpage]{imakeidx}
+
+\makeindex[name=Antiphons,title=Antiphons,columns=1]
+\makeindex[name=Canticles,title=Canticles,columns=1]
+\makeindex[name=Hymns,title=Hymns,columns=1]
+\makeindex[name=Prayers,title=Prayers,columns=1]
+\makeindex[name=Psalms,title=Psalms,columns=1]
+\makeindex[name=Responsories,title=Responsories,columns=1]
+\makeindex[name=Varia,title=Varia,columns=1]
+
+\indexsetup{level=\section*,toclevel=section,noclearpage}
+
+%\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Compline O.P. 2027}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+
+%%%%%%%%%% Facing pages %%%%%%%%%%
+% \begin{spread} ... \end{spread} sets one opening: Latin on the left, English on the right.
+% \facing[space above]{Latin}{English} sets a pair of pieces that start at the same height.
+\makeatletter
+\newbox\LatinPage \newbox\EnglishPage \newbox\LatinPiece \newbox\EnglishPiece
+\newdimen\PieceHeight
+\newbox\Discarded
+% the \vsplit removes the space LaTeX puts above a heading, so every piece begins exactly at its top
+\newcommand{\setpiece}[3]{\global\setbox#1\vbox{\penalty-10000 \hsize\textwidth\linewidth\hsize\columnwidth\hsize
+  \renewcommand{\bottomtitlespace}{0pt}#2#3\par}%
+  {\splittopskip=0pt \splitmaxdepth=\maxdimen \vbadness=10000 \vfuzz=\maxdimen
+   \global\setbox\Discarded\vsplit#1 to 0pt \global\setbox#1\vbox{\unvbox#1}}}
+\newcommand{\spreadstyle}{fancy}
+\newenvironment{spread}[1][fancy]{\gdef\spreadstyle{#1}\clearpage\ifodd\c@page\hbox{}\thispagestyle{empty}\clearpage\fi
+  \global\setbox\LatinPage\vbox{}\global\setbox\EnglishPage\vbox{}}{%
+  \thispagestyle{\spreadstyle}\noindent\vbox to \textheight{\unvbox\LatinPage\vss}\par\clearpage
+  \thispagestyle{\spreadstyle}\noindent\vbox to \textheight{\unvbox\EnglishPage\vss}\par\clearpage}
+\newcommand{\facing}[3][0pt]{%
+  \setpiece{\LatinPiece}{\begin{hyphenrules}{latin}}{#2\par\end{hyphenrules}}%
+  \setpiece{\EnglishPiece}{}{#3}%
+  \PieceHeight=\dimexpr\ht\LatinPiece+\dp\LatinPiece\relax
+  \ifdim\dimexpr\ht\EnglishPiece+\dp\EnglishPiece\relax>\PieceHeight \PieceHeight=\dimexpr\ht\EnglishPiece+\dp\EnglishPiece\relax\fi
+  \global\setbox\LatinPage\vbox{\unvbox\LatinPage\nointerlineskip\vskip#1\relax\vbox to \PieceHeight{\unvbox\LatinPiece\vss}}%
+  \global\setbox\EnglishPage\vbox{\unvbox\EnglishPage\nointerlineskip\vskip#1\relax\vbox to \PieceHeight{\unvbox\EnglishPiece\vss}}%
+  \ifdim\ht\LatinPage>\textheight \PackageWarning{facing}{Spread too tall by \the\dimexpr\ht\LatinPage-\textheight\relax}\fi}
+% \psalmverses{file}{first}{last}: a run of verses from a psalm file, so that both languages can turn the page at the same verse
+\directlua{
+  function psalmverses(name, a, b)
+    local f = assert(io.open(kpse.find_file(name .. ".tex", "tex") or name .. ".tex"))
+    local s = f:read("*a") f:close()
+    local bs = string.char(92)
+    local sep, n, pos, out = bs .. "vspace{5pt}", 1, 1, {}
+    while true do
+      local i, j = s:find(sep, pos, true)
+      if n >= a and n <= b then out[\string#out+1] = s:sub(pos, (i or \string#s + 1) - 1) end
+      if not i then break end
+      pos = j + 1  n = n + 1
+    end
+    local t = table.concat(out, sep .. string.char(10,10))
+    local lines = {}
+    for l in (t .. string.char(10)):gmatch("([^" .. string.char(10) .. "]*)" .. string.char(10)) do lines[\string#lines+1] = l end
+    tex.print(lines)
+  end}
+\newcommand{\psalmverses}[3]{\directlua{psalmverses("#1",#2,#3)}}
+% word spacing for the English Gospel canticle, slightly closer than usual so that it fits on one page; \normalchantspacing restores the default
+\newcommand{\closerchantspacing}{\grechangedim{interwordspacetext}{0.16 cm plus 0.05 cm minus 0.05 cm}{scalable}\grechangedim{intersyllablespacenotes}{0.235 cm}{scalable}\grechangedim{interwordspacenotes}{0.275 cm plus 0.05 cm minus 0.05 cm}{scalable}\grechangedim{interwordspacetext@bars}{0.17 cm}{scalable}}
+\newcommand{\normalchantspacing}{\grechangedim{interwordspacetext}{0.17 cm plus 0.05 cm minus 0.05 cm}{scalable}\grechangedim{intersyllablespacenotes}{0.24 cm}{scalable}\grechangedim{interwordspacenotes}{0.29 cm plus 0.05 cm minus 0.05 cm}{scalable}\grechangedim{interwordspacetext@bars}{0.18 cm}{scalable}\grechangedim{baselineskip}{55pt plus 5pt minus 5pt}{scalable}}
+\makeatother
+
+\hypersetup{pdfpagelayout=TwoPageRight}
+
+\begin{document}
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+% blank first page, so that a two-page view pairs the Latin (left) with the English (right)
+\setcounter{page}{7}
+\thispagestyle{empty}\null\clearpage
+
+\markboth{Psalterium}{Sunday or Solemnity after First Vespers}
+
+%%%%% Opening
+\begin{spread}[centernumber]
+\facing{\tocless\section{Post I Vesperas Dominicæ et Sollemnitatum}}{\tocless\section{Sunday or Solemnity after First Vespers}}
+\facing[0pt]{\input{varia/o_sacrum--latin}}{\input{varia/o_sacred-2027}}
+\facing[0pt]{\textit{Omnes stant.} \index[Varia]{Deus in adiutorium} \label{Deus in adiutorium (Varia)} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.22cm}{scalable} \gresetlyriccentering{vowel} \gregorioscore{chants/ordinary--deus_in_adiutorium}}
+  {\textit{Stand} \index[Varia]{O God come to my assistance} \label{O God come to my assistance (Varia)} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.22cm}{scalable} \gresetlyriccentering{syllable} \gregorioscore{chants/english--ordinary--o_god}}
+\facing[6pt]{\subsubsection{Actus pœnitentialis} \textit{Omnes genua flectunt.} \input{varia/compline--confiteor--latin}}
+  {\subsubsection{Examination of Conscience} \textit{Kneel} \input{varia/compline--i_confess}}
+\end{spread}
+
+%%%%% Hymn
+\begin{spread}
+\facing{\subsubsection{Hymnus} \greannotation{VIII} \index[Hymns]{Te lucis ante terminum} \label{Te lucis ante terminum (Hymnus)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel} \gregorioscore{chants/hy--te_lucis--sunday--first-vespers}}
+  {\subsubsection{Hymn} \greannotation{VIII} \index[Hymns]{To you before the close of day} \label{To you before the close of day (Hymn)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{syllable} \gregorioscore{chants/hy--te_lucis--sunday--first-vespers.english}}
+\facing[16pt]{\subsubsection{Seasonal Hymns (Latin)} \input{varia/hymns--saturday_and_sunday--latin.tex}}
+  {\subsubsection{Seasonal Hymns (English)} \input{varia/hymns--saturday_and_sunday--english.tex}}
+\end{spread}
+
+%%%%% Psalm 4
+\begin{spread}
+\facing{\subsubsection{Antiphona} \vspace{-7pt} \greannotation{VIII \textsc{g}} \index[Antiphons]{Miserere mihi} \label{Miserere mihi (Antiphona)} \grecommentary[0pt]{Ps 4:2} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.35cm}{scalable} \gresetlyriccentering{vowel} \gregorioscore{chants/an--miserere_mihi--dominican}}
+  {\subsubsection{Antiphon} \vspace{-7pt} \greannotation{VIII \textsc{g}} \index[Antiphons]{Have mercy} \label{Have mercy (Antiphon)} \grecommentary[0pt]{Ps 4:2} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.35cm}{scalable} \gresetlyriccentering{syllable} \gregorioscore{chants/english--an--have-mercy-antiphon-only} \vspace{5pt} \hfill \textit{During the Easter Season:} Alleluia, p. \pageref{Alleluia, alleluia, alleluia (Psalm Antiphon)}.}
+\facing[6pt]{\subsubsection{Psalmus 4} \paragraph{Gratiarum actio} \index[Psalms]{Psalmus 4} \label{Psalmus 4 (Psalmus)} \vspace{-10pt} \noindent \textit{Admirabilem fecit Dominus, quem suscitavit a mortuis (S. Augustinus).}}
+  {\subsubsection{Psalm 4} \paragraph{Thanksgiving} \index[Psalms]{Psalm 4} \label{Psalm 4 (Psalm)} \vspace{-10pt} \noindent \textit{The Lord has made wonderful the one whom he raised from the dead \linebreak \hspace*{0pt}\hfill \textit{(St Augustine).}}}
+\facing[2pt]{\gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.2cm}{scalable} \gresetlyriccentering{vowel} \gresetinitiallines{0}\gregorioscore{psalms/psalm4-latin-2010LH-8G} \vspace{2pt} \par \psalmverses{psalms/psalm4-latin-2010LH-8G}{1}{7}}
+  {\gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.2cm}{scalable} \gresetlyriccentering{syllable} \gregorioscore{chants/english--psalmtone--8G} \vspace{2pt} \par \input{psalms/psalm4-english-2027LOTH} \vspace{5pt} \par \noindent \textit{The antiphon is repeated.}}
+\end{spread}
+
+%%%%% Psalm 4 (end), Psalm 133 (134)
+\begin{spread}
+\facing{\psalmverses{psalms/psalm4-latin-2010LH-8G}{8}{99} \vspace{5pt} \par \noindent \textit{Antiphona repetitur.}}
+  {}
+\facing[10pt]{\subsubsection{Antiphona} \greannotation{T. Pereg.} \index[Antiphons]{In noctibus} \label{In noctibus (Antiphona)} \grecommentary[0pt]{Ps 133:2} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.35cm}{scalable} \gresetlyriccentering{vowel} \gregorioscore{chants/an--in_noctibus--dominican-antiphon-only}}
+  {\subsubsection{Antiphon} \greannotation{T. Pereg.} \index[Antiphons]{O bless the Lord} \label{O bless the Lord (Antiphon)} \grecommentary[0pt]{Ps 134:2} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.35cm}{scalable} \gresetlyriccentering{syllable} \gregorioscore{chants/english--an--o_bless-antiphon-only} \vspace{5pt} \hfill \textit{During the Easter Season, the second antiphon is omitted.}}
+\facing[7pt]{\subsubsection{Psalmus 133} \paragraph{Vespertina oratio in templo} \index[Psalms]{Psalmus 133} \label{Psalmus 133 (Psalmus)} \noindent \textit{Laudem dicite Deo nostro, omnes servi eius et qui timetis eum, pusilli et magni! (Apc 19:5).}}
+  {\subsubsection{Psalm 134} \paragraph{Evening prayer in the Temple} \index[Psalms]{Psalm 134} \label{Psalm 134 (Psalm)} \noindent \textit{Sing praise to our God, all you his servants, you who fear him, small and great \linebreak \hspace*{0pt}\hfill \textit{(Rv 19:5).}}}
+\facing[4pt]{\gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.2cm}{scalable} \gresetlyriccentering{vowel} \gresetinitiallines{0}\gregorioscore{psalms/psalm133-latin-2010LH-per} \vspace{5pt} \par \input{psalms/psalm133-latin-2010LH-per} \vspace{5pt} \par \noindent \textit{Antiphona repetitur.}}
+  {\gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.2cm}{scalable} \gresetlyriccentering{syllable} \gregorioscore{chants/english--psalmtone--per} \vspace{2pt} \par \input{psalms/psalm134-english-2027LOTH} \vspace{5pt} \par \noindent \textit{The antiphon is repeated.}}
+\end{spread}
+
+%%%%% Reading
+\begin{spread}
+\gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}
+\facing{\subsubsection{\lectio{}{Lectio brevis}{Dt 6:4–7}} \input{varia/Short_Reading_Deuteronomy.6.4-7--latin.tex}}
+  {\subsubsection{\lectio{}{Reading}{Dt 6:4–7}} \input{varia/Short_Reading_Deuteronomy.6.4-7.tex}}
+\end{spread}
+
+%%%%% Responsory
+\begin{spread}
+\facing{\subsubsection{Responsorium brevis} \greannotation{IV} \index[Responsories]{In manus tuas} \label{In manus tuas (Responsorium brevis)} \grecommentary[0pt]{Ps 30:6} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{vowel} \gregorioscore{chants/rb--in_manus--abbreviated}}
+  {\subsubsection{Short Responsory} \greannotation{VI} \index[Responsories]{Into your hands} \label{Into your hands (Short Responsory)} \grecommentary[0pt]{Ps 30:6} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.4cm}{scalable} \gresetlyriccentering{syllable} \gregorioscore{chants/english--rb--into_your_hands--abbreviated}}
+\facing[26pt]{\subsubsection{Seasonal and Festal Responsories} \input{varia/responsories--saturday.tex}}
+  {\subsubsection{Seasonal and Festal Canticles} \input{varia/canticles--saturday.tex}}
+\end{spread}
+
+%%%%% Antiphon and Nunc dimittis, set as one continuous score
+\begin{spread}
+\facing{\subsubsection{Canticum Evangelicum} \paragraph{Christus lumen gentium et gloria Israel} \vspace{-15pt} \greannotation{III a} \index[Antiphons]{Salva nos} \label{Salva nos (Antiphona ad Nunc dimittis)} \index[Canticles]{Nunc dimittis 3a} \label{Nunc dimittis 3a (Canticum Evangelicum)} \grecommentary[3pt]{Lc 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.3cm}{scalable} \gresetlyriccentering{vowel} \gregorioscore{chants/nunc_dimittis3a--with--salva_nos} \normalchantspacing}
+  {\subsubsection{Gospel Canticle} \paragraph{Christ is the light of the nations and the glory of Israel} \vspace{-15pt} \greannotation{III a} \index[Antiphons]{Protect us, Lord} \label{Protect us, Lord (Antiphon for the Canticle of Simeon)} \index[Canticles]{Canticle of Simeon: Lk 2:29–32} \label{Canticle of Simeon: Lk 2:29–32 (Gospel Canticle)} \closerchantspacing \grecommentary[3pt]{Lk 2:29–32} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.3cm}{scalable} \gresetlyriccentering{vowel} \gregorioscore{chants/english--nunc_dimitis--Mode3--with--protect_us_lord} \normalchantspacing}
+\end{spread}
+
+%%%%% Collects (text)
+\begin{spread}
+\facing{\subsubsection{Oratio} \index[Prayers]{Visita nos} \label{Visita nos (Oratio)} \input{varia/or-compline-0-sunday_after_first_vespers--latin--text}}
+  {\subsubsection{Prayer} \index[Prayers]{Visit us this night} \label{Visit us this night (Prayer)} \input{varia/or-compline-0-sunday_after_first_vespers--text}}
+\facing[14pt]{\noindent\textit{In sollemnitatibus:} \subsubsection{Oratio} \index[Prayers]{Visita habitationem istam} \label{Visita habitationem istam (Oratio)} \input{varia/or-compline-0-solemnities--latin--text}}
+  {\noindent\textit{On solemnities that do not occur on Sunday:} \subsubsection{Prayer} \index[Prayers]{Lord, we beg you to visit this house} \label{Lord, we beg you to visit this house (Prayer)} \input{varia/or-compline-0-solemnities--text}}
+\end{spread}
+
+%%%%% Collects (chant)
+\begin{spread}
+\gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.3cm}{scalable} \gresetlyriccentering{vowel}
+\facing{\subsubsection{Oratio} \input{varia/or-compline-0-sunday_after_first_vespers--latin--chant}}
+  {\subsubsection{Prayer} \input{varia/or-compline-0-sunday_after_first_vespers--chant}}
+\facing[6pt]{\noindent\textit{In sollemnitatibus:} \par\vspace{-8pt} \subsubsection{Oratio} \input{varia/or-compline-0-solemnities--latin--chant}}
+  {\noindent\textit{On solemnities that do not occur on Sunday:} \par\vspace{-8pt} \subsubsection{Prayer} \input{varia/or-compline-0-solemnities--chant}}
+\end{spread}
+
+%%%%% Blessing
+\begin{spread}
+\facing{\subsubsection{Benedictio} \index[Varia]{Noctem quietam} \label{Noctem quietam (Benedictio)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel} \gregorioscore{chants/ordinary--noctem_quietam}}
+  {\subsubsection{Blessing} \index[Varia]{May the Almighty Lord} \label{May the Almighty Lord (Blessing)} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable} \gregorioscore{chants/english--ordinary--may_the_almighty}}
+\end{spread}
+
+\end{document}

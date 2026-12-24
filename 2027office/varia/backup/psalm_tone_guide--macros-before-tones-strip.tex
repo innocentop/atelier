@@ -1,0 +1,15 @@
+% Psalm Tone Guide: layout macros
+% \begin{guideweek}{title}{subtitle} ... \guidecolumn ... \end{guideweek}
+% \guideday{day}
+% \guidehour{hour}{tone of 1st psalm}{tone of 2nd psalm}{tone of 3rd psalm}
+\newcommand*{\guideper}{Per.}
+\newcommand{\guidetone}[1]{\def\guidearg{#1}\makebox[19pt][c]{\ifx\guidearg\guideper{\footnotesize Per.}\else\textbf{#1}\fi}}
+\newcommand{\guidesub}[1]{\def\guidearg{#1}\ifx\guidearg\empty\else{\centering\normalfont\itshape#1\par}\fi}
+\newenvironment{guideweek}[2]{%
+  \par\addvspace{16pt}\noindent\begin{minipage}{\textwidth}\setlength{\parindent}{0pt}%
+  {\centering\normalfont\fontsize{13}{15.6}\scshape#1\par}\guidesub{#2}\vspace{4pt}%
+  \begin{minipage}[t]{0.47\textwidth}\setlength{\parindent}{0pt}\vspace{0pt}%
+}{\end{minipage}\end{minipage}\par}
+\newcommand{\guidecolumn}{\end{minipage}\hfill\begin{minipage}[t]{0.47\textwidth}\setlength{\parindent}{0pt}\vspace{0pt}}
+\newcommand{\guideday}[1]{\par\vspace{7pt}{\raggedright\bfseries\strut#1\strut\par}\nointerlineskip\vspace{1pt}\hrule height 0.5pt\nointerlineskip\vspace{1pt}}
+\newcommand{\guidehour}[4]{\hbox to \hsize{\rule[-4pt]{0pt}{14pt}{\small\scshape#1}\hfill\guidetone{#2}\guidetone{#3}\guidetone{#4}}\nointerlineskip}

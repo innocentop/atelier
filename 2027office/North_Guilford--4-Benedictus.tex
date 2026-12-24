@@ -1,0 +1,220 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=9pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=9pt, footskip=20pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+
+ \fancypagestyle{centernumber}{ %
+\fancyhf{} % remove everything
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+\fancypagestyle{plain}{%
+\fancyhf{}    %pagestyle definition
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+%%Blank page before new chapter
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\begin{center}
+\phantom{I gave you all the clues.}
+\end{center}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{1}
+
+%%Variation 1.9.18 3:45 pm
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part}{\normalfont\Huge\sc\center}{\thepart}{1em}{}
+\titleformat{\chapter}{\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section}{\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\fontsize{13}{15.6}\sc\center}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[nonewpage]{imakeidx}
+
+\makeindex[name=Antiphons,title=Antiphons,columns=1]
+\makeindex[name=Canticles,title=Canticles,columns=1]
+\makeindex[name=Hymns,title=Hymns,columns=1]
+\makeindex[name=Prayers,title=Prayers,columns=1]
+\makeindex[name=Psalms,title=Psalms,columns=1]
+\makeindex[name=Responsories,title=Responsories,columns=1]
+\makeindex[name=Varia,title=Varia,columns=1]
+
+\indexsetup{level=\section*,toclevel=section,noclearpage,firstpagestyle=fancy,headers={{Indices}{\indexname}}}
+
+%\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Common Tones for the Divine Office}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+% section title pages: heading larger, in the middle of the page (as in the Compline book)
+\newcommand{\sectionpage}[1]{{\titleformat{\chapter}{\normalfont\fontsize{24}{33}\selectfont\sc\center}{}{0pt}{}\titlespacing*{\chapter}{0pt}{190pt}{0pt}#1}}
+% start on the next left-hand (even) page, so that a two-page setting faces as a spread
+\newcommand{\cleartoleftpage}{\clearpage\ifodd\value{page}\hbox{}\thispagestyle{empty}\newpage\fi}
+% section for the table of contents and the running head only, without a visible heading
+\newcommand{\hiddensection}[1]{\phantomsection\addcontentsline{toc}{section}{#1}\markright{#1}}
+\newcommand{\guidesection}[1]{\gdef\guideseason{#1}\global\guidefirsttrue{\renewcommand{\sectionmark}[1]{\markboth{Suggested Psalm Tones: ##1}{Suggested Psalm Tones: ##1}}\section{#1}}}
+% rubrics: italic, at the left margin
+\newcommand{\rubric}[1]{{\noindent\textit{#1}\par}\vspace{3pt}}
+% after an invitatory antiphon: the pages of the invitatory psalms in the same mode
+\newcommand{\invitatorypages}[1]{\par\nopagebreak\vspace{6pt}{\centering\small Psalm 95, p.~\pageref{Psalm 95 (Mode #1)}.\par}}
+% headings and chants that stay together on one page
+\newenvironment{keep}{\par\addvspace{15pt plus 4pt}\noindent\begin{minipage}{\textwidth}\renewcommand{\bottomtitlespace}{0pt}}{\end{minipage}\par}
+% space around headings
+\titlespacing*{\section}{0pt}{16pt plus 4pt}{3pt}
+\titlespacing*{\subsection}{0pt}{14pt plus 4pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{12pt plus 4pt}{2pt}
+\titlespacing*{\paragraph}{0pt}{10pt plus 2pt}{1pt}
+\makeatletter
+% chant spacing: slightly closer words and lines than the GregorioTeX defaults
+\newcommand{\commonchantspacing}{\grechangedim{spacelinestext}{3.48471ex}{fixed}\grechangedim{baselineskip}{50pt plus 3pt minus 1pt}{scalable}\grechangedim{interwordspacetext}{0.15 cm plus 0.05 cm minus 0.05 cm}{scalable}\grechangedim{intersyllablespacenotes}{0.23 cm}{scalable}\grechangedim{interwordspacenotes}{0.265 cm plus 0.05 cm minus 0.05 cm}{scalable}\grechangedim{interwordspacetext@bars}{0.16 cm}{scalable}}
+% notation without words (psalm-tone formulas above the text of a psalm)
+\newcommand{\psalmchantspacing}{\grechangedim{spaceabovelines}{0cm}{scalable}\grechangedim{spacelinestext}{1.2ex}{fixed}\grechangedim{baselineskip}{36pt plus 2pt}{scalable}}
+% the Benedictus and Magnificat: more room between the lines
+\newcommand{\canticlechantspacing}{\grechangedim{baselineskip}{58pt plus 3pt minus 1pt}{scalable}}
+% the Our Father and Pater noster: more room between the lines
+\newcommand{\prayerchantspacing}{\grechangedim{baselineskip}{54pt plus 2pt minus 2pt}{scalable}}
+% closer words, where one word would otherwise be left alone on the last line
+\newcommand{\tightchantspacing}{\grechangedim{interwordspacetext}{0.10 cm plus 0.05 cm minus 0.02 cm}{scalable}\grechangedim{intersyllablespacenotes}{0.16 cm}{scalable}\grechangedim{interwordspacenotes}{0.175 cm plus 0.05 cm minus 0.02 cm}{scalable}\grechangedim{interwordspacetext@bars}{0.10 cm}{scalable}}
+\makeatother
+\commonchantspacing
+% a column of psalm tones
+\newenvironment{tonecolumn}{\begin{minipage}[t]{0.47\textwidth}\renewcommand{\bottomtitlespace}{0pt}}{\end{minipage}}
+% choral tones (Michael O’Connor, O.P.)
+\input{varia/choral_tones--macros}
+% layout of the Psalm Tone Guide
+\input{varia/psalm_tone_guide--macros}
+
+% North Guilford workshop booklets: a plain cover, and blank pages at the end up to a multiple of four
+\newcommand{\bookletcover}[1]{\thispagestyle{empty}\vspace*{190pt}{\centering\normalfont\fontsize{24}{33}\selectfont\scshape #1\par}\vfill{\centering\textsc{Common Tones for the Divine Office}\par\vspace{4pt}\textit{Provisional version (December 24, 2026)}\par}\clearpage}
+\newcommand{\bookletend}{\clearpage\directlua{local n=tex.count["c@page"]-1 while math.fmod(n,4)>0 do tex.print("\string\\null\string\\thispagestyle{empty}\string\\newpage") n=n+1 end}}
+\begin{document}
+
+
+%%%Initial Matter within Body (20 May 2011)
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+\bookletcover{Benedictus}\markboth{Benedictus}{}
+\clearpage \section{Mode I}                  
+ \subsubsection{Antiphon} \rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.}  \index[Varia]{Antiphon Tone for the Benedictus (Mode I)} \label{Antiphon Tone for the Benedictus (Mode I) (Antiphon)} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode1--4-line} \commonchantspacing \vspace{-8pt} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+ \subsubsection{Canticle}  \greannotation{I} \index[Canticles]{Benedictus, Chant Tone (Mode I)} \label{Benedictus, Chant Tone (Mode I) (Canticle)} \grecommentary[5pt]{Luke 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \canticlechantspacing \grechangenextscorelinedim{1}{spaceabovelines}{0.5cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--benedictus--Mode1} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+\clearpage \section{Mode II}                  
+ \subsubsection{Antiphon} \rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.}  \index[Varia]{Antiphon Tone for the Benedictus (Mode II)} \label{Antiphon Tone for the Benedictus (Mode II) (Antiphon)} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode2--4-line} \commonchantspacing \vspace{-8pt} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+ \subsubsection{Canticle}  \greannotation{II} \index[Canticles]{Benedictus, Chant Tone (Mode II)} \label{Benedictus, Chant Tone (Mode II) (Canticle)} \grecommentary[5pt]{Luke 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \canticlechantspacing \grechangenextscorelinedim{1}{spaceabovelines}{0.5cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--benedictus--Mode2} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+\clearpage \section{Mode III}                  
+ \subsubsection{Antiphon} \rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.}  \index[Varia]{Antiphon Tone for the Benedictus (Mode III)} \label{Antiphon Tone for the Benedictus (Mode III) (Antiphon)} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode3--4-line} \commonchantspacing \vspace{-8pt} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+ \subsubsection{Canticle}  \greannotation{III} \index[Canticles]{Benedictus, Chant Tone (Mode III)} \label{Benedictus, Chant Tone (Mode III) (Canticle)} \grecommentary[5pt]{Luke 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \canticlechantspacing \grechangenextscorelinedim{1}{spaceabovelines}{0.5cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--benedictus--Mode3} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+\clearpage \section{Mode IV}                  
+ \subsubsection{Antiphon} \rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.}  \index[Varia]{Antiphon Tone for the Benedictus (Mode IV)} \label{Antiphon Tone for the Benedictus (Mode IV) (Antiphon)} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode4--4-line} \commonchantspacing \vspace{-8pt} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+ \subsubsection{Canticle}  \greannotation{IV} \index[Canticles]{Benedictus, Chant Tone (Mode IV)} \label{Benedictus, Chant Tone (Mode IV) (Canticle)} \grecommentary[5pt]{Luke 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \canticlechantspacing \grechangenextscorelinedim{1}{spaceabovelines}{0.5cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--benedictus--Mode4} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+\clearpage \section{Mode V}                  
+ \subsubsection{Antiphon} \rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.}  \index[Varia]{Antiphon Tone for the Benedictus (Mode V)} \label{Antiphon Tone for the Benedictus (Mode V) (Antiphon)} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode5--4-line} \commonchantspacing \vspace{-8pt} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+ \subsubsection{Canticle}  \greannotation{V} \index[Canticles]{Benedictus, Chant Tone (Mode V)} \label{Benedictus, Chant Tone (Mode V) (Canticle)} \grecommentary[5pt]{Luke 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \canticlechantspacing \grechangenextscorelinedim{1}{spaceabovelines}{0.5cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--benedictus--Mode5} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+\clearpage \section{Mode VI}                  
+ \subsubsection{Antiphon} \rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.}  \index[Varia]{Antiphon Tone for the Benedictus (Mode VI)} \label{Antiphon Tone for the Benedictus (Mode VI) (Antiphon)} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode6--4-line} \commonchantspacing \vspace{-8pt} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+ \subsubsection{Canticle}  \greannotation{VI} \index[Canticles]{Benedictus, Chant Tone (Mode VI)} \label{Benedictus, Chant Tone (Mode VI) (Canticle)} \grecommentary[5pt]{Luke 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \canticlechantspacing \grechangenextscorelinedim{1}{spaceabovelines}{0.5cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--benedictus--Mode6} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+\clearpage \section{Mode VII}                  
+ \subsubsection{Antiphon} \rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.}  \index[Varia]{Antiphon Tone for the Benedictus (Mode VII)} \label{Antiphon Tone for the Benedictus (Mode VII) (Antiphon)} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode7--4-line} \commonchantspacing \vspace{-8pt} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+ \subsubsection{Canticle}  \greannotation{VII} \index[Canticles]{Benedictus, Chant Tone (Mode VII)} \label{Benedictus, Chant Tone (Mode VII) (Canticle)} \grecommentary[5pt]{Luke 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \canticlechantspacing \grechangenextscorelinedim{1}{spaceabovelines}{0.5cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--benedictus--Mode7} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+\clearpage \section{Mode VIII}                  
+ \subsubsection{Antiphon} \rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.}  \index[Varia]{Antiphon Tone for the Benedictus (Mode VIII)} \label{Antiphon Tone for the Benedictus (Mode VIII) (Antiphon)} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode8--4-line} \commonchantspacing \vspace{-8pt} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+ \subsubsection{Canticle}  \greannotation{VIII} \index[Canticles]{Benedictus, Chant Tone (Mode VIII)} \label{Benedictus, Chant Tone (Mode VIII) (Canticle)} \grecommentary[5pt]{Luke 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \canticlechantspacing \grechangenextscorelinedim{1}{spaceabovelines}{0.5cm}{scalable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/english--benedictus--Mode8} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}  
+\bookletend
+\end{document}

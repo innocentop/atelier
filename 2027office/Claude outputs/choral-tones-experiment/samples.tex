@@ -1,0 +1,34 @@
+%SAMPLES (follows the preamble of the book)
+\input{choral_tones--macros}
+% heading with the composer's name at the right
+\newcommand{\oconnorsection}[1]{\section*{\makebox[0pt][c]{#1}\makebox[0pt][l]{\hspace*{0.5\textwidth}\llap{\normalfont\footnotesize Michael O’Connor, O.P.}}}}
+\newcommand{\choralmodepage}[3]{\clearpage\oconnorsection{Mode #1}\vspace{-2pt}\noindent\choralmelody{#2}{\textwidth}{4pt}\par\nointerlineskip\vspace{2pt}\noindent\choralttbb{#2}{\textwidth}{4pt}{14pt}\par\vspace{6pt}{\csname choralsize--#3\endcsname\input{choral_text--#3}}}
+% the Benedictus slightly smaller, so that it fits on one page; the Magnificat at the normal size of the book
+\expandafter\def\csname choralsize--benedictus\endcsname{\fontsize{10.5}{12.6}\selectfont\setlength{\choralstanzaskip}{3.5pt}}
+\begin{document}
+\setcounter{page}{2}
+\markboth{Benedictus (Choral Tone)}{Benedictus (Choral Tone)}
+\choralmodepage{I}{1}{benedictus}
+\choralmodepage{II}{2}{benedictus}
+\choralmodepage{III}{3}{benedictus}
+\choralmodepage{IV}{4}{benedictus}
+\choralmodepage{V}{5}{benedictus}
+\choralmodepage{VI}{6}{benedictus}
+\choralmodepage{VII}{7}{benedictus}
+\choralmodepage{VIII}{8}{benedictus}
+\clearpage\markboth{Magnificat (Choral Tone)}{Magnificat (Choral Tone)}
+\choralmodepage{I}{1}{magnificat}
+\choralmodepage{II}{2}{magnificat}
+\choralmodepage{III}{3}{magnificat}
+\choralmodepage{IV}{4}{magnificat}
+\choralmodepage{V}{5}{magnificat}
+\choralmodepage{VI}{6}{magnificat}
+\choralmodepage{VII}{7}{magnificat}
+\choralmodepage{VIII}{8}{magnificat}
+\clearpage\markboth{Te Deum (O’Connor)}{Te Deum (O’Connor)}
+\section*{Te Deum (O’Connor)}\vspace{4pt}
+\greannotation{}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.05cm}{scalable}\gresetlyriccentering{syllable}\canticlechantspacing\grechangedim{maxbaroffsettextleft}{0 cm}{scalable}\gregorioscore{english--te_deum--oconnor}\commonchantspacing
+\clearpage\markboth{Te Deum (Choral Tone)}{Te Deum (Choral Tone)}
+\section*{Te Deum (Choral Tone)}{\raggedleft\footnotesize Michael O’Connor, O.P.\par}\vspace{2pt}
+\noindent\choralmelody{9}{\textwidth}{4.2pt}\par\vspace{8pt}\input{choral_text--te_deum}
+\end{document}

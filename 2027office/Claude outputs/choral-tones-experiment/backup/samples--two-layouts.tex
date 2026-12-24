@@ -1,0 +1,32 @@
+%SAMPLES (follows the preamble of the book)
+\input{choral_tones--macros}
+\newcommand{\tonename}[1]{{\centering\normalfont\large\scshape #1\par}}
+\newcommand{\oconnor}{{\raggedleft\small Michael O’Connor, O.P.\par}}
+\newcommand{\meltones}{\meltone{I}{1}\meltone{II}{2}\meltone{III}{3}\meltone{IV}{4}\meltone{V}{5}\meltone{VI}{6}\meltone{VII}{7}\meltone{VIII}{8}}
+\newcommand{\meltone}[2]{\noindent\makebox[60pt][l]{\raisebox{5pt}{\normalfont\large\scshape Mode #1}}\choralmelody{#2}{\dimexpr\textwidth-60pt\relax}{4.6pt}\par\vspace{17pt plus 1fil}}
+\newcommand{\ttbbtones}{\noindent\hspace*{6pt}\begin{minipage}[t]{0.465\textwidth}\ttbbtone{I}{1}\ttbbtone{II}{2}\ttbbtone{III}{3}\ttbbtone{IV}{4}\end{minipage}\hfill\begin{minipage}[t]{0.465\textwidth}\ttbbtone{V}{5}\ttbbtone{VI}{6}\ttbbtone{VII}{7}\ttbbtone{VIII}{8}\end{minipage}\par}
+\newcommand{\ttbbtone}[2]{\tonename{Mode #1}\vspace{2pt}\noindent\choralttbb{#2}{\linewidth}{3.4pt}{17pt}\par\vspace{14pt}}
+\newcommand{\modepage}[3]{\clearpage\section*{Mode #1}\vspace{-2pt}\noindent\choralmelody{#2}{\textwidth}{4pt}\par\nointerlineskip\vspace{2pt}\noindent\choralttbb{#2}{\textwidth}{4pt}{14pt}\par\vspace{6pt}{\fontsize{10.5}{12.6}\selectfont\setlength{\choralstanzaskip}{3.5pt}\input{choral_text--#3}}}
+\begin{document}
+\setcounter{page}{2}
+% A: tones on the left, text on the right
+\markboth{Benedictus (Choral Tone)}{Benedictus (Choral Tone)}
+\section*{Tones}\vspace{6pt}\meltones\clearpage
+\section*{Benedictus}\vspace{4pt}\input{choral_text--benedictus}\clearpage
+% A, TTBB
+\section*{Tones for TTBB Choir}\vspace{4pt}\ttbbtones\clearpage
+\section*{Benedictus}\vspace{4pt}\input{choral_text--benedictus}
+% B: one page for each mode
+\modepage{I}{1}{benedictus}
+\modepage{II}{2}{benedictus}
+\clearpage\markboth{Magnificat (Choral Tone)}{Magnificat (Choral Tone)}
+\modepage{I}{1}{magnificat}
+\modepage{II}{2}{magnificat}
+% Te Deum
+\clearpage\markboth{Te Deum (Chant Tone)}{Te Deum (Chant Tone)}
+\section*{Te Deum (Chant Tone)}\vspace{4pt}
+\greannotation{}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.05cm}{scalable}\gresetlyriccentering{syllable}\canticlechantspacing\grechangedim{maxbaroffsettextleft}{0 cm}{scalable}\gregorioscore{english--te_deum--oconnor-chant_tone}\commonchantspacing
+\cleartoleftpage\markboth{Te Deum (Choral Tone)}{Te Deum (Choral Tone)}
+\section*{Te Deum (Choral Tone)}\vspace{2pt}
+\noindent\choralmelody{9}{\textwidth}{4.2pt}\par\vspace{8pt}\input{choral_text--te_deum}
+\end{document}

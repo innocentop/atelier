@@ -1,0 +1,28 @@
+% Psalm Tone Guide: layout macros
+% \begin{guideweek}{title}{subtitle} ... \guidecolumn ... \end{guideweek}   one week, on its own page, with the tones at the foot
+% \guideday{day}
+% \guidehour{hour}{tone of 1st psalm}{tone of 2nd psalm}{tone of 3rd psalm}
+\newcommand*{\guideper}{Per.}
+\newcommand{\guidetone}[1]{\def\guidearg{#1}\makebox[19pt][c]{\ifx\guidearg\guideper{\footnotesize Per.}\else\textbf{#1}\fi}}
+\newcommand{\guidesub}[1]{\def\guidearg{#1}\ifx\guidearg\empty\else{\centering\normalfont\itshape#1\par}\fi}
+\newenvironment{guideweek}[2]{%
+  \par\noindent\begin{minipage}{\textwidth}\setlength{\parindent}{0pt}%
+  {\centering\normalfont\fontsize{13}{15.6}\scshape#1\par}\guidesub{#2}\vspace{2pt}%
+  \begin{minipage}[t]{0.47\textwidth}\setlength{\parindent}{0pt}\vspace{0pt}%
+}{\end{minipage}\end{minipage}\par\vfill\guidetones\newpage}
+\newcommand{\guidecolumn}{\end{minipage}\hfill\begin{minipage}[t]{0.47\textwidth}\setlength{\parindent}{0pt}\vspace{0pt}}
+\newcommand{\guideday}[1]{\par\vspace{7pt}{\raggedright\bfseries\strut#1\strut\par}\nointerlineskip\vspace{1pt}\hrule height 0.5pt\nointerlineskip\vspace{1pt}}
+\newcommand{\guidehour}[4]{\hbox to \hsize{\rule[-4pt]{0pt}{14pt}{\small\scshape#1}\hfill\guidetone{#2}\guidetone{#3}\guidetone{#4}}\nointerlineskip}
+% the nine psalm tones, small, at the foot of each page (typeset once, then reused)
+\newsavebox{\guidetonesbox}
+\newif\ifguidetonesready
+\newcommand{\smalltone}[2]{\makebox[0.33\textwidth][l]{\makebox[15pt][l]{\raisebox{17pt}{\footnotesize\textbf{#1}}}\scalebox{0.64}{\begin{minipage}[b]{137pt}\gresetinitiallines{0}\grechangedim{spaceabovelines}{0cm}{scalable}\gregorioscore{chants/english--psalmtone--gautsch--#2}\end{minipage}}}}
+\newcommand{\guidetones}{%
+  \ifguidetonesready\else
+    \global\setbox\guidetonesbox=\vbox{\hsize=\textwidth\parindent=0pt\offinterlineskip
+      \hbox to \textwidth{\smalltone{1}{Mode1}\hfill\smalltone{4}{Mode4}\hfill\smalltone{7}{Mode7}}\vskip 2pt
+      \hbox to \textwidth{\smalltone{2}{Mode2}\hfill\smalltone{5}{Mode5}\hfill\smalltone{8}{Mode8}}\vskip 2pt
+      \hbox to \textwidth{\smalltone{3}{Mode3}\hfill\smalltone{6}{Mode6}\hfill\smalltone{\scriptsize\mdseries Per.}{per}}}%
+    \global\guidetonesreadytrue
+  \fi
+  \noindent\copy\guidetonesbox}

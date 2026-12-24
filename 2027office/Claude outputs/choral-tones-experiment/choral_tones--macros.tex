@@ -1,0 +1,76 @@
+\makeatletter
+% Choral tones (Michael O'Connor, O.P.): modern notation drawn with the Emmentaler music font (TeX Live package lilyglyphs)
+% \choralmelody{tone 1-8, 9 = Te Deum}{width}{staff space}      one staff, treble clef
+% \choralttbb{tone 1-8}{width}{staff space}                     two staves, bass clef, TTBB
+% \choralaccent{..}: accented syllable (second and third notes); \choralflex{..}: the flex
+\newfontfamily\choralmusicfont{emmentaler-20.otf}
+\newfontfamily\choralbracefont{emmentaler-brace.otf}
+\newcommand{\choralaccent}[1]{\textbf{\textit{#1}}}
+\newcommand{\choralflex}[1]{\textit{#1}}
+\newcommand{\choralput}[3]{\rlap{\hskip#1pt\raise#2pt\hbox{#3}}}
+\newcommand{\choralglyph}[2]{{\fontsize{#1}{#1}\choralmusicfont\directlua{local s=luaotfload.aux.slot_of_name(font.current(),"#2") tex.sprint("\string\\char"..s.."\string\\relax")}}}
+\newcommand{\choralbrace}[1]{\setbox0\hbox{\resizebox*{!}{#1pt}{\choralbracefont\directlua{local s=luaotfload.aux.slot_of_name(font.current(),"brace120") tex.sprint("\string\\char"..s.."\string\\relax")}}}\raise\dp0\box0}
+\newcommand{\choralbox}[3]{\hbox to #1pt{\vrule width 0pt height #2pt depth #3pt\relax\directlua{CT.flush()}\hss}}
+\directlua{
+CT=CT or {}
+CT.tones={
+  {key="b",mel={{1},{-1},{1},{2},{3},{1},{0},{-1}},up={{6,8},{4,9},{6,8},{7,10},{8,10},{8,11},{7,10},{6,8}},lo={{4},{2,6},{4},{3,5},{-1,6},{2,6},{3,5},{4}}},
+  {key="bb",mel={{2},{1},{2},{3},{4},{4},{3},{2}},up={{7,9},{6,8},{7,9},{8,10},{9,11},{9,12},{8,10},{7,11}},lo={{7},{4},{7},{6},{5,7},{3,7},{4,6},{0,4}}},
+  {key="bb",mel={{1},{-1},{1},{3},{2},{1},{0},{-1}},up={{6,8},{4,6},{6,8},{8,10},{7,9},{6,9},{5,7},{4,8}},lo={{4},{2},{4},{-1,6},{0,5},{2,4},{3,5},{4,6}}},
+  {key="",mel={{3},{2},{3},{2},{0},{2},{4},{3}},up={{8,10},{7,9},{8,10},{7,11},{5,12},{7,9},{9,11},{8,10}},lo={{1,5},{5},{1,5},{2,4},{3,7},{5},{0,4},{1,5}}},
+  {key="ss",mel={{1},{0},{1},{3},{2},{1},{0},{1}},up={{6,11},{7,9},{6,11},{8,10},{7,9},{6,8},{5,7},{6,8}},lo={{4,6},{2,5},{4,6},{-1,5},{0,4},{-1,4},{0,2},{4}}},
+  {key="b",mel={{3},{2},{3},{2},{1},{2},{3},{1}},up={{8,10},{7,10},{8,10},{7,10},{6,8},{7,9},{8,10},{6,8}},lo={{6},{3,5},{6},{3,5},{4},{2,4},{3,5},{-1,3}}},
+  {key="s",mel={{3},{2},{3},{5},{4},{3},{2},{3}},up={{8,11},{7,9},{8,11},{7,10},{7,9},{8,10},{7,9},{8,11}},lo={{4,6},{2,5},{4,6},{3,5},{0,4},{1,5},{2,5},{4,6}}},
+  {key="bb",mel={{1},{-1},{1},{2},{4},{4},{2},{1}},up={{6},{4},{6},{6,7},{7,9},{7,9},{9,11},{8,10}},lo={{2,4},{0,2},{2,4},{1,3},{0,4},{3,5},{5,7},{-1,6}}},
+  {key="",mel={{0},{-1},{0},{2},{3},{3},{2},{0}}},
+}
+local out={}
+local function put(x,y,s) out[\string#out+1]=string.format("\string\\choralput{\@percentchar.3f}{\@percentchar.3f}{\@percentchar s}",x,y,s) end
+function CT.flush() local s=table.concat(out) out={} tex.sprint(s) end
+local function hr(x,y,w,t) put(x,y-t/2,string.format("\string\\vrule width \@percentchar.3fpt height \@percentchar.3fpt depth 0pt",w,t)) end
+local function vr(x,y,h,t) put(x,y,string.format("\string\\vrule width \@percentchar.3fpt height \@percentchar.3fpt depth 0pt",t,h)) end
+local function gl(x,y,size,name) put(x,y,string.format("\string\\choralglyph{\@percentchar.3f}{\@percentchar s}",size,name)) end
+local FR={0,0.088,0.20,0.36,0.47,0.615,0.77,0.88}
+local function staff(key,ev,clef,W,sp,y0)
+  for i=0,4 do hr(0,y0+i*sp,W,0.09*sp) end
+  local pos
+  if clef=="G" then gl(0.5*sp,y0+sp,4*sp,"clefs.G") pos={b={4,7},s={8,5}} else gl(0.5*sp,y0+3*sp,4*sp,"clefs.F") pos={b={2,5},s={6,3}} end
+  local kx=3.9*sp
+  for i=1,string.len(key) do local k=string.sub(key,i,i) gl(kx,y0+pos[k][i]*sp/2,4*sp,(k=="b") and "accidentals.flat" or "accidentals.sharp") kx=kx+((k=="b") and 0.95 or 1.1)*sp end
+  local a=6.9*sp local R=W-a
+  for i,ch in ipairs(ev) do
+    local small=(i<3) local sc=small and 0.72 or 1 local x=a+FR[i]*R
+    local br=(i==1 or i==3 or i==6)
+    local nw=(br and 2.35 or 1.39)*sp*sc
+    local lx=x+(br and 0.0 or 0)
+    local top,bot=-99,99
+    for j,p in ipairs(ch) do
+      local dx=0 if ch[j+1]==p+1 then dx=-1.3*sp*sc end
+      gl(lx+dx+(br and 0.2*sp*sc or 0),y0+p*sp/2,4*sp*sc,br and "noteheads.sM1" or "noteheads.s1")
+      if p>top then top=p end if p<bot then bot=p end
+    end
+    for l=10,top,2 do hr(x-0.35*sp*sc,y0+l*sp/2,nw+0.7*sp*sc,0.13*sp) end
+    for l=-2,bot,-2 do hr(x-0.35*sp*sc,y0+l*sp/2,nw+0.7*sp*sc,0.13*sp) end
+  end
+  return a,R
+end
+local function bars(a,R,W,sp,y,h)
+  local t=0.13*sp
+  vr(a+0.165*R,y,h,t) vr(a+0.165*R-0.6*sp,y,h,t) vr(a+0.58*R,y,h,t)
+  vr(W-0.5*sp,y,h,0.5*sp) vr(W-1.1*sp,y,h,t)
+end
+local function dag(a,R,sp,y) put(a+0.088*R+0.45*sp,y,"\string\\hbox to 0pt{\string\\hss\string\\fontsize{"..(2.6*sp).."}{12}\string\\selectfont †\string\\hss}") end
+function CT.mel(n,W,sp) local t=CT.tones[n] local a,R=staff(t.key,t.mel,"G",W,sp,0) bars(a,R,W,sp,0,4*sp) dag(a,R,sp,5.0*sp) end
+function CT.ttbb(n,W,sp,gap) local t=CT.tones[n] local y=4*sp+gap
+  local a,R=staff(t.key,t.up,"F",W,sp,y) staff(t.key,t.lo,"F",W,sp,0) bars(a,R,W,sp,0,8*sp+gap) vr(0,0,8*sp+gap,0.13*sp)
+  put(-1.7*sp,0,"\string\\choralbrace{"..(8*sp+gap).."}")
+  dag(a,R,sp,y+6.3*sp) end
+}
+\newcommand{\choralmelody}[3]{\leavevmode\directlua{CT.mel(#1,\number\dimexpr#2\relax/65536,\number\dimexpr#3\relax/65536)}\choralbox{\strip@pt\dimexpr#2\relax}{\strip@pt\dimexpr6.6\dimexpr#3\relax\relax}{\strip@pt\dimexpr1.6\dimexpr#3\relax\relax}}
+\newcommand{\choralttbb}[4]{\leavevmode\directlua{CT.ttbb(#1,\number\dimexpr#2\relax/65536,\number\dimexpr#3\relax/65536,\number\dimexpr#4\relax/65536)}\choralbox{\strip@pt\dimexpr#2\relax}{\strip@pt\dimexpr16.0\dimexpr#3\relax+#4-1.5\dimexpr#3\relax\relax}{\strip@pt\dimexpr1.6\dimexpr#3\relax\relax}}
+% text of a canticle: first lines at the margin, following lines indented
+\newcommand{\cl}[1]{\par\noindent\hangindent=30pt #1}
+\newcommand{\cll}[1]{\par\noindent\hskip15pt\hangindent=30pt #1}
+\newcommand{\choralstanza}{\par\vspace{\choralstanzaskip}}
+\newlength{\choralstanzaskip}\setlength{\choralstanzaskip}{5pt}
+\makeatother

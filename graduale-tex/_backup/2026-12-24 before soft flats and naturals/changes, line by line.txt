@@ -1,0 +1,1601 @@
+== al--ascendens_christus--dominican--id_5526.gabc
+  before: in(dh) al(hv_//ixivHG//hvGE//fvED)tum(dfddc) (:)
+  after:  in(dh) al(hv_//iXivHG//hvGE//fvED)tum(dfddc) (:)
+  before: ca(dc)ptí(d)vam(fe) du(f!ghFED)(,1)(de/fg)xit(ed//ffd) (;) ca(f)pti(c)vi(d)tá(dh//jjggf//gh)(;)(gh//jkJIHGh)(;)(hkkj//klJIHGh)(;)(gh//jkIH//jjh)tem:(h) (:)
+  after:  ca(dc)ptí(d)vam(fe) du(f!ghFED)(,1)(de/fg)xit(ed//ffd) (;) ca(f)pti(c)vi(d)tá(dh//jjggf//gh)(;)(gh//iYjkJIHGh)(;)(hkkj//klJIHGh)(;)(gh//jkIH//jjh)tem:(h) (:)
+
+== al--ascendit_deus--dominican--id_5352.gabc
+  before: (c4) Al(fd~)le(e!fg)lú(hgh)ia.(hv_//ixih/ggf) *(;)
+  after:  (c4) Al(fd~)le(e!fg)lú(hgh)ia.(hv_//iXih/ggf) *(;)
+  before: (hih/gge) (,4) (ghGFE//fgffe) (::)
+  after:  (iXhih/gge) (,4) (ghGFE//fgffe) (::)
+  before: et(dc) Dó(f)mi(ghg)nus(hv_//ixivGEgv_//hiGF//ffd//gvFE) (;) (df//hf/gffv//df//gvFE/ffe) *(;)
+  after:  et(dc) Dó(f)mi(ghg)nus(hv_//iXivGEgv_//iXhiGF//ffd//gvFE) (;) (df//hf/gffv//df//gvFE/ffe) *(;)
+  before: in(fd~) vo(e!fg)ce(gd//gvFE) (,4) tu(fd//f!gh)bæ.(ixhih/ggf) (;) (ixhih/gge) (,4) (ghGFE//fgffe) (::)
+  after:  in(fd~) vo(e!fg)ce(gd//gvFE) (,4) tu(fd//f!gh)bæ.(iXhih/ggf) (;) (iXhih/gge) (,4) (ghGFE//fgffe) (::)
+
+== al--cantate_domino--solesmes-df.gabc
+  before: (c4) AL(d)le(ff)lú(gv_//fhgh)ia.(hjHGF) *(;) (e!gwhgh//fhg//hffvEC) (;) (d!ewf!gv/egFED/ewfd) (::) <sp>V/</sp>. Can(cd)tá(ixdh//gih/ivGF//ggf/gg//f!gh!jjg)(;)(hhg/hvGF/hiHG/hw!ivHG/hi)te(h) (;) Dó(hg/jjvHG/hihi)mi(g)no(gf) (;) cán(fe/f!gwhgh)ti(hg/hf/ghg)cum(gd~) no(fe/gf/gvFD/ewfd)vum:(d) (:) qui(d/ffd/ffd/d!ef!gh)a(ghg) (;) mi(f)ra(ghg)bí(h/jjhhgh)(;)(ixfh!ivGF/fd/ff/hvGF/fvED)li(ed)a(d) (;) fe(ff)cit(fg) *() Dó(gf)mi(f!gwhgh)nus.(hjHGF) (;) (e!gwhgh//fhg//hffvEC) (;) (d!ewf!gv/egFED/ewfd) (::)
+  after:  (c4) AL(d)le(ff)lú(gv_//fhgh)ia.(hjHGF) *(;) (e!gwhgh//fhg//hffvEC) (;) (d!ewf!gv/egFED/ewfd) (::) <sp>V/</sp>. Can(cd)tá(iXdh//iXgih/iXivGF//ggf/gg//f!gh!jjg)(;)(hhg/hvGF/iXhiHG/iXhw!ivHG/iXhi)te(h) (;) Dó(hg/jjvHG/iXhihi)mi(g)no(gf) (;) cán(fe/f!gwhgh)ti(hg/hf/ghg)cum(gd~) no(fe/gf/gvFD/ewfd)vum:(d) (:) qui(d/ffd/ffd/d!ef!gh)a(ghg) (;) mi(f)ra(ghg)bí(h/jjhhgh)(;)(iXfh!ivGF/fd/ff/hvGF/fvED)li(ed)a(d) (;) fe(ff)cit(fg) *() Dó(gf)mi(f!gwhgh)nus.(hjHGF) (;) (e!gwhgh//fhg//hffvEC) (;) (d!ewf!gv/egFED/ewfd) (::)
+
+== al--cantate_domino_altera_melodia--solesmes.gabc
+  before: (c4)AL(dh)le(hvGFgvFEDd)lú(cd~)ia.(d) *(;) (dc/gv_//fg!hvGFED//cdd)(;)(dh/hvGFgh//dfEC)(,1)(egFED//ce/feed) (::) <sp>\Vbar.</sp> Can(dh)tá(hvGFgvFEDd)te(cd) Dó(de/fd)mi(cd)no(d) (;) cán(ddvCA)ti(cd)cum(d) nó(d!ewfd)vum:(d) (:) qui(ixdhhvGF/gf/gh//ivHGgf/gh)a(h) (;) mi(hg)ra(fgf)bí(dfEDed)li(cd)a(d) *(;) fe(ddvCA)cit(cd~) Dó(de!fvEDd)mi(cd)nus.(d) (;)(dc/gv_//fg!hvGFED//cdd)(;)(dh/hvGFgh//dfEC)(,1)(egFED//ce/feed) (::)
+  after:  (c4)AL(dh)le(hvGFgvFEDd)lú(cd~)ia.(d) *(;) (dc/gv_//fg!hvGFED//cdd)(;)(dh/hvGFgh//dfEC)(,1)(egFED//ce/feed) (::) <sp>\Vbar.</sp> Can(dh)tá(hvGFgvFEDd)te(cd) Dó(de/fd)mi(cd)no(d) (;) cán(ddvCA)ti(cd)cum(d) nó(d!ewfd)vum:(d) (:) qui(iXdhhvGF/gf/gh//iXivHGgf/gh)a(h) (;) mi(hg)ra(fgf)bí(dfEDed)li(cd)a(d) *(;) fe(ddvCA)cit(cd~) Dó(de!fvEDd)mi(cd)nus.(d) (;)(dc/gv_//fg!hvGFED//cdd)(;)(dh/hvGFgh//dfEC)(,1)(egFED//ce/feed) (::)
+
+== al--christus_resurgens--dominican--id_6484.gabc
+  before: (c4) Al(dV>)le(dv_//fgFED)(,1)(fe/ddc)lú(ixfg//hi)ia.(hf) *(;)
+  after:  (c4) Al(dV>)le(dv_//fgFED)(,1)(fe/ddc)lú(iXfg//iXhi)ia.(hf) *(;)
+  before: (ghGFgh)(;)(h!ijIHG//hvGF/gh)(;)(hvGFgv_//dfddc)(;)(cggf//ghGFED//efeed) (::)
+  after:  (ghGFgh)(;)(iXh!ijIHG//hvGF/gh)(;)(hvGFgv_//dfddc)(;)(cggf//ghGFED//efeed) (::)
+  before: <sp>V/</sp>. Chri(dc)stus(dv_//fgFED//fe/ddc) (;) re(f)súr(gh//ixih//ggf//ghg//hi)gens(hggf) (;) ex(g) mór(gf//ghGF/gh//h!ijIHG//hvGF//gig//hi)tu(h)is,(h) (;) iam(hvGFgv_//dfddc) (;) non(cggf//ghGF) mó(gffd)ri(cd)tur,(d) (:)
+  after:  <sp>V/</sp>. Chri(dc)stus(dv_//fgFED//fe/ddc) (;) re(f)súr(gh//iXih//ggf//ghg//iXhi)gens(hggf) (;) ex(g) mór(gf//ghGF/gh//iYh!ijIHG//hvGF//gig//hi)tu(h)is,(h) (;) iam(hvGFgv_//dfddc) (;) non(cggf//ghGF) mó(gffd)ri(cd)tur,(d) (:)
+  before: mors(cf//ixgiiv//h!ijh//jvIH) (,6) (ghf//ghhv) (;) (jvIH//ivHG//hvGF/gh) (;) il(iggV>)li(gh) ul(g)tra(fgffv/ded) *(;)
+  after:  mors(cf//iXgiiv//iXh!ijh//iXjvIH) (,6) (ghf//ghhv) (;) (iXjvIH//iXivHG//hvGF/gh) (;) il(iXiggV>)li(gh) ul(g)tra(fgffv/ded) *(;)
+  before: non(d) do(df!gvFED)(,1)(fe/ddc)mi(f)ná(ixfg//hi)bi(h)tur.(hf) (;)(ghGFgh)(,3)(ghGFED//efeed) (::)
+  after:  non(d) do(df!gvFED)(,1)(fe/ddc)mi(f)ná(iXfg//iXhi)bi(h)tur.(hf) (;)(ghGFgh)(,3)(ghGFED//efeed) (::)
+
+== al--confitemini_et_invocate--dominican--id_5157.gabc
+  before: (hhe//hhv/kxjkIHGF//hhf) (::)
+  after:  (hhe//hhv/kXjkIHGF//hhf) (::)
+  before: ó(fc)pe(e)ra(f) e(hf//hhi//hhi>)ius.(ij) (;) (hhe//hhv/kxjkIHGF//hhf) (::)
+  after:  ó(fc)pe(e)ra(f) e(hf//hhi//hhi>)ius.(ij) (;) (hhe//hhv/kXjkIHGF//hhf) (::)
+
+== al--dextera_dei--dominican--id_6041.gabc
+  before: (c4) Al(dfddV>)le(f)lú(ixgi)ia.(h) *(;)
+  after:  (c4) Al(dfddV>)le(f)lú(iXgi)ia.(h) *(;)
+  before: (ijIH//ivHG//hvGF//gvFD) (;) (df/hv_//gh!jvHGh) (;) (de/fg//fhzghffvEC//ffd) (::)
+  after:  (iXijIH//iXivHG//hvGF//gvFD) (;) (df/hv_//gh!jvHGh) (;) (de/fg//fhzghffvEC//ffd) (::)
+  before: ex(dfd)al(dV>)tá(f)vit(ixgi) me.(hv_//ghffvEC//ffd) (::)
+  after:  ex(dfd)al(dV>)tá(f)vit(iXgi) me.(hv_//ghffvEC//ffd) (::)
+
+== al--domine_in_virtute--dominican--id_5448.gabc
+  before: (c4) Al(d)le(ffv)lú(fgf/ixivHGh)ia.(hv_//fgf) *(;)
+  after:  (c4) Al(d)le(ffv)lú(fgf/iXivHGh)ia.(hv_//fgf) *(;)
+  before: (ivGF//hhf) (;) (dfe//gvFD/dc/ffc) (;) (fhgj//jjv/kjjh) (,3) (fhghggf) (::)
+  after:  (iXivGF//hhf) (;) (dfe//gvFD/dc/ffc) (;) (fhgj//jjv/kjjh) (,3) (fhghggf) (::)
+  before: <sp>V/</sp>. Dó(ffv)mi(fgf/ixivHGh)ne,(hv_//fgf) (,3) (ivGF//hhf) (;) in(fh) vir(jjvIG)tú(ixgjjv//kjjhi)te(ih) (,3) tu(f!gh//jhhgh)a(hggf) (;) læ(f)tá(ghgh//fgFD)(,4)(cd/fd cd/ffv)(;)(iygh/jvIH)bi(ghGF)tur(fg/ixhiHG//hi) rex:(h) (:)
+  after:  <sp>V/</sp>. Dó(ffv)mi(fgf/iXivHGh)ne,(hv_//fgf) (,3) (iXivGF//hhf) (;) in(fh) vir(iXjjvIG)tú(iXgjjv//iXkjjhi)te(iXih) (,3) tu(f!gh//jhhgh)a(hggf) (;) læ(f)tá(ghgh//fgFD)(,4)(cd/fd cd/ffv)(;)(iYgh/jvIH)bi(ghGF)tur(fg/iXhiHG//iXhi) rex:(h) (:)
+  before: et(fg/hgh/iyjjvIHG) (,3) (jjvIGFh) (;) (fg/hgh//fgf/ixih) su(ghf)per(f) (;) sa(df)lu(fgf)tá(fefd)re(cf) (,4) tu(dffv//hggf)um(f) (:)
+  after:  et(fg/hgh/iYjjvIHG) (,3) (jjvIGFh) (;) (fg/hgh//fgf/iXih) su(ghf)per(f) (;) sa(df)lu(fgf)tá(fefd)re(cf) (,4) tu(dffv//hggf)um(f) (:)
+  before: ex(d)sul(ffv)tá(fgf//ixivHG/hf)bit(f) *(;)
+  after:  ex(d)sul(ffv)tá(fgf//iXivHG/hf)bit(f) *(;)
+  before: ve(dfe//gf)he(ddc)mén(ffc)(;)(ixfhgj//jjv//kjjhi)ter.(hv_//fhghggf) (::)
+  after:  ve(dfe//gf)he(ddc)mén(ffc)(;)(iXfhgj//jjv//iXkjjhi)ter.(hv_//fhghggf) (::)
+
+== al--dominus_dixit--dominican--id_6629.gabc
+  before: Fí(h)li(hf)us(hji) me(h)us(gh) (;) es(fe//hhvGE) (,1)(gxfgFD)(,1)(gyegFE/fe) tu,(e) (:)
+  after:  Fí(h)li(hf)us(hji) me(h)us(gh) (;) es(fe//hhvGE) (,1)(gXfgFD)(,1)(gYegFE/fe) tu,(e) (:)
+  before: e(efeh)go(h) hó(hf//hvGE//fhFD)(;)(gxgvFEf//hhv//ijHF)(;)(gygig//ivHG//he//fe)(,1)(ge//gvFE/fd)di(ed)e(d) *(;)
+  after:  e(efeh)go(h) hó(hf//hvGE//fhFD)(;)(gXgvFEf//hhv//ijHF)(;)(gYgig//ivHG//he//fe)(,1)(ge//gvFE/fd)di(ed)e(d) *(;)
+
+== al--dominus_in_sinai--dominican--id_6865.gabc
+  before: a(hf)scén(hji)dens(h) in(gh) al(fe//hhvGE)(,1)(gxfgFD)(,4)(egFE/fe)tum,(e) (;) cap(e)tí(feh)vam(h) du(hf//hvGE//fhFD)(;)(gxgvFEf//hhv//ijHF)(;)(gygig//ivHG//he//fe)(,1)(ge/gvFE/fd)xit(d) *(;)
+  after:  a(hf)scén(hji)dens(h) in(gh) al(fe//hhvGE)(,1)(gXfgFD)(,4)(gYegFE/fe)tum,(e) (;) cap(e)tí(feh)vam(h) du(hf//hvGE//fhFD)(;)(gXgvFEf//hhv//ijHF)(;)(gYgig//ivHG//he//fe)(,1)(ge/gvFE/fd)xit(d) *(;)
+
+== al--dominus_regnavit_decorem--dominican--id_5841.gabc
+  before: ín(f)du(f!hi)it(ijIH) Dó(g!hiHG/hi)mi(i)nus(i) (;) for(kxji/jki)ti(h)tú(hv_//jvIH/hf)di(f)nem,(fh) (,3) (ehhe//gvFE) *(;)
+  after:  ín(f)du(f!hi)it(ijIH) Dó(g!hiHG/hi)mi(i)nus(i) (;) for(kXji/kXjki)ti(h)tú(hv_//jvIH/hf)di(f)nem,(fh) (,3) (ehhe//gvFE) *(;)
+
+== al--dominus_regnavit_exsultet--dominican--id_6766.gabc
+  before: <sp>V/</sp>. Dó(hgih)mi(h)nus(h) (,3) re(h)gná(g!hi//ivHF//hf/gh)vit,(h) (;) ex(hf)súl(hji)tet(hv_//ghf//gvFE) (;) ter(hhvGE)(,4)(gxfgFD)(,4)(gyegFE//fe)ra:(e) (:)
+  after:  <sp>V/</sp>. Dó(hgih)mi(h)nus(h) (,3) re(h)gná(g!hi//ivHF//hf/gh)vit,(h) (;) ex(hf)súl(hji)tet(hv_//ghf//gvFE) (;) ter(hhvGE)(,4)(gXfgFD)(,4)(gYegFE//fe)ra:(e) (:)
+  before: læ(e)tén(fe//hhf/hvGE//fhFD)(;)(gxgvFEf//hhv//ijHF)(;)(gygig//ivHG//he//fe)(,4)(ge//gvFE//fd)tur(d) *(;)
+  after:  læ(e)tén(fe//hhf/hvGE//fhFD)(;)(gXgvFEf//hhv//ijHF)(;)(gYgig//ivHG//he//fe)(,4)(ge//gvFE//fd)tur(d) *(;)
+
+== al--ego_sum_pastor--dominican--id_7120.gabc
+  before: (ixgiHGF) (,3) (eg/hvGE/fd) (;) (ce/ggef) (,3) (eg/hvGE/fd/efEC//ffd) (::)
+  after:  (iXgiHGF) (,3) (eg/hvGE/fd) (;) (ce/ggef) (,3) (eg/hvGE/fd/efEC//ffd) (::)
+  before: et(d) co(d)gnó(fddc//fg!hvGF//gh)sco(h) (;) o(ixhg//ivHGF)(,1)(eg//hvGE/fd)(;)(ce//ggef)(,4)(eg//hvGE/fd)ves(d) me(fvEC//efd)as,(d) (:)
+  after:  et(d) co(d)gnó(fddc//fg!hvGF//gh)sco(h) (;) o(iXhg//iXivHGF)(,1)(eg//hvGE/fd)(;)(ce//ggef)(,4)(eg//hvGE/fd)ves(d) me(fvEC//efd)as,(d) (:)
+
+== al--ego_vos_elegi--vatican-op.gabc
+  before: (c4) Al(d/ff)le(ef!gvEDffd)lú(ixf!gh/ig/he/fg~)ia.(g) *(;) (d!ef!gvEDffd) (,1) (d!ef!gvEDhv_//ghFED) (;) (eg//fgf/deddc) (,1) (fff/ghGEfeed) (::) <sp>V/</sp>.  E(dffeggvFEfd)go(d) (,1) vos(d) e(dh)lé(ixhv_//fh!ivGFhv_//d!ef!hvGEfd)gi(d) (,1) de(d) mun(d!fff)do,(edevDCddc) (;) ut(cd!ewf) e(f!gh)á(hvGFfvED)tis,(dv_//cd!evDCd) (;) et(d) fru(d!fff)ctum(edevDCdc) (,1) af(f!gh)fe(fvED//cd!evDCd)rá(d!ewfef)tis:(ed) (:) et(dh~) fru(h/jhhg/he/fg//dfED)(;)(dh/jhhg/he/fg/ixeg!ivHGhvFDfvED)(,1)(hhggf/hjhhg)ctus(h) ve(d!ff)ster(ef!gvEDffd) *(;) má(ix!f!gh/ig/he)ne(fg)at.(g) (;) (d!ef!gvEDffd) (,1) (d!ef!gvEDhv_//ghFED) (;) (eg//fgf/deddc) (,1) (fff/ghGEfeed) (::)
+  after:  (c4) Al(d/ff)le(ef!gvEDffd)lú(iXf!gh/iXig/he/fg~)ia.(g) *(;) (d!ef!gvEDffd) (,1) (d!ef!gvEDhv_//ghFED) (;) (eg//fgf/deddc) (,1) (fff/ghGEfeed) (::) <sp>V/</sp>.  E(dffeggvFEfd)go(d) (,1) vos(d) e(dh)lé(iXhv_//iXfh!ivGFhv_//d!ef!hvGEfd)gi(d) (,1) de(d) mun(d!fff)do,(edevDCddc) (;) ut(cd!ewf) e(f!gh)á(hvGFfvED)tis,(dv_//cd!evDCd) (;) et(d) fru(d!fff)ctum(edevDCdc) (,1) af(f!gh)fe(fvED//cd!evDCd)rá(d!ewfef)tis:(ed) (:) et(dh~) fru(h/jhhg/he/fg//dfED)(;)(dh/jhhg/he/fg/iXeg!ivHGhvFDfvED)(,1)(hhggf/hjhhg)ctus(h) ve(d!ff)ster(ef!gvEDffd) *(;) má(iX!f!gh/iXig/he)ne(fg)at.(g) (;) (d!ef!gvEDffd) (,1) (d!ef!gvEDhv_//ghFED) (;) (eg//fgf/deddc) (,1) (fff/ghGEfeed) (::)
+
+== al--emitte_spiritum--dominican--id_6596.gabc
+  before: (c4) Al(fd~)le(e!fg)lú(hgh)ia.(hv_//ixih/ggf) *(;)
+  after:  (c4) Al(fd~)le(e!fg)lú(hgh)ia.(hv_//iXih/ggf) *(;)
+  before: (hih/gge) (,4) (ghGFE//fgffe) (::)
+  after:  (iXhih/gge) (,4) (ghGFE//fgffe) (::)
+  before: <sp>V/</sp>. E(h)mít(h)te(gv_//ixivHG) (hffe) (,4) Spí(fh)ri(gv_//hg/hf)tum(ed) tu(egFD)um,(d) (:)
+  after:  <sp>V/</sp>. E(h)mít(h)te(gv_//iXivHG) (hffe) (,4) Spí(fh)ri(gv_//hg/hf)tum(ed) tu(egFD)um,(d) (:)
+  before: et(dc) cre(f)a(ghg)bún(hv_//ixivGEg)(;)(hiGF//ffd//gvFE)(;)(df//hf//gff//df//gvFEf)tur:(fe) (:)
+  after:  et(dc) cre(f)a(ghg)bún(hv_//iXivGEg)(;)(iXhiGF//ffd//gvFE)(;)(df//hf//gff//df//gvFEf)tur:(fe) (:)
+  before: ter(fd//f!gh)ræ.(ixhih/ggf) (;) (ixhih/gge) (,4) (ghGFE//fgffe) (::)
+  after:  ter(fd//f!gh)ræ.(iXhih/ggf) (;) (iXhih/gge) (,4) (ghGFE//fgffe) (::)
+
+== al--excita_domine--dominican--id_5097.gabc
+  before: (c4) Al(fd~)le(e!fg)lú(hgh)ia.(hv_//ixih/ggf) *(;)
+  after:  (c4) Al(fd~)le(e!fg)lú(hgh)ia.(hv_//iXih/ggf) *(;)
+  before: (hih/gge) (,4) (ghGFE//fgffe) (::)
+  after:  (iXhih/gge) (,4) (ghGFE//fgffe) (::)
+  before: <sp>V/</sp>. Ex(h)cí(g)ta(gv_//ivHG/hffe) (,4) Dó(fd//ef//ghhg)mi(fg)ne(g) (;) po(g)tén(gh)ti(gv_//hg//hf)am(ed) tu(egFD)am,(d) (:)
+  after:  <sp>V/</sp>. Ex(h)cí(g)ta(gv_//iXivHG/hffe) (,4) Dó(fd//ef//ghhg)mi(fg)ne(g) (;) po(g)tén(gh)ti(gv_//hg//hf)am(ed) tu(egFD)am,(d) (:)
+  before: et(fg/hV>) ve(hv_//ixivGEzgv_//hiGF//ffd//gvFE)(;)(df//hf/gff//df//gvFEf)ni,(fe) (:)
+  after:  et(fg/hV>) ve(hv_//iXivGEzgv_//iYhiGF//ffd//gvFE)(;)(df//hf/gff//df//gvFEf)ni,(fe) (:)
+  before: ut(d) sal(ffd~)vos(f) *( ) fá(e!fg)ci(gd//gvFE)as(fd) (,4) (f!gh) nos.(ixhih/ggf) (;)(hih/gge/ghGFE//fgffe) (::)
+  after:  ut(d) sal(ffd~)vos(f) *( ) fá(e!fg)ci(gd//gvFE)as(fd) (,4) (f!gh) nos.(iXhih/ggf) (;)(iXhih/gge/ghGFE//fgffe) (::)
+
+== al--gaudete_iusti--dominican.gabc
+  before: (c4) Al(dffv)le(ef)lu(ghGE/f!gh>)ia.(h) *(;) (jvHGhf/ghghvGFfd)(;)(fhGFgfgf/fe) (::) <sp>V/</sp>. Gau(ffV>)dé(ixdg/hg/hi)te(h//) ius(hhgh>)ti(f) (;) in(fh) Dó(hgh)mi(gfg)no:(fgffvded) (:) rec(dffd/ffd//de/f!gh)tos(ghg) (;) (z) de(hfgffv/de/ghgge/fvED/fgfg)cet(fe) *(;) col(e!fg)lau(gh)dá(hvGF)ti(gh)o.(hv_//jvHGhf/gffe) (::)
+  after:  (c4) Al(dffv)le(ef)lu(ghGE/f!gh>)ia.(h) *(;) (jvHGhf/ghghvGFfd)(;)(fhGFgfgf/fe) (::) <sp>V/</sp>. Gau(ffV>)dé(iXdg/hg/iXhi)te(h//) ius(hhgh>)ti(f) (;) in(fh) Dó(hgh)mi(gfg)no:(fgffvded) (:) rec(dffd/ffd//de/f!gh)tos(ghg) (;) (z) de(hfgffv/de/ghgge/fvED/fgfg)cet(fe) *(;) col(e!fg)lau(gh)dá(hvGF)ti(gh)o.(hv_//jvHGhf/gffe) (::)
+
+== al--in_exitu_israel--vatican--id_3493.gabc
+  before: <sp>V/</sp>. In(e!fwggf) éx(f!gwh)i(gf)tu(f) Is(hjji)ra(gf/hvFEg)el(g) (;) ex(kxfji!jw!kvJIj) Æ(gfh)gýp(e!fh)to,(gv_//hiGF/hvGEf) (:)
+  after:  <sp>V/</sp>. In(e!fwggf) éx(f!gwh)i(gf)tu(f) Is(hjji)ra(gf/hvFEg)el(g) (;) ex(kXfji!jw!kvJIj) Æ(gfh)gýp(e!fh)to,(gv_//hiGF/hvGEf) (:)
+
+== al--in_te_domine--dominican--id_5743.gabc
+  before: non(ef/gh) con(g)fún(gh//jvHGF/ixg!hihhg~)dar(hg) (;) in(g) æ(iyhih)tér(ivHG/hffe)(,4)(fhGF//gvFE)num:(e) (:)
+  after:  non(ef/gh) con(g)fún(gh//jvHGF/iXg!hihhg~)dar(hg) (;) in(g) æ(iYhih)tér(ivHG/hffe)(,4)(fhGF//gvFE)num:(e) (:)
+  before: in(ed~) iu(ghg)stí(hj)ti(hg)a(hjjv) tu(gh)a(gf) (;) lí(g)be(f)ra(g) me,(f) (,4) et(f) é(f)ri(e!fg)pe(gh//jvHGF/ixg!hih) me:(hg) (:)
+  after:  in(ed~) iu(ghg)stí(hj)ti(hg)a(hjjv) tu(gh)a(gf) (;) lí(g)be(f)ra(g) me,(f) (,4) et(f) é(f)ri(e!fg)pe(gh//jvHGF/iXg!hih) me:(hg) (:)
+  before: in(g)clí(g!hj)na(iyjijh) ad(h) me(jhhg) (;) au(hih~)rem(j) tu(jjvIH//jgh)am,(gvFE) (:)
+  after:  in(g)clí(g!hj)na(iYjijh) ad(h) me(jhhg) (;) au(hih~)rem(j) tu(jjvIH//jgh)am,(gvFE) (:)
+
+== al--laetatus_sum--dominican--id_6365.gabc
+  before: (c4) Al(dc~)le(f)lú(ixgfi)ia.(h) *(,3)
+  after:  (c4) Al(dc~)le(f)lú(iXgfi)ia.(h) *(,3)
+  before: (iji//hig//f!gh//jhhg)(;)(fhg//dfddc/ffv//ghGE//feed) (::) (z)
+  after:  (iXiji//iXhig//f!gh//jhhg)(;)(fhg//dfddc/ffv//ghGE//feed) (::) (z)
+  before: <sp>V/</sp>. Læ(d)tá(fddc//fg)tus(fv_//ixhg/hi) sum(h) (;) in(h) his,(h)  quæ(h) di(hv_//jvHGF)(,4)(eg/hgh)cta(fg) sunt(fe) mi(d!efEDe)hi:(ed) (:)
+  after:  <sp>V/</sp>. Læ(d)tá(fddc//fg)tus(fv_//iXhg/iXhi) sum(h) (;) in(h) his,(h)  quæ(h) di(hv_//jvHGF)(,4)(eg/hgh)cta(fg) sunt(fe) mi(d!efEDe)hi:(ed) (:)
+  before: í(dffv//ghf)bi(ixgi)mus.(hv_//ghFD) (,4) (ffv//gffv/ded) (::)
+  after:  í(dffv//ghf)bi(iXgi)mus.(hv_//ghFD) (,4) (ffv//gffv/ded) (::)
+
+== al--lauda_anima_mea--solesmes.gabc
+  before: <sp>V/</sp>. Lau(hv_//gih)da,(h) (Z) á(h)ni(h)ma(h) me(hg)a,(g) Dó(gh!ivivHF/hfg)mi(hg)num:(g) (;) lau(gf~)dá(hji)bo(h) Dó(gh)mi(fe)num(e) (,1) in(eh~) vi(h/hg)ta(e) me(gxfg/FD//eg/FE/fe)a:(e) (:) psal(e)lam(e) De(feh)o(h) me(gyhfh/GE//fh/FD//gxgvFE//fv_//hhh/ij/HF)(;)(gig/ivHG/he)(,1)(gxfe/ge//gvFE/fd)o,(d) *(;) quám(fd~)di(ef)u(f) e(gyhg/hfh)ro.(gh/FE) (;)(df/hvFE//df!gwhg/hvGF/g)(,3)(egf/gvED/efe)(;)(gxh/hvFE/fg/ED)(,1)(gyh/hvFE/fgf/fe) (::)
+  after:  <sp>V/</sp>. Lau(hv_//gih)da,(h) (Z) á(h)ni(h)ma(h) me(hg)a,(g) Dó(gh!ivivHF/hfg)mi(hg)num:(g) (;) lau(gf~)dá(hji)bo(h) Dó(gh)mi(fe)num(e) (,1) in(eh~) vi(h/hg)ta(e) me(gXfg/FD//gXeg/FE/fe)a:(e) (:) psal(e)lam(e) De(feh)o(h) me(gYhfh/GE//fh/FD//gXgvFE//fv_//hhh/ij/HF)(;)(gYgig/ivHG/he)(,1)(gXfe/gXge//gXgvFE/fd)o,(d) *(;) quám(fd~)di(ef)u(f) e(gYhg/hfh)ro.(gh/FE) (;)(df/hvFE//df!gwhg/hvGF/g)(,3)(egf/gvED/efe)(;)(gXh/hvFE/gXfg/ED)(,1)(gYh/hvFE/fgf/fe) (::)
+
+== al--lauda_ierusalem--vatican.gabc
+  before: (c4) Al(fd~)le(e!fg)lú(hgh)ia.(ixhiHGgf) *(;) (hiHGge)(,1)(ghGFE/fgffe) (::) <sp>V/</sp>. Lau(h)da,(gv_//ivHG/hffe) (,1) Ie(fd)rú(ef)sa(g)lem,(ixgv_//hiHFhfg) (,3) Dó(gh!ij)mi(g)num:(giHG) (:) lau(ge/ghFEghFEfh//ivGFhvGFge~)da(e) (,1) De(e!fg)um(gh~) tu(ixhiHGF)um,(ghg) *(;) Si(g!hwih)on.(hv_//ghg/fffd//gfg/ffdgvFE) (::)
+  after:  (c4) Al(fd~)le(e!fg)lú(hgh)ia.(iXhiHGgf) *(;) (iXhiHGge)(,1)(ghGFE/fgffe) (::) <sp>V/</sp>. Lau(h)da,(gv_//iXivHG/hffe) (,1) Ie(fd)rú(ef)sa(g)lem,(iXgv_//iXhiHFhfg) (,3) Dó(iXgh!ij)mi(g)num:(iXgiHG) (:) lau(ge/ghFEghFEfh//iXivGFhvGFge~)da(e) (,1) De(e!fg)um(gh~) tu(iXhiHGF)um,(ghg) *(;) Si(iYg!hwih)on.(hv_//ghg/fffd//gfg/ffdgvFE) (::)
+
+== al--laudate_deum--dominican--id_6780.gabc
+  before: (c4) Al(fd~)le(e!fg)lú(hgh)ia.(hv_//ixih/ggf) *(;)
+  after:  (c4) Al(fd~)le(e!fg)lú(hgh)ia.(hv_//iXih/ggf) *(;)
+  before: (hih/gge) (,4) (ghGFE//fgffe) (::)
+  after:  (iXhih/gge) (,4) (ghGFE//fgffe) (::)
+  before: e(ixhiGEgv_//hiGF//ffd//gvFE)(;)(df//hf/gff//df//gvFEf)um(fe) (:)
+  after:  e(iXhiGEgv_//iXhiGF//ffd//gvFE)(;)(df//hf/gff//df//gvFEf)um(fe) (:)
+  before: e(fd//f!gh)ius.(hv_//ixih/ggf) (;) (hih/gge) (,1) (ghGFE//fgffe) (::)
+  after:  e(fd//f!gh)ius.(hv_//iXih/ggf) (;) (iYhih/gge) (,1) (ghGFE//fgffe) (::)
+
+== al--loquebantur--dominican--id_5244.gabc
+  before: (c4) Al(dV>)le(df//efd//evDC/dc)lú(ixfg/hi)ia.(h) *(;)
+  after:  (c4) Al(dV>)le(df//efd//evDC/dc)lú(iXfg/iXhi)ia.(h) *(;)
+  before: (gj//hih) (;) (fg/hiHG) (,4) (ef/ghGF) (,4) (dfddc) (;) (cd/ffv//ghhf//hghFED) (;) (fgf//gvFED//ffd) (::)
+  after:  (gj//iXhih) (;) (fg/iXhiHG) (,4) (ef/ghGF) (,4) (dfddc) (;) (cd/ffv//ghhf//hghFED) (;) (fgf//gvFED//ffd) (::)
+  before: <sp>V/</sp>. Lo(cd/fgFE)que(d)bán(df//fvED//eddV>)tur(dc) (;) vá(ixfg/hi)ri(h)is(hv_//gj//hih) (;) (ixfg/hiHG) (,4) (ef/ghGF) (,4) (deddc) (;) lin(c!dffv//gh)guis(gf) (;) A(f)pó(ghgh//jjhhggf/gh//jjgh)(;)(fg/hgh)sto(fv_//egFE//fvED//efef)li(ed) (;) ma(dV>)gná(df//efd/ed)li(cd)a(d) *(;)
+  after:  <sp>V/</sp>. Lo(cd/fgFE)que(d)bán(df//fvED//eddV>)tur(dc) (;) vá(iXfg/iXhi)ri(h)is(hv_//gj//iXhih) (;) (iXfg/iXhiHG) (,4) (ef/ghGF) (,4) (deddc) (;) lin(c!dffv//gh)guis(gf) (;) A(f)pó(ghgh//jjhhggf/gh//jjgh)(;)(fg/hgh)sto(fv_//egFE//fvED//efef)li(ed) (;) ma(dV>)gná(df//efd/ed)li(cd)a(d) *(;)
+
+== al--non_vos_relinquam--dominican--id_6071.gabc
+  before: (c4) Al(d!ef>)le(dc//ddc/)lú(ixfg/hih/gV<)ia.(h) *(;)
+  after:  (c4) Al(d!ef>)le(dc//ddc/)lú(iXfg/iXhih/gV<)ia.(h) *(;)
+  before: (dh//ivHG//hvGF//gf//ghhv) (;) (fh!ivHG/ge) (,4) (ghGFEC) (;) (egFED//ffd) (::)
+  after:  (dh//iXivHG//hvGF//gf//ghhv) (;) (iXfh!ivHG/ge) (,4) (ghGFEC) (;) (egFED//ffd) (::)
+  before: <sp>V/</sp>. Non(d!ef>) vos(dc//ddc) (,1) re(f!gh)lín(hvGF//ghg/ixhi)quam(h) (;) ór(hhgh>)pha(fv_//gh)nos:(ih) (:)
+  after:  <sp>V/</sp>. Non(d!ef>) vos(dc//ddc) (,1) re(f!gh)lín(hvGF//ghg/iXhi)quam(h) (;) ór(hhgh>)pha(fv_//gh)nos:(iXih) (:)
+  before: va(dh//ivHG//hvGF//gf//gh)do,(ixih) (;) et(hV>) vé(hhg)ni(fg)o(gvFD//efEDC) (,1) ad(fh//fg) vos:(g) (:)
+  after:  va(dh//iXivHG//hvGF//gf//gh)do,(iXih) (;) et(hV>) vé(hhg)ni(fg)o(gvFD//efEDC) (,1) ad(fh//fg) vos:(g) (:)
+  before: et(f) gau(gh>)dé(hv_//igh)(,3)(fh!ivGF)(;)(eg//hf//ge//fd//cffd)(;)(cf//ghhv//ixivHG//hvGF//gf//gh)bit(ih) *(;)
+  after:  et(f) gau(gh>)dé(hv_//iXigh)(,3)(iXfh!ivGF)(;)(eg//hf//ge//fd//cffd)(;)(cf//ghhv//iXivHG//hvGF//gf//gh)bit(iXih) *(;)
+  before: cor(d!efEDC//ddc) (,1) ve(fg/hih//gh)strum.(fvEC) (;) (egFED//ffd) (::)
+  after:  cor(d!efEDC//ddc) (,1) ve(fg/iXhih//gh)strum.(fvEC) (;) (egFED//ffd) (::)
+
+== al--o_quam_bonus--vatican.gabc
+  before: (c4) Al(c)le(dfdf)lú(ef!gvFEfg~)ia.(g) *(;) (hvGF/gvFE/fg)(,3)(hvGF/gvFECd) (,1) (dfEDC/ddc) (;) (ghFED de!fg/ef/gddc) (,1) (e/gghFED//efefd) (::) <sp>V/</sp>. O(h) quam(h) bo(hg)nus(ge//fgf/gddc) (;) et(c) su(d)á(e!fg)vis(ge) est,(gh) Dó(fvED)mi(dc!dw!evDC/de)ne,(d) (:) Spí(dede)ri(c)tus(e) tu(ixgh/ig/he,1fvED/fe/ge//fvEC/ed/fd)(;)(ce!gh/ixig/he,1fvED/fe/ge//fvEC/ed/fd)(;)(gv_//ef/ge/fd/ev,1gv_//ef/ge/fd/ev//c!dwe!fv)us(ed) *(:) in(c) no(dfdf)bis.(ef!gvFE/fg//hvGF/gvFE/fg)(,3)(hvGF/gvFECd)(,1)(dfEDC/ddc)(;)(ghFED de!fg/ef/gddC)(,1)(e/gghFED//efefd) (::)
+  after:  (c4) Al(c)le(dfdf)lú(ef!gvFEfg~)ia.(g) *(;) (hvGF/gvFE/fg)(,3)(hvGF/gvFECd) (,1) (dfEDC/ddc) (;) (ghFED de!fg/ef/gddc) (,1) (e/gghFED//efefd) (::) <sp>V/</sp>. O(h) quam(h) bo(hg)nus(ge//fgf/gddc) (;) et(c) su(d)á(e!fg)vis(ge) est,(gh) Dó(fvED)mi(dc!dw!evDC/de)ne,(d) (:) Spí(dede)ri(c)tus(e) tu(iXgh/iXig/he,1fvED/fe/ge//fvEC/ed/fd)(;)(ce!gh/iXig/he,1fvED/fe/ge//fvEC/ed/fd)(;)(gv_//ef/ge/fd/ev,1gv_//ef/ge/fd/ev//c!dwe!fv)us(ed) *(:) in(c) no(dfdf)bis.(ef!gvFE/fg//hvGF/gvFE/fg)(,3)(hvGF/gvFECd)(,1)(dfEDC/ddc)(;)(ghFED de!fg/ef/gddC)(,1)(e/gghFED//efefd) (::)
+
+== al--omnes_gentes--vatican-op.gabc
+  before: (c4) Al(d)le(ff)lú(gv//fhgh)ia.(hjh!iw!jvIHhg//ixhiHGgf) *(;) <i>ij.</i>(ixfg!hih/hg/hg//hf/gvFED) (;) (fef//hg/hg//hf/gvFED/ewfd) <sp>V/</sp>.(::) Om(ixf!gi~)nes(i) gen(ixiiijggf)(;3)(ji/jki/ig!hw!ivHGh)tes(hg/hvGFg) (;) pláu(fg/igh~)di(ixhv_//ijh/iggf/hjh)(;)(fg!hwigh//ijh/iggf/hjh)(;)(jkj/jh/ivGF/gwhg/hi)te(i) (;) má(ivHF/gffd d!ef)ni(gffe/fvEDe)bus:(ed) (:) iu(f)bi(f)lá(gh)te(hv_//iih) De(gh!iw!jkj)o(jvIH) (;) in(hg~) vo(fg/hg/hhg)ce(g//f!gh/jjg/hhg/hvFE) *(;) ex(e)sul(e!fg)ta(ghGF)ti(ghg)ó(h)nis.(hjh!iw!jvIH/hg/ixhiHG/gf) (;) (fg!hih/hg/hg//hf/gvFED) (;) (fef//hg/hg//hf/gvFED/ewfd) (::)
+  after:  (c4) Al(d)le(ff)lú(gv//fhgh)ia.(hjh!iw!jvIHhg//iXhiHGgf) *(;) <i>ij.</i>(iXfg!hih/hg/hg//hf/gvFED) (;) (fef//hg/hg//hf/gvFED/ewfd) <sp>V/</sp>.(::) Om(iXf!gi~)nes(iXi) gen(iXiiijggf)(;3)(iXji/iXjki/iXig!hw!ivHGh)tes(hg/hvGFg) (;) pláu(fg/iXigh~)di(iXhv_//iXijh/iXiggf/hjh)(;)(iXfg!hwigh//iXijh/iXiggf/hjh)(;)(jkj/jh/iXivGF/gwhg/iXhi)te(iXi) (;) má(iXivHF/gffd d!ef)ni(gffe/fvEDe)bus:(ed) (:) iu(f)bi(f)lá(gh)te(hv_//iYiih) De(gh!iw!jkj)o(jvIH) (;) in(hg~) vo(fg/hg/hhg)ce(g//f!gh/jjg/hhg/hvFE) *(;) ex(e)sul(e!fg)ta(ghGF)ti(ghg)ó(h)nis.(hjh!iw!jvIH/hg/iXhiHG/gf) (;) (iXfg!hih/hg/hg//hf/gvFED) (;) (fef//hg/hg//hf/gvFED/ewfd) (::)
+
+== al--oportebat_pati--dominican--id_6843.gabc
+  before: <sp>V/</sp>. O(gf)por(ghg)té(ixfh/ijhhg)bat(fg) (;) pa(gkJH//jk)ti(iyjvIHG) (,3) Chri(jh/ij)stum,(hg) (,4) (de/fggd) (:)
+  after:  <sp>V/</sp>. O(gf)por(ghg)té(iXfh/iXijhhg)bat(fg) (;) pa(gkJH//jk)ti(iYjvIHG) (,3) Chri(jh/ij)stum,(hg) (,4) (de/fggd) (:)
+  before: et(d) re(fe)súr(fg)ge(g)re(gh/ixfh/ijhhg) (;) a(ghGFED) mór(gf//hhg)tu(fg)is,(g) (:)
+  after:  et(d) re(fe)súr(fg)ge(g)re(gh/iXfh/iXijhhg) (;) a(ghGFED) mór(gf//hhg)tu(fg)is,(g) (:)
+  before: et(g) i(gh)ta(gv_//f!gh) (,3) in(ixfh/ijhhg~)trá(fg)re(g) (;) in(gkJH) gló(iyjkJIHG)(,3)(jh/ij)ri(hg)am(g) *(;)
+  after:  et(g) i(gh)ta(gv_//f!gh) (,3) in(iXfh/iXijhhg~)trá(fg)re(g) (;) in(gkJH) gló(iYjkJIHG)(,3)(jh/ij)ri(hg)am(g) *(;)
+
+== al--ostende_nobis--dominican--id_4904.gabc
+  before: <sp>V/</sp>. O(h)stén(hgih)de(h) no(hg)bis(h) (,3) Dó(g!hiivHF//hfg)mi(hg)ne(h) (;) mi(h)se(h)ri(hf)cór(hji)di(h)am(gh) tu(fe//hhvGE/gxfgFD)(,4)(gyegFE/fe)am:(e) (:)
+  after:  <sp>V/</sp>. O(h)stén(hgih)de(h) no(hg)bis(h) (,3) Dó(g!hiivHF//hfg)mi(hg)ne(h) (;) mi(h)se(h)ri(hf)cór(hji)di(h)am(gh) tu(fe//hhvGE/gXfgFD)(,4)(gYegFE/fe)am:(e) (:)
+  before: et(e) sa(e)lu(e)tá(feh)re(h) tu(hf//hvGE//fhFD;zgxgvFEf//hhv//ijHF)(;)(gygig//ivHG//he//fe)(,4)(ge//gvFE/fd)um(d) *(;)
+  after:  et(e) sa(e)lu(e)tá(feh)re(h) tu(hf//hvGE//fhFD;zgXgvFEf//hhv//ijHF)(;)(gYgig//ivHG//he//fe)(,4)(ge//gvFE/fd)um(d) *(;)
+
+== al--paratum_cor_meum--dominican--id_6033.gabc
+  before: (ixf!gh/ivHG) (,3) (ef/ghGF) (,1) (deddc) (;) (cd/ffv//ghhv) (;) (fhghFED//ffd) (::)
+  after:  (iXf!gh/iXivHG) (,3) (ef/ghGF) (,1) (deddc) (;) (cd/ffv//ghhv) (;) (fhghFED//ffd) (::)
+  before: <sp>V/</sp>. Pa(c!df)rá(f)tum(fg) cor(g) me(ixfhg//hi)um,(h) (,3) De(ghGFg)us,(gf) (;) pa(f!hj)rá(j)tum(jvIG) cor(gjjv) me(ixhih)um:(h) (:)
+  after:  <sp>V/</sp>. Pa(c!df)rá(f)tum(fg) cor(g) me(iXfhg//iXhi)um,(h) (,3) De(ghGFg)us,(gf) (;) pa(f!hj)rá(j)tum(iXjvIG) cor(gjjv) me(iXhih)um:(h) (:)
+  before: can(fV<)tá(hjh//hfg)bo,(gv_//ffv/ded) (;) et(d) psal(ffv)lam(ghGFg) (,3) in(f) gló(fh/ig//hhv//ggv//hfg)(;)(ixgjjh//ig//hhv//ggv//hfg)(;)(ef/ghGFE)ri(feede)a(ed) *(;)
+  after:  can(fV<)tá(hjh//hfg)bo,(gv_//ffv/ded) (;) et(d) psal(ffv)lam(ghGFg) (,3) in(f) gló(fh/iXig//hhv//ggv//hfg)(;)(iXgjjh//iXig//hhv//ggv//hfg)(;)(ef/ghGFE)ri(feede)a(ed) *(;)
+
+== al--potestas_ejus--dominican--id_7399.gabc
+  before: (c4) Al(dV>)le(dv_//fgFED)(,1)(fe/ddc)lú(ixfg//hi)ia.(hf) *(;)
+  after:  (c4) Al(dV>)le(dv_//fgFED)(,1)(fe/ddc)lú(iXfg//iXhi)ia.(hf) *(;)
+  before: (ghGFgh)(;)(h!ijIHG//hvGF/gh)(;)(hvGFgv_//dfddc)(;)(cggf//ghGFED//efeed) (::)
+  after:  (ghGFgh)(;)(iXh!ijIHG//hvGF/gh)(;)(hvGFgv_//dfddc)(;)(cggf//ghGFED//efeed) (::)
+  before: po(f)té(gh//ixih//ggf//ghg//hi)stas(hggf) (;)
+  after:  po(f)té(gh//iXih//ggf//ghg//iXhi)stas(hggf) (;)
+  before: æ(g)tér(gf//ghGF/gh//h!ijIHG//hvGF//gig//hi)na,(h) (;)
+  after:  æ(g)tér(gf//ghGF/gh//iYh!ijIHG//hvGF//gig//hi)na,(h) (;)
+  before: et(cf//ixgiiv//h!ijh//jvIH) (,6) (ghf//ghhv) (;) (jvIH//ivHG//hvGF/gh) (;)
+  after:  et(cf//iXgiiv//iXh!ijh//iXjvIH) (,6) (ghf//ghhv) (;) (iXjvIH//iXivHG//hvGF/gh) (;)
+  before: re(igg)gnum(gh) e(gV>)ius,(fgffv/ded) *(;)
+  after:  re(iXigg)gnum(gh) e(gV>)ius,(fgffv/ded) *(;)
+  before: quod(d) non(dc) cor(df!gvFED)(,1)(fe/ddc)rum(dc)pé(ixfg!hi)tur.(hf) (;)(ghGFgh)(,3)(ghGFED//efeed) (::)
+  after:  quod(d) non(dc) cor(df!gvFED)(,1)(fe/ddc)rum(dc)pé(iXfg!hi)tur.(hf) (;)(ghGFgh)(,3)(ghGFED//efeed) (::)
+
+== al--qui_posuit_fines--dominican--id_6791.gabc
+  before: (ixivGF//gf/ghhv)(,3)(gh//jkJH)(;)(h!ij/jvIGF/gh//fvEC)(,1)(egFED//ffd) (::)
+  after:  (iXivGF//gf/ghhv)(,3)(gh//jkJH)(;)(iXh!ij/iXjvIGF/gh//fvEC)(,1)(egFED//ffd) (::)
+  before: et(hgh) á(hjIG)(,3)(ixivHGF/gh)(;)(dhhgh/iyjvIG)(,3)(ixivHGF/gh)(;)(jkJHGhv_//jk//jkJH)di(ixih)pe(h) (;) fru(iyjjvIGF)mén(gh>)ti(ixhih) *(;)
+  after:  et(hgh) á(iYhjIG)(,3)(iXivHGF/gh)(;)(dhhgh/iYjvIG)(,3)(iXivHGF/gh)(;)(jkJHGhv_//jk//jkJH)di(iXih)pe(h) (;) fru(iYjjvIGF)mén(gh>)ti(iXhih) *(;)
+
+== al--qui_timent_dominum--dominican--id_6493.gabc
+  before: <sp>V/</sp>. Qui(cd) ti(dhixgih//ivGF)(;)(ggf//ggv//f!gh//jjg)(;)(hhg//hvGF//hiHG//hi)ment(h) (;) Dó(hg//jjvHG)(,3)(hihi)mi(g)num,(gf) (:)
+  after:  <sp>V/</sp>. Qui(cd) ti(dhiXgih//iXivGF)(;)(ggf//ggv//f!gh//jjg)(;)(hhg//hvGF//iXhiHG//iXhi)ment(h) (;) Dó(hg//jjvHG)(,3)(iXhihi)mi(g)num,(gf) (:)
+
+== al--spiritus_domini--dominican--id_6667.gabc
+  before: <sp>V/</sp>. Spí(dg//hj)ri(iv_//kjjh//jhhg//hg//hj)tus(hih) (;) Dó(i!jkj)mi(jvIH//ijIH//ij)ni(i) (;) re(gh)plé(gjjv)vit(ih) or(jhhV>)bem(hg) (;) ter(ixfg//highg)rá(ev_//gffv)rum:(fe) (:)
+  after:  <sp>V/</sp>. Spí(dg//hj)ri(iv_//kjjh//jhhg//hg//hj)tus(hih) (;) Dó(i!jkj)mi(jvIH//ijIH//ij)ni(i) (;) re(gh)plé(gjjv)vit(ih) or(jhhV>)bem(hg) (;) ter(iXfg//iXhighg)rá(ev_//gffv)rum:(fe) (:)
+  before: et(d) hoc(dg!hv) (,4) quod(d) cón(dgf//gh)ti(ev_//gffv)net(fe) (;) óm(e!fg//hihhV>)ni(gh//jvIH//ij)a,(j) (;) sci(jjvIH)én(hgh)ti(fv_//ghGFg)am(fv_//gffd) (,4) ha(gh)bet(g) *(;)
+  after:  et(d) hoc(dg!hv) (,4) quod(d) cón(dgf//gh)ti(ev_//gffv)net(fe) (;) óm(e!fg//iYhihhV>)ni(gh//jvIH//ij)a,(j) (;) sci(jjvIH)én(hgh)ti(fv_//ghGFg)am(fv_//gffd) (,4) ha(gh)bet(g) *(;)
+
+== al--surrexit_christus_et_illuxit--dominican--id_6350.gabc
+  before: et(d) il(dh)lú(ixivHG//hvGE)xit(fvED) (;) pó(c)pu(e!fg)lo(gvFED//fgFEf) su(d!ef)o,(ed) (:)
+  after:  et(d) il(dh)lú(iXivHG//hvGE)xit(fvED) (;) pó(c)pu(e!fg)lo(gvFED//fgFEf) su(d!ef)o,(ed) (:)
+  before: quem(h) re(h)dé(g)mit(h) i(jk//jkj/ixhih//gj)(,3)(iyijh//iih)pse(h) (;) sán(hjh//jjik)(,6)(kvJI)gui(h!ij)ne(ih) *(;)
+  after:  quem(h) re(h)dé(g)mit(h) i(jk//jkj/iXhih//gj)(,3)(iYijh//iih)pse(h) (;) sán(hjh//jjik)(,6)(kvJI)gui(h!ij)ne(ih) *(;)
+
+== al--timebunt_gentes--dominican--id_7135.gabc
+  before: (c4) Al(dfddV>)le(fv_//gf)lú(gv_//ixivHG/gV>)ia.(f) *(;)
+  after:  (c4) Al(dfddV>)le(fv_//gf)lú(gv_//iXivHG/gV>)ia.(f) *(;)
+  before: (fh/ivHG//hjh//jvIH//ghf) (;) (fh/ivHG//hvGF/gd) (,4) (df/gffvEC) (;) (c/eg//hffvED//ffd) (::)
+  after:  (fh/iXivHG//hjh//iXjvIH//ghf) (;) (fh/iXivHG//hvGF/gd) (,4) (df/gffvEC) (;) (c/eg//hffvED//ffd) (::)
+  before: <sp>V/</sp>. Ti(dfddc)mé(fv_//gf)bunt(gv_//ixhg//hih) (;) gen(hj/kvJH//ivHF//gvFD//ffg)tes(f) (;) no(f!ghGF//gd)men(dv_//efEDdc) (,4) tu(c/eg//hffvED)um,(d) (;) Dó(cd)mi(d!efd)ne,(d) (:)
+  after:  <sp>V/</sp>. Ti(dfddc)mé(fv_//gf)bunt(gv_//iXhg//iXhih) (;) gen(hj/kvJH//iXivHF//gvFD//ffg)tes(f) (;) no(f!ghGF//gd)men(dv_//efEDdc) (,4) tu(c/eg//hffvED)um,(d) (;) Dó(cd)mi(d!efd)ne,(d) (:)
+  before: tu(ffv//dec//df/gf)(;)(ixgiHG//hvFED//ffd)am.(d) (::)
+  after:  tu(ffv//dec//df/gf)(;)(iXgiHG//hvFED//ffd)am.(d) (::)
+
+== al--veni_domine--dominican--id_4958.gabc
+  before: (ixf!gh/ivHG) (,4) (ef/ghGF) (,1) (deddc) (;) (cd/ffv//ghhv) (;) (fhghFED//ffd) (::) <sp>V/</sp>. Ve(cd!ffv)ni,(fg) Dó(g)mi(ixfhg/hi)ne,(hggf) (;) et(f!hj) no(j)li(hiHG) tar(hjjv)dá(hih)re:(h) (:)
+  after:  (iXf!gh/iXivHG) (,4) (ef/ghGF) (,1) (deddc) (;) (cd/ffv//ghhv) (;) (fhghFED//ffd) (::) <sp>V/</sp>. Ve(cd!ffv)ni,(fg) Dó(g)mi(iXfhg/iXhi)ne,(hggf) (;) et(f!hj) no(j)li(iXhiHG) tar(hjjv)dá(iXhih)re:(h) (:)
+  before: re(f!hj)lá(jhhfg)xa(gv_//ffded) (;) fa(d)cí(ffv//ixhig//hhv//ggv//hfg)(;)(gjjh//ig//hhv//ggv//hfg)(;)(ef/ghGFE)no(feede)ra(ed) *(;)
+  after:  re(f!hj)lá(jhhfg)xa(gv_//ffded) (;) fa(d)cí(ffv//iXhig//hhv//ggv//hfg)(;)(gjjh//iXig//hhv//ggv//hfg)(;)(ef/ghGFE)no(feede)ra(ed) *(;)
+
+== al--veni_sancte_spiritus--dominican--id_6443.gabc
+  before: (iiv//gh!ivHGF//hvGFEf) (;) (fjjv/kxikJI//ivHGF) (;) (ghGFfe//f!ghggf) (::)
+  after:  (iiv//gh!ivHGF//hvGFEf) (;) (fjjv/kXikJI//ivHGF) (;) (ghGFfe//f!ghggf) (::)
+  before: et(g) tu(i)i(ij) a(j)mó(kxkvJI//ivHGF)(,3)(ghGFfe)(;)(gi/kxjkJI//ivHGF)(,3)(ghGFfe//f!gh)ris(g) (;) in(gef) e(gf)is(f) (,4) i(ef)gnem(f) ac(f!ghGFf)cén(eV<)de.(f) (::)
+  after:  et(g) tu(i)i(ij) a(j)mó(kXkvJI//ivHGF)(,3)(ghGFfe)(;)(gi/kXjkJI//ivHGF)(,3)(ghGFfe//f!gh)ris(g) (;) in(gef) e(gf)is(f) (,4) i(ef)gnem(f) ac(f!ghGFf)cén(eV<)de.(f) (::)
+
+== an--ave_rex_noster--dominican--id_4606.gabc
+  before: (f3)A(h/hf/ge)ve,(e) *(,1) Rex(eg/ij) no(gf/h/hf)ster,(f) (;) Fi(h)li(h) Da(h)vid,(kxhj/kvJI/ji) (,6) Red(ih/hg)émp(fg>)tor(eg/ij) mun(gfh/hf)di,(f) (:)
+  after:  (f3)A(h/hf/ge)ve,(e) *(,1) Rex(eg/ij) no(gf/h/hf)ster,(f) (;) Fi(h)li(h) Da(h)vid,(kXhj/kXkvJI/ji) (,6) Red(ih/hg)émp(fg>)tor(eg/ij) mun(gfh/hf)di,(f) (:)
+  before: quem(fe) ex(h)spec(ij)tá(kxjk/JI/ji)bant(hg) om(ij)nes(hg) sa(ef/gh)ncti(gf) (;) ab(e) o(fh)rí(gh/ih/ghf/ghg)gi(fe)ne(ghg) mun(fgf)di.(f) (:)
+  after:  quem(fe) ex(h)spec(ij)tá(kXjk/JI/ji)bant(hg) om(ij)nes(hg) sa(ef/gh)ncti(gf) (;) ab(e) o(fh)rí(gh/ih/ghf/ghg)gi(fe)ne(ghg) mun(fgf)di.(f) (:)
+  before: Et(e!fh/gh/ij/IH/i) nunc:(ivHG) (;) Ho(e)san(gV>)na(f) Fí(hg)li(hi)o(ivHG) Da(fg)vid:(g) (;) be(e)ne(fh)díc(h)tus(hg) qui(fe) ve(f!ghg)nit(fe) (,1) in(e) nó(gh)mi(i)ne(iji) Dó(hg)mi(fg)ni:(g) (;) Ho(kxfj/kj)sán(iji)na(hvGF) in(e) ex(gf)cel(hi>)sis.(gf) (::)
+  after:  Et(e!fh/gh/ij/IH/i) nunc:(ivHG) (;) Ho(e)san(gV>)na(f) Fí(hg)li(hi)o(ivHG) Da(fg)vid:(g) (;) be(e)ne(fh)díc(h)tus(hg) qui(fe) ve(f!ghg)nit(fe) (,1) in(e) nó(gh)mi(i)ne(iji) Dó(hg)mi(fg)ni:(g) (;) Ho(kXfj/kXkj)sán(iji)na(hvGF) in(e) ex(gf)cel(hi>)sis.(gf) (::)
+
+== an--congregavit_nos--dominican.gabc
+  before: (c4)Con(f)gre(f)gá(h)vit(h) *() nos(ixi) in(h) u(g)num(gh) Chri(f)sti(e) a(d)mor;(d) (;) ti(f)me(g)á(f)mus(e) et(d) a(f)mé(e)mus(de) Chri(d)stum(cd) De(d)um:(d) (;) u(f)bi(g) cá(f)ri(e)tas(d) et(f) a(e)mor,(de) i(d)bi(cd) De(d)us.(d) (::) <sp>V/</sp>. Ec(f)ce(gh) quam(h) bo(h)num(h) et(h) quam(ixi) iu(h)cún(g)dum:(h) *(:) ha(h)bi(h)tá(h)re(h) fra(h)tres(g) in(f) u(g)num.(h) (::) Con(f)gre(f)gá(h)vit.(h) (::)
+  after:  (c4)Con(f)gre(f)gá(h)vit(h) *() nos(iXi) in(h) u(g)num(gh) Chri(f)sti(e) a(d)mor;(d) (;) ti(f)me(g)á(f)mus(e) et(d) a(f)mé(e)mus(de) Chri(d)stum(cd) De(d)um:(d) (;) u(f)bi(g) cá(f)ri(e)tas(d) et(f) a(e)mor,(de) i(d)bi(cd) De(d)us.(d) (::) <sp>V/</sp>. Ec(f)ce(gh) quam(h) bo(h)num(h) et(h) quam(iXi) iu(h)cún(g)dum:(h) *(:) ha(h)bi(h)tá(h)re(h) fra(h)tres(g) in(f) u(g)num.(h) (::) Con(f)gre(f)gá(h)vit.(h) (::)
+
+== an--ecce_lignum--dominican--id_6369.gabc
+  before: in(fg) quo(f) sa(ixfg/hi)lus(h) mun(ghggV>)di(gf) (;) pe(f)pén(ghGF/ixg!hihhV>)dit:(hg) (:)
+  after:  in(fg) quo(f) sa(iXfg/iXhi)lus(h) mun(ghggV>)di(gf) (;) pe(f)pén(ghGF/iXg!hihhV>)dit:(hg) (:)
+  before: ve(hvGF)ní(h!ij)te(gv_//ffv/ded) (;) a(ffe)do(g)ré(ghGFg)mus.(gf) (::)
+  after:  ve(hvGF)ní(iXh!ij)te(gv_//ffv/ded) (;) a(ffe)do(g)ré(ghGFg)mus.(gf) (::)
+
+== an--immutemur_habitu--dominican--id_5601.gabc
+  before: ie(j)iu(jl)né(j)mus,(kxji/jkj) (,6) et(ji) plo(g!hi)ré(ihi)mus(f) (;) an(ef)te(fj) Dó(kyj!klKJ)mi(ji/jkjk)num:(kj) (:)
+  after:  ie(j)iu(jl)né(j)mus,(kXji/kXjkj) (,6) et(ji) plo(g!hi)ré(ihi)mus(f) (;) an(ef)te(fj) Dó(kYj!klKJ)mi(ji/jkjk)num:(kj) (:)
+  before: qui(kxji/jkJI)a(ijIG) (;) mul(hihi)tum(f) (,3) mi(f)sé(fh/ih)ri(hf)cors(h) est(kxiji/jkj) (;) di(h)mí(jkj)te(i)re(hg) pec(f)cá(hg)ta(h) (,3) no(kxhj/kvJI)stra(ijIG) (;) De(h!ij)us(hg) no(fg/hgh)ster.(gf) (::)
+  after:  qui(kXji/kXjkJI)a(ijIG) (;) mul(hihi)tum(f) (,3) mi(f)sé(fh/ih)ri(hf)cors(h) est(kXiji/kXjkj) (;) di(h)mí(kXjkj)te(i)re(hg) pec(f)cá(hg)ta(h) (,3) no(kXhj/kXkvJI)stra(ijIG) (;) De(h!ij)us(hg) no(fg/hgh)ster.(gf) (::)
+
+== an--iuxta_vestibulum--dominican.gabc
+  before: ve(f)stí(ghgh)bu(gf)lum(f) (,4) et(f) al(d!efEC)tá(df/gfg)re(ef) (;) plo(df)rá(ixhg/hi)bunt(h) (,3) sa(h)cer(hV>)dó(hhgh)tes,(e) (;) et(f) le(ghg)ví(hvGF/ghgh)tæ(hg) (;) mi(ixhi)ní(h)stri(hg) Dó(h)mi(g)ni(fgFE) (;) et(f!ghf//gvFE) dí(de/fef)cent:(ed) (:)
+  after:  ve(f)stí(ghgh)bu(gf)lum(f) (,4) et(f) al(d!efEC)tá(df/gfg)re(ef) (;) plo(df)rá(iXhg/iXhi)bunt(h) (,3) sa(h)cer(hV>)dó(hhgh)tes,(e) (;) et(f) le(ghg)ví(hvGF/ghgh)tæ(hg) (;) mi(iXhi)ní(h)stri(hg) Dó(h)mi(g)ni(fgFE) (;) et(f!ghf//gvFE) dí(de/fef)cent:(ed) (:)
+  before: Par(ixhi)ce,(hg) Dó(hi)mi(h)ne,(f) (;) par(ffg)ce(g) pó(gh)pu(fe)lo(dg) (,4) tu(ghFED)o:(dfDC/ded) (:)
+  after:  Par(iXhi)ce,(hg) Dó(iXhi)mi(h)ne,(f) (;) par(ffg)ce(g) pó(gh)pu(fe)lo(dg) (,4) tu(ghFED)o:(dfDC/ded) (:)
+  before: et(c) ne(d) dís(f!ghg)si(f)pes(ghg) o(ixhi)ra(h) (,3) cla(h)mán(h)ti(g)um(fe) ad(dg) te,(g) (;) Dó(ghffvEC)(,4)(df/gffe)mi(d!efEDe)ne.(ed) (::)
+  after:  et(c) ne(d) dís(f!ghg)si(f)pes(ghg) o(iXhi)ra(h) (,3) cla(h)mán(h)ti(g)um(fe) ad(dg) te,(g) (;) Dó(ghffvEC)(,4)(df/gffe)mi(d!efEDe)ne.(ed) (::)
+
+== an--postquam_surrexit--dominican.gabc
+  before: (c4)Post(g)quam(d) sur(e)ré(g)xit(gh) *() Dó(h)mi(gh)nus(h) (;) a(hj/kvJIH/ih) ce(gh)na,(h) (:) mi(g)sit(h) a(jk)quam(jkj) in(j) pel(jki/ji/iV>)vim,(ih) (;) et(h) cœ(g)pit(h) la(j)vá(jk)re(jkj) pe(j)des(ji) di(hg)sci(h)pu(iji)ló(h)rum:(h) (:) hoc(ixhg!hiHGhg) ex(e)ém(fV>)plum(de) (,1) re(c)lí(fe)quit(fgf) e(e)is.(e) (::) <sp>V/</sp>. Au(h)dí(gh)te(h) hæc,(h) om(g)nes(h) gen(iyi)tes:(h) *(:) áu(h)ri(h)bus(h) per(h)cí(h)pi(h)te,(h) qui(h) ha(h)bi(g)tá(h)tis(ih) or(gf)bem.(e) (::) Post(g)quam.(d) (::)
+  after:  (c4)Post(g)quam(d) sur(e)ré(g)xit(gh) *() Dó(h)mi(gh)nus(h) (;) a(hj/kvJIH/ih) ce(gh)na,(h) (:) mi(g)sit(h) a(jk)quam(jkj) in(j) pel(jki/ji/iV>)vim,(ih) (;) et(h) cœ(g)pit(h) la(j)vá(jk)re(jkj) pe(j)des(ji) di(hg)sci(h)pu(iji)ló(h)rum:(h) (:) hoc(iXhg!hiHGhg) ex(e)ém(fV>)plum(de) (,1) re(c)lí(fe)quit(fgf) e(e)is.(e) (::) <sp>V/</sp>. Au(h)dí(gh)te(h) hæc,(h) om(g)nes(h) gen(iYi)tes:(h) *(:) áu(h)ri(h)bus(h) per(h)cí(h)pi(h)te,(h) qui(h) ha(h)bi(g)tá(h)tis(ih) or(gf)bem.(e) (::) Post(g)quam.(d) (::)
+
+== an--tuam_crucem--dominican--id_6093.gabc
+  before: (c4) Tu(c)am(d) Cru(ixdh!iv)cem(h)  *(,3)
+  after:  (c4) Tu(c)am(d) Cru(iXdh!iv)cem(h)  *(,3)
+  before: a(h)do(h)rá(h)mus,(h) Dó(h)mi(h)ne,(hg/hiHG) (;)
+  after:  a(h)do(h)rá(h)mus,(h) Dó(h)mi(h)ne,(hg/iXhiHG) (;)
+
+== an--vos_vocatis--dominican.gabc
+  before: (f3) Vos(f) vo(fvEC)cá(e!fh)tis(fg) me(f) *(,3) Ma(f)gí(f)ster(ghg) et(fe) Dó(fg)mi(g)ne;(g) (;) et(g) be(i)ne(ij) dí(kxjk)ci(j)tis:(j) (,6) sum(jvIG) é(h)te(g)nim.(f) (:) Si(f) e(h)go(f) la(g)vi(f) ve(g)stros(h) pe(g)des,(f) (,3) Dó(g)mi(f)nus(fe) et(f) Ma(hg)gí(f)ster:(f) (;) et(feec~) vos(ef) de(f)bé(fg)tis(f) (,1) al(fV>)ter(f) al(h)te(g)rí(f)us(e) la(fe)vá(gf)re(ghg) pe(f)des.(f) (::) <sp>V/</sp>. Di(e)xit(f) Ie(h)sus(h) *(:) di(h)scí(h)pu(h)lis(g) su(e)is:(f) (::) Vos(f) vo(fvEC)cá(e!fh)tis(fg) me.(f) (::)
+  after:  (f3) Vos(f) vo(fvEC)cá(e!fh)tis(fg) me(f) *(,3) Ma(f)gí(f)ster(ghg) et(fe) Dó(fg)mi(g)ne;(g) (;) et(g) be(i)ne(ij) dí(kXjk)ci(j)tis:(j) (,6) sum(jvIG) é(h)te(g)nim.(f) (:) Si(f) e(h)go(f) la(g)vi(f) ve(g)stros(h) pe(g)des,(f) (,3) Dó(g)mi(f)nus(fe) et(f) Ma(hg)gí(f)ster:(f) (;) et(feec~) vos(ef) de(f)bé(fg)tis(f) (,1) al(fV>)ter(f) al(h)te(g)rí(f)us(e) la(fe)vá(gf)re(ghg) pe(f)des.(f) (::) <sp>V/</sp>. Di(e)xit(f) Ie(h)sus(h) *(:) di(h)scí(h)pu(h)lis(g) su(e)is:(f) (::) Vos(f) vo(fvEC)cá(e!fh)tis(fg) me.(f) (::)
+
+== co--acceptabilis--dominican--id_7167.gabc
+  before: (c4) Ac(d)cep(ixdh)tá(hv_//fg/high)bis(ef) *(;)
+  after:  (c4) Ac(d)cep(iXdh)tá(hv_//fg/iXhigh)bis(ef) *(;)
+  before: sa(dg)cri(g)fí(hg/hi)ci(h)um(h) (,6) iu(hv_//fg/highg)stí(f)ti(egffv)æ,(fe) (:)
+  after:  sa(dg)cri(g)fí(hg/iXhi)ci(h)um(h) (,6) iu(hv_//fg/iXhighg)stí(f)ti(egffv)æ,(fe) (:)
+  before: o(fd)bla(fe)ti(fg)ó(g)nes,(df) (,1) et(fd) ho(ef)lo(g)cáu(ixg!hihhV>)sta(hg) (;) su(gf//ghGEf)per(df) al(c!dV<)tá(ffdg)re(g) tu(ghf)um,(df) (,1) Dó(f)mi(egffv)ne.(fe) (::)
+  after:  o(fd)bla(fe)ti(fg)ó(g)nes,(df) (,1) et(fd) ho(ef)lo(g)cáu(iXg!hihhV>)sta(hg) (;) su(gf//ghGEf)per(df) al(c!dV<)tá(ffdg)re(g) tu(ghf)um,(df) (,1) Dó(f)mi(egffv)ne.(fe) (::)
+
+== co--adoramus_te--dominican.gabc
+  before: (c4) Ad(c)o(d)rá(ixdh!iv)mus(h) te,(h)  *() Chris(h)te,(hg/hiHG) (,3) et(g) be(f)ne(g)dí(h)ci(g)mus(f) ti(gfg)bi,(d) (;) qui(g)a(e) per(g) Cru(h)cem(g) tu(fg)am(f) (,3) red(e)e(f)mís(g)ti(fe) mun(d)dum.(d) (::)
+  after:  (c4) Ad(c)o(d)rá(iXdh!iv)mus(h) te,(h)  *() Chris(h)te,(hg/iXhiHG) (,3) et(g) be(f)ne(g)dí(h)ci(g)mus(f) ti(gfg)bi,(d) (;) qui(g)a(e) per(g) Cru(h)cem(g) tu(fg)am(f) (,3) red(e)e(f)mís(g)ti(fe) mun(d)dum.(d) (::)
+
+== co--amen_dico_vobis_quidquid--dominican--id_5918.gabc
+  before: (c4) A(cd)men,(ixdh!iv) di(h)co(g) *()
+  after:  (c4) A(cd)men,(iXdh!iv) di(h)co(g) *()
+  before: vo(iyjijh)bis,(h) (;) quid(h)quid(g) o(f)rán(g)tes(f) pé(ixhih)ti(gh)tis,(h) (;) cré(ixhih)di(g)te(f) (,3) qui(f)a(f) ac(f)ci(g)pi(f)é(fv_//hiHFg)tis,(f) (:)
+  after:  vo(iYjijh)bis,(h) (;) quid(h)quid(g) o(f)rán(g)tes(f) pé(iXhih)ti(gh)tis,(h) (;) cré(iXhih)di(g)te(f) (,3) qui(f)a(f) ac(f)ci(g)pi(f)é(fv_//iXhiHFg)tis,(f) (:)
+
+== co--amen_dico_vobis_quod_uni--op.gabc
+  before: (c4) A(dffe)men,(fgf) *() di(f)co(fe) vo(gffvED)bis,(df) (;) quod(fd) u(ixfg/hi)ni(h) ex(h) mí(hj)ni(h)mis(g) me(h)is(g) fe(fe)cís(fg)tis,(g) (,3) mi(h)hi(g) fe(fe)cís(fg)tis:(d) (:) ve(f)ní(gh)te(hf) be(h)ne(ixi)díc(j)ti(h) Pa(i)tris(g) me(gfh)i,(h) (;) pos(g)si(f)dé(ixhi)te(g) præ(g)pa(f)rá(hj)tum(i) vo(k)bis(i) re(jV>)gnum(h) (;) ab(f) in(gh)í(hf)ti(gh)o(fe) sǽ(d)cu(d!efEDe)li.(ed) (::)
+  after:  (c4) A(dffe)men,(fgf) *() di(f)co(fe) vo(gffvED)bis,(df) (;) quod(fd) u(iXfg/iXhi)ni(h) ex(h) mí(hj)ni(h)mis(g) me(h)is(g) fe(fe)cís(fg)tis,(g) (,3) mi(h)hi(g) fe(fe)cís(fg)tis:(d) (:) ve(f)ní(gh)te(hf) be(h)ne(iXi)díc(j)ti(h) Pa(iXi)tris(g) me(gfh)i,(h) (;) pos(g)si(f)dé(iXhi)te(g) præ(g)pa(f)rá(hj)tum(iXi) vo(k)bis(iXi) re(jV>)gnum(h) (;) ab(f) in(gh)í(hf)ti(gh)o(fe) sǽ(d)cu(d!efEDe)li.(ed) (::)
+
+== co--aufer_a_me--dominican--id_6054.gabc
+  before: nam(dh) et(h) te(iXhih)sti(g)mó(hih)ni(g)a(ge) tu(gh)a,(hf) (;) me(g)di(h)tá(iYhjIH)ti(gh)o(hffe) me(d)a(d!efEDe) est.(ed) (::)
+  after:  nam(dh) et(h) te(iXhih)sti(g)mó(iXhih)ni(g)a(ge) tu(gh)a,(hf) (;) me(g)di(h)tá(iYhjIH)ti(gh)o(hffe) me(d)a(d!efEDe) est.(ed) (::)
+
+== co--beatus_servus--dominican--id_5854--no_alleluia.gabc
+  before: (c2) Be(exde)á(cf)tus(f) *()
+  after:  (c2) Be(eXde)á(cf)tus(f) *()
+  before: ser(gf//gh/ihi)vus,(ih) (;) quem(ij) cum(i) vé(jkj)ne(i)rit(hvGF) dó(gh)mi(h)nus,(h) (;) in(fh)vé(h)ne(ghg)rit(ef) vi(g)gi(fe)lán(df>)tem:(c) (:)
+  after:  ser(gf//gh/ihi)vus,(ih) (;) quem(ij) cum(i) vé(jkj)ne(i)rit(hvGF) dó(gh)mi(h)nus,(h) (;) in(fh)vé(h)ne(ghg)rit(eYef) vi(g)gi(fe)lán(df>)tem:(c) (:)
+  before: a(cd)men,(f) di(fe)co(d) vo(fe)bis,(c) (;) su(f)per(g) óm(i)ni(h)a(g) bo(g)na(f) su(g)a(fg) (;) con(gV>)stí(gi)tu(f)et(exfgFE//fgf) e(dfeev)um.(ed) (::)
+  after:  a(cd)men,(f) di(fe)co(d) vo(fe)bis,(c) (;) su(f)per(g) óm(i)ni(h)a(g) bo(g)na(f) su(g)a(fg) (;) con(gV>)stí(gi)tu(f)et(eXfgFE//fgf) e(eXdfeev)um.(eXed) (::)
+
+== co--benedicimus_deum--dominican--id_4804.gabc
+  before: qui(gef)a(ed) fe(fgef)cit(ed) (,1) no(h)bí(ixjhhgi)scum(hg/hih) (;) mi(h)se(ghg)ri(ef)cór(g)di(g)am(hggf//ghg) (,4) su(egffv)am.(fe) (::)
+  after:  qui(gef)a(ed) fe(fgef)cit(ed) (,1) no(h)bí(iXjhhgi)scum(hg/iXhih) (;) mi(h)se(ghg)ri(ef)cór(g)di(g)am(hggf//ghg) (,4) su(egffv)am.(fe) (::)
+
+== co--cantabo_domino--dominican--id_7094.gabc
+  before: et(f) psal(ef/gV>)lam(ed) (;) nó(ixf!giiv)mi(i)ni(h!iji) Dó(gh)mi(gf)ni(fgFE/fvEDC/dc) (;) Al(ege/gh/ffv//DCB//cdcd)tís(d)si(ded)mi.(d) (::)
+  after:  et(f) psal(ef/gV>)lam(ed) (;) nó(iXf!giiv)mi(iXi)ni(iXh!iji) Dó(gh)mi(gf)ni(fgFE/fvEDC/dc) (;) Al(ege/gh/ffv//DCB//cdcd)tís(d)si(ded)mi.(d) (::)
+
+== co--cantate_domino--dominican--id_5304.gabc
+  before: al(ixhi)le(h)lú(hgh>)ia,(fd) (,1) al(fg>)le(ef//ghf/gvFE)lú(de/fef)ia.(ed) (::)
+  after:  al(iXhi)le(h)lú(hgh>)ia,(fd) (,1) al(fg>)le(ef//ghf/gvFE)lú(de/fef)ia.(ed) (::)
+
+== co--data_est_mihi--dominican--id_7085.gabc
+  before: mi(fg)hi(f) om(fg)nis(f) po(e)té(ce/fd)stas(d) (;) in(f) cæ(ixhg/hi)lo,(h) (,3) et(h) in(g) ter(fg)ra,(f) (;) al(fg)le(gffd)lú(df>)ia:(c) (:)
+  after:  mi(fg)hi(f) om(fg)nis(f) po(e)té(ce/fd)stas(d) (;) in(f) cæ(iXhg/iXhi)lo,(h) (,3) et(h) in(g) ter(fg)ra,(f) (;) al(fg)le(gffd)lú(df>)ia:(c) (:)
+  before: e(df)ún(fef)tes(c) (,4) do(f)cé(gh)te(hf) o(ixhi)mnes(h) gen(ghggV>)tes,(gf) (:)
+  after:  e(df)ún(fef)tes(c) (,4) do(f)cé(gh)te(hf) o(iXhi)mnes(h) gen(ghggV>)tes,(gf) (:)
+  before: al(ixhi)le(h)lú(hgh>)ia,(fd) (;) al(fg)le(ef//ghf//gvFE)lú(de/fef)ia.(ed) (::)
+  after:  al(iXhi)le(h)lú(hgh>)ia,(fd) (;) al(fg)le(ef//ghf//gvFE)lú(de/fef)ia.(ed) (::)
+
+== co--domine_dominus_noster--dominican--id_4994.gabc
+  before: quam(kxhi/jkj) ad(j )mi(ji)rá(j)bi(i)le(i) est(ij) no(hvGFE/fg)men(f) (;) tu(fihhvGE//f!ghGFg)um(gf) (;) in(c) u(ef)ni(fe)vér(dxfv_hhvFED//efef)sa(f) ter(f!ghGFg)ra.(gf) (::)
+  after:  quam(kXhi/kXjkj) ad(j )mi(ji)rá(j)bi(i)le(i) est(ij) no(hvGFE/fg)men(f) (;) tu(fihhvGE//f!ghGFg)um(gf) (;) in(c) u(ef)ni(fe)vér(dXfv_hhvFED//efef)sa(f) ter(f!ghGFg)ra.(gf) (::)
+
+== co--domine_memorabor--dominican--id_6241.gabc
+  before: De(j)us(jjv) do(ji)cu(h)í(i!jk)sti(ji) me(g) (;) a(gh) iu(g)ven(gh/ji)tú(ih)te(jkj) me(ixhgiHF)a:(f) (:)
+  after:  De(j)us(jjv) do(ji)cu(h)í(i!jk)sti(ji) me(g) (;) a(gh) iu(g)ven(gh/ji)tú(ih)te(jkj) me(iXhgiHF)a:(f) (:)
+  before: et(f) u(fh//jjk)sque(j) in(h) se(g)né(fgfg)ctam(d) (;) et(f) sé(e!fg)ni(ge/fd)um,(d) (;) De(gfg)us(ixgiggf) (;) ne(f!hj) de(f!hj)re(ji//jvHG)lín(g)quas(gfhg) me.(g) (::)
+  after:  et(f) u(fh//jjk)sque(j) in(h) se(g)né(fgfg)ctam(d) (;) et(f) sé(e!fg)ni(ge/fd)um,(d) (;) De(gfg)us(iXgiggf) (;) ne(f!hj) de(f!hj)re(iYji//jvHG)lín(g)quas(gfhg) me.(g) (::)
+
+== co--dominus_dabit--dominican--id_6204.gabc
+  before: da(ffv)bit(fg) be(fd)ni(f)gni(gh)tá(ixhv_//jkJHi)tem:(ih) (:)
+  after:  da(ffv)bit(fg) be(fd)ni(f)gni(gh)tá(iXhv_//iXjkJHi)tem:(iXih) (:)
+
+== co--domus_mea--dominican--id_7050--no_alleluia.gabc
+  before: (c3) Do(e)mus(de) me(gxe!fgFEf)a(fe) *(;)
+  after:  (c3) Do(e)mus(de) me(gXe!fgFEf)a(fe) *(;)
+  before: do(hhi)mus(h) o(d)ra(e)ti(fh)ó(h)nis(e) (,4) vo(f)cá(fef)bi(e)tur,(dc) (;) di(gxe)cit(ge/fgFE) Dó(d)mi(d!efEDe)nus:(ed) (:)
+  after:  do(hhi)mus(h) o(d)ra(e)ti(fh)ó(h)nis(e) (,4) vo(f)cá(fef)bi(e)tur,(dc) (;) di(gXe)cit(gXge/gXfgFE) Dó(d)mi(d!efEDe)nus:(ed) (:)
+  before: in(d) e(ef)a(f) om(fe/fhef>)nis,(d) (;) qui(d) pe(fh)tit,(h) (,3) ác(h)ci(gxg!hiHGFg)pit:(gxgf) (:)
+  after:  in(d) e(ef)a(f) om(fe/fhef>)nis,(d) (;) qui(d) pe(fh)tit,(h) (,3) ác(h)ci(gXg!hiHGFg)pit:(gXgf) (:)
+  before: et(f) qui(h) quæ(hi)rit,(h) (,4) ín(fV>)ve(d!efe/fg)nit:(f) (:)
+  after:  et(f) qui(h) quæ(hi)rit,(h) (,4) ín(fV>)ve(d!efe/gXfg)nit:(f) (:)
+  before: et(f) pul(h)sán(gyhf//hvGEf)ti(de) (,4) a(df)pe(ehgh)ri(f)é(ded)tur.(d) (::) %%<i>T.P.</i> Al(df)le(hhv//ij)lú(jiihi)ia,(ih) (;) al(dffv)le(ev_//hhf/gxghGFE//fgFE)lú(d!efEDe)ia.(ed) (::)
+  after:  et(f) pul(h)sán(gYhf//hvGEf)ti(de) (,4) a(df)pe(ehgh)ri(f)é(ded)tur.(d) (::) %%<i>T.P.</i> Al(df)le(hhv//ij)lú(jiihi)ia,(ih) (;) al(dffv)le(ev_//hhf/gxghGFE//fgFE)lú(d!efEDe)ia.(ed) (::)
+
+== co--ecce_virgo--dominican--id_6887.gabc
+  before: et(hg~) vo(ij)cá(hg)bi(ihi)tur(gh!ivih) (;) no(fe)men(f) e(ixg!hihhV>)ius(hg) Em(fge/fd)má(df!gh)nu(fvED)el.(d) (::)
+  after:  et(hg~) vo(ij)cá(hg)bi(ihi)tur(gh!ivih) (;) no(fe)men(f) e(iXg!hihhV>)ius(hg) Em(fge/fd)má(df!gh)nu(fvED)el.(d) (::)
+
+== co--ego_clamavi--dominican.gabc
+  before: (c4) E(fg)go(gh) *() cla(h)má(hfg)vi,(gefd) (;) quó(fg)ni(g)am(gh) ex(f)au(ixgi)dí(ih)sti(ij) me(j) (,6) De(hi)us:(hg) (:) in(ixi)clí(ik)na(jkj) au(ig~)rem(i) tu(jkJI)am,(ig) (;) et(ih) ex(i)áu(jh/ij)di(gf) (,4) ver(fvED//fdf)ba(f) me(fgf)a.(f) (::)
+  after:  (c4) E(fg)go(gh) *() cla(h)má(hfg)vi,(gefd) (;) quó(fg)ni(g)am(gh) ex(f)au(iXgi)dí(iXih)sti(iXij) me(j) (,6) De(iXhi)us:(hg) (:) in(iXi)clí(iXik)na(jkj) au(iXig~)rem(iXi) tu(iXjkJI)am,(iXig) (;) et(iXih) ex(iXi)áu(jh/iXij)di(gf) (,4) ver(fvED//fdf)ba(f) me(fgf)a.(f) (::)
+
+== co--ego_sum_pastor--dominican--id_6143.gabc
+  before: pa(jjv)stor(i) bo(hkjk)nus,(ij) (,3) al(h)le(f)lú(ixhihhV>)ia:(g) (;)
+  after:  pa(jjv)stor(i) bo(hkjk)nus,(ij) (,3) al(h)le(f)lú(iXhihhV>)ia:(g) (;)
+  before: et(f) co(gh)gnó(h)sco(gh/jggf) o(hj)ves(ixi) me(jkJH)as,(h) (;)
+  after:  et(f) co(gh)gnó(h)sco(gh/jggf) o(hj)ves(iXi) me(jkJH)as,(h) (;)
+
+== co--fili_quid_fecisti.gabc
+  before: (c4)Fi(fdf)li,(f) *(,3) quid(f) fe(fe)cís(gh)ti(h) no(hfg)bis(g) sic?(efd) (;) e(dffv)go(df) et(fV>) pa(fh)ter(g) tu(ixhiHG)us(g) (;) do(g)lén(feeV>)tes(ed) quæ(f)re(gh)bá(hgh)mus(fgf) te.(f) (:) Et(f) quid(ixhih) est(g) quod(f) me(hih) quæ(g)re(f)bá(fgf)tis?(f) (;) ne(f)sci(h)e(g)bá(hjjv)tis(hih) (;) qui(f)a(f) in(gh) his(h) quæ(g) Pa(hj)tris(j) me(g)i(gh/jvIH) sunt,(hgh) (;) o(gh//)pór(df//)tet(gh) me(fe) es(ded)se?(d) (::)
+  after:  (c4)Fi(fdf)li,(f) *(,3) quid(f) fe(fe)cís(gh)ti(h) no(hfg)bis(g) sic?(efd) (;) e(dffv)go(df) et(fV>) pa(fh)ter(g) tu(iXhiHG)us(g) (;) do(g)lén(feeV>)tes(ed) quæ(f)re(gh)bá(hgh)mus(fgf) te.(f) (:) Et(f) quid(iXhih) est(g) quod(f) me(iXhih) quæ(g)re(f)bá(fgf)tis?(f) (;) ne(f)sci(h)e(g)bá(hjjv)tis(iYhih) (;) qui(f)a(f) in(gh) his(h) quæ(g) Pa(hj)tris(j) me(g)i(gh/jvIH) sunt,(hgh) (;) o(gh//)pór(df//)tet(gh) me(fe) es(ded)se?(d) (::)
+
+== co--honora_dominum--dominican--id_5144.gabc
+  before: Dó(ghgh)mi(gf)num(f) (;) de(f) tu(fegFD)a(dc) (,1) sub(ixfeg//hig//hiHG)stán(f)ti(f!ghGFg)a,(gf) (:)
+  after:  Dó(ghgh)mi(gf)num(f) (;) de(f) tu(fegFD)a(dc) (,1) sub(iXfeg//iXhig//iXhiHG)stán(f)ti(f!ghGFg)a,(gf) (:)
+  before: et(f) de(f) pri(hj)mí(j)ti(ixi!jkJIHi)is(ih) (;) fru(hgi)gum(h) tu(ghg)á(f!ghGFg)rum:(gf) (:)
+  after:  et(f) de(f) pri(hj)mí(j)ti(iXi!jkJIHi)is(iXih) (;) fru(iXhgi)gum(h) tu(ghg)á(f!ghGFg)rum:(gf) (:)
+  before: ut(f) im(f)ple(hj)án(jij)tur(hgh) (;) hór(hk)re(j)a(ij) tu(hjggfg)a(gf) (;) sa(ffe)tu(f!gh)ri(gh)tá(fgf)te,(f) (:)
+  after:  ut(f) im(f)ple(hj)án(iYjij)tur(hgh) (;) hór(hk)re(j)a(ij) tu(hjggfg)a(gf) (;) sa(ffe)tu(f!gh)ri(gh)tá(fgf)te,(f) (:)
+  before: et(fh) vi(hgh)no(hggfg) (;) tor(c)cu(df)lá(f)ri(ef)a(dcd) (;) red(ffe)un(ixeg//hig//hiHG)dá(f!ghGFg)bunt.(gf) (::)
+  after:  et(fh) vi(hgh)no(hggfg) (;) tor(c)cu(df)lá(f)ri(ef)a(dcd) (;) red(ffe)un(iXeg//iXhig//iXhiHG)dá(f!ghGFg)bunt.(gf) (::)
+
+== co--laetabimur--dominican--id_6160.gabc
+  before: in(hf~) sa(hih)lu(iji)tá(kxjkj)ti(i) tu(hg//hihi)o:(fh) (:)
+  after:  in(hf~) sa(hih)lu(iji)tá(kXjkj)ti(i) tu(hg//hihi)o:(fh) (:)
+
+== co--manducaverunt--dominican--id_5897.gabc
+  before: et(f) de(hg)si(h)dé(ij)ri(i)um(i) e(i)ó(ihi)rum(hif) (;) át(hhi)tu(h)lit(h) e(h)is(kxhi/jki//jkJI) (,3) Dó(h)mi(h!ijIHi)nus:(ih) (:)
+  after:  et(f) de(hg)si(h)dé(ij)ri(i)um(i) e(i)ó(ihi)rum(hif) (;) át(hhi)tu(h)lit(h) e(h)is(kXhi/kXjki//kXjkJI) (,3) Dó(h)mi(h!ijIHi)nus:(ih) (:)
+
+== co--multitudo_languentium--dominican.gabc
+  before: (f3)Mul(f)ti(ef)tú(fhGF)do(fh) *() lan(hf~)guén(hi)ti(h!ijIHi)um,(ih) (;) et(hi) qui(h) ve(hg)xa(f)bán(hfh)tur(hiih) (;) a(f) spi(fe)rí(fh)ti(h)bus(gf) im(fe)mún(f!ghGFgffV>)dis,(fe) (;) ve(f)ni(h)é(hih)bant(h) ad(fe) e(f!ghGFg)um:(gf) (:) qui(h)a(i) vir(kxi!jkj)tus(ji) de(hg) il(hi)lo(ih) ex(hg)í(f!ghGFgvFEf)bat,(fe) (;) et(f) sa(hgz)ná(hhgh/ih//ihhvGFg)bat(gf) (,3) om(fg/hgh)nes.(gf) (::)
+  after:  (f3)Mul(f)ti(ef)tú(fhGF)do(fh) *() lan(hf~)guén(hi)ti(h!ijIHi)um,(ih) (;) et(hi) qui(h) ve(hg)xa(f)bán(hfh)tur(hiih) (;) a(f) spi(fe)rí(fh)ti(h)bus(gf) im(fe)mún(f!ghGFgffV>)dis,(fe) (;) ve(f)ni(h)é(hih)bant(h) ad(fe) e(f!ghGFg)um:(gf) (:) qui(h)a(i) vir(kXi!jkj)tus(ji) de(hg) il(hi)lo(ih) ex(hg)í(f!ghGFgvFEf)bat,(fe) (;) et(f) sa(hgz)ná(hhgh/ih//ihhvGFg)bat(gf) (,3) om(fg/hgh)nes.(gf) (::)
+
+== co--non_vos_relinquam--dominican--id_6454.gabc
+  before: et(f) gau(h)dé(h)bit(hhv) cor(gxfg!hvGFE//fgFE) ve(d!efEDe)strum,(ed) (:)
+  after:  et(f) gau(h)dé(h)bit(hhv) cor(gXfg!hvGFE//gXfgFE) ve(d!efEDe)strum,(ed) (:)
+  before: al(df)le(hhv)lú(iV>)ia,(hi//kvJH//jvIHh) (;) al(df)le(ehhf/gxghGFE//fgFE)lú(d!efEDe)ia.(ed) (::)
+  after:  al(df)le(hhv)lú(iV>)ia,(hi//kvJH//jvIHh) (;) al(df)le(ehhf/gXghGFE//gXfgFE)lú(d!efEDe)ia.(ed) (::)
+
+== co--panem_de_caelo--dominican--id_6151.gabc
+  before: de(df) cæ(feede)lo(ed) (;) de(d)dí(efef)sti(hffe) no(hhi)bis,(h) (;) Dó(hji)mi(ihhf)ne,(f) (;) ha(f)bén(hi)tem(h) (,3) om(h)ne(hh) de(fh)le(ed)cta(fdf)mén(gxfegf)tum,(f) (:)
+  after:  de(df) cæ(feede)lo(ed) (;) de(d)dí(efef)sti(hffe) no(hhi)bis,(h) (;) Dó(hji)mi(ihhf)ne,(f) (;) ha(f)bén(hi)tem(h) (,3) om(h)ne(hh) de(fh)le(ed)cta(fdf)mén(gXfegf)tum,(f) (:)
+  before: et(f) om(hi)nem(i) sa(ih)pó(ihiHGFg)rem(gxgf) (;) su(efd)a(d!ef)vi(fv_//hvFE//fgFE)tá(d!efEDe)tis.(ed) (::)
+  after:  et(f) om(hi)nem(i) sa(ih)pó(gXihiHGFg)rem(gXgf) (;) su(efd)a(d!ef)vi(fv_//hvFE//gXfgFE)tá(d!efEDe)tis.(ed) (::)
+
+== co--panis_quem_ego--dominican--id_5825.gabc
+  before: (c4) Pa(ixfg/hih)nis,(h) *(,3)
+  after:  (c4) Pa(iXfg/iXhih)nis,(h) *(,3)
+  before: quem(h) e(hghGF//ghg//hi)go(h) dé(hfg)de(h)ro,(g) (;) ca(h)ro(g) me(ghghd)(,4)(f!ghGD)a(e) est(d) (;) pro(g) sǽ(gfgd)(,4)(ffv//hg/hfg)cu(fe/fgfg)li(gf) (;) vi(hjh//jv//GFE/gh)(;)(jh)(jv//GF/fvED/efEDe)ta.(ed) (::)
+  after:  quem(h) e(hghGF//ghg//iXhi)go(h) dé(hfg)de(h)ro,(g) (;) ca(h)ro(g) me(ghghd)(,4)(f!ghGD)a(e) est(d) (;) pro(g) sǽ(gfgd)(,4)(ffv//hg/hfg)cu(fe/fgfg)li(gf) (;) vi(hjh//jv//GFE/gh)(;)(jh)(jv//GF/fvED/efEDe)ta.(ed) (::)
+
+== co--pascha_nostrum--dominican--id_6187.gabc
+  before: al(f)le(fd//fefd)lú(d!e!f>)ia,(c) (;) al(dV>)le(f!ghg//hvGF)lú(gV<)ia,(h) (;) al(fV<)le(ixgiHG)lú(hggfg)ia.(gf) (::)
+  after:  al(f)le(fd//fefd)lú(d!e!f>)ia,(c) (;) al(dV>)le(f!ghg//hvGF)lú(gV<)ia,(h) (;) al(fV<)le(iXgiHG)lú(hggfg)ia.(gf) (::)
+
+== co--passer_invenit--dominican--id_6674.gabc
+  before: in(fj) sǽ(kxjkj)cu(i)lum(ig) sǽ(ijij)cu(i)li(hiHF) (;) lau(hiih//ij)dá(f)bunt(f!ghf) te.(f) (::)
+  after:  in(fj) sǽ(kXjkj)cu(i)lum(ig) sǽ(ijij)cu(i)li(hiHF) (;) lau(hiih//ij)dá(f)bunt(f!ghf) te.(f) (::)
+
+== co--pater_cum_essem--dominican--id_4810.gabc
+  before: non(h) ro(ghg)go(e) (,4) ut(f) tol(ixhi)las(h) e(gh)os(g) de(f) mun(fefd~)do,(ed) (:)
+  after:  non(h) ro(ghg)go(e) (,4) ut(f) tol(iXhi)las(h) e(gh)os(g) de(f) mun(fefd~)do,(ed) (:)
+  before: sed(d) ut(f) ser(ixhi)ves(h) e(gh)os(g) a(f) ma(fe)lo,(d) (:)
+  after:  sed(d) ut(f) ser(iXhi)ves(h) e(gh)os(g) a(f) ma(fe)lo,(d) (:)
+
+== co--psallite_domino--dominican--id_5669.gabc
+  before: Dó(fg)mi(gvFE/fvEDe)no,(ed) (;) qui(f) a(gh)scén(hgh)dit(h) (;) su(hji//jkj)per(h) cæ(ixgiHG)los(hg) (,4) cæ(ef)ló(ixgiHG)rum,(hg) (;) ad(fge/fd) o(df/gh)ri(fe)én(df>)tem,(c) (:)
+  after:  Dó(fg)mi(gvFE/fvEDe)no,(ed) (;) qui(f) a(gh)scén(hgh)dit(h) (;) su(hji//jkj)per(h) cæ(iXgiHG)los(hg) (,4) cæ(ef)ló(iXgiHG)rum,(hg) (;) ad(fge/fd) o(df/gh)ri(fe)én(df>)tem,(c) (:)
+
+== co--qui_manducat--dominican--id_6212--alleluia.gabc
+  before: in(hV>) me(hj) ma(ghGFg)net,(gf) (;) et(d) e(dffv)go(d) in(dcf) e(gfg)o,(g) (;) di(ixhih//ivHG)(,3)(hghf)cit(ef) Dó(f)mi(fgf)nus,(f) (,3) al(d)le(ff)lú(fhggV>)ia.(f) (::)
+  after:  in(hV>) me(hj) ma(ghGFg)net,(gf) (;) et(d) e(dffv)go(d) in(dcf) e(gfg)o,(g) (;) di(iXhih//iXivHG)(,3)(hghf)cit(ef) Dó(f)mi(fgf)nus,(f) (,3) al(d)le(ff)lú(fhggV>)ia.(f) (::)
+
+== co--qui_manducat--dominican--id_6212--no-alleluia.gabc
+  before: in(hV>) me(hj) ma(ghGFg)net,(gf) (;) et(d) e(dffv)go(d) in(dcf) e(gfg)o,(g) (;) di(ixhih//ivHG)(,3)(hghf)cit(ef) Dó(f)mi(fgf)nus.(f) (::)
+  after:  in(hV>) me(hj) ma(ghGFg)net,(gf) (;) et(d) e(dffv)go(d) in(dcf) e(gfg)o,(g) (;) di(iXhih//iXivHG)(,3)(hghf)cit(ef) Dó(f)mi(fgf)nus.(f) (::)
+
+== co--qui_meditabitur--dominican--id_6589.gabc
+  before: in(j) le(j)ge(ih) Dó(i!jkj)mi(j)ni(ig) (;) di(h)e(hf) ac(ixfg/highg) no(egffv)cte,(fe) (:)
+  after:  in(j) le(j)ge(ih) Dó(i!jkj)mi(j)ni(ig) (;) di(h)e(hf) ac(iXfg/iXhighg) no(egffv)cte,(fe) (:)
+
+== co--qui_mihi_ministrat--dominican--id_6620.gabc
+  before: (c3) Qui(d) mi(gxf!gh)hi(h) *()
+  after:  (c3) Qui(d) mi(gXf!gh)hi(h) *()
+  before: mi(hf)ní(ghg)strat,(f) (,3) me(hi) se(h)quá(hfh)tur:(gyghffd) (:)
+  after:  mi(hf)ní(gXghg)strat,(f) (,3) me(hi) se(h)quá(hfh)tur:(gYghffd) (:)
+
+== co--qui_vult_venire--dominican--id_6924--no-alleluia.gabc
+  before: ve(fe)ní(gh)re(ixhih) post(fg) me,(fvED) (;) áb(f!ghg/hih)ne(g)get(f) se(fe)me(d)tí(f!gh)psum,(e) (:)
+  after:  ve(fe)ní(gh)re(iXhih) post(fg) me,(fvED) (;) áb(f!ghg/iXhih)ne(g)get(f) se(fe)me(d)tí(f!gh)psum,(e) (:)
+
+== co--qui_vult_venire--dominican--id_6924.gabc
+  before: ve(fe)ní(gh)re(ixhih) post(fg) me,(fvED) (;) áb(f!ghg/hih)ne(g)get(f) se(fe)me(d)tí(f!gh)psum,(e) (:)
+  after:  ve(fe)ní(gh)re(iXhih) post(fg) me,(fvED) (;) áb(f!ghg/iXhih)ne(g)get(f) se(fe)me(d)tí(f!gh)psum,(e) (:)
+
+== co--quicumque_fecerit.gabc
+  before: (c4) Qui(d)cúm(df)que(fe) *() fé(fg)ce(efEDe)rit(ed) (;) vo(f)lun(gh)tá(h)tem(hg) pa(ixhi)tris(h) me(g)i,(ghggv/efe) (;) qui(d) in(fV>) cæ(gh)lís(fg) est:(f) (:) i(h)pse(ghg) me(h)us(fgf) fra(g)ter,(gd) so(f)ror,(f) (;) et(f) ma(fe/fg)ter(d!efEDCd) est,(dc) (;) di(ffe/gh)cit(fe//fgffe) Dó(d)mi(d!efEDe)nus.(ed) (::)
+  after:  (c4) Qui(d)cúm(df)que(fe) *() fé(fg)ce(efEDe)rit(ed) (;) vo(f)lun(gh)tá(h)tem(hg) pa(iXhi)tris(h) me(g)i,(ghggv/efe) (;) qui(d) in(fV>) cæ(gh)lís(fg) est:(f) (:) i(h)pse(ghg) me(h)us(fgf) fra(g)ter,(gd) so(f)ror,(f) (;) et(f) ma(fe/fg)ter(d!efEDCd) est,(dc) (;) di(ffe/gh)cit(fe//fgffe) Dó(d)mi(d!efEDe)nus.(ed) (::)
+
+== co--quinque_prudentes--dominican--id_6027.gabc
+  before: pru(d)dén(ef)tes(f) vír(fh)gi(e)nes(deDB) (,1) ac(b[ull:0{0])ce(b[ull:}])pé(ded)runt(dc) ó(gxefe/fg)le(f)um(f) (;) in(df) va(f)sis(ef) su(e)is(dc) cum(e) lam(fV>)pá(d)di(d!efEDe)bus:(ed) (:)
+  after:  pru(d)dén(ef)tes(f) vír(fh)gi(e)nes(deDB) (,1) ac(b[ull:0{0])ce(b[ull:}])pé(ded)runt(dc) ó(gXefe/gXfg)le(f)um(f) (;) in(df) va(f)sis(ef) su(e)is(dc) cum(e) lam(fV>)pá(d)di(d!efEDe)bus:(ed) (:)
+  before: mé(f)di(e)a(d) au(e)tem(f) no(hjIH)cte(h) (,3) cla(h!ij)mor(ji) fa(h)ctus(gxgh) est:(hihhv/fgf) (:)
+  after:  mé(f)di(e)a(d) au(e)tem(f) no(hjIH)cte(h) (,3) cla(h!ij)mor(ji) fa(h)ctus(gXgh) est:(hihhv/gXfgf) (:)
+  before: Ec(f)ce(ed) spon(e)sus(f) ve(hjIH)nit,(h) (,3) e(i)xí(i!jk)te(h) ób(fg)vi(ed)am(d) (;) Chri(gxd!fg)sto(ev_//hhf//ghGFE//fgFE) (,1) Dó(d)mi(d!efEDe)no.(ed) (::)
+  after:  Ec(f)ce(ed) spon(e)sus(f) ve(hjIH)nit,(h) (,3) e(i)xí(i!jk)te(h) ób(gXfg)vi(ed)am(d) (;) Chri(gXd!fg)sto(ev_//hhf//gXghGFE//gXfgFE) (,1) Dó(d)mi(d!efEDe)no.(ed) (::)
+
+== co--scapulis_suis--dominican--id_6971.gabc
+  before: et(g) sub(g) pen(jjv)nis(g) e(h)ius(f) (,4) spe(ixfg/highg)rá(egff)bis:(fe) (:)
+  after:  et(g) sub(g) pen(jjv)nis(g) e(h)ius(f) (,4) spe(iXfg/iXhighg)rá(egff)bis:(fe) (:)
+
+== co--sedebit_dominus--dominican--id_7401.gabc
+  before: Dó(fg)mi(h)nus(gf) Rex(fgf) in(fe) æ(ixgig!hi)tér(fgf)num:(f) (;)
+  after:  Dó(fg)mi(h)nus(gf) Rex(fgf) in(fe) æ(iXgig!hi)tér(fgf)num:(f) (;)
+  before: Dó(fg)mi(f)nus(f) be(f)ne(f)dí(ixfg!hi)cet(h) (,3)
+  after:  Dó(fg)mi(f)nus(f) be(f)ne(f)dí(iXfg!hi)cet(h) (,3)
+
+== co--simile_est--dominican--id_6271--no-alleluia.gabc
+  before: in(fg)vén(gjjk)ta(j) (;) u(j)na(j) pre(j)ti(jh)ó(ixijhi)sa(gh) (,4) mar(d)ga(e)rí(gh)ta,(gh/jgh) (;) de(e)dit(f) óm(g)ni(f)a(e) su(f)a,(efd) (;) et(gh) com(d)pa(g)rá(gh/jh)vit(iyi) e(ghg)am.(g) (::) %%<i>T.P.</i> Al(g)le(ghfg)lú(gh/jhi)ia.(hg) (::)
+  after:  in(fg)vén(gjjk)ta(j) (;) u(j)na(j) pre(j)ti(jh)ó(iXijhi)sa(gh) (,4) mar(d)ga(e)rí(gh)ta,(gh/jgh) (;) de(e)dit(f) óm(g)ni(f)a(e) su(f)a,(efd) (;) et(gh) com(d)pa(g)rá(gh/jh)vit(iYi) e(ghg)am.(g) (::) %%<i>T.P.</i> Al(g)le(ghfg)lú(gh/jhi)ia.(hg) (::)
+
+== co--simon_ioannis--dominican--id_5102--alleluia.gabc
+  before: Io(fh)án(hggfg)nis,(gf) (;) dí(fh)li(hgh)gis(gfg) me(d) plus(exed/ecf) his?(f) (:)
+  after:  Io(fh)án(hggfg)nis,(gf) (;) dí(fh)li(hgh)gis(gfg) me(d) plus(eXed/eXecf) his?(f) (:)
+  before: tu(jhji//hiGF) scis,(f!gh) (,3) Dó(hg/hfg)mi(fe/fgfg)ne,(gf) (;) qui(fd/ef)a(dc) (,1) a(ffeg//ig/hi)mo(fgf) te.(f) (:) Al(d)le(ff)lú(fhggV>)ia.(f) (::)
+  after:  tu(jhji//hiGF) scis,(f!gh) (,3) Dó(hg/hfg)mi(eYfe/fgfg)ne,(gf) (;) qui(fd/ef)a(dc) (,1) a(ffeg//ig/hi)mo(fgf) te.(f) (:) Al(d)le(ff)lú(fhggV>)ia.(f) (::)
+
+== co--surrexit_dominus--dominican--id_7481.gabc
+  before: al(hiHGihiHGgV>)le(gf/exd!ef//deDC,1fdf)lú(fgf)ia.(f) (::)
+  after:  al(hiHGihiHGgV>)le(gf/eXd!ef//eXdeDC,1fdf)lú(fgf)ia.(f) (::)
+
+== co--tanto_tempore--dominican--id_6774.gabc
+  before: (c4) Tan(d)to(fd) tém(f)po(f)re(e!fgffv/ded) *(,1) vó(d)bi(ef)scum(d) sum,(cdc) (;) et(df) non(f) co(f)gno(fd)ví(f)stis(fg) me?(f) (:) Phi(f)líp(f)pe,(e!fgffv/ded) (;) qui(f) vi(gh)det(h) me(ixhg/hih) (;) vi(h)det(g) et(f) Pa(ff)trem,(df) (,4) al(f)le(f)lú(egffv)ia:(fe) (:) non(ffv) cre(dgFE)dis,(ef) (;) qui(d)a(e) e(g!hi)go(h) in(hg) Pa(hj)tre,(jvIH//ivHGh) (;) et(f) Pa(gh)ter(g) in(f) me(evDCd) est?(df) (:) Al(c)le(d)lú(f)ia,(fd) (,1) al(fg)le(gv_//fg/ixhighg)lú(egffv)ia.(fe) (::)
+  after:  (c4) Tan(d)to(fd) tém(f)po(f)re(e!fgffv/ded) *(,1) vó(d)bi(ef)scum(d) sum,(cdc) (;) et(df) non(f) co(f)gno(fd)ví(f)stis(fg) me?(f) (:) Phi(f)líp(f)pe,(e!fgffv/ded) (;) qui(f) vi(gh)det(h) me(iXhg/iXhih) (;) vi(h)det(g) et(f) Pa(ff)trem,(df) (,4) al(f)le(f)lú(egffv)ia:(fe) (:) non(ffv) cre(dgFE)dis,(ef) (;) qui(d)a(e) e(iYg!hi)go(h) in(hg) Pa(hj)tre,(jvIH//ivHGh) (;) et(f) Pa(gh)ter(g) in(f) me(evDCd) est?(df) (:) Al(c)le(d)lú(f)ia,(fd) (,1) al(fg)le(gv_//fg/iXhighg)lú(egffv)ia.(fe) (::)
+
+== co--ultimo_festivitatis--dominican--id_5123.gabc
+  before: (c3) Ul(f)ti(gxegFE/fd)mo(d) *()
+  after:  (c3) Ul(f)ti(gXegFE/fd)mo(d) *()
+  before: fe(f)sti(d)vi(fh)tá(h)tis(hf) di(h!ijIHi)e(ih) (;) di(h)cé(h)bat(gyhg) Ie(f)sus:(g!hif) (:)
+  after:  fe(f)sti(d)vi(fh)tá(h)tis(hf) di(h!ijIHi)e(ih) (;) di(h)cé(h)bat(gYhg) Ie(f)sus:(g!hif) (:)
+  before: Hoc(hf) au(hi)tem(i) di(hi)xit(h) (,6) de(i) Spí(k)ri(jk)tu,(h) (;) quem(h) ac(hg)cep(f)tú(fi)ri(i) e(hihhv)rant(e) (;) cre(f)dén(e!fh)tes(h) (,6) in(gxhf/ghGFE//fgFE) e(d!efEDe)um,(ed) (:)
+  after:  Hoc(hf) au(hi)tem(i) di(hi)xit(h) (,6) de(i) Spí(k)ri(jk)tu,(h) (;) quem(h) ac(hg)cep(f)tú(fi)ri(i) e(hihhv)rant(e) (;) cre(f)dén(e!fh)tes(h) (,6) in(gXhf/gXghGFE//gXfgFE) e(d!efEDe)um,(ed) (:)
+  before: al(df)le(hhv//ij)lú(jiihi)ia,(ih) (;) al(df>)le(ehhf/gxghGFE/fgFE)lú(d!efEDe)ia.(ed) (::)
+  after:  al(df)le(hhv//ij)lú(jiihi)ia,(ih) (;) al(df>)le(ehhf/gXghGFE/gXfgFE)lú(d!efEDe)ia.(ed) (::)
+
+== co--venite_post_me--dominican--id_7007.gabc
+  before: at(j) il(ixjh/ij)li(j) re(j)líc(j)tis(jh) ré(ij)ti(hiHGh)bus(hg) (;) et(gf) na(iygh/jhig)vi(g) (;) se(g)cú(g)ti(h) sunt(geed//geg ) Dó(g)mi(ghg)num.(g) (::)
+  after:  at(j) il(iXjh/iXij)li(j) re(j)líc(j)tis(jh) ré(iXij)ti(iXhiHGh)bus(hg) (;) et(gf) na(iYgh/jhig)vi(g) (;) se(g)cú(g)ti(h) sunt(geed//geg ) Dó(g)mi(ghg)num.(g) (::)
+
+== co--videns_dominus--dominican--id_7057.gabc
+  before: Et(f) pró(ixgi)di(ivHG)it(g) (,3) li(g)gá(g)tis(e) má(gh)ni(f)bus(d) et(f) pé(fg)di(fe)bus,(c) (;) qui(f) fú(g)e(fe)rat(f) qua(f)tri(e)du(f)á(ge)nus(f) (,4) mó(ded)tu(cd!fvEDe)us.(ed) (::)
+  after:  Et(f) pró(iXgi)di(iXivHG)it(g) (,3) li(g)gá(g)tis(e) má(gh)ni(f)bus(d) et(f) pé(fg)di(fe)bus,(c) (;) qui(f) fú(g)e(fe)rat(f) qua(f)tri(e)du(f)á(ge)nus(f) (,4) mó(ded)tu(cd!fvEDe)us.(ed) (::)
+
+== gr--ad_dominum--dominican--id_6295.gabc
+  before: (z0::c3) <sp>V/</sp>. Dó(h)mi(ih)ne,(hhvGF) (,3) (ig//hig//hiHGE/ffv) (;) (fh/ih/gxggv/efe) (:)
+  after:  (z0::c3) <sp>V/</sp>. Dó(h)mi(ih)ne,(hhvGF) (,3) (ig//hig//hiHGE/ffv) (;) (fh/ih/gXggv/efe) (:)
+  before: lí(g!hi)be(hiHFg)ra(gf) (;) á(fh)ni(f)mam(fe) me(fhhv)am(hf//hffv/ded) (:)
+  after:  lí(gXg!hi)be(gXhiHFg)ra(gXgf) (;) á(fh)ni(f)mam(fe) me(fhhv)am(hf//hffv/ded) (:)
+  before: a(d) lá(fd//fvED)(,4)(fd/ef//hhi)bi(h)is(h) (;) i(h)ní(ihhvGF,3ihhvFE//fe/fh//ivHGh)quis,(hg) (;)
+  after:  a(d) lá(fd//fvED)(,4)(fd/ef//hhi)bi(h)is(h) (;) i(h)ní(gYihhvGF,3ihhvFE//fe/fh//ivHGh)quis,(hg) (;)
+  before: et(hhi) a(h) lin(hf//hffd~)gua(ed) *(,4) do(h)ló(h)sa.(ih//ghf/eed) (;) (fd/ef//hhv//ijhhf/gxegFD) (::)
+  after:  et(hhi) a(h) lin(hf//hffd~)gua(ed) *(,4) do(h)ló(h)sa.(ih//ghf/eed) (;) (fd/ef//hhv//ijhhf/gXegFD) (::)
+
+== gr--angelis_suis--dominican--id_5301.gabc
+  before: in(gjjh) óm(jji/jk)ni(jkJH)(,3)(gjh/ij)bus(j) (;) vi(i!jkg)is(gf) tu(fh!jk)is.(ig) (,3) (ivHG/hhv//fhhv) (;) (gjjvHGFE) (,1) (fh/ixivGF//ghghgge) (::)
+  after:  in(gjjh) óm(jji/jk)ni(jkJH)(,3)(gjh/ij)bus(j) (;) vi(i!jkg)is(gf) tu(fh!jk)is.(ig) (,3) (ivHG/hhv//fhhv) (;) (gjjvHGFE) (,1) (fh/iXivGF//ghghgge) (::)
+  before: <sp>V/</sp>. In(g) má(g!hj)ni(j)bus(iyiv_//jkh//jijHG) (;) (ji//j!kli//jkJIH)(jijHG) (;) (jg//jjv//gh//jjvHG/efd) (:)
+  after:  <sp>V/</sp>. In(g) má(g!hj)ni(j)bus(iYiv_//jkh//jijHG) (;) (ji//j!kli//jkJIH)(jijHG) (;) (jg//jjv//gh//jjvHG/efd) (:)
+  before: tu(fh/jk)um.(ig) (,3) (ivHG/hhv//fhhv) (;) (gjjvHGFE) (,1) (fh/ixivGF//ghghgge) (::)
+  after:  tu(fh/jk)um.(ig) (,3) (ivHG/hhv//fhhv) (;) (gjjvHGFE) (,1) (fh/iXivGF//ghghgge) (::)
+
+== gr--beata_gens--dominican--id_7138.gabc
+  before: in(f) he(d)re(e)di(f)tá(ghgh/ixijiihi)tem(ih) (;) si(h)bi.(ghGE) (,4) (fg//fgFD) (;) (fh//ghGE) (,4) (fg//fgFD) (::)
+  after:  in(f) he(d)re(e)di(f)tá(ghgh/iXijiihi)tem(iXih) (;) si(h)bi.(ghGE) (,4) (fg//fgFD) (;) (fh//ghGE) (,4) (fg//fgFD) (::)
+  before: <sp>V/</sp>. Ver(dh)bo(h) Dó(hjhhg//hvGF)(;)(ixhiHG//hiHG//hi)mi(h)ni(hv_//jvHG) (;) (hjjh/jjvIH/jggf) (;) cæ(ixhkj//kvJHi)li(h) (,3) fir(hV>)má(hj)ti(g) sunt:(fh/jh//iih) (:)
+  after:  <sp>V/</sp>. Ver(dh)bo(h) Dó(hjhhg//hvGF)(;)(iXhiHG//iXhiHG//iXhi)mi(h)ni(hv_//jvHG) (;) (hjjh/iYjjvIH/jggf) (;) cæ(iXhkj//iXkvJHi)li(h) (,3) fir(hV>)má(hj)ti(g) sunt:(fh/jh//iXiih) (:)
+  before: o(dc//fg/hgh)(,3)(jk//jjvHGF/ixg!hihhV>)mnis(hg) *(;)
+  after:  o(dc//fg/hgh)(,3)(jk//jjvHGF/iXg!hihhV>)mnis(hg) *(;)
+
+== gr--benedictus_es--dominican--id_5268.gabc
+  before: Dó(ixi)mi(i)ne,(hg//hiHF) (,4) (ghFD//eddc) (,4) (fg/hggf) (:)
+  after:  Dó(iXi)mi(iXi)ne,(hg//iXhiHF) (,4) (ghFD//eddc) (,4) (fg/hggf) (:)
+  before: qui(jjv) in(kjjh~)tu(jk)é(j)ris(jh/ixivHG//ivHG) (,3) (kv_//jkj//gh/ijiih) (;) a(jh/i!jk)býs(jkJHi)sos,(ih) (:)
+  after:  qui(jjv) in(kjjh~)tu(jk)é(j)ris(jh/iXivHG//iXivHG) (,3) (kv_//jkj//gh/iXijiih) (;) a(jh/iXi!jk)býs(iXjkJHi)sos,(iXih) (:)
+  before: et(g) se(h!ij)des(ih) su(ixjiih)per(gf) (,3) Ché(hg)ru(iyjkijh)bim.(hv_//fhghggf)
+  after:  et(g) se(iXh!ij)des(iXih) su(iXjiih)per(gf) (,3) Ché(hg)ru(iYjkijh)bim.(hv_//fhghggf)
+  before: (z0::c3) <sp>V/</sp>. Be(d)ne(d)dí(d)ci(f)te(hhvGF//hvGE/ffv) (;) (d!ef/gxgvFE//fvEDe) (;) (fh//ihih//ijh) (;) De(ih//kkh/ih,6kkvIH)um(hg//hvGFgf) cæ(hi/jk)li,(ih) (:)
+  after:  (z0::c3) <sp>V/</sp>. Be(d)ne(d)dí(d)ci(f)te(hhvGF//hvGE/ffv) (;) (d!ef/gXgvFE//fvEDe) (;) (fh//ihih//ijh) (;) De(ih//kkh/ih,6kkvIH)um(gXhg//gXhvGFgf) cæ(hi/jk)li,(ih) (:)
+  before: qui(gxfg)a(fe) fe(gxfg)cit(fe) vo(d)bí(dfED/ed)scum(d) *(;)
+  after:  qui(gXfg)a(fe) fe(gXfg)cit(fe) vo(d)bí(dfED/ed)scum(d) *(;)
+  before: mi(d)se(d)ri(d)cór(dfED)di(ef)am(f) (,4) su(fhGFh)am.(hhffv//dfefeed) (::)
+  after:  mi(d)se(d)ri(d)cór(dfED)di(ef)am(f) (,4) su(gXfhGFh)am.(hhffv//dfefeed) (::)
+
+== gr--benedictus_qui_venit--dominican--id_5124.gabc
+  before: De(hhvGF)us(hhv) (,3) Dó(hg/h!ij)mi(hvGF)nus(fv_//hvED//effe) (;) et(f) il(h)lú(h)xit(gh) no(f)bis.(fe/gxfgED) (,1) (efe//fhffv/ded) (::)
+  after:  De(hhvGF)us(hhv) (,3) Dó(hg/h!ij)mi(hvGF)nus(fv_//hvED//effe) (;) et(f) il(h)lú(h)xit(gh) no(f)bis.(fe/gXfgED) (,1) (efe//fhffv/ded) (::)
+  before: <sp>V/</sp>. A(df) Dó(h)mi(h)no(ih//hhfh) (,3)(ijh/ijIH)(,3)(ijHF)(,3)(hhvFD)(;)(fd//fvED)(,1)(fd//ef//hhv//ig/hf//hi//kkh)(;) fa(fh/ihhf)ctum(hf/hhe/fd) est(d) (:)
+  after:  <sp>V/</sp>. A(df) Dó(h)mi(h)no(ih//hhfh) (,3)(ijh/ijIH)(,3)(ijHF)(,3)(hhvFD)(;)(fd//fvED)(,1)(fd//ef//hhv//gYig/hf//hi//kkh)(;) fa(fh/ihhf)ctum(hf/hhe/fd) est(d) (:)
+  before: in(h) ó(h)cu(h)lis(h) no(ihhf)stris.(hf//hhf) (,1) (d!ef//hhv//ijhhf/gxegFD) (::)
+  after:  in(h) ó(h)cu(h)lis(h) no(ihhf)stris.(hf//hhf) (,1) (d!ef//hhv//ijhhf/gXegFD) (::)
+
+== gr--bonum_est_confidere--dominican--id_7119.gabc
+  before: con(f)fí(ixg!hi)de(g)re(fgFD) (;) in(d) Dó(dgf//gh)mi(g)no,(g!hig//ffd//fggf) (:)
+  after:  con(f)fí(iXg!hi)de(g)re(fgFD) (;) in(d) Dó(dgf//gh)mi(g)no,(iXg!hig//ffd//fggf) (:)
+  before: quam(ixhih) con(hV>)fí(hj)de(jjh)re(hv_//fhg//hiHG//ffv//hvGF/gf) (;) in(fg) hó(g)mi(gffv)ne.(dfc) (;) (fhg//jkjjh) (,3) (fhghggf)
+  after:  quam(iXhih) con(hV>)fí(hj)de(jjh)re(hv_//fhg//iXhiHG//ffv//hvGF/gf) (;) in(fg) hó(g)mi(gffv)ne.(dfc) (;) (fhg//jkjjh) (,3) (fhghggf)
+  before: (z0::c3) <sp>V/</sp>. Bo(d)num(f) est(fh//ihih//ivFD) (,4) (fh!ivFD) (;) (gxfhggv//fh//ihih//ivFD//edd//fh//ijh) (:)
+  after:  (z0::c3) <sp>V/</sp>. Bo(d)num(f) est(fh//ihih//ivFD) (,4) (fh!ivFD) (;) (gXfhggv//fh//ihih//ivFD//edd//fh//ijh) (:)
+  before: spe(h)rá(h)re(hg) in(i!jk) Dó(ih)mi(h)no,(hg//ih) (,3) (jvIHG/hf) (:)
+  after:  spe(h)rá(h)re(gYhg) in(i!jk) Dó(ih)mi(h)no,(hg//ih) (,3) (jvIHG/hf) (:)
+
+== gr--bonum_est_confiteri--dominican--id_6112.gabc
+  before: et(jjv) psál(h!jk)le(jk)re(j) (;) nó(hj/kjk)mi(j)ni(ij) tu(hgh/jjv//kvJI)o(j) (;) Al(j)tís(jkJH//jkjk)si(ji)me.(jjh) (;) (jjh//f!gh//jjv/kljjh/ixgiHF)
+  after:  et(jjv) psál(h!jk)le(jk)re(j) (;) nó(hj/kjk)mi(j)ni(ij) tu(hgh/jjv//kvJI)o(j) (;) Al(j)tís(jkJH//jkjk)si(ji)me.(jjh) (;) (jjh//f!gh//jjv/kljjh/iXgiHF)
+  before: (z0::c3) <sp>V/</sp>. Ad(f) an(fV>)nun(d)ti(f)án(h!ijh)dum(h) (,3) ma(h)ne(ihhe) (;) (hih//ihhe) (;) (hi//klKI//jvHF) (;) (hg//ijh) (,3) (jvIH//jvIH//hvGF) (:)
+  after:  (z0::c3) <sp>V/</sp>. Ad(f) an(fV>)nun(d)ti(f)án(h!ijh)dum(h) (,3) ma(h)ne(ihhe) (;) (hih//ihhe) (;) (hi//klKI//jvHF) (;) (gyhg//ijh) (,3) (jvIH//jvIH//hvGF) (:)
+  before: per(hhv) no(hiHF//hihi)ctem.(hf) (;) (hhf//d!ef//hhv//ijhhf/gxegFD) (::)
+  after:  per(hhv) no(hiHF//hihi)ctem.(hf) (;) (hhf//d!ef//hhv//ijhhf/gXegFD) (::)
+
+== gr--christus_factus_est--dominican--id_6737.gabc
+  before: mor(iXfh/iV>)tem(gj!kv) au(j)tem(iXjh!ijIHG/hiHG) cru(ff)cis.(fc) (;) (f!ghGF eg!hv fhghggf)
+  after:  mor(iXfh/iXiV>)tem(gj!kv) au(j)tem(iXjh!ijIHG/iXhiHG) cru(ff)cis.(fc) (;) (f!ghGF eg!hv fhghggf)
+  before: (z0::c3) <sp>V/</sp>. Prop(d)ter(d) quod(d) et(fV>) De(eh)us(h) (;) ex(h)al(h)tá(h)vit(h) il(h)lum,(ihhe) (,3) (hih//ihhe) (;) (hi//klKI//jvHF) (;) (hg//ijh) (,3) (jvIH//jvIH//hvGF) (:)
+  after:  (z0::c3) <sp>V/</sp>. Prop(d)ter(d) quod(d) et(fV>) De(eh)us(h) (;) ex(h)al(h)tá(h)vit(h) il(h)lum,(ihhe) (,3) (hih//ihhe) (;) (hi//klKI//jvHF) (;) (gyhg//ijh) (,3) (jvIH//jvIH//hvGF) (:)
+
+== gr--convertere--dominican--id_6922.gabc
+  before: Dó(dgf//gh)mi(g)ne,(ixgh/ig//ffd//fggf) (;) a(h)li(jj)quán(j)tu(iyji)lum:(hgj//klkkj) (:)
+  after:  Dó(dgf//gh)mi(g)ne,(iXgh/iXig//ffd//fggf) (;) a(h)li(jj)quán(j)tu(iYji)lum:(hgj//klkkj) (:)
+  before: et(j) de(ixhi)pre(hg)cá(hjjk)re(j) (;) su(jk)per(jh) ser(jhi)vos(gh) (,4) tu(gf)os.(fh//giHF) (;) (fhgj//jjhhv//fhghggf)
+  after:  et(j) de(iXhi)pre(hg)cá(hjjk)re(j) (;) su(jk)per(jh) ser(iXjhi)vos(gh) (,4) tu(gf)os.(fh//iXgiHF) (;) (fhgj//jjhhv//fhghggf)
+  before: re(h)fú(ih//kvv/hih//kkvIH)gi(hg//hvGFg)um(gf) (;) fa(hi/jk)ctus(ih) es(h) (,3) no(gxfgFE)(,4)(fgFD)(,1)(dfED/ed)bis:(d) *(:)
+  after:  re(h)fú(ih//kvv/hih//kkvIH)gi(hg//hvGFg)um(gf) (;) fa(hi/jk)ctus(ih) es(h) (,3) no(gXfgFE)(,4)(gXfgFD)(,1)(dfED/ed)bis:(d) *(:)
+
+== gr--custodi_me--dominican--id_6572.gabc
+  before: me,(ffv//egFE//fvEDed) (;) Dó(dfe//fg)mi(fvEDe)ne,(dv_//cd/fd//ffvDC) (;) (fgffd//fd//e!fgddc) (;) ut(fg) pu(f)píl(fhgh)lam(ixhihhg) (,4) ó(f)cu(fvED)li:(df!gvFED) (,4) (fgfgFED) (:)
+  after:  me,(ffv//egFE//fvEDed) (;) Dó(dfe//fg)mi(fvEDe)ne,(dv_//cd/fd//ffvDC) (;) (fgffd//fd//e!fgddc) (;) ut(fg) pu(f)píl(fhgh)lam(iXhihhg) (,4) ó(f)cu(fvED)li:(df!gvFED) (,4) (fgfgFED) (:)
+  before: pró(fd//fg/hgh)te(hg/ffD)(,4)(ffv/ixhiGF//hvGF)ge(gffvDC) (;) (ffc//fgfg) me.(hg/hiGF) (;) (fg/hgh) (,3) (jvHG//hvFD//ffv/ded) (::)
+  after:  pró(fd//fg/hgh)te(hg/ffD)(,4)(ffv/iXhiGF//hvGF)ge(gffvDC) (;) (ffc//fgfg) me.(hg/iXhiGF) (;) (fg/hgh) (,3) (jvHG//hvFD//ffv/ded) (::)
+  before: <sp>V/</sp>. De(cd) vul(dh!iv)tu(h) tu(h)o(hg//hhg) (;) (hhgh//jjh//jjvIH/jggf) (:)
+  after:  <sp>V/</sp>. De(cd) vul(iYdh!iv)tu(h) tu(h)o(hg//hhg) (;) (hhgh//jjh//jjvIH/jggf) (:)
+  before: ó(hj)cu(hf)li(g) tu(hf/gh//jijh)(;)(jjvHG/ixhiGF)(,4)(ghFDf)(;)(eg/hgh)i(hf/hig//ffv/ded) (:)
+  after:  ó(hj)cu(hf)li(g) tu(hf/gh//jijh)(;)(jjvHG/iXhiGF)(,4)(ghFDf)(;)(eg/hgh)i(hf/iXhig//ffv/ded) (:)
+  before: ví(dfED//fvED)(,1)(de/fg!hv//jvIHhgh)(;)(ixfh!ivGFE)(,4)(fg/hiHG)de(hg)ant(g)  *(:)
+  after:  ví(dfED//fvED)(,1)(de/fg!hv//iYjvIHhgh)(;)(iXfh!ivGFE)(,4)(fg/iXhiHG)de(hg)ant(g)  *(:)
+
+== gr--diffusa_est--vatican.gabc
+  before: (c4) Dif(d)fú(ff)sa(fg) est(ghghfff) *(//) grá(gv_//fhg)ti(ghg)a(g) (;) in(g) lá(gh/ji)bi(jj)is(jvHG) tu(ig/hjjjh)(;)(kljjvIH)is:(hjh!iwjjvIHih) (:) pro(h!jj)pté(kjk)re(jhj)a(jjjhivHGhg) (;) be(f)ne(gh)dí(h!iwj)xit(gf) te(fd!gv) De(gffvED)us(dfddc) (:) in(ffgffc/ff/ghFEf) æ(ixf!gwhg/hih)tér(gf/ghggf)num.(hf/hiGFf fhg/hggf)
+  after:  (c4) Dif(d)fú(ff)sa(fg) est(ghghfff) *(//) grá(gv_//fhg)ti(ghg)a(g) (;) in(g) lá(gh/ji)bi(jj)is(jvHG) tu(ig/hjjjh)(;)(kljjvIH)is:(hjh!iwjjvIHih) (:) pro(h!jj)pté(kjk)re(jhj)a(jjjhivHGhg) (;) be(f)ne(gh)dí(h!iwj)xit(gf) te(fd!gv) De(gffvED)us(dfddc) (:) in(ffgffc/ff/ghFEf) æ(iXf!gwhg/iXhih)tér(gf/ghggf)num.(hf/iXhiGFf fhg/hggf)
+  before: (z0::c3) <sp>V/</sp>. Pro(d)pter(d) ve(d)ri(fh)tá(hvhihhfh)(;)(df!hvv//hihhfh//gh/ihi)tem,(hh) (;) et(d) man(d)su(d)e(fe)tú(eh)di(h)nem,(ih) (;) (hhh/ihhg/i/jiih/j/kjjh/i/jiig/h/ihh//fh//ghFEed) (;) et(d) iu(d)stí(fdfED//fd/ef!gwhhi)ti(h)am:(hi!kvvhih) (:) et(f) de(fi)dú(i)cet(ih/jki/hhf/hh/ijHGh) te(h) (;) mi(h)ra(h)bí(ih//ghGFih//hhhvFEfe//f!hhivHGh)li(h)ter(h) *(;) déx(hh)te(h)ra(h) tu(ihhf/hh/ijHG)a.(hhhf//hhhf/hhf) (;) (de/f!hh/ijghf//gxegFD) (::)
+  after:  (z0::c3) <sp>V/</sp>. Pro(d)pter(d) ve(d)ri(fh)tá(hvhihhfh)(;)(df!hvv//hihhfh//gygh/ihi)tem,(hh) (;) et(d) man(d)su(d)e(fe)tú(eh)di(h)nem,(ih) (;) (hhh/ihhg/i/jiih/j/kjjh/i/jiig/h/ihh//fh//ghFEed) (;) et(d) iu(d)stí(fdfED//fd/ef!gwhhi)ti(h)am:(hi!kvvhih) (:) et(f) de(fi)dú(i)cet(ih/jki/hhf/hh/ijHGh) te(h) (;) mi(h)ra(h)bí(ih//ghGFih//hhhvFEfe//f!hhivHGh)li(h)ter(h) *(;) déx(hh)te(h)ra(h) tu(ihhf/hh/ijHG)a.(hhhf//hhhf/hhf) (;) (de/f!hh/ijghf//gXegFD) (::)
+
+== gr--dilexisti--dominican.gabc
+  before: (c4) Di(c)le(dc)xí(cg)sti(gv_//ffddc) *(//) iu(c)stí(cgfg//hjh//ij)ti(ghg)am,(g) (:) et(f) o(gh)dí(hj/kjk)sti(kj) i(gh)ni(h)qui(hjh)tá(g)tem.(fg/hffd//ggfg/jhhg) (::) <sp>V/</sp>. Prop(gf)té(gf)re(hj)a(jv_//jvHG//hjjv//lvKJI//jg) (;) un(gh)xit(hg) te(g) De(gf/ghffd)us,(d) (,1) De(ggv)us(g) tu(ghg)us,(g) (;) ó(g)le(fg)o(ggvED//eg//hvGF//g) *(;) læ(gf)tí(gf)ti(hj)æ.(jki/jhhg/ixhiGF) (,3) (hjhjg/hhg) (::)
+  after:  (c4) Di(c)le(dc)xí(cg)sti(gv_//ffddc) *(//) iu(c)stí(cgfg//hjh//ij)ti(ghg)am,(g) (:) et(f) o(gh)dí(hj/kjk)sti(kj) i(gh)ni(h)qui(hjh)tá(g)tem.(fg/hffd//ggfg/jhhg) (::) <sp>V/</sp>. Prop(gf)té(gf)re(hj)a(jv_//jvHG//hjjv//lvKJI//jg) (;) un(gh)xit(hg) te(g) De(gf/ghffd)us,(d) (,1) De(ggv)us(g) tu(ghg)us,(g) (;) ó(g)le(fg)o(ggvED//eg//hvGF//g) *(;) læ(gf)tí(gf)ti(hj)æ.(jki/jhhg/iXhiGF) (,3) (hjhjg/hhg) (::)
+
+== gr--dispersit--dominican--id_5366.gabc
+  before: de(hf/hhvFE//ge/fg)dit(f) (;) pau(f)pé(hf/h!ij)ri(hvGF)bus:(fegxgvFE) (:)
+  after:  de(hf/hhvFE//ge/fg)dit(f) (;) pau(f)pé(hf/h!ij)ri(hvGF)bus:(fegXgvFE) (:)
+  before: iu(e)stí(ed//fef)ti(f)a(f) (,4) e(fd/ef//hhvFE//fhhv/if)ius(f) (;) ma(fe/hji)net(ig/hf) (;) in(f) sǽ(hf//hif//ij)cu(h)lum(fh//ghFEf) (;) sǽ(d!ef//hvGFg//ef)cu(hf/hi)li.(iv_//hi/jvIHGF//ghf) (::)
+  after:  iu(e)stí(ed//fef)ti(f)a(f) (,4) e(fd/ef//hhvFE//fhhv/if)ius(f) (;) ma(fe/hji)net(gYig/hf) (;) in(f) sǽ(hf//hif//ij)cu(h)lum(fh//ghFEf) (;) sǽ(d!ef//hvGFg//ef)cu(hf/hi)li.(iv_//hi/jvIHGF//ghf) (::)
+
+== gr--dominabitur--dominican--id_7398.gabc
+  before: om(f)nes(hg) re(hih)ges(hf) ter(fe)ræ:(efd) (,1)(fe/gxfgFE//ddv//fvED/ed) (:)
+  after:  om(f)nes(hg) re(hih)ges(hf) ter(fe)ræ:(efd) (,1)(fe/gXfgFE//ddv//fvED/ed) (:)
+  before: sér(f)vi(dz)ent(efe//ffe) *(/) e(fhGFh)i.(ihhffv//dfefeed) (::)
+  after:  sér(f)vi(dz)ent(efe//ffe) *(/) e(gYfhGFh)i.(ihhffv//dfefeed) (::)
+
+== gr--domine_dominus_noster--dominican--id_6622.gabc
+  before: quam(ixhih) ad(hg~)mi(gj)rá(j)bi(ixi!jkJIHi)le(ih) (;) est(fh) no(h)men(gf!ghGFg) tu(ghg)um(g) (;) in(h) u(hg)ni(gj)vér(j)sa(jh/ixijIHG//hiHG) (,3) ter(fgf)ra.(f!hj) (;) (f!hj//jvIG) (,4) (fhghggf)
+  after:  quam(iXhih) ad(hg~)mi(gj)rá(j)bi(iXi!jkJIHi)le(iXih) (;) est(fh) no(h)men(gf!ghGFg) tu(ghg)um(g) (;) in(h) u(hg)ni(gj)vér(j)sa(jh/iXijIHG//iXhiHG) (,3) ter(fgf)ra.(f!hj) (;) (f!hj//iYjvIG) (,4) (fhghggf)
+
+== gr--domine_refugium--dominican--id_6881.gabc
+  before: (c3) Dó(egf)mi(f)ne,(f) *() re(f)fú(hf/hhvFE//gef)gi(gf)um(f) (;) fa(hf//h!ij)ctus(hvGF) es(fe/gxgvFE) (,1) no(ed//fef)bis:(fd/ef) (;) (hhvFE//fh/ihhv/fgf) (:)
+  after:  (c3) Dó(egf)mi(f)ne,(f) *() re(f)fú(hf/hhvFE//gef)gi(gf)um(f) (;) fa(hf//h!ij)ctus(hvGF) es(fe/gXgvFE) (,1) no(ed//fef)bis:(fd/ef) (;) (hhvFE//fh/ihhv/gYfgf) (:)
+
+== gr--dulcis_et_rectus--dominican--id_5058.gabc
+  before: (c4) Dul(ixdh!ivHG/fhg/hi)cis(h) *()
+  after:  (c4) Dul(iXdh!ivHG/fhg/iXhi)cis(h) *()
+  before: et(h/jj/kvJH) (,3) (giHGh) re(f!ghg)ctus(h) (;) Dó(ghGE/fgf/gh)mi(d!efd)nus,(d) (:)
+  after:  et(h/jj/kvJH) (,3) (iXgiHGh) re(f!ghg)ctus(h) (;) Dó(ghGE/fgf/gh)mi(d!efd)nus,(d) (:)
+  before: prop(dfd)ter(ddc) hoc(ded) (;) le(dh)gem(hg) da(gj)bit(jj) de(jkj)lin(ji/jvIH/iij)quén(g)ti(gh!ij)bus(ih) (;) in(fh) vi(ixhg/jjvHG/hig)a.(efd/fh//ghGE/fg//fgFD) (::)
+  after:  prop(dfd)ter(ddc) hoc(ded) (;) le(dh)gem(hg) da(gj)bit(jj) de(jkj)lin(iYji/jvIH/iij)quén(g)ti(gh!ij)bus(ih) (;) in(fh) vi(iXhg/jjvHG/iXhig)a.(efd/fh//ghGE/fg//fgFD) (::)
+  before: <sp>V/</sp>. Dí(dh)ri(h)get(h) man(h)su(hg)é(h)tos(hjHGF) (,1) (eg/hgh/fgFD) (;) (cd/fd//cd/ff/gh!ijIH) (;) in(h) iu(h)dí(h)ci(h)o,(hjHGh/jjh/jjvIH/jggf) (:)
+  after:  <sp>V/</sp>. Dí(dh)ri(h)get(h) man(h)su(hg)é(h)tos(hjHGF) (,1) (eg/hgh/fgFD) (;) (cd/fd//cd/ff/iYgh!ijIH) (;) in(h) iu(h)dí(h)ci(h)o,(hjHGh/jjh/jjvIH/jggf) (:)
+  before: do(hkkj)cé(jlKJ/kjjh)bit(ih) (;) mi(ixhv_//fhg/hiGF//gf/ghf//ffd!efef)tes(ed) *(;) vi(d/ff)as(gf)
+  after:  do(hkkj)cé(jlKJ/kjjh)bit(ih) (;) mi(iXhv_//fhg/iXhiGF//gf/ghf//ffd!efef)tes(ed) *(;) vi(d/ff)as(gf)
+
+== gr--ecce_quam_bonum_v_sicut--dominican--id_6309.gabc
+  before: (c4) Ec(ixdh!ivHG//fhg//hi)ce(h) *(;)
+  after:  (c4) Ec(iXdh!ivHG//fhg//iXhi)ce(h) *(;)
+  before: ha(h)bi(jj)tá(jkj)re(jijIH/ij) fra(gh/ij)tres(ih) (;) in(fh) u(hg//jjvHG//hf)num.(dec) (;) (fhg//hvGE//fg//fgFD) (::)
+  after:  ha(h)bi(jj)tá(jkj)re(iYjijIH/ij) fra(gh/ij)tres(ih) (;) in(fh) u(hg//jjvHG//hf)num.(dec) (;) (fhg//hvGE//fg//fgFD) (::)
+  before: quod(hk) de(kj)scén(jv_//lvKJ//kjjh~)dit(ixih) (;) in(fh) bar(hv_//fhg//hiGF/gf/gh//ffd//efef)bam,(ed) *(;)
+  after:  quod(hk) de(kj)scén(jv_//lvKJ//kjjh~)dit(iXih) (;) in(fh) bar(hv_//fhg//iXhiGF/gf/gh//ffd//efef)bam,(ed) *(;)
+
+== gr--ego_dixi--vatican.gabc
+  before: (c4) E(ffg)go(f) *() di(f)xi:(ixfe/g!hwi) Dó(gf)mi(gf)ne,(fg) (;) (d!ff/ge/fgd/eddc) (;) mi(f)se(fdf)ré(fdf/efd/ec)re(d) (,1) me(fg)i:(ghg//jjh/jggf) (:) sa(f)na(g) á(h)ni(gf)mam(gf//gh!jjvHG) me(hg/hf/fgf)am,(fg) (;) (d!ff/ge/fgd/eddc) (:) quó(f)ni(fd)am(f) pec(ghg)cá(h)vi(ixhgiHG) (,3) ti(gf/hgh)bi.(hf) (;z) (gh!jvvHG/h!iwj/kjj/hih) (;) (fg/h!jj/klijh//ixgiHF) (z0::c3) <sp>V/</sp>. Be(d)á(df!hh/ijh)tus(h) (,3) qui(gyhg) in(i!jwk)tél(ih)li(h)git(hvv//ih//jvIHG/hf) (;) su(hh)per(h) e(h)gé(ih/ijh ih/ijij//hi/jij)num(jh/jki/hhf) (;) et(f) páu(hf/hhh)pe(h)rem:(hf!gwh!iv//hi/jh/h/iih) (:) in(hh) di(h)e(hi) ma(ivHGE//fhGE/fh)(;)(gi!jvHF)la(fhFE/fhhf//hvvGF/heed) (:) li(d)be(ef)rá(f)bit(f) e(f/hvGFg)um(ef) *() Dó(hf)mi(hi)nus.(ijHG/hi) (,3) (e!fh/hjIHGF/gwhf) (::)
+  after:  (c4) E(ffg)go(f) *() di(f)xi:(iXfe/iXg!hwi) Dó(gf)mi(gf)ne,(fg) (;) (d!ff/ge/fgd/eddc) (;) mi(f)se(fdf)ré(fdf/efd/ec)re(d) (,1) me(fg)i:(ghg//jjh/jggf) (:) sa(f)na(g) á(h)ni(gf)mam(gf//gh!jjvHG) me(hg/hf/fgf)am,(fg) (;) (d!ff/ge/fgd/eddc) (:) quó(f)ni(fd)am(f) pec(ghg)cá(h)vi(iXhgiHG) (,3) ti(gf/hgh)bi.(hf) (;z) (gh!jvvHG/iYh!iwj/kjj/hih) (;) (fg/h!jj/klijh//iXgiHF) (z0::c3) <sp>V/</sp>. Be(d)á(df!hh/ijh)tus(h) (,3) qui(gyhg) in(i!jwk)tél(ih)li(h)git(hvv//ih//jvIHG/hf) (;) su(hh)per(h) e(h)gé(ih/ijh ih/ijij//hi/jij)num(jh/jki/hhf) (;) et(f) páu(hf/hhh)pe(h)rem:(hf!gwh!iv//hi/jh/h/iih) (:) in(hh) di(h)e(hi) ma(ivHGE//fhGE/fh)(;)(gi!jvHF)la(fhFE/fhhf//hvvGF/heed) (:) li(d)be(ef)rá(f)bit(f) e(f/hvGFg)um(ef) *() Dó(hf)mi(hi)nus.(ijHG/hi) (,3) (e!fh/hjIHGF/gwhf) (::)
+
+== gr--eripe_me_domine--dominican--id_5344.gabc
+  before: do(hj)ce(ji) me(jijh) (,6) fá(jhjg)ce(fg)re(ghg/ixhiHG/hffe) (;) vo(ef)lun(dg)tá(hv/iygh/jij)tem(h) (,6) (gjjggf) (;) tu(fh/jk)am.(ig) (,3) (ivHG/hhv//fhhv) (,3) (gjjvHGFE) (;) (ixfh/ivGF//ghghgge) (::)
+  after:  do(hj)ce(ji) me(jijh) (,6) fá(jhjg)ce(fg)re(ghg/iXhiHG/hffe) (;) vo(ef)lun(dg)tá(hv/iYgh/jij)tem(h) (,6) (gjjggf) (;) tu(fh/jk)am.(ig) (,3) (ivHG/hhv//fhhv) (,3) (gjjvHGFE) (;) (iXfh/iXivGF//ghghgge) (::)
+  before: <sp>V/</sp>. Li(g)be(g)rá(g)tor(hj) me(j)us,(iyi!jkh//jijHG) (;) (ji//j!kli//jkJIH//jijHG) (;) (jg/jjv//gh//jjvHG//efd) (:)
+  after:  <sp>V/</sp>. Li(g)be(g)rá(g)tor(hj) me(j)us,(iYi!jkh//jijHG) (;) (ji//j!kli//jkJIH//jijHG) (;) (jg/jjv//gh//jjvHG//efd) (:)
+  before: de(ji) gén(jk)ti(j//lvKJIj)bus(ji) (,6) i(ij)ra(j)cún(jij//ikj/ijh)dis:(h) (;) (gh//jjvHG/hh/ixgiHG//hffe) (:)
+  after:  de(ji) gén(jk)ti(j//lvKJIj)bus(ji) (,6) i(ij)ra(j)cún(jij//ikj/ijh)dis:(h) (;) (gh//jjvHG/hh/iXgiHG//hffe) (:)
+  before: ab(e!fg) in(g)sur(gh)gén(hV>)ti(gv_//jh/ij)bus(j) (;) in(jk) me(jijIH//ivHG//hvFE) (;) ex(e!fg)al(gh)tá(hg)bis(gjh/ij) me:(j) (:)
+  after:  ab(e!fg) in(g)sur(gh)gén(hV>)ti(gv_//jh/iYij)bus(j) (;) in(jk) me(jijIH//ivHG//hvFE) (;) ex(e!fg)al(gh)tá(hg)bis(gjh/ij) me:(j) (:)
+  before: e(e!fg)rí(hg)pi(hjh/ij)es(j) me.(jvIH//jvIG) (;) (hhv//f!gh/ixgiHG//hffe) (::)
+  after:  e(e!fg)rí(hg)pi(hjh/ij)es(j) me.(jvIH//jvIG) (;) (hhv//f!gh/iXgiHG//hffe) (::)
+
+== gr--esto_mihi--dominican--id_5683.gabc
+  before: ut(d) sal(fd//ffv)vum(cd) me(ffv) fá(hhghhv)(;)(g!hiGF/hhv//f!gh//jjv)ci(j)as.(jki/jh) (;) (f!gh//jjv//kljjh/ixgiHF)
+  after:  ut(d) sal(fd//ffv)vum(cd) me(ffv) fá(hhghhv)(;)(g!hiGF/hhv//f!gh//jjv)ci(j)as.(jki/jh) (;) (f!gh//jjv//kljjh/iXgiHF)
+
+== gr--ex_sion_species--dominican--id_6456.gabc
+  before: <sp>V/</sp>. Con(d)gre(f)gá(hf//hhfh//hhv//jvIH/ih)(;)(hhf//gxgvFE//fvED)(fv_//hhvFEf)te(f) (;) il(fh)li(gxhg) san(f!gh)ctos(efd) (,1)(fe/fgFE) e(de)ius:(d) (:)
+  after:  <sp>V/</sp>. Con(d)gre(f)gá(hf//hhfh//hhv//jvIH/ih)(;)(hhf//gXgvFE//fvED)(fv_//hhvFEf)te(f) (;) il(fh)li(gXhg) san(gXf!gh)ctos(efd) (,1)(fe/gXfgFE) e(de)ius:(d) (:)
+  before: qui(d) or(e)di(f)na(gyhg//he)vé(fhhv)runt(hih//ghFE) (,3)(hih//ghFE) (;) (fhg//hiHF)(,3)(hg//hif)(,3)(hg//e!fggf) (:)
+  after:  qui(d) or(e)di(f)na(gYhg//he)vé(fhhv)runt(hih//ghFE) (,3)(hih//ghFE) (;) (fhg//hiHF)(,3)(hg//hif)(,3)(hg//e!fggf) (:)
+  before: te(f!hi)sta(gxhg)mén(f!gh)tum(ed) e(fd//fvED//fd/ef//hhi)ius(gyhg//ijIHG/hvGF) *(;)
+  after:  te(f!hi)sta(gXhg)mén(gXf!gh)tum(ed) e(fd//fvED//fd/ef//hhi)ius(gYhg//ijIHG/hvGF) *(;)
+  before: su(f!hi)per(h) sa(fhhv)cri(ef)fí(hfhe)ci(d)a.(gxdv_//egf) (,3)(ghggvED//efeed) (::)
+  after:  su(f!hi)per(h) sa(fhhv)cri(ef)fí(hfhe)ci(d)a.(gXdv_//gXegf) (,3)(gXghggvED//efeed) (::)
+
+== gr--exaltabo_te--dominican--id_5837.gabc
+  before: nec(hj) de(jkjji)le(jh)ctá(hj)sti(jjvHG) (;) i(hg/hj)ni(hg//h!ij)mí(hvGF/gh)cos(hg) (,4) me(ixhiGFgh)(;)(jjh//kjkJH/iygjh/ij)os(j) (;) su(jk)per(ki/jvHGF) (,3) (fh/jk>) me.(ig) (;) (ivHG/hhv//fhhv) (,3) (gjjvHGFE) (;) (ixfh/ivGF//ghghgge) (::)
+  after:  nec(hj) de(jkjji)le(jh)ctá(hj)sti(jjvHG) (;) i(hg/hj)ni(hg//h!ij)mí(hvGF/gh)cos(hg) (,4) me(iXhiGFgh)(;)(jjh//kjkJH/iYgjh/ij)os(j) (;) su(jk)per(ki/jvHGF) (,3) (fh/jk>) me.(ig) (;) (ivHG/hhv//fhhv) (,3) (gjjvHGFE) (;) (iXfh/iXivGF//ghghgge) (::)
+  before: De(iyij)us(h) me(hjjvHG//igh)us,(hjji//jki//kvJIH//jvIH) (;) (jjki/jvHG//jh/ihhg) (:)
+  after:  De(iYij)us(h) me(hjjvHG//igh)us,(hjji//jki//kvJIH//jvIH) (;) (jjki/jvHG//jh/ihhg) (:)
+  before: Dó(jjvHG//h!iji,3dg//hjij)(;)(hjjvHG/hj)mi(j//jvHGh)ne,(hv_//ixgiHG/hffe) (:)
+  after:  Dó(jjvHG//h!iji,3dg//hjij)(;)(hjjvHG/hj)mi(j//jvHGh)ne,(hv_//iXgiHG/hffe) (:)
+  before: ab(ff)stra(dge)xí(gh//gh!jv)sti(jjvHG) (;) ab(hggf) ín(jj)fe(iykjjvIH)ris(hg) (,3) (ixivHG/hffe) (;) á(ef)ni(dg)mam(g) me(hgh//jjhhg)am:(g) (:)
+  after:  ab(ff)stra(dge)xí(gh//gh!jv)sti(jjvHG) (;) ab(hggf) ín(jj)fe(iYkjjvIH)ris(hg) (,3) (iXivHG/hffe) (;) á(ef)ni(dg)mam(g) me(hgh//jjhhg)am:(g) (:)
+  before: sal(dg)vá(gh/jij)sti(j) me(jjh//ijHG) (;) (jjkh//jjk//j!klj//jjh//ijHG) (;) (jg//jjvIH//jhihhg) (:)
+  after:  sal(dg)vá(gh/iYjij)sti(j) me(jjh//ijHG) (;) (jjkh//jjk//j!klj//jjh//ijHG) (;) (jg//jjvIH//jhihhg) (:)
+  before: a(g) de(g)scen(g)dén(ghGFgh//jjhk)ti(jkJH//gjh/ij)bus(j) *(;) in(jk) la(ki/jvHGF,3fh/jk)cum.(ig) (;) (ivHG/hhv//fhhv) (,3) (gjjvHGFE) (;) (ixfh/ivGF//ghghgge) (::)
+  after:  a(g) de(g)scen(g)dén(ghGFgh//jjhk)ti(jkJH//gjh/ij)bus(j) *(;) in(jk) la(ki/jvHGF,3fh/jk)cum.(ig) (;) (ivHG/hhv//fhhv) (,3) (gjjvHGFE) (;) (iXfh/iXivGF//ghghgge) (::)
+
+== gr--exsurge_domine_non_praevaleat--dominican--id_6941.gabc
+  before: non(g) præ(hjh)vá(jji/jk)le(jkJH)at(ixhgiHG) ho(gd//fef)(,1)(de/fg//iyhjIH/jg)(;)(ffd//ege)(,1)(fgFE/fvED//efef)mo:(ed) (:)
+  after:  non(g) præ(hjh)vá(jji/jk)le(jkJH)at(iXhgiHG) ho(gd//fef)(,1)(de/fg//iYhjIH/jg)(;)(ffd//ege)(,1)(fgFE/fvED//efef)mo:(ed) (:)
+  before: in(g) con(hj>)spé(ji//jkJIH)ctu(hg//jjggf) (;) tu(fh/jk)o.(ig) (,3) (ivHG/hhv//fhhv) (;) (gjjvHGFE) (,1) (ixfh/ivGF/ghghgge) (::)
+  after:  in(g) con(hj>)spé(ji//jkJIH)ctu(hg//jjggf) (;) tu(fh/jk)o.(ig) (,3) (ivHG/hhv//fhhv) (;) (gjjvHGFE) (,1) (iXfh/iXivGF/ghghgge) (::)
+  before: <sp>V/</sp>. In(ef) con(dg)ver(g)tén(iyhg//hi/jij)do(ji) (,6) i(j)ni(j)mí(ij)cum(j) me(ji)um(ih) (;) re(jk)trór(kvJIH//hj/kvJIH//jh)(;)(jk/lk/lvJIH)sum:(hjhhg) (:)
+  after:  <sp>V/</sp>. In(ef) con(dg)ver(g)tén(iYhg//hi/jij)do(ji) (,6) i(j)ni(j)mí(ij)cum(j) me(ji)um(ih) (;) re(jk)trór(kvJIH//hj/kvJIH//jh)(;)(jk/lk/lvJIH)sum:(hjhhg) (:)
+  before: tu(fd//ffd//de/f!gh//jjvGF)(;)(fh/jk)a.(ig) (,3) (ivHG/hhf/hhv) (;) (gjjvHGFE) (,1) (ixfh/ivGF//ghghgge) (::)
+  after:  tu(fd//ffd//de/f!gh//jjvGF)(;)(fh/jk)a.(ig) (,3) (ivHG/hhf/hhv) (;) (gjjvHGFE) (,1) (iXfh/iXivGF//ghghgge) (::)
+
+== gr--fuit_homo--dominican.gabc
+  before: (c4) Fu(ff)it(f) *() ho(fgffv)mo(fd//ffgf//fgd//eddc) (;) mis(hf/gh//jjv//kjk)sus(jij) (,3) a(hgh/jjvHGh) De(fgf)o,(f) (:) cu(ixfh/ih)i(hg) no(hj)men(iyijHFg) (;) Io(f)án(gh)nes(gh) e(fd/efe)rat:(dc) (;) hic(f!gh//jjvHF)
+  after:  (c4) Fu(ff)it(f) *() ho(fgffv)mo(fd//ffgf//fgd//eddc) (;) mis(hf/gh//jjv//kjk)sus(jij) (,3) a(hgh/jjvHGh) De(fgf)o,(f) (:) cu(iXfh/iXih)i(hg) no(hj)men(iYijHFg) (;) Io(f)án(gh)nes(gh) e(fd/efe)rat:(dc) (;) hic(f!gh//jjvHF)
+  before: ve(fhgj/jhh//ixgiHG/hf)nit.(f)
+  after:  ve(fhgj/jhh//iXgiHG/hf)nit.(f)
+  before: (z0::c3) <sp>V/</sp>. Ut(d) te(d)sti(fe)mó(eh)ni(h)um(hv_//ih/ih//jvHF) (;)(gyhg//ijh/jvIH//jvIH//hvGF) (;) per(f)hi(h)bé(i)ret(hiHF) (,3) de(f) lú(fh//ihhf)mi(hf//hhe/fd)ne,(d) (:) et(hhv) pa(h)rá(h)ret(hg/ij) Dó(ih)mi(h)no(hg//ih//jvIHG/hf)  *(;) ple(hhv)bem(h) per(h)fé(ihhf)ctam.(hhf) (;) (hhf//d!ef//hhv//ijhhf/gxegFD) (::)
+  after:  (z0::c3) <sp>V/</sp>. Ut(d) te(d)sti(fe)mó(eh)ni(h)um(hv_//ih/ih//jvHF) (;)(gyhg//ijh/jvIH//jvIH//hvGF) (;) per(f)hi(h)bé(i)ret(hiHF) (,3) de(f) lú(fh//ihhf)mi(hf//hhe/fd)ne,(d) (:) et(hhv) pa(h)rá(h)ret(hg/ij) Dó(ih)mi(h)no(hg//ih//jvIHG/hf)  *(;) ple(hhv)bem(h) per(h)fé(ihhf)ctam.(hhf) (;) (hhf//d!ef//hhv//ijhhf/gXegFD) (::)
+
+== gr--haec_dies_v_confitemini--dominican--id_6471.gabc
+  before: (c3) Hæc(fe/gxgvFE/fd//fh) *(//)
+  after:  (c3) Hæc(fe/gXgvFE/fd//fh) *(//)
+  before: ex(f)sul(h)té(hg//h!ijHG//hhg ihiHF)mus,(fv_//hvFE) (fhhf//hhvGF/heed) (;) et(d!ef) læ(fef)té(hf//hh)mur(hiHGF) (;) in(ef) e(hf/hi)a.(iv_//h!ijIHGF/ghf) (::)
+  after:  ex(f)sul(h)té(gYhg//h!ijHG//hhg ihiHF)mus,(fv_//hvFE) (fhhf//hhvGF/heed) (;) et(d!ef) læ(fef)té(hf//hh)mur(hiHGF) (;) in(ef) e(hf/hi)a.(iv_//h!ijIHGF/ghf) (::)
+
+== gr--hodie_scietis--dominican--id_5043.gabc
+  before: sci(f)é(hf/hhvFE//ge/fg)tis(f) (;) qui(f)a(f) vé(hf//h!ij)ni(hvGF)et(gxfe/gvFE) (;) Dó(ed//fef)mi(f)nus,(fd/ef) (,1) (hhvFE//fh/ihhv/fgf) (:)
+  after:  sci(f)é(hf/hhvFE//ge/fg)tis(f) (;) qui(f)a(f) vé(hf//h!ij)ni(hvGF)et(gXfe/gXgvFE) (;) Dó(ed//fef)mi(f)nus,(fd/ef) (,1) (hhvFE//fh/ihhv/gXfgf) (:)
+  before: et(f) sal(e)vá(hh)bit(hji) nos:(ig/hf) (;) et(fh) ma(hf//hif//ij)ne(hfh//ghFEf) (;) vi(f)dé(hfh)bi(h)tis(hv_//f!hi//h!ijh//hiih) (:)
+  after:  et(f) sal(e)vá(hh)bit(hji) nos:(gXig/hf) (;) et(fh) ma(hf//hif//ij)ne(hfh//gYghFEf) (;) vi(f)dé(hfh)bi(h)tis(hv_//f!hi//h!ijh//hiih) (:)
+
+== gr--in_deo_speravit--dominican--id_5863.gabc
+  before: et(h) ex(f) vo(g)lun(h)tá(hj/kjk)te(j) me(ixih)a(iiv/ghg) (;) con(ih)fi(ij)té(ji//jkJI/ivHGF)bor(gf) (;) il(gv_//ffgV>)li.(gv_//fgf) (,4) (ixfighggf)
+  after:  et(h) ex(f) vo(g)lun(h)tá(hj/kjk)te(j) me(iXih)a(iXiiv/ghg) (;) con(iXih)fi(iXij)té(iXji//iXjkJI/iXivHGF)bor(gf) (;) il(gv_//ffgV>)li.(gv_//fgf) (,4) (iXfighggf)
+
+== gr--miserere_mei_deus--dominican--id_5398.gabc
+  before: mi(cf)se(gfg)ré(gf/ghgh)re(h) me(jhhg/ixhiGF/gh)(;)(jjvHF//hvGF/fvED)i:(dv_//ffd/fg//ffv/ded) (:)
+  after:  mi(cf)se(gfg)ré(gf/ghgh)re(h) me(jhhg/iXhiGF/gh)(;)(jjvHF//hvGF/fvED)i:(dv_//ffd/fg//ffv/ded) (:)
+  before: á(dc//fg/hgh)ni(hvGF/fvED)ma(dv_//fh/ixivGF//hvGF) (;) me(gffvDC//ffc)(,4)(fgfg)a.(hg hiGF) (;) (ghgh//jvHG//hvFD//ffv/ded) (::)
+  after:  á(dc//fg/hgh)ni(hvGF/fvED)ma(dv_//fh/iXivGF//hvGF) (;) me(gffvDC//ffc)(,4)(fgfg)a.(hg iXhiGF) (;) (ghgh//jvHG//hvFD//ffv/ded) (::)
+  before: de(hg) cæ(hv_//fh/ixivHGh)(;)(f!gh/iyjij//hjjvGFh)(;)(jjh//jjg//jjv)lo,(ixhih) (:)
+  after:  de(hg) cæ(hv_//fh/iXivHGh)(;)(f!gh/iYjij//hjjvGFh)(;)(jjh//jjg//jjv)lo,(iXhih) (:)
+  before: et(hj) li(hgh)be(gfg)rá(hg//hhg//jjv)vit(ixhih) me:(h) (:)
+  after:  et(hj) li(hgh)be(gfg)rá(hg//hhg//jjv)vit(iXhih) me:(h) (:)
+  before: de(j)dit(h) in(f) op(ghg)pró(hf/gh/iyjijh)(;)(jjvHG/ixhiGF//ghFDf)(;)(eg/hgh)bri(h)um(ixhf//hig//ffv/ded) *(:)
+  after:  de(j)dit(h) in(f) op(ghg)pró(hf/gh/iYjijh)(;)(jjvHG/iXhiGF//ghFDf)(;)(eg/hgh)bri(h)um(iXhf//iXhig//ffv/ded) *(:)
+  before: con(dffd~)cul(ef)cán(ghg//hhgh)(;)(fh/ivGFE//fg/hihhV>)tes(hg) (;) me.(hg//hiGF) (,3) (ghgh//jvHG//hvFD//ffv/ded) (::)
+  after:  con(dffd~)cul(ef)cán(ghg//hhgh)(;)(fh/iXivGFE//fg/iXhihhV>)tes(hg) (;) me.(hg//iXhiGF) (,3) (ghgh//jvHG//hvFD//ffv/ded) (::)
+
+== gr--misit_dominus--dominican--id_6504.gabc
+  before: et(f) e(h)ri(hi)pu(h)it(h) e(hhv//jvIH/hvFE//fh/ivHG)os(h) (;) de(h) in(h)té(h)ri(hg)tu(e) e(f)ó(hiHF)rum.(fv_//d!ef) (;) (ivHGE)(,4)(fhFE/gxfgED) (::)
+  after:  et(f) e(h)ri(hi)pu(h)it(h) e(hhv//jvIH/hvFE//fh/ivHG)os(h) (;) de(h) in(h)té(h)ri(hg)tu(e) e(f)ó(hiHF)rum.(fv_//d!ef) (;) (ivHGE)(,4)(fhFE/gXfgED) (::)
+  before: <sp>V/</sp>. Con(d)fi(d)te(f)án(hf//hhf//hhv//ihhf//hhf//hhv)tur(h) (;) Dó(h)mi(h)no(ihhf//hhf//hhe//gxfgED) (,4) (hhv//jvIH) (:)
+  after:  <sp>V/</sp>. Con(d)fi(d)te(f)án(hf//hhf//hhv//ihhf//hhf//hhv)tur(h) (;) Dó(h)mi(h)no(ihhf//hhf//hhe//gXfgED) (,4) (hhv//jvIH) (:)
+  before: mi(d)se(d)ri(fe)cór(eh)di(h)æ(ih) (;) (gyhhv//ihhg//ijiih//jkjjh//ijiig//hihh) (;) (fh//ghf//eed) (;) e(fd//fvED)(,4)(fd/ef//hhi)ius:(hg//ijIHG/hvGF) (:)
+  after:  mi(d)se(d)ri(fe)cór(eh)di(h)æ(ih) (;) (gYhhv//ihhg//ijiih//jkjjh//ijiig//hihh) (;) (fh//ghf//eed) (;) e(fd//fvED)(,4)(fd/ef//hhi)ius:(hg//ijIHG/hvGF) (:)
+  before: fí(h)li(h)is(hiHF) hó(fh/ij)mi(hg)num.(hf//hhf) (;) (d!ef//hhv//ijhhf/gxegFD) (::)
+  after:  fí(h)li(h)is(hiHF) hó(fh/ij)mi(hg)num.(hf//hhf) (;) (d!ef//hhv//ijhhf/gXegFD) (::)
+
+== gr--omnes_de_saba--dominican--id_7014.gabc
+  before: et(d) il(d)lu(d)mi(d)ná(fd//fvED)(,4)(fd//ef//hhv//ig/hf//hi//kkh)re(h) (;) Ie(fh)rú(hih)sa(fe)lem:(efd) (,1)(fe/gxfgFE//ddv//fvED/ed) (:)
+  after:  et(d) il(d)lu(d)mi(d)ná(fd//fvED)(,4)(fd//ef//hhv//ig/hf//hi//kkh)re(h) (;) Ie(fh)rú(hih)sa(fe)lem:(efd) (,1)(fe/gXfgFE//ddv//fvED/ed) (:)
+  before: or(fhGF)ta(i) est.(hhffv//dfefeed) (::)
+  after:  or(gYfhGF)ta(i) est.(hhffv//dfefeed) (::)
+
+== gr--prope_est_dominus--dominican--id_6717.gabc
+  before: óm(hj)ni(gf)bus,(f) (,4) qui(f) ín(f)vo(e)cant(dg) e(fge/fddcd)um(dc) (;) in(f) ve(c)ri(df)tá(fgECd//dffv)te.(fhhg) (;)(hhv/ixgh/ivGF/hh//fhiyjki/jh) (;) (f!gh//jjv//kljjh/ixgiHF)
+  after:  óm(hj)ni(gf)bus,(f) (,4) qui(f) ín(f)vo(e)cant(dg) e(fge/fddcd)um(dc) (;) in(f) ve(c)ri(df)tá(fgECd//dffv)te.(fhhg) (;)(hhv/iXgh/iXivGF/hh//fhiYjki/jh) (;) (f!gh//jjv//kljjh/iXgiHF)
+  before: (z0::c3) <sp>V/</sp>. Lau(hhv)dem(h) Dó(h)mi(h)ni(ih hhf/hhf/hhe//gxfgED) (;) (gyhhv/jvIH/hvGF) (:)
+  after:  (z0::c3) <sp>V/</sp>. Lau(hhv)dem(h) Dó(h)mi(h)ni(ih hhf/hhf/hhe//gXfgED) (;) (gYhhv/jvIH/hvGF) (:)
+  before: no(fe)men(ev_//gxgfgED) *(//)
+  after:  no(fe)men(ev_//gXgfgED) *(//)
+  before: san(f)ctum(h) e(hiHF)ius.(fv_//d!ef//hhv//ijhhf//gxegFD) (::)
+  after:  san(f)ctum(h) e(hiHF)ius.(fv_//d!ef//hhv//ijhhf//gXegFD) (::)
+
+== gr--propitius_esto--dominican--id_7127.gabc
+  before: e(ghgh)sto,(gfgFD) (;) Dó(dgf/gh)mi(g)ne,(ixg!hig//ffd//fggf) (;) pec(f)cá(ghgh//jkj)tis(ixhiHG) no(hjiihi)stris:(ih) (:)
+  after:  e(ghgh)sto,(gfgFD) (;) Dó(dgf/gh)mi(g)ne,(iXg!hig//ffd//fggf) (;) pec(f)cá(ghgh//jkj)tis(iXhiHG) no(iXhjiihi)stris:(iXih) (:)
+  before: U(ixfh/ih)bi(g) est(gjjk) De(j)us(j) (,6) e(jh/ijIHG//hiHG)ó(fgf)rum?(f!hj) (;) (f!hj//jvIG) (,4) (fhghggf)
+  after:  U(iXfh/iXih)bi(g) est(gjjk) De(j)us(j) (,6) e(jh/iXijIHG//iXhiHG)ó(fgf)rum?(f!hj) (;) (f!hj//iXjvIG) (,4) (fhghggf)
+  before: (z0::c3) <sp>V/</sp>. Ad(d)iu(d)va(f) nos(gxg) De(h)us(h) (,3) sa(h)lu(h)tá(h)ris(h) no(h)ster:(ihhe) (;) (hih/ihhe) (;) (hi//klKI//jvHF) (;) (hg//ijh) (,6) (jvIH//jvIH//hvGF) (:)
+  after:  (z0::c3) <sp>V/</sp>. Ad(d)iu(d)va(f) nos(gXg) De(h)us(h) (,3) sa(h)lu(h)tá(h)ris(h) no(h)ster:(ihhe) (;) (hih/ihhe) (;) (hi//klKI//jvHF) (;) (gYhg//ijh) (,6) (jvIH//jvIH//hvGF) (:)
+
+== gr--protector_noster--dominican--id_5564.gabc
+  before: et(f) ré(ghgh//jkj)spi(ixhiHG//hjIHi)ce(ih) (;) su(jk)per(jh) ser(jhi)vos(gh) tu(gf)os.(fh//giHF) (;) (fhgj//jjhhv//fhghggf)
+  after:  et(f) ré(ghgh//jkj)spi(iXhiHG//iXhjIHi)ce(iXih) (;) su(jk)per(jh) ser(iXjhi)vos(gh) tu(gf)os.(fh//iYgiHF) (;) (fhgj//jjhhv//fhghggf)
+  before: ex(f)áu(h!iji//hhf//hhi)di(h) (;) pre(gxfgFE)(,4)(gxfgFD)(,1)(dfED/ed)ces(d) *(;)
+  after:  ex(f)áu(h!iji//hhf//hhi)di(h) (;) pre(gXfgFE)(,4)(gXfgFD)(,1)(dfED/ed)ces(d) *(;)
+
+== gr--qui_sedes_domine--dominican--id_6651.gabc
+  before: <sp>V/</sp>. Qui(cg) re(gv_//f!ghFD//gvFECd)(;)(ffd//exevDC//dvCBc)(;)(ffc//dfDC//dfDBc)(;)(ffg//iivGFE//ghGFE/fg)gis(g) (;) Is(g)ra(h!ij)el,(jvIHG) in(f)tén(hi)de:(hg) (:)
+  after:  <sp>V/</sp>. Qui(cg) re(gv_//f!ghFD//gvFECd)(;)(ffd//eXevDC//dvCBc)(;)(ffc//dfDC//dfDBc)(;)(ffg//eYiivGFE//ghGFE/fg)gis(g) (;) Is(g)ra(h!ij)el,(jvIHG) in(f)tén(hi)de:(hg) (:)
+  before: qui(gh) de(fd)du(fvEC,1dffd//exevDC//dvCB/cd)cis(c) *(;)
+  after:  qui(gh) de(fd)du(fvEC,1dffd//eXevDC//dvCB/cd)cis(c) *(;)
+  before: ve(cd)lut(c) o(b/df)vem(eyfe) Io(dgfg)seph.(gc) (;) (geg//hig) (,6) (hiHG/hf) (;) (gge//fge//fvDC/db) (,2) (dfd/eddc) (::)
+  after:  ve(cd)lut(c) o(b/df)vem(eYfe) Io(dgfg)seph.(gc) (;) (geg//hig) (,6) (hiHG/hf) (;) (gge//fge//fvDC/db) (,2) (dfd/eddc) (::)
+
+== gr--quis_sicut_dominus--dominican--id_5616.gabc
+  before: qui(f) in(hj) al(jV>)tis(h) há(jk)bi(ixji/jkJIHi)tat,(ih) (:) hu(h)mí(h)li(giHG/hf)a(f)  ré(hg)spi(h)cit(g) (;) in(hj) cæ(j)lo(iyij) et(h) in(gh) ter(fgf)ra?(f!hj) (;) (f!hj//jvIG) (,3) (fhg/hggf)
+  after:  qui(f) in(hj) al(jV>)tis(h) há(jk)bi(iXji/iXjkJIHi)tat,(iXih) (:) hu(h)mí(h)li(iXgiHG/hf)a(f)  ré(hg)spi(h)cit(g) (;) in(hj) cæ(j)lo(iYij) et(h) in(gh) ter(fgf)ra?(f!hj) (;) (f!hj//jvIG) (,3) (fhg/hggf)
+
+== gr--respice_domine--dominican--id_5270.gabc
+  before: Dó(f)mi(de)ne,(eb) (,2) (dce/gxfgeed) (;) in(d) te(d)sta(f)mén(h)tum(hf) (;) tu(fhhf//hhf/hihhv/fgf)um:(f) (:)
+  after:  Dó(f)mi(de)ne,(eb) (,2) (dce/gXfgeed) (;) in(d) te(d)sta(f)mén(h)tum(hf) (;) tu(fhhf//hhf/hihhv/gYfgf)um:(f) (:)
+  before: et(hhi) á(h)ni(hgi)mas(ig/hf) (;) páu(gxfg)pe(fe)rum(ege/ggv) (,3) tu(de)ó(de)rum(dv_//ffe//hhf) (;) (hhvGF/heed) (:)
+  after:  et(hhi) á(h)ni(hgi)mas(ig/hf) (;) páu(gXfg)pe(fe)rum(gXege/gXggv) (,3) tu(de)ó(de)rum(dv_//ffe//hhf) (;) (gYhhvGF/heed) (:)
+  before: ne(d) o(e)bli(f)vi(f)scá(fhhf//he/fd)ris(d) (;) in(edfe) fi(ded)nem.(d!fh) (,3) (iji/hhe/fd) (,3) (gxfgeed) (::)
+  after:  ne(d) o(e)bli(f)vi(f)scá(fhhf//he/fd)ris(d) (;) in(edfe) fi(ded)nem.(d!fh) (,3) (iji/hhe/fd) (,3) (gXfgeed) (::)
+  before: <sp>V/</sp>. Ex(d)súr(d)ge,(fe) Dó(eh)mi(h)ne,(ih) (;) (hhv//gyihhg//ijiih//jkjjh//ijiig//hihhv) (;) (fh//ghf/eed) (:)
+  after:  <sp>V/</sp>. Ex(d)súr(d)ge,(fe) Dó(eh)mi(h)ne,(ih) (;) (hhv//gYihhg//ijiih//jkjjh//ijiig//hihhv) (;) (fh//ghf/eed) (:)
+
+== gr--salvum_fac_populum--dominican--id_5230.gabc
+  before: (c3) Sal(efd//fhf//hih)vum(hhvFED/gxe!fgffV>) fac(fe) *(;)
+  after:  (c3) Sal(efd//fhf//hih)vum(hhvFED/gXe!fgffV>) fac(fe) *(;)
+  before: pó(e)pu(gyehg)lum(h) tu(ihi)um,(i) Dó(ikjk)mi(ih)ne,(hv_//gh/iih//iihi//kki) (;) (kkvJI//kh//ivHG/hg) (:)
+  after:  pó(e)pu(gYehg)lum(h) tu(ihi)um,(i) Dó(ikjk)mi(ih)ne,(hv_//gh/iih//iihi//kki) (;) (kkvJI//kh//ivHG/hg) (:)
+
+== gr--sciant_gentes--dominican--id_6179.gabc
+  before: gen(gffV>)tes(dv_//ffde//fgddc) (;) quó(d)ni(fdf)am(gfg) no(gf/ghgh)men(h) ti(ixhg/hi)bi(h) (;) De(gf/ghgh)us:(hg//ihiggf) (:)
+  after:  gen(gffV>)tes(dv_//ffde//fgddc) (;) quó(d)ni(fdf)am(gfg) no(gf/ghgh)men(h) ti(iXhg/iXhi)bi(h) (;) De(gf/ghgh)us:(hg//iXihiggf) (:)
+  before: tu(f) so(hf/gh//jjh)lus(hghGFg) (;) Al(iyhjij)tís(hf)si(g)mus(fg//d!fg) (;) (fh/jg//ffd//fg//ffgd/eddc) (:)
+  after:  tu(f) so(hf/gh//jjh)lus(hghGFg) (;) Al(iYhjij)tís(hf)si(g)mus(fg//d!fg) (;) (fh/jg//ffd//fg//ffgd/eddc) (:)
+  before: <sp>V/</sp>. De(hg)us(g) me(gh/jh//jggf)us(f) (;) po(hj)ne(ji) il(jjV>)los(hg) (,3) ut(hV>) ro(gv_//fhg/ixhiGF)(;z)(hf/gh//jjk//mmvKJ//jvHG)(;)(jkjjh)tam:(hv_//jh//jjh) (:)
+  after:  <sp>V/</sp>. De(hg)us(g) me(gh/jh//jggf)us(f) (;) po(hj)ne(ji) il(jjV>)los(hg) (,3) ut(hV>) ro(gv_//fhg/iXhiGF)(;z)(hf/gh//jjk//mmvKJ//jvHG)(;)(jkjjh)tam:(hv_//jh//jjh) (:)
+  before: an(dffd~)te(ef) fá(ghg//hhgh)(;)(fh/ixivGFE//fg/hiHG)ci(hg)em(g) *(;)
+  after:  an(dffd~)te(ef) fá(ghg//hhgh)(;)(fh/iXivGFE//fg/iXhiHG)ci(hg)em(g) *(;)
+  before: ven(hiGF/hv_//jvHG)ti.(hghFEfg) (;) (c!dffv//hvGFED//ffd) (::)
+  after:  ven(iYhiGF/hv_//jvHG)ti.(hghFEfg) (;) (c!dffv//hvGFED//ffd) (::)
+
+== gr--si_ambulem--dominican--id_6258.gabc
+  before: tu(dc//dffv//gh/jjg/hhg//hvGF/iXhiHG/hiHG//hi)a,(h) (;) et(dh) bá(hjjh)cu(iYh/ijh)lus(h) (;) tu(hgh//jjg//iYivHG/gf/gh/jv_//h!ijh)us:(h) (:)
+  after:  tu(dc//dffv//gh/jjg/hhg//hvGF/iXhiHG/iXhiHG//iXhi)a,(h) (;) et(dh) bá(hjjh)cu(iYh/ijh)lus(h) (;) tu(hgh//jjg//iYivHG/gf/gh/jv_//h!ijh)us:(h) (:)
+
+== gr--suscepimus_deus--dominican--id_6094.gabc
+  before: i(ffg)ta(f) et(f) laus(ghg//hvGF) tu(fe//gvFE/fd)a(dc) (;) in(ffe) fi(e!gh)nes(hjHG/ixhiHG) ter(f)ræ.(ffvDC//dffv) (;) (ghGF//e!gh) (,4) (fhghggf)
+  after:  i(ffg)ta(f) et(f) laus(ghg//hvGF) tu(fe//gvFE/fd)a(dc) (;) in(ffe) fi(e!gh)nes(hjHG/iXhiHG) ter(f)ræ.(ffvDC//dffv) (;) (ghGF//e!gh) (,4) (fhghggf)
+  before: (z0::c3) <sp>V/</sp>. Si(d)cut(d) au(fV>)dí(eh)vi(h)mus,(hv_//ihih//jvHF) (;) (hg//ijh//jvIH//jvIH//hvGF) (:)
+  after:  (z0::c3) <sp>V/</sp>. Si(d)cut(d) au(fV>)dí(eh)vi(h)mus,(hv_//ihih//jvHF) (;) (gyhg//ijh//jvIH//jvIH//hvGF) (:)
+
+== gr--tecum_principium--dominican--id_6602.gabc
+  before: prin(f)cí(f)pi(gxfgFE//fef)um(f) (;) in(hhv/ijIH) di(ihhvFE//fhhif)e(f) (;) vir(hh)tú(hgiHGhf)tis(gxfe!gvFE) tu(ed//fef)æ:(fd/ef) (;) (hhvFE//fh/ihhv/gyfgf) (:)
+  after:  prin(f)cí(f)pi(gXfgFE//fef)um(f) (;) in(hhv/ijIH) di(ihhvFE//fhhif)e(f) (;) vir(hh)tú(gYhgiHGhf)tis(gXfe!gvFE) tu(ed//fef)æ:(fd/ef) (;) (hhvFE//fh/ihhv/gYfgf) (:)
+
+== gr--tenuisti_manum--dominican--id_4872.gabc
+  before: in(c) vo(c!dfe)lun(f)tá(f)te(fef) (,1) tu(fhg//ffd//gf)a(fgFE) (;) de(dfe)du(f)xí(ffd)sti(dcd//f!ghg) me,(ixghg/hihig) (:)
+  after:  in(c) vo(c!dfe)lun(f)tá(f)te(fef) (,1) tu(fhg//ffd//gf)a(fgFE) (;) de(dfe)du(f)xí(ffd)sti(dcd//f!ghg) me,(iXghg/iXhihig) (:)
+  before: as(c!dfe)sum(f)psí(e!fg)sti(gfg) me.(gv_//d!fg) (;) (f!ghFE) (,4) (ixfh/ivHF//ghg/hgge) (::)
+  after:  as(c!dfe)sum(f)psí(e!fg)sti(gfg) me.(gv_//d!fg) (;) (f!ghFE) (,4) (iXfh/iXivHF//ghg/hgge) (::)
+  before: <sp>V/</sp>. Quam(ffdg) bo(ixig/hihi)nus(ih) (;) Is(h)ra(h)el(h) De(hg//hhg//hhf//gh//jvHG)(,3)(fiHG)us(gf/gf) (;) (hg/hvFD) (,1) (fe/fg//hjhhg) (:)
+  after:  <sp>V/</sp>. Quam(ffdg) bo(iXig/iXhihi)nus(iXih) (;) Is(h)ra(h)el(h) De(hg//hhg//hhf//gh//jvHG)(,3)(iXfiHG)us(gf/gf) (;) (hg/hvFD) (,1) (fe/fg//hjhhg) (:)
+  before: re(gd//ffd/ef/gh//jjh//jjh)ctis(hg//jij) (;) cor(hv_//f!gh//jh/jg//ffd)(;)(ef//ghg//ffv//ef/gh//hgh>)de.(e) (:)
+  after:  re(gd//ffd/ef/gh//jjh//jjh)ctis(hg//iYjij) (;) cor(hv_//f!gh//jh/jg//ffd)(;)(ef//ghg//ffv//ef/gh//hgh>)de.(e) (:)
+  before: Me(h)i(hg) au(ixgihi)tem(gf) (;) pe(fe)ne(f) mo(e!fgFE)(,1)(e!fg//hjjh//jjh)ti(iyhg//jij) sunt(hv_//f!gh) (;) pe(jh/jg//ffd//e!fg)des,(hg//ffef) (,1) (ef//hvGE/fd) (:)
+  after:  Me(h)i(hg) au(iXgihi)tem(gf) (;) pe(fe)ne(f) mo(e!fgFE)(,1)(e!fg//hjjh//jjh)ti(iYhg//jij) sunt(hv_//f!gh) (;) pe(jh/jg//ffd//e!fg)des,(hg//ffef) (,1) (ef//hvGE/fd) (:)
+  before: pe(c)ne(d) ef(d)fú(dg!hv)si(egffv) sunt(fe) (;) gres(ffd)sus(cd) me(fhg)i:(ghg/ixhihig) (:)
+  after:  pe(c)ne(d) ef(d)fú(dg!hv)si(egffv) sunt(fe) (;) gres(ffd)sus(cd) me(fhg)i:(ghg/iXhihig) (:)
+  before: qui(f)a(e) ze(f)lá(gh)vi(g) (;) in(gV>) pec(fhg)ca(f)tó(fhg//hig//ffd)(,1)(gf//ghffd)(;)(gvFE//fvED//e!fg)ri(g)bus,(gffef) (,1) (ef//hvGE/fd) (:)
+  after:  qui(f)a(e) ze(f)lá(gh)vi(g) (;) in(gV>) pec(fhg)ca(f)tó(fhg//iXhig//ffd)(,1)(gf//ghffd)(;)(gvFE//fvED//e!fg)ri(g)bus,(gffef) (,1) (ef//hvGE/fd) (:)
+
+== gr--timebunt_gentes--dominican--id_4967.gabc
+  before: (z0::c3) <sp>V/</sp>. Quó(d)ni(d)am(d) æ(d)di(d)fi(fe)cá(eh)vit(h) Dó(h)mi(h)nus(ihhf) (;) (hhf//hhe/gxfgED) (;) (hhv/jvIHgyhvGF) (;) Si(hi)on:(ih/ik/kh/ih/kkvIH/hvGF) (:)
+  after:  (z0::c3) <sp>V/</sp>. Quó(d)ni(d)am(d) æ(d)di(d)fi(fe)cá(eh)vit(h) Dó(h)mi(h)nus(ihhf) (;) (hhf//hhe/gXfgED) (;) (hhv/jvIHgYhvGF) (;) Si(hi)on:(ih/ik/kh/ih/kkvIH/hvGF) (:)
+
+== gr--tollite_hostias--dominican--id_6741.gabc
+  before: et(f) in(fh//jjk)tro(j)í(jk)te(j) (;) in(h) á(hggf//hj)tri(jkijh)a(ixhv_//gih) (;) e(fhgj//klkkV>)ius:(iykjjhih) (:)
+  after:  et(f) in(fh//jjk)tro(j)í(jk)te(j) (;) in(h) á(hggf//hj)tri(jkijh)a(iXhv_//iXgih) (;) e(fhgj//klkkV>)ius:(iYkjjhih) (:)
+
+== gr--tu_es_deus--dominican--id_4883.gabc
+  before: De(ef/ghg)us,(gv_//ixivHGF//ffd//gvFE) (;) qui(e!fg) fa(hg/iyjh/ij)cis(j) (,6) mi(j)ra(j)bí(i!jkj)li(jh)a(hg//jij) (;) so(hjIG)lus:(gh//ef/hjg//ffv/ded) (:)
+  after:  De(ef/ghg)us,(gv_//iXivHGF//ffd//gvFE) (;) qui(e!fg) fa(hg/iYjh/ij)cis(j) (,6) mi(j)ra(j)bí(i!jkj)li(jh)a(hg//jij) (;) so(hjIG)lus:(gh//ef/hjg//ffv/ded) (:)
+  before: vir(gj>)tú(jji//jkJIH)tem(hv_//gjjv//jjggf) (;) tu(fh/jk)am.(ig) (,3) (ivHG/hh//fhhv) (,3) (gjjvHGFE) (;) (fh/ixivGF/ghg/hgge) (::)
+  after:  vir(gj>)tú(jji//jkJIH)tem(hv_//gjjv//jjggf) (;) tu(fh/jk)am.(ig) (,3) (ivHG/hh//fhhv) (,3) (gjjvHGFE) (;) (fh/iXivGF/ghg/hgge) (::)
+  before: <sp>V/</sp>. Li(g)be(g)rá(hj)sti(j) (,6) in(j) brá(jkjj)chi(hg)o(hj) tu(j)o(ih//jvIH) (;) (jjkj/jvHG//jh/ihhg) (:)
+  after:  <sp>V/</sp>. Li(g)be(g)rá(hj)sti(j) (,6) in(j) brá(jkjj)chi(hg)o(hj) tu(j)o(iYih//jvIH) (;) (jjkj/jvHG//jh/ihhg) (:)
+  before: pó(jjv//jjvHG//h!iji,3dg//hjij)(;)(hjjvjjvHG//hj)pu(jjvHGh)lum(hv_//ixgiHG//hffe) (;) tu(fd//ffdde/f!gh//jkj//jjvHG/jji)um,(i) (:)
+  after:  pó(jjv//jjvHG//h!iji,3dg//hjij)(;)(hjjvjjvHG//hj)pu(jjvHGh)lum(hv_//iXgiHG//hffe) (;) tu(fd//ffdde/f!gh//jkj//jjvHG/iXjji)um,(iXi) (:)
+  before: fí(g)li(hj)os(j) Is(j)ra(j)el(iyi!jkh//jijHG) (;) (ji//j!kli//jkJIH//jijHG) (;) (jg//jjv//gh//jjvHG//efd) *(;)
+  after:  fí(g)li(hj)os(j) Is(j)ra(j)el(iYi!jkh//jijHG) (;) (ji//j!kli//jkJIH//jijHG) (;) (jg//jjv//gh//jjvHG//efd) *(;)
+
+== gr--unam_petii_v_ut_videam--protegar--dominican--id_5760.gabc
+  before: pé(ghgh)ti(g)i(fgFD) (;) a(d) Dó(dgf/gh)mi(g)no,(ixgv_//hig//ffd//fggf) (;) hanc(hj) re(jh)quí(jh/jjh)ram,(h) (:)
+  after:  pé(ghgh)ti(g)i(fgFD) (;) a(d) Dó(dgf/gh)mi(g)no,(iXgv_//iXhig//ffd//fggf) (;) hanc(hj) re(jh)quí(jh/jjh)ram,(h) (:)
+  before: ut(f) in(hj)há(j)bi(ixi!jkJIHi)tem(ih) (;) in(h) do(hg)mo(h) Dó(hg/hf//gf)mi(ef)ni.(fv_//ixhiGF) (;) (fg/hgh//jhhv//fgf)
+  after:  ut(f) in(hj)há(j)bi(iXi!jkJIHi)tem(iXih) (;) in(h) do(hg)mo(h) Dó(hg/hf//gf)mi(ef)ni.(fv_//iXhiGF) (;) (fg/hgh//jhhv//fgf)
+  before: (ih/ih//ivFD) (,4) (fh//ivFD) (;) (gxfhgg//fh//ihih//ivFD/edd/fh//ijh) (:)
+  after:  (ih/ih//ivFD) (,4) (fh//ivFD) (;) (gXfhgg//fh//ihih//ivFD/edd/fh//ijh) (:)
+  before: vo(hi)lun(h)tá(h)tem(gyhg/ij) %%Following the OP mss, I have changed "voluptatem" to "voluntatem"
+  after:  vo(hi)lun(h)tá(h)tem(gYhg/ij) %%Following the OP mss, I have changed "voluptatem" to "voluntatem"
+
+== gr--universi--dominican--id_5146.gabc
+  before: qui(dc) te(f) ex(gh)spé(h)ctant,(hghe//fggf) (;) non(g) con(fe)fun(cd)dén(fg>)tur(ef//gf/gvFE) (,1) Dó(d)mi(ded)ne.(d) (;) (cd/ffv//ixgh/ivHF//gfgffd) (::)
+  after:  qui(dc) te(f) ex(gh)spé(h)ctant,(hghe//fggf) (;) non(g) con(fe)fun(cd)dén(fg>)tur(ef//gf/gvFE) (,1) Dó(d)mi(ded)ne.(d) (;) (cd/ffv//iXgh/iXivHF//gfgffd) (::)
+  before: no(hk)tas(kj) fac(jlKJ//kjjh) (;) mi(hf/gh//jjh//jjvHG)(,3)(hji)hi:(jjvIH//jggf) (:)
+  after:  no(hk)tas(kj) fac(jlKJ//kjjh) (;) mi(hf/gh//jjh//jjvHG)(,3)(iYhji)hi:(jjvIH//jggf) (:)
+
+== gr--venite_filii--dominican--id_6052.gabc
+  before: fí(hfg)li(gf)i,(f) (;) au(hj)dí(jg//jij)te(ixgjh/ij) me:(ih) (:)
+  after:  fí(hfg)li(gf)i,(f) (;) au(hj)dí(jg//jij)te(iXgjh/iXij) me:(iXih) (:)
+  before: ti(h)mó(hg)rem(hj) Dó(j)mi(ij)ni(hf) (,3) do(gh)cé(f)bo(ef) vos.(dfc) (;) (fhg//jkjjh) (,3) (fhghggf)
+  after:  ti(h)mó(hg)rem(hj) Dó(j)mi(iYij)ni(hf) (,3) do(gh)cé(f)bo(ef) vos.(dfc) (;) (fhg//jkjjh) (,3) (fhghggf)
+  before: (z0::c3) <sp>V/</sp>. Ac(d)cé(d)di(f)te(hhvGF//hvGE/ffv) (;) (d!ef/gxgvFE//fvEDe) (;) (fh//ihih//ijh) (;) ad(h) e(ih//kkv/hih//kkvIH)um,(hg//hvGF/gf) (:)
+  after:  (z0::c3) <sp>V/</sp>. Ac(d)cé(d)di(f)te(hhvGF//hvGE/ffv) (;) (d!ef/gXgvFE//fvEDe) (;) (fh//ihih//ijh) (;) ad(h) e(ih//kkv/hih//kkvIH)um,(gYhg//hvGF/gf) (:)
+
+== gr--viderunt_omnes--dominican--id_5602.gabc
+  before: iu(f)bi(hg)lá(h)te(hhv) De(fheed)o(de//fhFD) (;) o(df!hhv//ijh)mnis(hf//gxghGFE//fgFE)  ter(ded)ra.(d!fh) (;)(gyd!fh//hvGE)(,1)(dfefe/ed) (::)
+  after:  iu(f)bi(hg)lá(h)te(hhv) De(fheed)o(de//fhFD) (;) o(df!hhv//ijh)mnis(hf//gXghGFE//gXfgFE)  ter(ded)ra.(d!fh) (;)(gYd!fh//hvGE)(,1)(dfefe/ed) (::)
+  before: iu(f)stí(fhhfh)ti(ef)am(hfhe) su(d)am.(cd/efe) (;)(d!ef//hvFE)(,1)(d!ef//hhe//gxgvFD) (::)
+  after:  iu(f)stí(fhhfh)ti(ef)am(hfhe) su(d)am.(cd/efe) (;)(d!ef//hvFE)(,1)(d!ef//hhe//gXgvFD) (::)
+
+== hy--gloria_laus_et_honor-no-rubrics.gabc
+  before: (c4) Gló(ixdh!iv)ri(hg)a,(gh) laus(h) et(gf) ho(g)nor(ghg) ti(f)bi(e) sit,(d) (;) Rex(g) Chris(g)te(c) Red(d)émp(ffg)tor,(f) (:) cu(fh)i(h) pu(h)e(hvGF)rí(g)le(ghg) de(fe)cus(df) (;) promp(f)sit(fe) Ho(d)sán(c)na(ef) pi(d)um.(d) (::) (Z)
+  after:  (c4) Gló(iXdh!iv)ri(hg)a,(gh) laus(h) et(gf) ho(g)nor(ghg) ti(f)bi(e) sit,(d) (;) Rex(g) Chris(g)te(c) Red(d)émp(ffg)tor,(f) (:) cu(fh)i(h) pu(h)e(hvGF)rí(g)le(ghg) de(fe)cus(df) (;) promp(f)sit(fe) Ho(d)sán(c)na(ef) pi(d)um.(d) (::) (Z)
+  before: <sp>V/</sp>. Is(h)ra(g)el(h) es(hj) tu(ji) Rex,(hg) (;) Da(gh)ví(ji)dis(jk) et(j) ín(ji)cly(h)ta(g) pro(h)les,(h) (:) nó(h)mi(g)ne(h) qui(h) in(j) Dó(j)mi(ji)ni,(hg) (;) Rex(gh) be(ji)ne(jk)díc(ji)te(h) ve(gh)nis.(h) (::)
+  after:  <sp>V/</sp>. Is(h)ra(g)el(h) es(hj) tu(iYji) Rex,(hg) (;) Da(gh)ví(ji)dis(jk) et(j) ín(ji)cly(h)ta(g) pro(h)les,(h) (:) nó(h)mi(g)ne(h) qui(h) in(j) Dó(j)mi(ji)ni,(hg) (;) Rex(gh) be(ji)ne(jk)díc(ji)te(h) ve(gh)nis.(h) (::)
+  before: Gló(ixdh!iv)ri(hg)a,(gh) laus.(h) (::) (Z)
+  after:  Gló(iXdh!iv)ri(hg)a,(gh) laus.(h) (::) (Z)
+  before: <sp>V/</sp>. Cœ(h)tus(g) in(h) ex(hj)cél(ji)sis(hg) (;) te(gh) lau(ji~)dat(jk) cǽ(ji)li(h)cus(g) om(h)nis,(h) (:) et(h) mor(g)tá(h)lis(hj) ho(ji)mo,(hg) (;) et(gh) cunc(ji~)ta(jk) cre(ji)á(h)ta(gh) si(h)mul.(h) (::)
+  after:  <sp>V/</sp>. Cœ(h)tus(g) in(h) ex(hj)cél(iYji)sis(hg) (;) te(gh) lau(ji~)dat(jk) cǽ(ji)li(h)cus(g) om(h)nis,(h) (:) et(h) mor(g)tá(h)lis(hj) ho(ji)mo,(hg) (;) et(gh) cunc(ji~)ta(jk) cre(ji)á(h)ta(gh) si(h)mul.(h) (::)
+  before: Gló(ixdh!iv)ri(hg)a,(gh) laus.(h) (::) (Z)
+  after:  Gló(iXdh!iv)ri(hg)a,(gh) laus.(h) (::) (Z)
+  before: <sp>V/</sp>. Plebs(h) He(g)brǽ(h)a(hj) ti(ji)bi(hg) (;) cum(gh) pal(ji~)mis(jk) ób(ji)vi(h)a(g) ve(h)nit;(h) (:) cum(h) pre(h)ce,(h) vo(g)to,(hj) hym(ji~)nis,(hg) (;) ád(gh)su(ji)mus(jk) ec(ji)ce(h) ti(gh	)bi.(h) (::) Gló(ixdh!iv)ri(hg)a,(gh) laus.(h) (::)
+  after:  <sp>V/</sp>. Plebs(h) He(g)brǽ(h)a(hj) ti(iYji)bi(hg) (;) cum(gh) pal(ji~)mis(jk) ób(ji)vi(h)a(g) ve(h)nit;(h) (:) cum(h) pre(h)ce,(h) vo(g)to,(hj) hym(ji~)nis,(hg) (;) ád(gh)su(ji)mus(jk) ec(ji)ce(h) ti(gh	)bi.(h) (::) Gló(iXdh!iv)ri(hg)a,(gh) laus.(h) (::)
+
+== hy--pange_lingua_gloriosi_corporis--english.gabc
+  before: Sing(d) my(d) tongue(exe) the(c) Sa(f)cred(f) Myst(gi)'ry,(i) *(;6)
+  after:  Sing(d) my(d) tongue(eXe) the(c) Sa(f)cred(f) Myst(gi)'ry,(i) *(;6)
+  before: Both(g) the(h) fruit(f) of(e) no(d)ble(g) {maid}--(gc)(:)
+  after:  Both(g) the(h) fruit(f) of(eYe) no(d)ble(g) {maid}--(gc)(:)
+  before: For(g) the(h) world's(f) re(gf)demp(exed)tion(c) paid.(d) (::)
+  after:  For(g) the(h) world's(f) re(gf)demp(eXed)tion(c) paid.(d) (::)
+  before: 2. {Giv'n}(d) for(d) us,(exe) to(c) us(f) de(f)scend(gi)ing,(i) (;6)
+  after:  2. {Giv'n}(d) for(d) us,(eXe) to(c) us(f) de(f)scend(gi)ing,(i) (;6)
+  before: Spread(g) the(h) truth(f) to(e) make(d) us(g) free;(gc) (:)
+  after:  Spread(g) the(h) truth(f) to(eYe) make(d) us(g) free;(gc) (:)
+  before: Closed(g) his(h) life(f) most(gf) won(exed)drous(c)ly.(d) (::)
+  after:  Closed(g) his(h) life(f) most(gf) won(eXed)drous(c)ly.(d) (::)
+  before: 3. {On}(d) the(d) night(exe) of(c) that(f) last(f) sup(gi)per(i) (;6)
+  after:  3. {On}(d) the(d) night(eXe) of(c) that(f) last(f) sup(gi)per(i) (;6)
+  before: And(g) the(h) feast(f) it(e) did(d) com(g)mand;(gc) (:)
+  after:  And(g) the(h) feast(f) it(eYe) did(d) com(g)mand;(gc) (:)
+  before: Gives(g) him(h)self(f) with(gf) his(exed) own(c) hand.(d) (::)
+  after:  Gives(g) him(h)self(f) with(gf) his(eXed) own(c) hand.(d) (::)
+  before: 4. {Word}(d) made(d) Flesh,(exe) true(c) bread(f) he(f) chan(gi)ges(i) (;6)
+  after:  4. {Word}(d) made(d) Flesh,(eXe) true(c) bread(f) he(f) chan(gi)ges(i) (;6)
+  before: Though(g) the(h) eye(f) no(e) change(d) may(g) see;(gc) (:)
+  after:  Though(g) the(h) eye(f) no(eYe) change(d) may(g) see;(gc) (:)
+  before: If(g) the(h) heart(f) sin(gf)cere(exed) should(c) be.(d) (::)
+  after:  If(g) the(h) heart(f) sin(gf)cere(eXed) should(c) be.(d) (::)
+  before: 5. {Hum}(d)bly(d) then(exe) in(c) ven(f)e(f)ra(gi)tion(i) (;6)
+  after:  5. {Hum}(d)bly(d) then(eXe) in(c) ven(f)e(f)ra(gi)tion(i) (;6)
+  before: To(g) the(h) new(f) for(e) ev(d)er(g)more:(gc) (:)
+  after:  To(g) the(h) new(f) for(eYe) ev(d)er(g)more:(gc) (:)
+  before: Where(g) frail(h) sen(f)ses(gf) can(exed)not(c) soar.(d) (::)
+  after:  Where(g) frail(h) sen(f)ses(gf) can(eXed)not(c) soar.(d) (::)
+  before: 6. {Hon}(d)or,(d) praise(exe) and(c) ex(f)al(f)ta(gi)tion(i) (;6)
+  after:  6. {Hon}(d)or,(d) praise(eXe) and(c) ex(f)al(f)ta(gi)tion(i) (;6)
+  before: And(g) sal(h)va(f)tion(e) for(d) all(g) won;(gc) (:)
+  after:  And(g) sal(h)va(f)tion(eYe) for(d) all(g) won;(gc) (:)
+  before: Be(g) an(h) e(f)qual(gf) wor(exed)ship(c) done.(d) (::)
+  after:  Be(g) an(h) e(f)qual(gf) wor(eXed)ship(c) done.(d) (::)
+  before: A(ded)men.(cd) (::)
+  after:  A(eXded)men.(cd) (::)
+
+== hy--pange_lingua_gloriosi_corporis--latin.gabc
+  before: A(ded)men.(cd) (::)
+  after:  A(eXded)men.(cd) (::)
+
+== in--adorate_deum--dominican--id_5980.gabc
+  before: De(gf)um(fhghffe) (;) o(e!fg)mnes(g) an(ii)ge(jiif)li(fd) e(exef>)ius:(dc) (:)
+  after:  De(gf)um(fhghffe) (;) o(e!fg)mnes(g) an(ii)ge(jiif)li(fd) e(eXef>)ius:(dc) (:)
+  before: au(d)dí(fd)vit,(fe/fddc) (;) et(dfe) læ(fg)tá(gh)ta(fvED) est(ffv) Si(fgFE)on:(f) (:)
+  after:  au(d)dí(fd)vit,(eYfe/fddc) (;) et(dfe) læ(fg)tá(gh)ta(fvED) est(ffv) Si(fgFE)on:(f) (:)
+
+== in--cantate_domino--dominican--id_6037.gabc
+  before: qui(f)a(fd) mi(f)ra(g)bí(ixg!hih)li(gf)a(f) (,3) fe(f)cit(e!fg) Dó(gf)mi(fgf)nus,(f) (;) al(gV>)le(e!fg)lú(gV>)ia:(fgffv/cdc) (:)
+  after:  qui(f)a(fd) mi(f)ra(g)bí(iXg!hih)li(gf)a(f) (,3) fe(f)cit(e!fg) Dó(gf)mi(fgf)nus,(f) (;) al(gV>)le(e!fg)lú(gV>)ia:(fgffv/cdc) (:)
+  before: an(c)te(cfe) con(fg)spé(g)ctum(f) gén(fhg)ti(f)um(f) (;) re(f)ve(d)lá(dffddcd)vit(dc) (,1) iu(d)stí(ffg)ti(f)am(f) su(ixgih)am,(h) (;)
+  after:  an(c)te(cfe) con(fg)spé(g)ctum(f) gén(fhg)ti(f)um(f) (;) re(f)ve(d)lá(dffddcd)vit(dc) (,1) iu(d)stí(ffg)ti(f)am(f) su(iXgih)am,(h) (;)
+  before: <sp>V/</sp>. Sal(fg)vá(gf)vit(gh) si(h)bi(hg) déx(ixgi)te(h)ra(h) e(g)ius:(f) *(:)
+  after:  <sp>V/</sp>. Sal(fg)vá(gf)vit(gh) si(h)bi(hg) déx(iXgi)te(h)ra(h) e(g)ius:(f) *(:)
+  before: et(h) Spi(hg)rí(ixgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  after:  et(h) Spi(hg)rí(iXgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  before: et(hg) nunc,(gi) et(h) sem(g)per,(f) (:)
+  after:  et(hg) nunc,(iXgi) et(h) sem(g)per,(f) (:)
+
+== in--caritas_dei_nostris_alleluia--dominican--id_6242.gabc
+  before: al(f)le(fh/jh)lú(ghggV>)ia,(e) (;) al(g)le(ixgh!ivGF//hvGFg)lú(egffv)ia.(fe) (::)
+  after:  al(f)le(fh/jh)lú(ghggV>)ia,(e) (;) al(g)le(iXgh!ivGF//hvGFg)lú(egffv)ia.(fe) (::)
+  before: <sp>V/</sp>. Dó(g)mi(hj)ne,(j) De(j)us(j) sa(j)lú(jk)tis(j) me(ih)æ:(hj) *(:)
+  after:  <sp>V/</sp>. Dó(g)mi(hj)ne,(j) De(j)us(j) sa(j)lú(jk)tis(j) me(iYih)æ:(hj) *(:)
+
+== in--cogitationes_cordis--dominican--id_5162.gabc
+  before: ut(f) é(fe)ru(eh)at(h) a(h) mor(hji)te(ih) (;) á(hhh)ni(e)mas(g) e(gi/jij)ó(hiHGFg)rum(gf) (;) et(dz) a(gxeg)lat(ffg) e(eh)os(hh/ivHEf) in(fhFE/fgFE) fa(de!fvEDe)me.(ed) (::) <i>T.P.</i> Al(d)le(efef)lú(fv_//hhef)ia,(efe) (;) al(d!ef)le(gxfhFE/fgFE)lú(de!fvEDe)ia.(ed) (::)
+  after:  ut(f) é(fe)ru(eh)at(h) a(h) mor(hji)te(ih) (;) á(hhh)ni(e)mas(g) e(gi/jij)ó(hiHGFg)rum(gf) (;) et(dz) a(gXeg)lat(gXffg) e(eh)os(hh/ivHEf) in(fhFE/gXfgFE) fa(de!fvEDe)me.(ed) (::) <i>T.P.</i> Al(d)le(efef)lú(fv_//hhef)ia,(efe) (;) al(d!ef)le(gXfhFE/gXfgFE)lú(de!fvEDe)ia.(ed) (::)
+  before: re(f)ctos(h) de(h)cet(h) col(i)lau(g)dá(h)ti(f)o.(fefED) (::)
+  after:  re(f)ctos(h) de(h)cet(h) col(i)lau(gYg)dá(h)ti(f)o.(fefED) (::)
+
+== in--da_pacem--dominican--id_4275.gabc
+  before: (c4)Da(ixdh!iv) pa(hi)cem,(h) *()
+  after:  (c4)Da(iXdh!iv) pa(iXhi)cem,(h) *()
+  before: Dó(hjjh)mi(ihig)ne,(hg) (;) sus(hig)ti(f)nén(e!fg)ti(g)bus(ghFEf) te,(d) (:)
+  after:  Dó(hjjh)mi(iXihig)ne,(hg) (;) sus(iXhig)ti(f)nén(e!fg)ti(g)bus(ghFEf) te,(d) (:)
+  before: ut(d) pro(f)phé(fg)tæ(g) tu(ixhg/hig)i(fgf) (;) fi(f)dé(fg!hi)les(h) in(jjv)ve(hg)ni(fh)án(gh>)tur:(f) (:)
+  after:  ut(d) pro(f)phé(fg)tæ(g) tu(iXhg/iXhig)i(fgf) (;) fi(f)dé(iXfg!hi)les(h) in(jjv)ve(hg)ni(fh)án(gh>)tur:(f) (:)
+  before: ex(f)áu(hih)di(g) pre(hih)ces(f) ser(fV<)vi(g) tu(gf/ghgh)i,(hg) (;) et(fhgh) ple(h)bis(hg/ffvded) (,1) tu(ixdffv!//hig)æ(g) (;) Is(fgFD)ra(d!efd)el.(d) (::)
+  after:  ex(f)áu(iXhih)di(g) pre(iXhih)ces(f) ser(fV<)vi(g) tu(gf/ghgh)i,(hg) (;) et(fhgh) ple(h)bis(hg/ffvded) (,1) tu(iXdffv!//iXhig)æ(g) (;) Is(fgFD)ra(d!efd)el.(d) (::)
+
+== in--deus_in_loco--dominican--id_5659.gabc
+  before: i(f)pse(hhv) da(hi)bit(f) vir(hhv)tú(hgih//ghf)tem(f) (;) et(fe) for(gxfg)ti(fe)tú(fhhf)di(dv_//fvED/ed)nem(d) (;) ple(de/gf/gh)bi(hggeg) su(ded)æ.(d) (::)
+  after:  i(f)pse(hhv) da(hi)bit(f) vir(hhv)tú(hgih//ghf)tem(f) (;) et(fe) for(gXfg)ti(fe)tú(fhhf)di(dv_//fvED/ed)nem(d) (;) ple(de/gXgf/gXgh)bi(gXhggeg) su(ded)æ.(d) (::)
+  before: et(f) fú(h)gi(h)ant(h) qui(h) o(h)dé(h)runt(h) e(h)um,(h) (,3) a(h) fá(i)ci(h)e(g) e(h)ius.(fefED) (::)
+  after:  et(f) fú(h)gi(h)ant(h) qui(h) o(h)dé(h)runt(h) e(h)um,(h) (,3) a(h) fá(i)ci(h)e(gYg) e(h)ius.(fefED) (::)
+
+== in--dilexisti--dominican--id_5384.gabc
+  before: prop(de)té(ehhv)re(fe)a(efeed) un(df/hf//gh)xit(fhe) te(e) (,1) De(efED)us,(d) (;) De(d!ef)us(f) tu(gxfegFE/fd)us,(d) (:)
+  after:  prop(de)té(ehhv)re(fe)a(efeed) un(df/hf//gh)xit(fhe) te(e) (,1) De(efED)us,(d) (;) De(d!ef)us(f) tu(gXfegFE/fd)us,(d) (:)
+  before: ó(e)le(de)o(e) læ(f)tí(hhv)ti(fe)æ(ev_//hhf/heed) (;) præ(d) con(fh)sór(gygfh)ti(fe)bus(ev_//d!efEDe) tu(efe)is.(e) (::)
+  after:  ó(e)le(de)o(e) læ(f)tí(hhv)ti(fe)æ(ev_//hhf/heed) (;) præ(d) con(fh)sór(gYgfh)ti(fe)bus(ev_//d!efEDe) tu(efe)is.(e) (::)
+
+== in--domine_in_tua_misericordia--vatican.gabc
+  before: spe(gxde!gvge!fw!gvFE)rá(de!fvEDe)vi:(ed) (:) ex(d)sul(d)tá(d!ef)vit(fe) cor(fh) me(hhh)um(h) (;) in(hf~) sa(hji)lu(gyhg)tá(hji)ri(ihhf) tu(f/hvhf)o:(f!gwh) (:) can(de~)tá(e)bo(d) Dó(d!ef)mi(ed!ewfef)no,(fe) (;) qui(f!gwh) bo(hihhvGFEgxfg)na(f) (;) trí(f!hhf)bu(ef)it(gxfge!fw!gvFE) mi(de!fvEDe)hi.(ed) (::)
+  after:  spe(gXde!gvge!fw!gvFE)rá(de!fvEDe)vi:(ed) (:) ex(d)sul(d)tá(d!ef)vit(fe) cor(fh) me(hhh)um(h) (;) in(hf~) sa(hji)lu(gYhg)tá(hji)ri(ihhf) tu(f/hvhf)o:(f!gwh) (:) can(de~)tá(e)bo(d) Dó(d!ef)mi(ed!ewfef)no,(fe) (;) qui(f!gwh) bo(hihhvGFEgXfg)na(f) (;) trí(f!hhf)bu(ef)it(gXfge!fw!gvFE) mi(de!fvEDe)hi.(ed) (::)
+  before: <sp>V/</sp>. Us(d)que(f)quo(h) Dó(h)mi(h)ne(h) ob(h)li(h)vi(h)scé(h)ris(h) me(h) in(i)fi(i)nem?(h) *(:) ús(f)que(h)quo(h) a(h)vér(h)tis(h) fá(h)ci(h)em(h) tu(i)am(g) a(h) me?(fefED) (::)
+  after:  <sp>V/</sp>. Us(d)que(f)quo(h) Dó(h)mi(h)ne(h) ob(h)li(h)vi(h)scé(h)ris(h) me(h) in(i)fi(i)nem?(h) *(:) ús(f)que(h)quo(h) a(h)vér(h)tis(h) fá(h)ci(h)em(h) tu(i)am(gYg) a(h) me?(fefED) (::)
+
+== in--dominus_illuminatio--dominican--id_5221.gabc
+  before: qui(f) trí(f!hi)bu(i)lant(kxih/jki) me(hihhv/fgf) (;) i(f)ni(hg)mí(h)ci(f) me(fhhffef)i(fe) in(f)fir(h)má(hh)ti(h) sunt,(f) (;) et(fhe) ce(hh)ci(ivHGh)dé(fgf)runt.(f) (::)
+  after:  qui(f) trí(f!hi)bu(i)lant(kXih/kXjki) me(hihhv/fgf) (;) i(f)ni(hg)mí(h)ci(f) me(fhhffef)i(fe) in(f)fir(h)má(hh)ti(h) sunt,(f) (;) et(fhe) ce(hh)ci(ivHGh)dé(fgf)runt.(f) (::)
+
+== in--dum_clamarem--dominican--id_6050.gabc
+  before: ia(fgf)cta(ef) co(dg)gi(g)tá(h)tum(g) tu(h)um(g) (,4) in(g) Dó(h)mi(gigh)no,(ih) (;) et(gf) i(g)pse(h) te(hj/kjjg) (;) (hjIH/jg) e(ixhiHG)nú(f)tri(egffv)et.(fe) (::)
+  after:  ia(fgf)cta(ef) co(dg)gi(g)tá(h)tum(g) tu(h)um(g) (,4) in(g) Dó(h)mi(gigh)no,(ih) (;) et(gf) i(g)pse(h) te(hj/kjjg) (;) (hjIH/jg) e(iXhiHG)nú(f)tri(egffv)et.(fe) (::)
+  before: <sp>V/</sp>. Ex(g)áu(hj)di,(j) De(j)us,(j) o(j)ra(j)ti(j)ó(j)nem(j) me(j)am,(j) (;) et(j) ne(j) de(j)spé(j)xe(j)ris(j) de(j)pre(j)ca(j)ti(j)ó(jk)nem(j) me(ih)am:(hj)  *(:)
+  after:  <sp>V/</sp>. Ex(g)áu(hj)di,(j) De(j)us,(j) o(j)ra(j)ti(j)ó(j)nem(j) me(j)am,(j) (;) et(j) ne(j) de(j)spé(j)xe(j)ris(j) de(j)pre(j)ca(j)ti(j)ó(jk)nem(j) me(iYih)am:(hj)  *(:)
+
+== in--ecce_deus--dominican--id_6270.gabc
+  before: ád(gxfg)iu(ed)vat(ded) me,(d) (:)
+  after:  ád(gXfg)iu(ed)vat(ded) me,(d) (:)
+  before: a(f)vér(hi)te(h) ma(hhf)la(f) (;) i(f)ni(fef)mí(hfh)cis(hg) me(hiHG)is,(g) (:)
+  after:  a(f)vér(hi)te(h) ma(hhf)la(f) (;) i(f)ni(fef)mí(hfh)cis(gYhg) me(hiHG)is,(g) (:)
+  before: pro(d)té(d!ef)ctor(hfh) me(hiHGEf)us,(fhFE//gxfgFE) (,1) Dó(d)mi(d!efEDe)ne.(ed) (::)
+  after:  pro(d)té(d!ef)ctor(hfh) me(hiHGEf)us,(fhFE//gXfgFE) (,1) Dó(d)mi(d!efEDe)ne.(ed) (::)
+  before: et(f) in(h) vir(h)tú(h)te(h) tu(h)a(h) lí(i)be(g)ra(h) me.(fefED) (::)
+  after:  et(f) in(h) vir(h)tú(h)te(h) tu(h)a(h) lí(i)be(gYg)ra(h) me.(fefED) (::)
+
+== in--ego_autem_cum_iustitia--dominican--id_4297.gabc
+  before: (c4)E(f)go(gh) au(ixhi)tem(h)  *()
+  after:  (c4)E(f)go(gh) au(iXhi)tem(h)  *()
+  before: cum(h) iu(h)stí(hjjv)ti(hg)a(g) (,3) ap(ihig)pa(f)ré(f!gh)bo(h) (;) in(f) con(f)spé(ixhf/hig)ctu(f) tu(fe)o:(ffvded) (:)
+  after:  cum(h) iu(h)stí(hjjv)ti(hg)a(g) (,3) ap(iXihig)pa(f)ré(f!gh)bo(h) (;) in(f) con(f)spé(iXhf/iXhig)ctu(f) tu(fe)o:(ffvded) (:)
+  before: sa(f)ti(h)á(g!hiGFE/fgfg)bor(gf) (;) dum(f) ma(f)ni(f)fe(f)stá(g)bi(f)tur(gh) gló(h)ri(gf)a(f) tu(fe)a.(ffvded) (::)
+  after:  sa(f)ti(h)á(iXg!hiGFE/fgfg)bor(gf) (;) dum(f) ma(f)ni(f)fe(f)stá(g)bi(f)tur(gh) gló(h)ri(gf)a(f) tu(fe)a.(ffvded) (::)
+
+== in--ego_clamavi--dominican--id_6294.gabc
+  before: in(f)clí(ef!gh)na(g) au(g)rem(gh) tu(hg)am,(ixgih//iggf) (;) et(g) ex(iyg!hji)áu(jjv)di(h) (,6) ver(gj)ba(jijh) me(hf/ghgh)a:(hg) (:)
+  after:  in(f)clí(ef!gh)na(g) au(g)rem(gh) tu(hg)am,(iXgih//iXiggf) (;) et(g) ex(iYg!hji)áu(jjv)di(h) (,6) ver(gj)ba(jijh) me(hf/ghgh)a:(hg) (:)
+
+== in--esto_mihi--dominican--id_4916.gabc
+  before: <sp>V/</sp>. In(fg) te,(gf) Dó(gh)mi(h)ne(h) spe(h)rá(h)vi,(h) (,3) non(h) con(h)fún(h)dar(hg) in(ixgi) æ(h)tér(g)num:(f) *(:)
+  after:  <sp>V/</sp>. In(fg) te,(gf) Dó(gh)mi(h)ne(h) spe(h)rá(h)vi,(h) (,3) non(h) con(h)fún(h)dar(hg) in(iXgi) æ(h)tér(g)num:(f) *(:)
+  before: et(h) Spi(hg)rí(ixgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  after:  et(h) Spi(hg)rí(iXgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  before: et(hg) nunc,(gi) et(h) sem(g)per,(f) (:)
+  after:  et(hg) nunc,(iXgi) et(h) sem(g)per,(f) (:)
+
+== in--exaudi_domine__adiutor--dominican--id_5565.gabc
+  before: ad(df)iú(ixghg/hi)tor(h) me(hg)us(g) e(gh/jjv)sto,(g) (;) ne(h) de(ghg)re(f)lín(e!fg)quas(gh) me,(f) (;) ne(ef/gh)que(g) de(g)spí(ghgh)ci(fd)as(egef) me(ed) (;) De(fhfg)us(gvFE//fvEDC/dc) (;) sa(dfd)lu(dc)tá(dfe//gh)ris(gh) me(egffv)us.(fe) (::)
+  after:  ad(df)iú(iXghg/iXhi)tor(h) me(hg)us(g) e(gh/jjv)sto,(g) (;) ne(h) de(ghg)re(f)lín(e!fg)quas(gh) me,(f) (;) ne(ef/gh)que(g) de(g)spí(ghgh)ci(fd)as(egef) me(ed) (;) De(fhfg)us(gvFE//fvEDC/dc) (;) sa(dfd)lu(dc)tá(dfe//gh)ris(gh) me(egffv)us.(fe) (::)
+  before: <sp>V/</sp>. Dó(hg)mi(gh)nus(h) il(h)lu(h)mi(h)ná(h)ti(h)o(h) me(h)a,(h) et(hg) sa(gi)lus(i) me(hi)a,(h) *(:)
+  after:  <sp>V/</sp>. Dó(hg)mi(gh)nus(h) il(h)lu(h)mi(h)ná(h)ti(h)o(h) me(h)a,(h) et(hg) sa(iYgi)lus(i) me(hi)a,(h) *(:)
+
+== in--exaudi_domine__tibi--dominican--id_4295.gabc
+  before: Dó(ixghg!/hi)mi(h)ne,(h) (,3) vo(h)cem(f) me(ghg)am,(g) (;) qua(f) cla(fe)má(fh)vi(g) ad(fg) te,(f) (,3) al(f)le(feg)lú(fgef>)ia:(d) (:)
+  after:  Dó(iXghg!/hi)mi(h)ne,(h) (,3) vo(h)cem(f) me(ghg)am,(g) (;) qua(f) cla(fe)má(fh)vi(g) ad(fg) te,(f) (,3) al(f)le(feg)lú(fgef>)ia:(d) (:)
+  before: ti(dg)bi(g) di(h)xit(g) cor(f) me(fvED)um,(df) (;) quæ(fd)sí(fh)vi(ghGF) (,4) vul(ixhihhV>)tum(hg) tu(f!ghGFg)um,(gf) (;) vul(g)tum(g) tu(g)um,(g) Dó(h)mi(g)ne,(f) (,1) re(e)quí(cd)ram:(d) (:)
+  after:  ti(dg)bi(g) di(h)xit(g) cor(f) me(fvED)um,(df) (;) quæ(fd)sí(fh)vi(ghGF) (,4) vul(iXhihhV>)tum(hg) tu(f!ghGFg)um,(gf) (;) vul(g)tum(g) tu(g)um,(g) Dó(h)mi(g)ne,(f) (,1) re(e)quí(cd)ram:(d) (:)
+  before: al(ixhi)le(h)lú(hgh>)ia,(fd) (;) al(fg>)le(ef//ghf/gvFE)lú(de/fef)ia.(ed) (::)
+  after:  al(iXhi)le(h)lú(hgh>)ia,(fd) (;) al(fg>)le(ef//ghf/gvFE)lú(de/fef)ia.(ed) (::)
+
+== in--factus_est--dominican--id_4293.gabc
+  before: (c4)Fa(ixdh!iv)ctus(h) est(h) *()
+  after:  (c4)Fa(iXdh!iv)ctus(h) est(h) *()
+  before: Dó(h)mi(gf)nus(f) (;) pro(gfg)té(hgh)ctor(h) me(hgih)us,(h) (:)
+  after:  Dó(h)mi(gf)nus(f) (;) pro(gfg)té(hgh)ctor(h) me(iXhgih)us,(h) (:)
+  before: et(h) e(jjv)dú(jk)xit(hihhV>) me(hg) (;) in(h) la(jj)ti(kvJIj)tú(h)di(hih)nem:(h) (:)
+  after:  et(h) e(jjv)dú(jk)xit(iYhihhV>) me(hg) (;) in(h) la(jj)ti(kvJIj)tú(h)di(hih)nem:(h) (:)
+
+== in--gaudete_in_domino--dominican--id_4287.gabc
+  before: in(f) Dó(f!gh)mi(h)no(ghg) sem(ixivHGhi)per:(h) (:)
+  after:  in(f) Dó(f!gh)mi(h)no(ghg) sem(iXivHGhi)per:(h) (:)
+  before: mo(d)dé(d!/fg)sti(gf)a(f) ve(ixfg!hi)stra(h) (;) no(h)ta(fgf) sit(g) óm(hgh)ni(h)bus(h) ho(h)mí(hiHG)ni(hg!/gfg)bus:(gf) (:)
+  after:  mo(d)dé(d!/fg)sti(gf)a(f) ve(iXfg!hi)stra(h) (;) no(h)ta(fgf) sit(g) óm(hgh)ni(h)bus(h) ho(h)mí(iXhiHG)ni(hg!/gfg)bus:(gf) (:)
+  before: pro(hgh)pe(hg!/hihi) est:(ih) (:)
+  after:  pro(hgh)pe(iYhg!/hihi) est:(ih) (:)
+  before: ni(jjv)hil(ixhih) (,3) sol(gV>)lí(f!gh)ci(h)ti(hiHG) si(hggfg)tis:(fg) (:)
+  after:  ni(jjv)hil(iXhih) (,3) sol(gV>)lí(f!gh)ci(h)ti(iXhiHG) si(hggfg)tis:(fg) (:)
+  before: sed(c) in(d) om(dffdeV>)ni(c) o(c)ra(e)ti(g)ó(ixeg!/hig)ne(g) (;) pe(f)ti(f)ti(f)ó(fgf)nes(fef) ve(ded)stræ(dc) (;) in(c)no(d)tés(ffv)cant(d) a(decd)pud(d) De(ded)um.(d) (::)
+  after:  sed(c) in(d) om(dffdeV>)ni(c) o(c)ra(e)ti(g)ó(iXeg!/hig)ne(g) (;) pe(f)ti(f)ti(f)ó(fgf)nes(fef) ve(ded)stræ(dc) (;) in(c)no(d)tés(ffv)cant(d) a(decd)pud(d) De(ded)um.(d) (::)
+
+== in--hodie_scietis--dominican--id_4286.gabc
+  before: sci(g)é(ixgiHG)tis(gf) (;) qui(fe)a(d) vé(d!fg)ni(gf)et(f) Dó(f)mi(d)nus,(c!ded) (;) et(d) sal(c)vá(ffv)bit(fhggV>) nos:(f) (:) et(d) ma(fgf)ne(fef) vi(d)dé(fef)bi(deDCd)tis(dc) (;) gló(df)ri(f)am(f) e(fggf)ius.(f) (::)
+  after:  sci(g)é(iXgiHG)tis(gf) (;) qui(fe)a(d) vé(d!fg)ni(gf)et(f) Dó(f)mi(d)nus,(c!ded) (;) et(d) sal(c)vá(ffv)bit(fhggV>) nos:(f) (:) et(d) ma(fgf)ne(fef) vi(d)dé(fef)bi(deDCd)tis(dc) (;) gló(df)ri(f)am(f) e(fggf)ius.(f) (::)
+  before: <sp>V/</sp>. Dó(fg)mi(gf)ni(gh) est(h) ter(h)ra,(h) (,3) et(h) ple(h)ni(hg)tú(ixgi)do(h) e(g)ius:(f) *(:)
+  after:  <sp>V/</sp>. Dó(fg)mi(gf)ni(gh) est(h) ter(h)ra,(h) (,3) et(h) ple(h)ni(hg)tú(iXgi)do(h) e(g)ius:(f) *(:)
+  before: et(h) Spi(hg)rí(ixgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  after:  et(h) Spi(hg)rí(iXgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  before: et(hg) nunc,(gi) et(h) sem(g)per,(f) (:)
+  after:  et(hg) nunc,(iXgi) et(h) sem(g)per,(f) (:)
+
+== in--iudica_me--dominican--id_6158.gabc
+  before: ab(fgf) hó(ef/gh)mi(g)ne(g) i(g)ní(ixhg/hig)quo,(fge) (;) et(hj) do(j)ló(iyjh//jij)so(g) (;) é(jjv)ri(h)pe(hj/kvJIj) me:(ji) (:)
+  after:  ab(fgf) hó(ef/gh)mi(g)ne(g) i(g)ní(iXhg/iXhig)quo,(fge) (;) et(hj) do(j)ló(iYjh//jij)so(g) (;) é(jjv)ri(h)pe(hj/kvJIj) me:(ji) (:)
+  before: qui(gh)a(h) tu(h!ijh) es(h) De(ixgiHG)us(gh) me(fefd)us,(ed) (;) et(fd) for(ef)ti(g)tú(g!hig)do(gf/hvGFg) me(egff)a.(fe) (::)
+  after:  qui(gh)a(h) tu(h!ijh) es(h) De(iXgiHG)us(gh) me(fefd)us,(ed) (;) et(fd) for(ef)ti(g)tú(iXg!hig)do(gf/hvGFg) me(egff)a.(fe) (::)
+  before: <sp>V/</sp>. E(g)mít(hj)te(j) lu(j)cem(j) tu(j)am(j) et(j) ve(j)ri(j)tá(jk)tem(j) tu(ih)am:(hj) *(:)
+  after:  <sp>V/</sp>. E(g)mít(hj)te(j) lu(j)cem(j) tu(j)am(j) et(j) ve(j)ri(j)tá(jk)tem(j) tu(iYih)am:(hj) *(:)
+
+== in--iustus_es_domine--dominican--id_4284.gabc
+  before: (c4) Iu(ixdh!iv)stus(h) es,(h) *()
+  after:  (c4) Iu(iXdh!iv)stus(h) es,(h) *()
+  before: fac(h) cum(j) ser(kjk)vo(k) tu(k)o(kl) (;) se(j)cún(hj)dum(ji/jhhg) (;) mi(f)se(g)ri(fe)cór(fhg)di(f)am(gefe) tu(d!efEDe)am.(ed) (::)
+  after:  fac(h) cum(j) ser(kjk)vo(k) tu(k)o(kl) (;) se(j)cún(hj)dum(iYji/jhhg) (;) mi(f)se(g)ri(fe)cór(fhg)di(f)am(gefe) tu(d!efEDe)am.(ed) (::)
+
+== in--laetare_ierusalem--dominican--id_5261.gabc
+  before: et(h) con(hf)vén(hji)tum(hg) fá(hji)ci(hg)te(hhv/fgf) (;) om(f)nes(hih//ffd) (,4) qui(gxg) di(g)lí(g)gi(egf)tis(ggvFE//fgFE) e(d!efEDe)am:(ed) (:)
+  after:  et(h) con(hf)vén(hji)tum(hg) fá(hji)ci(hg)te(hhv/fgf) (;) om(f)nes(hih//ffd) (,4) qui(gXg) di(gXg)lí(gXg)gi(gXegf)tis(gXggvFE//gXfgFE) e(d!efEDe)am:(ed) (:)
+  before: gau(fh)dé(h)te(f) cum(gyhgh) læ(e)tí(gxfgf)ti(ded)a,(d) (;) qui(d) in(e) tri(f)stí(fhhf)ti(gyfe/fgfg)a(gf) (,3) fu(fhhv//ivHGF)í(fe/fgfg)stis,(gf) (:)
+  after:  gau(fh)dé(h)te(f) cum(gYhgh) læ(e)tí(gXfgf)ti(ded)a,(d) (;) qui(d) in(e) tri(f)stí(fhhf)ti(gYfe/fgfg)a(gf) (,3) fu(fhhv//ivHGF)í(fe/fgfg)stis,(gf) (:)
+  before: ut(f) ex(fe)sul(h)té(hji)tis,(ih) (;) et(hh) sa(e)ti(h)é(hv_//ijij)mi(gxhiHGFg)ni(gf) (;) ab(d) u(ef)bé(fg)ri(e)bus(hh) (;) con(d)so(ef)la(f)ti(hhv)ó(hiHGEf)nis(fv_//hvFEgxfgFE) ve(d!efEDe)stræ.(ed) (::)
+  after:  ut(f) ex(fe)sul(h)té(hji)tis,(ih) (;) et(hh) sa(e)ti(h)é(hv_//ijij)mi(gXhiHGFg)ni(gXgf) (;) ab(d) u(ef)bé(gXfg)ri(e)bus(hh) (;) con(d)so(ef)la(f)ti(hhv)ó(gYhiHGEf)nis(fv_//hvFEgXfgFE) ve(d!efEDe)stræ.(ed) (::)
+  before: in(f) do(h)mum(h) Dó(i)mi(h)ni(g) í(h)bi(h)mus.(fefED) (::)
+  after:  in(f) do(h)mum(h) Dó(i)mi(h)ni(gYg) í(h)bi(h)mus.(fefED) (::)
+
+== in--lux_fulgebit--dominican--id_6395.gabc
+  before: hó(jjv)di(hg)e(ghGF) su(ixhiHG)per(ghg) nos:(g) (:)
+  after:  hó(jjv)di(hg)e(ghGF) su(iXhiHG)per(ghg) nos:(g) (:)
+  before: qui(j)a(h) na(j)tus(jj) est(gh) no(h)bis(hfh) (,3) Dó(ixhiHG)mi(ghg)nus:(g) (:)
+  after:  qui(j)a(h) na(j)tus(jj) est(gh) no(h)bis(hfh) (,3) Dó(iXhiHG)mi(ghg)nus:(g) (:)
+  before: et(g) vo(gfh)cá(hg)bi(ghg)tur(g) (,3) Ad(g)mi(g)rá(iyg!hji)bi(jjv)lis,(gh) (;) De(ixhiHF)us,(f) (,3) Prin(f)ceps(g) pa(h)cis,(g) (;) Pa(h)ter(g) fu(f)tú(f!gh)ri(h) sǽ(hf)cu(ixgih)li:(h) (:)
+  after:  et(g) vo(gfh)cá(hg)bi(ghg)tur(g) (,3) Ad(g)mi(g)rá(iYg!hji)bi(jjv)lis,(gh) (;) De(iXhiHF)us,(f) (,3) Prin(f)ceps(g) pa(h)cis,(g) (;) Pa(h)ter(g) fu(f)tú(f!gh)ri(h) sǽ(hf)cu(iXgih)li:(h) (:)
+  before: cu(jjv)ius(hkj) re(jjhhV>)gni(f) (,3) non(gf) e(f!hj)rit(jjvIH/ijIH) fi(g!hiHGh)nis.(hg) (::)
+  after:  cu(jjv)ius(hkj) re(jjhhV>)gni(f) (,3) non(gf) e(f!hj)rit(iYjjvIH/ijIH) fi(g!hiHGh)nis.(hg) (::)
+
+== in--misereris_omnium--dominican--id_4279.gabc
+  before: dis(d)sí(f)mu(g)lans(ghg) (,3) pec(gd)cá(fg)ta(h) hó(ixhiHG)mi(hggfg)num(gf) (;) prop(fg)ter(gh) pœ(hj)ni(kiji)tén(h)ti(h!ijIHi)am,(ih) (:)
+  after:  dis(d)sí(f)mu(g)lans(ghg) (,3) pec(gd)cá(fg)ta(h) hó(iXhiHG)mi(hggfg)num(gf) (;) prop(fg)ter(gh) pœ(hj)ni(iYkiji)tén(h)ti(h!ijIHi)am,(ih) (:)
+
+== in--misericordia_domini--dominican--id_7213.gabc
+  before: al(f)le(fh/jh)lú(ghggV>)ia,(e) (;) al(g)le(ixgh/ivGF//hvGFg)lú(egffv)ia.(fe) (::)
+  after:  al(f)le(fh/jh)lú(ghggV>)ia,(e) (;) al(g)le(iXgh/iXivGF//hvGFg)lú(egffv)ia.(fe) (::)
+  before: <sp>V/</sp>. Ex(hg)sul(gh)tá(h)te(hg) iu(iygi)sti(i) in(i) Dó(hi)mi(h)no:(h) *(:)
+  after:  <sp>V/</sp>. Ex(hg)sul(gh)tá(h)te(hg) iu(iYgi)sti(i) in(i) Dó(hi)mi(h)no:(h) *(:)
+
+== in--nos_autem--dominican--id_6834.gabc
+  before: glo(fd)ri(f)á(e!fg)ri(gd) (,1) o(fh)pór(gfhg)tet(ef) (;) in(d) cru(g)ce(g) Dó(iXhg/hi)mi(h)ni(h) no(jj)stri(hg) (;) Ie(hhg)su(f) Chri(iXef/hig)sti:(g) (:)
+  after:  glo(fd)ri(f)á(e!fg)ri(gd) (,1) o(fh)pór(gfhg)tet(ef) (;) in(d) cru(g)ce(g) Dó(iXhg/iXhi)mi(h)ni(h) no(jj)stri(hg) (;) Ie(hhg)su(f) Chri(iXef/iXhig)sti:(g) (:)
+  before: <sp>V/</sp>. De(hg)us(gh) mi(h)se(h)re(h)á(h)tur(h) no(h)stri,(h) (;) et(h) be(h)ne(hg)dí(gi)cat(i) no(hi)bis:(h) *(:)
+  after:  <sp>V/</sp>. De(hg)us(gh) mi(h)se(h)re(h)á(h)tur(h) no(h)stri,(h) (;) et(h) be(h)ne(hg)dí(iYgi)cat(i) no(hi)bis:(h) *(:)
+
+== in--omnes_gentes--dominican--id_5326--vigilia-ascensionis.gabc
+  before: al(f)le(fd//fefd)lú(df>)ia,(c) (;) al(dV>)le(fg/hghGF)lú(gV<)ia,(h) (;) al(fV<)le(ixgiHG)lú(hggfg)ia.(gf) (::)
+  after:  al(f)le(fd//fefd)lú(df>)ia,(c) (;) al(dV>)le(fg/hghGF)lú(gV<)ia,(h) (;) al(fV<)le(iXgiHG)lú(hggfg)ia.(gf) (::)
+  before: <sp>V/</sp>. Sub(fg)ié(gf)cit(gh) pó(ixgi)pu(h)los(h) no(g)bis:(f) *(:)
+  after:  <sp>V/</sp>. Sub(fg)ié(gf)cit(gh) pó(iXgi)pu(h)los(h) no(g)bis:(f) *(:)
+  before: et(h) Spi(hg)rí(ixgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  after:  et(h) Spi(hg)rí(iXgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  before: et(hg) nunc,(ixgi) et(h) sem(g)per,(f) (:)
+  after:  et(hg) nunc,(iXgi) et(h) sem(g)per,(f) (:)
+
+== in--omnes_gentes--dominican--id_5326.gabc
+  before: <sp>V/</sp>. Sub(fg)ié(gf)cit(gh) pó(ixgi)pu(h)los(h) no(g)bis:(f) *(:)
+  after:  <sp>V/</sp>. Sub(fg)ié(gf)cit(gh) pó(iXgi)pu(h)los(h) no(g)bis:(f) *(:)
+  before: et(h) Spi(hg)rí(ixgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  after:  et(h) Spi(hg)rí(iXgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  before: et(hg) nunc,(ixgi) et(h) sem(g)per,(f) (:)
+  after:  et(hg) nunc,(iXgi) et(h) sem(g)per,(f) (:)
+
+== in--omnis_terra--dominican--id_5228.gabc
+  before: psal(ffv)mum(dfe) di(e!fg)cat(g) (,3) nó(hg//hjjv)mi(hjg)ni(hg) tu(ef/ixhig)o,(g) (;) Al(ffV>)tís(e!fg)si(fhGF/gvFE)me.(e) (::)
+  after:  psal(ffv)mum(dfe) di(e!fg)cat(g) (,3) nó(hg//hjjv)mi(hjg)ni(hg) tu(ef/iXhig)o,(g) (;) Al(ffV>)tís(e!fg)si(fhGF/gvFE)me.(e) (::)
+  before: <sp>V/</sp>. Iu(hg)bi(gh)lá(h)te(h) De(h)o(hg) o(gi)mnis(i) ter(hi)ra,(h) *(:)
+  after:  <sp>V/</sp>. Iu(hg)bi(gh)lá(h)te(h) De(h)o(hg) o(iYgi)mnis(i) ter(hi)ra,(h) *(:)
+
+== in--protector_noster--dominican--id_6928.gabc
+  before: qui(ixhg/hih)a(h) mé(hgi)li(h)or(ghGFg) est(gf) (;) di(f)es(g) u(ixg!hiHGh)na(hg) (;) in(gh) á(h)tri(gf)is(fe/fg) tu(d!efEDCd)is(dc) (;) su(ce/fg)per(gh) míl(hjjg//ffd)(,4)(fhg//hfg)li(egffv)a.(fe) (::)
+  after:  qui(iXhg/iXhih)a(h) mé(iXhgi)li(h)or(ghGFg) est(gf) (;) di(f)es(g) u(iXg!hiHGh)na(hg) (;) in(gh) á(h)tri(gf)is(fe/fg) tu(d!efEDCd)is(dc) (;) su(ce/fg)per(gh) míl(hjjg//ffd)(,4)(fhg//hfg)li(egffv)a.(fe) (::)
+  before: <sp>V/</sp>. Quam(hg) di(gh)lé(h)cta(h) ta(h)ber(hg)ná(gi)cu(i)la(i) tu(hi)a,(h) *(:) Dó(h)mi(h)ne(hf) vir(gh)tú(g)tum.(e) (::)
+  after:  <sp>V/</sp>. Quam(hg) di(gh)lé(h)cta(h) ta(h)ber(hg)ná(iYgi)cu(i)la(i) tu(hi)a,(h) *(:) Dó(h)mi(h)ne(hf) vir(gh)tú(g)tum.(e) (::)
+
+== in--respice_in_me--dominican--id_5226.gabc
+  before: in(fg) me,(gffv) (;) et(fd) mi(f)se(g)ré(ixgiHG)re(gf) me(f)i,(fe/gh) Dó(f)mi(fgf)ne:(f) (:)
+  after:  in(fg) me,(gffv) (;) et(fd) mi(f)se(g)ré(iXgiHG)re(gf) me(f)i,(fe/gh) Dó(f)mi(fgf)ne:(f) (:)
+  before: quó(ixfg/hi)ni(h)am(h) ú(jjk)ni(j)cus(j) (;) et(jh) pau(jlk)per(iyki) sum(jlk) e(ki/jh)go:(h) (:)
+  after:  quó(iXfg/iXhi)ni(h)am(h) ú(jjk)ni(j)cus(j) (;) et(jh) pau(jlk)per(iYki) sum(jlk) e(ki/jh)go:(h) (:)
+  before: vi(h)de(hjjv) hu(h)mi(hjjv)li(g)tá(gjjh)tem(g) (,3) me(fge/fd)am,(dc) (;) et(cd) la(fe)bó(ixeg/hiGF)rem(f) me(fgf)um:(f) (:)
+  after:  vi(h)de(hjjv) hu(h)mi(hjjv)li(g)tá(gjjh)tem(g) (,3) me(fge/fd)am,(dc) (;) et(cd) la(fe)bó(iXeg/iXhiGF)rem(f) me(fgf)um:(f) (:)
+  before: et(f) di(f)mí(gfhg)te(fe) (;) óm(ffV>)ni(dc)a(c) pec(cd)cá(ffg)ta(f) me(ffgf)a,(fe) (;) De(f!gh)us(hjHG/ixhiHG) me(f!ghGFg)us.(gf) (::)
+  after:  et(f) di(f)mí(gfhg)te(fe) (;) óm(ffV>)ni(dc)a(c) pec(cd)cá(ffg)ta(f) me(ffgf)a,(fe) (;) De(f!gh)us(hjHG/iXhiHG) me(f!ghGFg)us.(gf) (::)
+  before: <sp>V/</sp>. Ad(fg) te,(gf) Dó(gh)mi(h)ne,(h) le(h)vá(h)vi(hg) á(ixgi)ni(h)mam(h) me(g)am:(f) *(:)
+  after:  <sp>V/</sp>. Ad(fg) te,(gf) Dó(gh)mi(h)ne,(h) le(h)vá(h)vi(hg) á(iXgi)ni(h)mam(h) me(g)am:(f) *(:)
+  before: et(h) Spi(hg)rí(ixgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  after:  et(h) Spi(hg)rí(iXgi)tu(h)i(h) San(hg)cto.(gh) *(:)
+  before: et(hg) nunc,(ixgi) et(h) sem(g)per,(f) (:)
+  after:  et(hg) nunc,(iXgi) et(h) sem(g)per,(f) (:)
+
+== in--rorate--dominican--id_5489.gabc
+  before: (c4) Ro(cd)rá(ixdh!iv)te(h) *()
+  after:  (c4) Ro(cd)rá(iXdh!iv)te(h) *()
+  before: cæ(hjjh)li(hg) dé(hj)su(iyji//jkjk)per,(kj) (;) et(f) nu(ixhih)bes(hg) plu(jjv)ant(h) iu(gfhGF/gf)stum:(f) (:)
+  after:  cæ(hjjh)li(hg) dé(hj)su(iYji//jkjk)per,(kj) (;) et(f) nu(iXhih)bes(hg) plu(jjv)ant(h) iu(gfhGF/gf)stum:(f) (:)
+
+== in--salus_populi--dominican--id_5388.gabc
+  before: pó(g)pu(g)li(ixg!hih) (,3) e(h)go(ghGFEf) sum,(fe) (;) di(e!fg)cit(ghGF//ghg) Dó(f)mi(egffv)nus:(ef) (:)
+  after:  pó(g)pu(g)li(iXg!hih) (,3) e(h)go(ghGFEf) sum,(fe) (;) di(e!fg)cit(ghGF//ghg) Dó(f)mi(egffv)nus:(ef) (:)
+  before: de(d) qua(g)cúm(ixhg/hi)que(h) (,3) tri(hih)bu(g)la(ghj)ti(j)ó(iyhiHGh)ne(hg) (;) cla(g)má(h)ve(g)rint(gfh) ad(h!ijIHGh) me,(hg) (:)
+  after:  de(d) qua(g)cúm(iXhg/iXhi)que(h) (,3) tri(iXhih)bu(g)la(ghj)ti(j)ó(iYhiHGh)ne(hg) (;) cla(g)má(h)ve(g)rint(gfh) ad(h!ijIHGh) me,(hg) (:)
+
+== in--si_iniquitates--dominican--id_6130.gabc
+  before: De(e!fh)us(hv_//jjh/jg//ixhiHG) (,4) Is(f)ra(egffv)el.(fe) (::) %%NB: Suarez omits the flat, which is in both Rome and London.
+  after:  De(e!fh)us(hv_//jjh/jg//iXhiHG) (,4) Is(f)ra(egffv)el.(fe) (::) %%NB: Suarez omits the flat, which is in both Rome and London.
+  before: <sp>V/</sp>. De(g) pro(hj)fún(j)dis(j) cla(j)má(j)vi(j) ad(j) te,(jk) Dó(j)mi(ih)ne:(hj) *(:)
+  after:  <sp>V/</sp>. De(g) pro(hj)fún(j)dis(j) cla(j)má(j)vi(j) ad(j) te,(jk) Dó(j)mi(iYih)ne:(hj) *(:)
+
+== in--suscepimus--dominican--id_5439.gabc
+  before: (c4) Su(cd)scé(ixdh!iv)pi(h)mus(h) *()
+  after:  (c4) Su(cd)scé(iXdh!iv)pi(h)mus(h) *()
+  before: De(hjh)us(ghg) (;) mi(hf)se(g)ri(h)cór(hv_//jjv)di(gf)am(hfh) tu(iyh!ijhz)am,(h) (;) in(hV>) mé(fhfg)di(hg)o(g) tem(h)pli(jhjg) tu(fhGF/gf)i:(f) (:)
+  after:  De(hjh)us(ghg) (;) mi(hf)se(g)ri(h)cór(hv_//jjv)di(gf)am(hfh) tu(iYh!ijhz)am,(h) (;) in(hV>) mé(fhfg)di(hg)o(g) tem(h)pli(jhjg) tu(fhGF/gf)i:(f) (:)
+  before: iu(d)stí(ffg)ti(f)a(f) ple(ixfg/hig)na(gf) est(f) (;) déx(f)te(fg)ra(ge/fd) tu(ded)a.(d) (::)
+  after:  iu(d)stí(ffg)ti(f)a(f) ple(iXfg/iXhig)na(gf) est(f) (;) déx(f)te(fg)ra(ge/fd) tu(ded)a.(d) (::)
+
+== in--vocem_iucunditatis--dominican--id_6200.gabc
+  before: al(hji)le(hg)lú(gefeeV>)ia,(ed) (;) al(de)le(gh)(,3)(gh/ji//jvIG)(;)(gh/jvIH//jg/ixhiHG)lú(egffv)ia.(fe) (::)
+  after:  al(hji)le(hg)lú(gefeeV>)ia,(ed) (;) al(de)le(gh)(,3)(gh/ji//jvIG)(;)(gh/jvIH//jg/iXhiHG)lú(egffv)ia.(fe) (::)
+  before: <sp>V/</sp>. Iu(g)bi(hj)lá(j)te(j) De(j)o(j) om(jk)nis(j) ter(ih)ra:(hj) *(:)
+  after:  <sp>V/</sp>. Iu(g)bi(hj)lá(j)te(j) De(j)o(j) om(jk)nis(j) ter(iYih)ra:(hj) *(:)
+
+== of--ascendit_deus--dominican--id_6403.gabc
+  before: al(ffef/ixhiHGF/fV>)le(ghGF//gefd)(;)(fge//fhg//ffd)(;)(gfgffv)lú(dV>)ia.(dv_//ffd//ffv/ded) (::)
+  after:  al(ffef/iXhiHGF/fV>)le(ghGF//gefd)(;)(fge//fhg//ffd)(;)(gfgffv)lú(dV>)ia.(dv_//ffd//ffv/ded) (::)
+
+== of--benedicam_dominum--dominican--id_5686.gabc
+  before: (c4) Be(c)ne(d)dí(ixdh!iv)cam(h) *()
+  after:  (c4) Be(c)ne(d)dí(iXdh!iv)cam(h) *()
+  before: Dó(hjjh)mi(hg)num,(h) (;) qui(f) trí(g!hj)bu(h)it(h) mi(hgh)hi(fg!hvhg) (;) in(f)tel(gh>)lé(hv_//jjvGF/hg)(,3)(hjh/ijh)ctum:(h) (:)
+  after:  Dó(hjjh)mi(hg)num,(h) (;) qui(f) trí(g!hj)bu(h)it(h) mi(hgh)hi(fg!hvhg) (;) in(f)tel(gh>)lé(hv_//jjvGF/hg)(,3)(hjh/iYijh)ctum:(h) (:)
+  before: pro(f)vi(g)dé(h)bam(ji) De(jkJH)um(h) (;) in(f) con(gh)spé(hfh)ctu(h) me(gh//jvjggf)o(f) (,3) sem(ixhgihhV>)per:(gf) (:)
+  after:  pro(f)vi(g)dé(h)bam(ji) De(jkJH)um(h) (;) in(f) con(gh)spé(hfh)ctu(h) me(gh//jvjggf)o(f) (,3) sem(iXhgihhV>)per:(gf) (:)
+  before: quó(dh)ni(iyhji)am(jijHFg) (;) a(f!ghg) dex(hf!g!f)(,3)(hj//h!ij)tris(g) (,4) est(fe) mi(d!efEDe)hi,(ed) (:)
+  after:  quó(dh)ni(iYhji)am(jijHFg) (;) a(f!ghg) dex(hf!g!f)(,3)(hj//h!ij)tris(g) (,4) est(fe) mi(d!efEDe)hi,(ed) (:)
+
+== of--benedictus_es_in_labiis--dominican--id_6310.gabc
+  before: óm(df)ni(f)a(hghf//hvGF) iu(d)dí(fhf/gh)ci(e)a(de) (;) o(ehhe//hhv)ris(fh) (,4) tu(gxfe/fgED//efDC/deDC)i.(c) (::)
+  after:  óm(df)ni(f)a(hghf//hvGF) iu(d)dí(fhf/gh)ci(e)a(de) (;) o(ehhe//hhv)ris(fh) (,4) tu(gXfe/gXfgED//efDC/deDC)i.(c) (::)
+
+== of--benedictus_sit--dominican--id_5149.gabc
+  before: De(hj/kjjvIH)us(hjhhg) (,3) Pa(jkjjvIH)ter,(hg) (,3) (ixihi//gh) (:)
+  after:  De(hj/kjjvIH)us(hjhhg) (,3) Pa(jkjjvIH)ter,(hg) (,3) (iXihi//gh) (:)
+  before: U(ef)ni(g)ge(hg/jkijHG)ni(gfh)tús(ghfg)que(f) (;) De(ffd//fhg)i(g) (,3) Fí(g!hjh)li(fd//fhg)us,(e!fg) (:)
+  after:  U(ef)ni(g)ge(hg/iYjkijHG)ni(gfh)tús(ghfg)que(f) (;) De(ffd//fhg)i(g) (,3) Fí(g!hjh)li(fd//fhg)us,(e!fg) (:)
+  before: San(gh/jij)ctus(gjjhj) (,6) quo(jjvHGF/ixg!hiHGh)que(hg) (,3) Spí(iyhji)ri(jkJI/jh)tus:(ih) (:)
+  after:  San(gh/jij)ctus(gjjhj) (,6) quo(jjvHGF/iXg!hiHGh)que(hg) (,3) Spí(iYhji)ri(jkJI/jh)tus:(ih) (:)
+
+== of--benedixisti_domine--dominican--id_4304.gabc
+  before: Dó(e!fg)mi(ixfhg/hi)ne,(h) (;)
+  after:  Dó(e!fg)mi(iXfhg/iXhi)ne,(h) (;)
+  before: a(d)ver(g)tí(ixhg/hi)sti(h) (,3)
+  after:  a(d)ver(g)tí(iXhg/iXhi)sti(h) (,3)
+  before: i(j)ni(j)qui(ih)tá(jkj)tem(ig) (;) ple(hv_///ghGFgh)bis(g) tu(egff)ae.(fe) (::)
+  after:  i(j)ni(j)qui(iYih)tá(jkj)tem(ig) (;) ple(hv_///ghGFgh)bis(g) tu(egff)ae.(fe) (::)
+
+== of--confirma_hoc--dominican--id_5529--alleluia.gabc
+  before: hoc(ghf/ixih/igh) (,3) De(f)us,(egfgffe) (;) quod(d) o(fgf)pe(df)rá(ffv//ghg)tus(gef) es(ed) (,3) in(gh) no(g/jjv)bis:(hjhhg) (:)
+  after:  hoc(ghf/iXih/iXigh) (,3) De(f)us,(egfgffe) (;) quod(d) o(fgf)pe(df)rá(ffv//ghg)tus(gef) es(ed) (,3) in(gh) no(g/jjv)bis:(hjhhg) (:)
+  before: a(g) tem(gh)plo(hg) tu(ixgih//ivGF)o,(gffe) (;) quod(fe/fg) est(highFE) (,4) in(gh) Ie(gjh)rú(ghf//ghg)sa(fd)lem,(ef/gfgd) (:)
+  after:  a(g) tem(gh)plo(hg) tu(iXgih//iXivGF)o,(gffe) (;) quod(fe/fg) est(iXhighFE) (,4) in(gh) Ie(gjh)rú(ghf//ghg)sa(fd)lem,(ef/gfgd) (:)
+  before: ti(df/gef)bi(f) (,4) óf(ixef/hihhg)fe(hggfg)rent(fe) (,4) re(df/gffv)ges(fe) (;) mú(fgf)ne(f!ghf)ra,(f!ghg) (:) al(h)le(ixhf//ih/igh)lú(f)ia.(ev_//gfgffe) (::)
+  after:  ti(df/gef)bi(f) (,4) óf(iXef/iXhihhg)fe(hggfg)rent(fe) (,4) re(df/gffv)ges(fe) (;) mú(fgf)ne(f!ghf)ra,(f!ghg) (:) al(h)le(iXhf//iXih/iXigh)lú(f)ia.(ev_//gfgffe) (::)
+
+== of--confitebor_tibi__in_toto--dominican.gabc
+  before: (c4)Con(c)fi(d)té(ixdh!iv)bor(h) *() ti(iyhjjh/ij)bi,(gfg) Dó(hjIH)mi(hih)ne,(h) (;) in(f) to(hjh/ij)to(ghFDf) (,4) cor(dffv)de(gefe) me(d!efEDe)o:(ed) (:) re(d)trí(d!fg)bu(hgh)e(ixhig/hvFDf) (,4) ser(df)vo(ghg) tu(h)o:(gf) (:) vi(iyhjIH)vam,(hih) (;) et(fg) cus(h)tó(hjIH)di(hgh)am(hg) (,3) ser(gh>)mó(f!gh)nes(hjHG/ixhiHG) tu(f!ghGFg)os:(gf) (:) vi(f)ví(fh/jhj)fi(g)ca(fgf) me(df) (;) se(d)cún(d!efED/eddV>)dum(dc) (;) ver(fh/jh/ghg/fgFDf/dffv)bum(f) tu(f)um,(fgefe) Dó(d)mi(d!efEDe)ne.(ed) (::)
+  after:  (c4)Con(c)fi(d)té(iXdh!iv)bor(h) *() ti(iYhjjh/ij)bi,(gfg) Dó(hjIH)mi(hih)ne,(h) (;) in(f) to(hjh/ij)to(ghFDf) (,4) cor(dffv)de(gefe) me(d!efEDe)o:(ed) (:) re(d)trí(d!fg)bu(hgh)e(iXhig/hvFDf) (,4) ser(df)vo(ghg) tu(h)o:(gf) (:) vi(iYhjIH)vam,(hih) (;) et(fg) cus(h)tó(hjIH)di(hgh)am(hg) (,3) ser(gh>)mó(f!gh)nes(hjHG/iXhiHG) tu(f!ghGFg)os:(gf) (:) vi(f)ví(fh/jhj)fi(g)ca(fgf) me(df) (;) se(d)cún(d!efED/eddV>)dum(dc) (;) ver(fh/jh/ghg/fgFDf/dffv)bum(f) tu(f)um,(fgefe) Dó(d)mi(d!efEDe)ne.(ed) (::)
+
+== of--deus_enim_firmavit--dominican--id_4933.gabc
+  before: fir(h)má(hjh/ij)vit(g) (;) or(f!gh//jjg//jjV>)bem(hv_//fhfg) (,3) ter(g)ræ,(gjjh//ixgiHG/gf) (:)
+  after:  fir(h)má(hjh/ij)vit(g) (;) or(f!gh//jjg//jjV>)bem(hv_//fhfg) (,3) ter(g)ræ,(gjjh//iXgiHG/gf) (:)
+  before: pa(j)rá(iyikjjv)ta(hg) se(jjhj)des(j) tu(hg)a(gf) (,3) De(ixgiHG)us(g) ex(f) tunc:(ghg/hih) (:)
+  after:  pa(j)rá(iYikjjv)ta(hg) se(jjhj)des(j) tu(hg)a(gf) (,3) De(iXgiHG)us(g) ex(f) tunc:(ghg/iXhih) (:)
+  before: a(g) sǽ(gjjv)cu(hg/hih)lo(hggf) (,3) tu(fh/jh/ig//hhg) es.(g) (::)
+  after:  a(g) sǽ(gjjv)cu(hg/iXhih)lo(hggf) (,3) tu(fh/jh/iYig//hhg) es.(g) (::)
+
+== of--deus_tu_convertens--dominican--id_4305.gabc
+  before: nos,(hgh) (;) (jjvHGh)(,3)(ixgiHGhf/fe) (:)
+  after:  nos,(hgh) (;) (jjvHGh)(,3)(iXgiHGhf/fe) (:)
+  before: et(f) plebs(e!fg) tu(hgj)a(iyjjvIHjg/gf) (;)
+  after:  et(f) plebs(e!fg) tu(hgj)a(iYjjvIHjg/gf) (;)
+
+== of--felix_namque--dominican.gabc
+  before: (c4) Fe(ffvDC/dffv//hgh)lix(fgf) *(//) nam(fg/hgh)que(h) es(ixhf/hig/ffvded) (;) sa(d)cra(dgfg//dgf//efd//ed) Vir(cV<)go(d) (,1) Ma(c!df//ef//hvGEfd)rí(cd)a,(d) (:) et(dfhv_//jjhixivGEfg) (;) om(fV>  )ni(ce) lau(ghGE/fvDCd)de(dfddc) (Z) di(dV>)gnís(df//efd)si(cd)ma:(d) (:) qui(cd)a(d) ex(ede) te(dec) or(c!df//e!fgEDfe)tus(ded) est(cd) (,1) sol(d) iu(cd)stí(d)ti(d!efd)æ,(d) (:) Chri(c)stus(d) De(dh//jjh)(,3)(ixg!ihig//f!gh/jjg)(;)(fhgh)(,3)(fh/jg//ffdf)(;)(eg/hjh/jh)us(hghf) (,3) no(e!fgEDfv_//efd)ster.(d) (::)
+  after:  (c4) Fe(ffvDC/dffv//hgh)lix(fgf) *(//) nam(fg/hgh)que(h) es(iXhf/iXhig/ffvded) (;) sa(d)cra(dgfg//dgf//efd//ed) Vir(cV<)go(d) (,1) Ma(c!df//ef//hvGEfd)rí(cd)a,(d) (:) et(dfhv_//jjhiXivGEfg) (;) om(fV>  )ni(ce) lau(ghGE/fvDCd)de(dfddc) (Z) di(dV>)gnís(df//efd)si(cd)ma:(d) (:) qui(cd)a(d) ex(ede) te(dec) or(c!df//e!fgEDfe)tus(ded) est(cd) (,1) sol(d) iu(cd)stí(d)ti(d!efd)æ,(d) (:) Chri(c)stus(d) De(dh//jjh)(,3)(iXg!ihig//f!gh/jjg)(;)(fhgh)(,3)(fh/jg//ffdf)(;)(eg/hjh/jh)us(hghf) (,3) no(e!fgEDfv_//efd)ster.(d) (::)
+
+== of--gressus_meos--dominican--id_5995.gabc
+  before: me(g)os(g) *() dí(ghg)ri(gffv)ge(df) Dó(ixfh!ivHG)mi(ghg)ne(g) (;) se(j)cún(jjvHGF//gh//jjvHGF//ixg!hihhV>)dum(hg) (;) e(f)ló(fg/hhg)qui(iygh/iji)um(ih) tu(jkj)um:(hjhhg) (:)
+  after:  me(g)os(g) *() dí(ghg)ri(gffv)ge(df) Dó(iXfh!ivHG)mi(ghg)ne(g) (;) se(j)cún(jjvHGF//gh//jjvHGF//iXg!hihhV>)dum(hg) (;) e(f)ló(fg/hhg)qui(iYgh/iji)um(ih) tu(jkj)um:(hjhhg) (:)
+
+== of--illumina--dominican--id_5998.gabc
+  before: ó(ge)cu(ghg)los(h) me(ixhv_//gih//ivGF//fg/hiHG//ih)os:(h) (:)
+  after:  ó(ge)cu(ghg)los(h) me(iXhv_//iXgih//iXivGF//fg/iXhiHG//iXih)os:(h) (:)
+  before: ne(ef/gh)quán(gh)do(ghGF) di(gh)cat(hjjvIH) (;) i(h)ni(ghg)mí(hjjvIH)cus(gh) me(fgFE)us:(f) (:)
+  after:  ne(ef/gh)quán(gh)do(ghGF) di(gh)cat(iYhjjvIH) (;) i(h)ni(ghg)mí(hjjvIH)cus(gh) me(fgFE)us:(f) (:)
+
+== of--immittit_angelus--dominican--id_6481.gabc
+  before: an(ehhv)ge(f)lus(efe) (,1) Dó(f!ghGE)mi(fhhvGE)ni(fh/ihhg) (;) in(hV>) cir(f)cú(hig/hf)i(f)tu(ded) (;) ti(fe)mén(fe//hhV>)ti(fe)um(gxev_//df!gvFE) e(efe)um,(e) (:)
+  after:  an(ehhv)ge(f)lus(efe) (,1) Dó(f!ghGE)mi(fhhvGE)ni(fh/ihhg) (;) in(hV>) cir(f)cú(hig/hf)i(f)tu(ded) (;) ti(fe)mén(fe//hhV>)ti(fe)um(gXev_//gXdf!gvFE) e(efe)um,(e) (:)
+  before: et(e) e(gye!fhg)rí(hvGE)pi(f!ghg)et(h) (,3) e(hf//hih//ivHG)os:(h) (:)
+  after:  et(e) e(gYe!fhg)rí(hvGE)pi(f!ghg)et(h) (,3) e(hf//hih//ivHG)os:(h) (:)
+
+== of--improperium_simul_contristaretur--dominican--id_5089.gabc
+  before: ex(gh)spe(g)ctá(hjjv)vit(g) cor(gjjh) me(ixgihiGF)um(gffe) (;) et(g) mi(gh/ji)sé(jkijh)ri(h!ijIHGh)am:(hg) (:)
+  after:  ex(gh)spe(g)ctá(hjjv)vit(g) cor(gjjh) me(iXgihiGF)um(gffe) (;) et(g) mi(gh/iYji)sé(jkijh)ri(h!ijIHGh)am:(hg) (:)
+  before: con(j)so(j)lán(ikjjv)tem(ji) me(jkj) quæ(jkj)sí(jh)vi,(hg/hih) (;) et(g!hj) non(jh//jjlKJ/jvIH) in(hV>)vé(ixgiHG/hvGFg)ni:(gf) (:)
+  after:  con(j)so(j)lán(ikjjv)tem(ji) me(jkj) quæ(jkj)sí(jh)vi,(hg/hih) (;) et(g!hj) non(jh//jjlKJ/jvIH) in(hV>)vé(iXgiHG/hvGFg)ni:(gf) (:)
+  before: et(f!gh) de(hg)dé(hjjv)runt(iyh!ijIHG//hih) (;) in(gf) e(ghg)scam(h) me(hjIH)am(hg) (,3) fel,(ghghg//hjIH) (:)
+  after:  et(f!gh) de(hg)dé(hjjv)runt(iYh!ijIHG//hih) (;) in(gf) e(ghg)scam(h) me(hjIH)am(hg) (,3) fel,(ghghg//hjIH) (:)
+  before: et(fh) in(hg) si(j)ti(j!klk) me(kjji)a(hg) (;) po(h)ta(jkj)vé(jjh)runt(ixgf/gh/ihhV>) me(hg) (;) a(h)cé(jkjjh//jjh//jjvHG)to.(iyg!hihhg) (::)
+  after:  et(fh) in(hg) si(j)ti(j!klk) me(kjji)a(hg) (;) po(h)ta(jkj)vé(jjh)runt(iXgf/gh/iXihhV>) me(hg) (;) a(h)cé(jkjjh//jjh//jjvHG)to.(iYg!hihhg) (::)
+
+== of--improperium_simul_mecum--dominican--id_5334.gabc
+  before: ex(gh)spe(g)ctá(hjjv)vit(g) cor(gjjh) me(ixgihiGF)um(gffe) (;) et(g) mi(gh/ji)sé(jkijh)ri(h!ijIHGh)am,(hg) (:)
+  after:  ex(gh)spe(g)ctá(hjjv)vit(g) cor(gjjh) me(iXgihiGF)um(gffe) (;) et(g) mi(gh/iYji)sé(jkijh)ri(h!ijIHGh)am,(hg) (:)
+
+== of--intende_voci--dominican--id_5467.gabc
+  before: (c3) In(f)tén(gxfegffV>)de(ed) *()
+  after:  (c3) In(f)tén(gXfegffV>)de(ed) *()
+  before: vo(de/d/ded)ci(d) (;) o(d)ra(e)ti(fh)ó(hihhv)nis(gygf//hhv//f!gh) me(ded)æ,(d) (:)
+  after:  vo(de/d/ded)ci(d) (;) o(d)ra(e)ti(fh)ó(hihhv)nis(gYgf//hhv//f!gh) me(ded)æ,(d) (:)
+
+== of--iubilate_deo_universa--dominican--id_4862.gabc
+  before: (c4) Iu(c)bi(d)lá(ixdh!iv)te(h) *()
+  after:  (c4) Iu(c)bi(d)lá(iXdh!iv)te(h) *()
+  before: De(hjh)o(ghggf) (;) u(ghg)ni(hg)vér(hg/jjv)sa(g) ter(fh/jvHG//iyig//hjjh)(;)(jjvHG//h!iji )ra,(jjvIH/jggf) (:)
+  after:  De(hjh)o(ghggf) (;) u(ghg)ni(hg)vér(hg/jjv)sa(g) ter(fh/jvHG//iYig//hjjh)(;)(jjvHG//h!iji )ra,(jjvIH/jggf) (:)
+
+== of--iustitiae_domini--dominican--id_6109.gabc
+  before: et(f) iu(gh)dí(ixhi)ci(h)a(h) e(jhhg//hi)ius(h) (;) dul(hV>)ci(f!gh)ó(hggf//ghGFg)ra(gf) (;) su(fe)per(d) mel(d!fg) et(gV>) fa(fv_//dffv//gefddcd)vum:(dc) (:)
+  after:  et(f) iu(gh)dí(iXhi)ci(h)a(h) e(jhhg//iXhi)ius(h) (;) dul(hV>)ci(f!gh)ó(hggf//ghGFg)ra(gf) (;) su(fe)per(d) mel(d!fg) et(gV>) fa(fv_//dffv//gefddcd)vum:(dc) (:)
+
+== of--laetentur_caeli--dominican--id_7062.gabc
+  before: an(fh/ih)te(h) fá(ghkxjkj)ci(ji)em(ij/kij) (,6) Dó(gh/ijji)mi(ih)ni(hi/jji) (:)
+  after:  an(fh/ih)te(h) fá(ghkXjkj)ci(ji)em(ij/kXkij) (,6) Dó(gh/ijji)mi(ih)ni(hi/jji) (:)
+
+== of--lauda_anima_mea--dominican--id_6999.gabc
+  before: psal(ce/gf)lam(ffc) De(df!gvFE)o(e) (,4) me(ixdh!ivHG)o(gh) (;) quám(f)di(ef//hig)u(gf) e(ffv)ro,(d!efED) (:)
+  after:  psal(ce/gf)lam(ffc) De(df!gvFE)o(e) (,4) me(iXdh!ivHG)o(gh) (;) quám(f)di(ef//iXhig)u(gf) e(ffv)ro,(d!efED) (:)
+
+== of--meditabor--dominican--id_6142.gabc
+  before: quæ(hg) di(h)lé(dxhji/hhf//ihih/hvFED)(;)(efED//efef)xi.(fv_//hhvGF/ggf) (::) %removed lower flat, not in mss.
+  after:  quæ(hg) di(h)lé(dXhji/hhf//ihih/dXhvFED)(;)(dXefED//efef)xi.(fv_//hhvGF/ggf) (::) %removed lower flat, not in mss.
+
+== of--oravi_deum--dominican--id_6545.gabc
+  before: et(g) pro(h)pí(j)tu(kj)us(j) in(hV>)tén(ixfg/high>)de(f) (;) pó(ef!gh)pu(g)lum(hghf) i(d)stum,(fd/ffg) (:)
+  after:  et(g) pro(h)pí(j)tu(kj)us(j) in(hV>)tén(iXfg/iXhigh>)de(f) (;) pó(ef!gh)pu(g)lum(hghf) i(d)stum,(fd/ffg) (:)
+
+== of--perfice_gressus--dominican--id_6795.gabc
+  before: in(f)clí(ixef/hig)na(ghFE) au(fd~)rem(f) tu(gf)am,(f) (;) et(fd) ex(f)áu(gV>)di(fg) (,4) ver(gV>)ba(fgff) me(dffd)a:(dffdf) (:)
+  after:  in(f)clí(iXef/iXhig)na(ghFE) au(fd~)rem(f) tu(gf)am,(f) (;) et(fd) ex(f)áu(gV>)di(fg) (,4) ver(gV>)ba(fgff) me(dffd)a:(dffdf) (:)
+
+== of--populum_humilem--dominican--id_6340.gabc
+  before: et(de) ó(e!fhGF)cu(fgf)los(f) (,4) su(f)per(fV>)bó(gxegFE)rum(feed) (;) hu(fd)mi(e)li(fh)á(hiHFE)(,4)(hhf//hiHF)bis:(fgf) (:)
+  after:  et(de) ó(e!fhGF)cu(fgf)los(f) (,4) su(f)per(fV>)bó(gXegFE)rum(feed) (;) hu(fd)mi(e)li(fh)á(hiHFE)(,4)(hhf//hiHF)bis:(gYfgf) (:)
+
+== of--portas_caeli--dominican--id_4818.gabc
+  before: (c3) Por(d)tas(e) cæ(fhhf)li(gxegFEf) *(;)
+  after:  (c3) Por(d)tas(e) cæ(fhhf)li(gXegFEf) *(;)
+  before: a(de)pé(gye!fhg)ru(hg)it(h) (,3) Dó(gi/jhhf)mi(fhf)nus:(efe) (:)
+  after:  a(de)pé(gYe!fhg)ru(hg)it(h) (,3) Dó(gi/jhhf)mi(fhf)nus:(efe) (:)
+
+== of--postula_a_me--dominican--id_7400.gabc
+  before: et(d) pos(d)ses(df/gef)si(f)ó(ffixhih/ihhg)nem(gh/igh) (,4) tu(ef!ghhg)am(gf/ghhg) (;)
+  after:  et(d) pos(d)ses(df/gef)si(f)ó(ffiXhih/iXihhg)nem(gh/iXigh) (,4) tu(ef!ghhg)am(gf/ghhg) (;)
+
+== of--precatus_est--dominican--id_5655.gabc
+  before: Qua(fhhi)re,(hi) Dó(h)mi(ivHF)ne,(efe) (;) i(e)rá(ehhf//eed/gxe!fgFE)sce(fe)ris(e) (;) in(d) pó(efe/fg)pu(f)lo(f) tu(ed/efef)o?(fe) (:)
+  after:  Qua(fhhi)re,(hi) Dó(h)mi(ivHF)ne,(efe) (;) i(e)rá(ehhf//eed/gXe!fgFE)sce(fe)ris(e) (;) in(d) pó(efe/gXfg)pu(f)lo(f) tu(ed/efef)o?(fe) (:)
+  before: Par(d!ef//hhi)ce(h) (;) i(h)ræ(efe) á(fhhi)ni(f)mi(fe) (,4) tu(gxfegFE//fvED)(,1)(e!fgFEf)i:(fe) (:)
+  after:  Par(d!ef//hhi)ce(h) (;) i(h)ræ(efe) á(fhhi)ni(f)mi(fe) (,4) tu(gXfegFE//fvED)(,1)(gXe!fgFEf)i:(fe) (:)
+  before: me(de)mén(ei!jv)to(i) A(i)bra(i!jkJI)ham,(i) (;) I(hi)sa(gh!ivih)ac,(h) (;) et(hhg//h!ikJI) Ia(hi)cob,(ie/fgf) (:)
+  after:  me(de)mén(ei!jv)to(i) A(i)bra(i!jkJI)ham,(i) (;) I(hi)sa(gYgh!ivih)ac,(h) (;) et(hhg//h!ikJI) Ia(hi)cob,(ie/fgf) (:)
+
+== of--reges_tharsis--dominican--id_6426.gabc
+  before: et(fh) ín(hhv//jvIH)su(hvGF)læ(fhGFh) (;) mú(ef!hiHG)ne(hvGFg)ra(gf) (,1) óf(gxdf/gvFE)fe(feede)rent:(ed) (:)
+  after:  et(fh) ín(hhv//jvIH)su(hvGF)læ(fhGFh) (;) mú(ef!hiHG)ne(hvGFg)ra(gf) (,1) óf(gXdf/gXgvFE)fe(feede)rent:(ed) (:)
+  before: re(f)ges(e) A(gyef/ggf)ra(ef/ghFE)bum(feed) (;) et(df) Sa(h)ba(hig/hvFE) (,4) (hig/hf//eed) (;) do(fhhi)na(i) ad(h)dú(h!ijIHG//hvGFg)cent:(gf) (:)
+  after:  re(f)ges(e) A(gYef/ggf)ra(ef/ghFE)bum(feed) (;) et(df) Sa(h)ba(hig/hvFE) (,4) (hig/hf//eed) (;) do(fhhi)na(i) ad(h)dú(h!ijIHG//hvGFg)cent:(gf) (:)
+  before: o(fh/ihh)mnes(e!fgf) gen(fh/ihhv)tes(e!fgf) (;) sér(fh/ihhV>//)vi(fv_//hhf//he )ent(de/fhf//) (,4) e(gxegFE/fd)i.(d) (::)
+  after:  o(fh/ihh)mnes(e!fgf) gen(fh/ihhv)tes(e!fgf) (;) sér(fh/ihhV>//)vi(fv_//hhf//he )ent(de/fhf//) (,4) e(gXegFE/fd)i.(d) (::)
+
+== of--sacerdotes_domini--dominican--id_6619.gabc
+  before: Dó(ixghf//ih/igh)mi(f)ni(ev_//gfgffe) (;) in(df)cén(f)sum(fgf) et(df) pa(f!ghggef)nes(ed) (;) óf(gh)fe(gv_//jjv)runt(hjhhg) De(gh)o:(hg) (:)
+  after:  Dó(iXghf//iXih/iXigh)mi(f)ni(ev_//gfgffe) (;) in(df)cén(f)sum(fgf) et(df) pa(f!ghggef)nes(ed) (;) óf(gh)fe(gv_//jjv)runt(hjhhg) De(gh)o:(hg) (:)
+  before: et(ixgih//ivGF) í(g)de(f)o(fe) (;) san(e!fg)cti(g) e(hig)runt(ghffe) (;) De(gh)o(gjjh) su(ghf//ghg)o,(gvFD) (,1) (ef/gfgddc) (:)
+  after:  et(iXgih//iXivGF) í(g)de(f)o(fe) (;) san(e!fg)cti(g) e(iXhig)runt(ghffe) (;) De(gh)o(gjjh) su(ghf//ghg)o,(gvFD) (,1) (ef/gfgddc) (:)
+  before: et(df/gef) non(f) pól(ixef/hihhg)lu(hggfg)ent(gd) (;) no(df/gf)men(f) e(fgf)ius,(f) (:)
+  after:  et(df/gef) non(f) pól(iXef/iXhihhg)lu(hggfg)ent(gd) (;) no(df/gf)men(f) e(fgf)ius,(f) (:)
+  before: al(f!gh)le(ixhf//ih/igh)lú(f)ia.(ev_//gfgffe) (::)
+  after:  al(f!gh)le(iXhf//iXih/iXigh)lú(f)ia.(ev_//gfgffe) (::)
+
+== of--sanctificavit--dominican--id_5082.gabc
+  before: (c4) San(fg)cti(f)fi(ghg)cá(ixhiHG)vit(hghGF) *()
+  after:  (c4) San(fg)cti(f)fi(ghg)cá(iXhiHG)vit(hghGF) *()
+  before: Mó(f)y(gh)ses(iyhj/kjjv/hih) (;) al(f)tá(hj)re(j) Dó(h)mi(hih)no,(h) (:)
+  after:  Mó(f)y(gh)ses(iYhj/kjjv/hih) (;) al(f)tá(hj)re(j) Dó(h)mi(hih)no,(h) (:)
+  before: óf(hj)fe(gh)rens(gfg) (,3) su(ghGF)per(fg) il(hggf/ixgih)lud(h) (;) ho(hj)lo(gjjh//ggfg)cáu(fe/ghggV>)stum,(gf) (:)
+  after:  óf(hj)fe(gh)rens(gfg) (,3) su(ghGF)per(fg) il(hggf/iXgih)lud(h) (;) ho(hj)lo(gjjh//ggfg)cáu(fe/ghggV>)stum,(gf) (:)
+  before: et(fh/jjk) ím(jk)mo(jvIH)lans(jj) (,6) ví(j!klKJ)cti(jkj)mas:(j) (:)
+  after:  et(fh/jjk) ím(jk)mo(iYjvIH)lans(jj) (,6) ví(j!klKJ)cti(jkj)mas:(j) (:)
+  before: fe(jk)cit(ji) sa(jj)cri(h!ijIG)fí(hj)ci(jkj)um(j) (,6) ve(jk)sper(ji)tí(hih)num(h) (;) in(h) o(hf)dó(hj)rem(jkj) (,6) su(j)a(j)vi(h)tá(hg//hjg/hvGFg)tis(gf) (;) Dó(hj)mi(g)no(fg/hgh) De(ixhih)o(h) (:)
+  after:  fe(jk)cit(ji) sa(jj)cri(h!ijIG)fí(hj)ci(jkj)um(j) (,6) ve(jk)sper(ji)tí(hih)num(h) (;) in(h) o(hf)dó(hj)rem(jkj) (,6) su(j)a(j)vi(h)tá(hg//hjg/hvGFg)tis(gf) (;) Dó(hj)mi(g)no(fg/hgh) De(iXhih)o(h) (:)
+  before: in(h) con(iyjji)spé(jjgh/jjvHF/gf)ctu(fgfg) (,4) (dffv//gf/fg//DCd) (;) fi(c)li(d)ó(f)rum(g) Is(f)ra(gh)el.(hgh//jjvHG/ge) (,4) (fgfg//ef!gvgf) (::)
+  after:  in(h) con(iYjji)spé(jjgh/jjvHF/gf)ctu(fgfg) (,4) (dffv//gf/fg//DCd) (;) fi(c)li(d)ó(f)rum(g) Is(f)ra(gh)el.(hgh//jjvHG/ge) (,4) (fgfg//ef!gvgf) (::)
+
+== of--sicut_in_holocaustum--dominican--id_5001.gabc
+  before: (c3) Si(gXde/fg)cut(f) *()
+  after:  (c3) Si(gXde/gXfg)cut(f) *()
+  before: et(f) si(h!ij)cut(i) in(i) mí(iji)li(hih)bus(h) (;) a(h)gnó(gXgih)rum(h) pín(h)gui(gXg!hiHGFg)um:(gf) (:)
+  after:  et(f) si(h!ij)cut(i) in(i) mí(iji)li(hih)bus(h) (;) a(h)gnó(gXgih)rum(h) pín(h)gui(gXg!hiHGFg)um:(gXgf) (:)
+  before: sic(fdf) fi(fhhf)at(f) (;) sa(f)cri(h)fí(h)ci(gXg!hiHGFg)um(gf) (,4) no(gXfegFE/fd)strum(d) (;) in(d) con(fh)spé(ijiiv)ctu(h) tu(hih)o(hf) (,3) hó(hhv)di(hih)e,(h) (;) ut(fdf) plá(gYfhg//hih)ce(f)at(efe) ti(d!efEDe)bi:(ed) (:)
+  after:  sic(fdf) fi(fhhf)at(f) (;) sa(f)cri(h)fí(h)ci(gXg!hiHGFg)um(gXgf) (,4) no(gXfegFE/fd)strum(d) (;) in(d) con(fh)spé(ijiiv)ctu(h) tu(hih)o(hf) (,3) hó(hhv)di(hih)e,(h) (;) ut(fdf) plá(gYfhg//hih)ce(f)at(efe) ti(d!efEDe)bi:(ed) (:)
+
+== of--super_flumina--dominican--id_5353.gabc
+  before: flú(h)mi(hgh)na(hf/gh) (,3) (jhjg//ffd/fddc) (;) Ba(d)by(dc/dffv//gh/jvHG/ixhiHG)ló(f!ghGFg)nis,(gf) (:)
+  after:  flú(h)mi(hgh)na(hf/gh) (,3) (jhjg//ffd/fddc) (;) Ba(d)by(dc/dffv//gh/jvHG/iXhiHG)ló(f!ghGFg)nis,(gf) (:)
+  before: il(fh)lic(hg) sé(hj)di(hvGF)mus(ixg!hih) (;) et(hghGF) flé(f!ghg)vi(gffe)mus:(dv_//ffd//fg//ffgd//eddc) (:)
+  after:  il(fh)lic(hg) sé(hj)di(hvGF)mus(iXg!hih) (;) et(hghGF) flé(f!ghg)vi(gffe)mus:(dv_//ffd//fg//ffgd//eddc) (:)
+  before: dum(f) re(d)cor(e)da(f)ré(ghgh)mur(jh//ijHG) (,3) tu(ixgf//hiGF)i(fv_//ghffe) (;) Si(f)on.(fd//fg/hgh//jvHG/hvFD) (;) (fg/hgh//jvHG/hvFD) (,1) (ffgf//gffv/ded) (::)
+  after:  dum(f) re(d)cor(e)da(f)ré(ghgh)mur(jh//iYijHG) (,3) tu(iXgf//iXhiGF)i(fv_//ghffe) (;) Si(f)on.(fd//fg/hgh//jvHG/hvFD) (;) (fg/hgh//jvHG/hvFD) (,1) (ffgf//gffv/ded) (::)
+
+== of--tollite_portas--dominican--id_5944.gabc
+  before: et(fhe) e(hh)le(hif)vá(hh//jvIH/hvGF)mi(g)ni(f) (;) por(fh/ihhV>)tæ(fhhfh) (,3) æ(f)ter(eV<)ná(kxhi!kvJI)les:(ih) (:)
+  after:  et(fhe) e(hh)le(hif)vá(hh//jvIH/hvGF)mi(g)ni(f) (;) por(fh/ihhV>)tæ(fhhfh) (,3) æ(f)ter(eV<)ná(kXhi!kvJI)les:(ih) (:)
+  before: et(hf) in(hi)tro(ih)í(hf//ivHGF)bit(fhffe) (;) Rex(ef//hhi) gló(kxjkIH)ri(hg)æ.(hf) (,3) (hihhf//ihhef) (::)
+  after:  et(hf) in(hi)tro(ih)í(hf//ivHGF)bit(fhffe) (;) Rex(ef//hhi) gló(kXjkIH)ri(hg)æ.(hf) (,3) (hihhf//ihhef) (::)
+
+== of--viri_galilaei--dominican--id_4934.gabc
+  before: sic(fc/ef) (hvGF//ghf) (,3) vé(fihhf)ni(hfhe)et(e) (;) que(f)mád(ef)mo(f)dum(f) vi(f)dí(f)stis(ef) e(f!ghf)um(f) (;) a(e)scen(f)dén(fj//llj)(,6)(kxikjki//h!ij//lli)(;)(hhfh/gi//jlj//ljjij>)tem(h) (;) in(g!hi) cæ(ivHFhv_//ghf)lum,(fhffe) (:)
+  after:  sic(fc/ef) (hvGF//ghf) (,3) vé(fihhf)ni(hfhe)et(e) (;) que(f)mád(ef)mo(f)dum(f) vi(f)dí(f)stis(ef) e(f!ghf)um(f) (;) a(e)scen(f)dén(fj//llj)(,6)(kXikjki//h!ij//lli)(;)(hhfh/gi//jlj//ljjij>)tem(h) (;) in(g!hi) cæ(ivHFhv_//ghf)lum,(fhffe) (:)
+
+== se--laetabundus_1985_version--dominican--id_4215.gabc
+  before: ex(ixi)súl(jk)tet(j) fi(i)dé(k)lis(i) cho(j)rus,(j) (;) al(f)le(gf)lú(gh>)ia.(f) (::)
+  after:  ex(iXi)súl(jk)tet(j) fi(iXi)dé(k)lis(iXi) cho(j)rus,(j) (;) al(f)le(gf)lú(gh>)ia.(f) (::)
+  before: 2. Re(f)gem(gf) re(gh)gum(f) (,3) in(ixi)tá(jk)ctæ(j) pro(i)fú(k)dit(i) to(j)rus:(j) (;) res(f) mi(gf)rán(gh>)da!(f) (::)
+  after:  2. Re(f)gem(gf) re(gh)gum(f) (,3) in(iXi)tá(jk)ctæ(j) pro(iXi)fú(k)dit(iXi) to(j)rus:(j) (;) res(f) mi(gf)rán(gh>)da!(f) (::)
+  before: 3. An(f)ge(fg)lus(h) con(hg)sí(ixi)li(ivHG)i(h) (,3) na(h)tus(j) est(j) de(hg) Vír(i)gi(ivHG)ne:(h) (;) sol(f) de(gf) stel(gh>)la.(f) (::)
+  after:  3. An(f)ge(fg)lus(h) con(hg)sí(iXi)li(iXivHG)i(h) (,3) na(h)tus(j) est(j) de(hg) Vír(iXi)gi(iXivHG)ne:(h) (;) sol(f) de(gf) stel(gh>)la.(f) (::)
+  before: 4. Sol(f) oc(fg)cá(h)sum(hg) né(ixi)sci(ivHG)ens,(h) (,3) stel(h)la(j) sem(jV>)per(hg) rú(i)ti(ivHG)lans,(h) (;) sem(f)per(gf) cla(gh)ra.(f) (::)
+  after:  4. Sol(f) oc(fg)cá(h)sum(hg) né(iXi)sci(iXivHG)ens,(h) (,3) stel(h)la(j) sem(jV>)per(hg) rú(iXi)ti(iXivHG)lans,(h) (;) sem(f)per(gf) cla(gh)ra.(f) (::)
+  before: 5. Si(f)cut(fe) si(dc)dus(cd) rá(f)di(gf)um,(f) (,3) pro(f)fert(fg) Vir(hV>)go(fg) fí(ixi)li(ivHG)um,(h) (;) pa(f)ri(gf) for(ghg)ma.(f) (::)
+  after:  5. Si(f)cut(fe) si(dc)dus(cd) rá(f)di(gf)um,(f) (,3) pro(f)fert(fg) Vir(hV>)go(fg) fí(iXi)li(iXivHG)um,(h) (;) pa(f)ri(gf) for(ghg)ma.(f) (::)
+  before: 6. Ne(f)que(fe) si(dc)dus(cd) rá(f)di(gf)o,(f) (,3) ne(f)que(fg) ma(h)ter(fg) fí(ixi)li(ivHG)o(h) (;) fit(f) cor(gf)rúp(ghg)ta.(f) (::)
+  after:  6. Ne(f)que(fe) si(dc)dus(cd) rá(f)di(gf)o,(f) (,3) ne(f)que(fg) ma(h)ter(fg) fí(iXi)li(iXivHG)o(h) (;) fit(f) cor(gf)rúp(ghg)ta.(f) (::)
+  before: 7. Ce(j)drus(j) al(k)ta(ixi) Lí(j)ba(ivHG)ni(h) (,3) con(j)for(h)má(i)tur(hg) hýs(f!gh)so(h)po,(h) (;) val(iV>)le(gvFE) no(g)stra.(f) (::)
+  after:  7. Ce(j)drus(j) al(k)ta(iXi) Lí(j)ba(iXivHG)ni(h) (,3) con(j)for(h)má(iXi)tur(hg) hýs(f!gh)so(h)po,(h) (;) val(iXiV>)le(gvFE) no(g)stra.(f) (::)
+  before: 8. Ver(j)bum(j) ens(k) Al(ixi)tís(j)si(ivHG)mi(h) (,3) cor(j)po(h)rá(i)ri(hg) pas(f!gh)sum(h) est,(h) (;) car(iV>)ne(gvFE) sum(g)pta.(f) (z0::c3)
+  after:  8. Ver(j)bum(j) ens(k) Al(iXi)tís(j)si(iXivHG)mi(h) (,3) cor(j)po(h)rá(iXi)ri(hg) pas(f!gh)sum(h) est,(h) (;) car(iXiV>)ne(gvFE) sum(g)pta.(f) (z0::c3)
+  before: 9. I(h)sa(h)í(ij)as(k) cé(ih)ci(gxg)nit,(h) (,3) Sy(k)na(j)gó(i)ga(h) mé(h)mi(gvFE)nit,(f) (;) num(h)quam(f) ta(gxg)men(fe) dé(d!ef)si(f)nit(f) (,1) es(g)se(f) o(e)bli(d)gá(efe)ta.(d) (::)
+  after:  9. I(h)sa(h)í(ij)as(k) cé(ih)ci(gXg)nit,(h) (,3) Sy(k)na(j)gó(i)ga(h) mé(h)mi(gXgvFE)nit,(f) (;) num(h)quam(f) ta(gXg)men(fe) dé(d!ef)si(f)nit(f) (,1) es(gXg)se(f) o(e)bli(d)gá(efe)ta.(d) (::)
+  before: 10. Si(h) non(h) su(ij)is(k) vá(ih)ti(g)bus,(h) (,3) cre(k)dat(j) vel(i) gen(h)tí(h)li(gxgvFE)bus:(f) (;) Sy(h)bil(f)lí(g)nis(fe) vér(d!ef)si(f)bus(f) (,1) hæc(gf) præ(ed)dí(efe)cta.(d) (::)
+  after:  10. Si(h) non(h) su(ij)is(k) vá(ih)ti(gXg)bus,(h) (,3) cre(k)dat(j) vel(i) gen(h)tí(h)li(gXgvFE)bus:(f) (;) Sy(h)bil(f)lí(gXg)nis(fe) vér(d!ef)si(f)bus(f) (,1) hæc(gXgf) præ(ed)dí(efe)cta.(d) (::)
+  before: 11. In(b)fé(d)lix(e) pró(c)pe(e)ra,(d) (,1) cre(b)de(d) vel(e) vé(c)te(e)ra:(d) (;) cur(f) dam(h)ná(gxg)be(fe)ris,(d) (,1) gens(e) e(c)léc(e)ta?(d) (::)
+  after:  11. In(b)fé(d)lix(e) pró(c)pe(e)ra,(d) (,1) cre(b)de(d) vel(e) vé(c)te(e)ra:(d) (;) cur(f) dam(h)ná(gXg)be(fe)ris,(d) (,1) gens(e) e(c)léc(e)ta?(d) (::)
+  before: 12. Quem(b) do(d)cet(e) lít(c)te(e)ra,(d) (,1) na(b)tum(d) con(e)sí(c)de(e)ra:(d) (;) i(f)psum(h) gé(gxg)nu(fe)it(d) (,1) pu(e)ér(c)pe(e)ra.(d) (::)
+  after:  12. Quem(b) do(d)cet(e) lít(c)te(e)ra,(d) (,1) na(b)tum(d) con(e)sí(c)de(e)ra:(d) (;) i(f)psum(h) gé(gXg)nu(fe)it(d) (,1) pu(e)ér(c)pe(e)ra.(d) (::)
+
+== se--veni_sancte_spiritus--dominican--id_4213.gabc
+  before: et(f) e(g)mít(h)te(ixi) cǽ(hvGF)li(g)tus(h) (;)
+  after:  et(f) e(g)mít(h)te(iXi) cǽ(hvGF)li(g)tus(h) (;)
+  before: ve(f)ni,(g) da(h)tor(ixi) mú(hvGF)ne(g)rum,(h) (;)
+  after:  ve(f)ni,(g) da(h)tor(iXi) mú(hvGF)ne(g)rum,(h) (;)
+  before: 3. Con(h)so(j)lá(k)tor(k) óp(ji)ti(j)me,(k) (;)
+  after:  3. Con(h)so(j)lá(k)tor(k) óp(iYji)ti(j)me,(k) (;)
+  before: 5. O(k) lux(k) be(ji)a(j)tís(kj)si(i)ma,(h) (;) re(f)ple(ed) cor(c)dis(d) ín(f)ti(g)ma(f) (;) tu(g)ó(ixhi)rum(h) fi(g)dé(fvED)li(c)um.(d) (::)
+  after:  5. O(k) lux(k) be(ji)a(j)tís(kj)si(i)ma,(h) (;) re(f)ple(ed) cor(c)dis(d) ín(f)ti(g)ma(f) (;) tu(g)ó(iXhi)rum(h) fi(g)dé(fvED)li(c)um.(d) (::)
+  before: 6. Si(k)ne(k) tu(iyji)o(j) nú(kj)mi(i)ne(h) (;) ni(f)hil(ed) est(c) in(d) lú(f)mi(g)ne,(f) (;) ni(g)hil(ixhi) est(h) in(g)nó(fvED)xi(c)um.(d) (::)
+  after:  6. Si(k)ne(k) tu(iYji)o(j) nú(kj)mi(i)ne(h) (;) ni(f)hil(ed) est(c) in(d) lú(f)mi(g)ne,(f) (;) ni(g)hil(iXhi) est(h) in(g)nó(fvED)xi(c)um.(d) (::)
+  before: 7. La(j)va(j) quod(iyih) est(i) sór(ji)di(h)dum,(g) (;) ri(h)ga(h) quod(gvFE) est(f) á(gf)ri(e)dum,(d) (;) sa(e)na(g) quod(h) est(g) sáu(j)ci(ivHG)um.(h) (::)
+  after:  7. La(j)va(j) quod(iYih) est(i) sór(ji)di(h)dum,(g) (;) ri(h)ga(h) quod(gvFE) est(f) á(gf)ri(e)dum,(d) (;) sa(e)na(g) quod(h) est(g) sáu(j)ci(ivHG)um.(h) (::)
+  before: 9. Da(k) tu(k)is(g) fi(h)dé(j)li(i)bus,(h) (;) in(h) te(ixi) con(hg)fi(h)dén(f)ti(g)bus,(f) (;) sa(e)crum(g) sep(h)te(d)ná(f)ri(e)um.(d) (::)
+  after:  9. Da(k) tu(k)is(g) fi(h)dé(j)li(i)bus,(h) (;) in(h) te(iXi) con(hg)fi(h)dén(f)ti(g)bus,(f) (;) sa(e)crum(g) sep(h)te(d)ná(f)ri(e)um.(d) (::)
+  before: 10. Da(k) vir(k)tú(g)tis(h) mé(j)ri(i)tum,(h) (;) da(h) sa(ixi)lú(hg)tis(h) éx(f)i(g)tum,(f) (;) da(e) per(g)én(h)ne(d) gáu(f)di(e)um.(d) (::)
+  after:  10. Da(k) vir(k)tú(g)tis(h) mé(j)ri(iYi)tum,(h) (;) da(h) sa(iXi)lú(hg)tis(h) éx(f)i(g)tum,(f) (;) da(e) per(g)én(h)ne(d) gáu(f)di(e)um.(d) (::)
+
+== tr--ab_ortu_solis--vatican-op.gabc
+  before: (c4) Ab(d) or(fg~)tu(ge/fgDCd) so(fg)lis(ix~f!iiivHGhg) *(;) u(gjjk)sque(h) ad(h) oc(hggf)cá(f!hj)sum,(jjjvHGgiHGhg/hg/hg/jjh/jggf) (:) ma(gh)gnum(fg) est(ghhg/hhg//hjjhj) (;) no(gh)men(g) me(f!hj)um(j) in(j) gén(jv_//kjjg//jv_//kjjjj/kjjh)(;)(ji/jjvIG//hjh/jvHF)(;)(gh!jvvIG//hjhhg~)ti(fg)bus.(g/hhg) (::) <sp>V/</sp>. Et(g) in(g) o(g!hwi!jv)mni(j) lo(ij)co(j) (;) sa(j)cri(j)fi(j)cá(jkJG/hg/h!iw!jvIH/ijh)tur,(hg) (:) et(g) of(ghg)fér(fg)tur(gj) nó(jj)mi(h)ni(hji) me(j)o(jjjkhhg/hg/jjh/jggf) (;) o(gh)blá(fg)ti(g)o(gh/jij) mun(jh!iwj)da:(jj/jvIH/ivHGhg) (:) qui(fh)a(hghvGF) ma(gh)gnum(fg) est(ghhg/hhg//hjjhj) (;) no(gh)men(g) me(f!hj)um(j) in(j) gén(jijHG)(,3)(ixjjvHGhiGF)(;)(iyhv_//jh/ig)ti(fg)bus.(g/hhg) (::) <sp>V/</sp>. Ve(d)ní(ff//fffd//fhfg)te,(fg!hvhg) (;) co(hg)mé(h)di(g)te(g) pa(hi)nem(gh/jij) me(jh!iwj)um:(jj/jvIH/ivHGhg) (:) et(fg) bí(gj)bi(j)te(kij) vi(hjIGh)num,(gv_//fh/ji/jkhhg/hg/jjh/jggf) (;) quod(g) mí(hg/h!iwj)scu(ghGF)i(f!hj) *(//) vo(j)bis.(jijHGgg/hggfg) (;) (jjj/kvJIH/hg/hjIHGghf) (,3) (h!iw!jvIH/ihhg) (::)
+  after:  (c4) Ab(d) or(fg~)tu(ge/fgDCd) so(fg)lis(iX~f!iiivHGhg) *(;) u(gjjk)sque(h) ad(h) oc(hggf)cá(f!hj)sum,(iXjjjvHGgiHGhg/hg/hg/jjh/jggf) (:) ma(gh)gnum(fg) est(ghhg/hhg//hjjhj) (;) no(gh)men(g) me(f!hj)um(j) in(j) gén(jv_//kjjg//jv_//kjjjj/kjjh)(;)(iYji/jjvIG//hjh/jvHF)(;)(gh!jvvIG//hjhhg~)ti(fg)bus.(g/hhg) (::) <sp>V/</sp>. Et(g) in(g) o(g!hwi!jv)mni(j) lo(ij)co(j) (;) sa(j)cri(j)fi(j)cá(jkJG/hg/h!iw!jvIH/ijh)tur,(hg) (:) et(g) of(ghg)fér(fg)tur(gj) nó(jj)mi(h)ni(hji) me(j)o(jjjkhhg/hg/jjh/jggf) (;) o(gh)blá(fg)ti(g)o(gh/jij) mun(jh!iwj)da:(jj/jvIH/ivHGhg) (:) qui(fh)a(hghvGF) ma(gh)gnum(fg) est(ghhg/hhg//hjjhj) (;) no(gh)men(g) me(f!hj)um(j) in(j) gén(jijHG)(,3)(iXjjvHGhiGF)(;)(iYhv_//jh/ig)ti(fg)bus.(g/hhg) (::) <sp>V/</sp>. Ve(d)ní(ff//fffd//fhfg)te,(fg!hvhg) (;) co(hg)mé(h)di(g)te(g) pa(hi)nem(gh/jij) me(jh!iwj)um:(jj/jvIH/ivHGhg) (:) et(fg) bí(gj)bi(j)te(kij) vi(hjIGh)num,(gv_//fh/ji/jkhhg/hg/jjh/jggf) (;) quod(g) mí(hg/h!iwj)scu(ghGF)i(f!hj) *(//) vo(j)bis.(jijHGgg/hggfg) (;) (jjj/kvJIH/hg/hjIHGghf) (,3) (h!iw!jvIH/ihhg) (::)
+
+== tr--ad_te_levavi--dominican--id_6168.gabc
+  before: (c4) Ad(d) te(fg) le(ge//fgDCd)vá(fg)vi(fv_//ixiivHG/hg) *(;)
+  after:  (c4) Ad(d) te(fg) le(ge//fgDCd)vá(fg)vi(fv_//iXiivHG/hg) *(;)
+  before: ó(gjjk)cu(h)los(hghf//hjhj) me(iyjvIH//ijIHGh)os,(hg) (:)
+  after:  ó(gjjk)cu(h)los(hghf//hjhj) me(iYjvIH//ijIHGh)os,(hg) (:)
+  before: do(ixfg/hi)nec(hgh) mi(gf/gh)se(gh)re(g)á(g)tur(iygh/jij) (;) no(jhj)stri.(jjvIH//ivHG/hg) (::)
+  after:  do(iXfg/iXhi)nec(hgh) mi(gf/gh)se(gh)re(g)á(g)tur(iYgh/jij) (;) no(jhj)stri.(jjvIH//ivHG/hg) (::)
+
+== tr--commovisti--dominican--id_5242.gabc
+  before: ut(gxde/fg) li(fef)be(ede/fhgh)rén(hfh)tur(hhvGF//gvFE/fe) *(;)
+  after:  ut(gXde/gXfg) li(fef)be(ede/gYfhgh)rén(hfh)tur(hhvGF//gvFE/fe) *(;)
+
+== tr--deus_deus_meus--dominican.gabc
+  before: <sp>V/</sp>. Lí(h!ij)be(ij)ra(ih) me(iji/kxjkIH) (;) (jji//jvIH//jijiif) (:) de(h) o(h!ij)re(jvIHG//hvGFgf) (;) le(fh)ó(jiif//hhf)(,3)(jvIH/hvGF)nis:(fe//ggf//g!hiffe) (:) et(e) a(f) cór(hh)ni(h!ijIHG//hvGFg)bus(gf) (;) u(fg)ni(f)cór(f)ni(fef//hi)um(hg/hiih) (;) hu(hi)mi(hg)li(fef)tá(eh)tem(gh/ihi) me(f)am.(fggf) (::)
+  after:  <sp>V/</sp>. Lí(h!ij)be(ij)ra(ih) me(iji/kXjkIH) (;) (jji//jvIH//jijiif) (:) de(h) o(h!ij)re(jvIHG//hvGFgf) (;) le(fh)ó(jiif//hhf)(,3)(jvIH/hvGF)nis:(fe//ggf//g!hiffe) (:) et(e) a(f) cór(hh)ni(h!ijIHG//hvGFg)bus(gf) (;) u(fg)ni(f)cór(f)ni(fef//hi)um(hg/hiih) (;) hu(hi)mi(hg)li(fef)tá(eh)tem(gh/ihi) me(f)am.(fggf) (::)
+  before: <sp>V/</sp>. An(hV>)nun(e)ti(f)á(h)bi(hi)tur(f) (,6) Dó(hi)mi(ivHG//hvGFg)no(gf) (;) ge(f)ne(f)rá(h)ti(hf)o(f) ven(f)tú(fhhv)ra:(fe//ggf//g!hiffe) (:) et(e) an(e)nun(gh)ti(f)á(fg)bunt(f) (,1) cæ(fef//hi)li(hgi) (kxjkiih) (;) iu(hi)stí(hihhe)ti(fgf)am(h) e(hf/ggf)(;)(hiHG//hiFE)(;)(hhvGF)ius.(fggf) (::)
+  after:  <sp>V/</sp>. An(hV>)nun(e)ti(f)á(h)bi(hi)tur(f) (,6) Dó(hi)mi(ivHG//hvGFg)no(gf) (;) ge(f)ne(f)rá(h)ti(hf)o(f) ven(f)tú(fhhv)ra:(fe//ggf//g!hiffe) (:) et(e) an(e)nun(gh)ti(f)á(fg)bunt(f) (,1) cæ(fef//hi)li(hgi) (kXjkiih) (;) iu(hi)stí(hihhe)ti(fgf)am(h) e(hf/ggf)(;)(hiHG//hiFE)(;)(hhvGF)ius.(fggf) (::)
+
+== tr--domine_audivi--dominican--id_5694.gabc
+  before: con(e)si(gh)de(f)rá(fef//hi)vi(hgi) (,3) (kxjkiih) (;) ó(hji)pe(hg)ra(hf) tu(fihhvGE)a,(e) (;) et(hg) ex(hf)pá(fihhvGE)vi.(e) (;) (hhiGE/fggf) (::)
+  after:  con(e)si(gh)de(f)rá(fef//hi)vi(hgi) (,3) (kXjkiih) (;) ó(hji)pe(hg)ra(hf) tu(fihhvGE)a,(e) (;) et(hg) ex(hf)pá(fihhvGE)vi.(e) (;) (hhiGE/fggf) (::)
+  before: <sp>V/</sp>. In(ef) mé(hihhf//ghggf)(,4)(hihhg//ijiig//highf)di(ef)o(f) (;) du(ef)ó(hi)rum(ighf) (,4) a(f)ni(hfh)má(iv_//h!iji)li(hg)um(giHG/hvGF/gf) (;) in(h)no(h)té(kxhj/kiig)(,3)(ij/hhvFE/fhhv//ijij)(;)(hj/ki//hhf//ihhg)sce(fe)ris:(e) (:)
+  after:  <sp>V/</sp>. In(ef) mé(hihhf//ghggf)(,4)(hihhg//ijiig//highf)di(ef)o(f) (;) du(ef)ó(hi)rum(ighf) (,4) a(f)ni(hfh)má(iv_//h!iji)li(hg)um(giHG/hvGF/gf) (;) in(h)no(h)té(kXhj/kXkiig)(,3)(ij/hhvFE/fhhv//ijij)(;)(hj/kXki//hhf//ihhg)sce(fe)ris:(e) (:)
+  before: dum(e) ad(e)vé(gh)ne(f)rit(f) tem(fef//hi)pus,(hgi) (,3) (kxjkiih) (;) o(hhv//ijHF)sten(fihhe//fhgh/gh/ihi)dé(fe)ris.(e) (;) (hhiGE/fggf) (::)
+  after:  dum(e) ad(e)vé(gh)ne(f)rit(f) tem(fef//hi)pus,(hgi) (,3) (kXjkiih) (;) o(hhv//ijHF)sten(fihhe//fhgh/gh/ihi)dé(fe)ris.(e) (;) (hhiGE/fggf) (::)
+  before: <sp>V/</sp>. De(h!iji)us(iji/kxjkIH) (;) (jji/jvIH//jijiif) (;) a(hg) Lí(hi)ba(hvGF)no(g!hi) (,6) vé(ihhg)ni(fe)et,(e!fgf//ggf/g!hiffe) (:)
+  after:  <sp>V/</sp>. De(h!iji)us(iji/kXjkIH) (;) (jji/jvIH//jijiif) (;) a(hg) Lí(hi)ba(hvGF)no(g!hi) (,6) vé(ihhg)ni(fe)et,(e!fgf//ggf/g!hiffe) (:)
+  before: et(e) lau(gh)dis(f) e(fef/hi)ius(hgi) (;) (kxjkiih) *(:)
+  after:  et(e) lau(gh)dis(f) e(fef/hi)ius(hgi) (;) (kXjkiih) *(:)
+
+== tr--domine_exaudi--dominican--id_6980.gabc
+  before: et(e!fh) cla(hg)mor(hg/hfg) (,3) me(fef//hi)us(hgi) (,6) (kxj/kiih) (;) ad(gh/ijHF) te(fihhe//fhg) (,3) vé(hv_//gh/ihi)ni(fe)at.(e) (;) (hhiGE//fggf) (::)
+  after:  et(e!fh) cla(hg)mor(hg/hfg) (,3) me(fef//hi)us(hgi) (,6) (kXj/kXkiih) (;) ad(gh/ijHF) te(fihhe//fhg) (,3) vé(hv_//gh/ihi)ni(fe)at.(e) (;) (hhiGE//fggf) (::)
+  before: qui(e)a(e) ve(gh)nit(f) tem(fef//hi)pus(hgi) (,6) (kxjkiih) *(;)
+  after:  qui(e)a(e) ve(gh)nit(f) tem(fef//hi)pus(hgi) (,6) (kXjkiih) *(;)
+
+== tr--domine_non_secundum--dominican--id_6453.gabc
+  before: <sp>V/</sp>. <alt>Hic genuflect.</alt>() Ad(kxhi/jk)iu(j)va(j) nos(j) De(ji)us(ij) (;) sa(h)lu(hf)tá(h)ris(h!ij) no(jvIHG//hvGFg)ster:(gf) (:)
+  after:  <sp>V/</sp>. <alt>Hic genuflect.</alt>() Ad(kXhi/kXjk)iu(j)va(j) nos(j) De(ji)us(ij) (;) sa(h)lu(hf)tá(h)ris(h!ij) no(jvIHG//hvGFg)ster:(gf) (:)
+  before: et(e) pro(e)pí(gh)ti(f)us(f) e(fg)sto(f) (;) pec(fe)cá(fg)tis(f) no(fef//hi)stris(hgi) (,6) (kxjkiih) *(;)
+  after:  et(e) pro(e)pí(gh)ti(f)us(f) e(fg)sto(f) (;) pec(fe)cá(fg)tis(f) no(fef//hi)stris(hgi) (,6) (kXjkiih) *(;)
+
+== tr--eripe_me--dominican--id_7143.gabc
+  before: <sp>V/</sp>. Ne(h) tra(i)das(jiih) me(iji/kxjkIH) (;) (jji/jvIH//jijiif) (;) a(f) de(f)si(f)dé(fe)ri(h)o(h!ij) me(jvIHG/hvGFg)o(gf) (;) pec(f)ca(h)tó(jiif/hhf)(,3)(jvIH/hvGF)ri:(fe//ggf/g!hiffe) (:)
+  after:  <sp>V/</sp>. Ne(h) tra(i)das(jiih) me(iji/kXjkIH) (;) (jji/jvIH//jijiif) (;) a(f) de(f)si(f)dé(fe)ri(h)o(h!ij) me(jvIHG/hvGFg)o(gf) (;) pec(f)ca(h)tó(jiif/hhf)(,3)(jvIH/hvGF)ri:(fe//ggf/g!hiffe) (:)
+  before: et(e) ha(e)bi(e)tá(gh)bunt(f) re(fef//hi)cti(hgi) (,5) (kxjkiih) *(:)
+  after:  et(e) ha(e)bi(e)tá(gh)bunt(f) re(fef//hi)cti(hgi) (,5) (kXjkiih) *(:)
+
+== tr--qui_habitat--dominican--id_5592.gabc
+  before: a(c) ru(c)í(ef)na,(fv_//hhvFE/fef) (;) et(f) dæ(hg)mó(hv_//gh/ihi)ni(fe)o(f) (;) me(ec)ri(e)di(f)á(dxfv_//ih//ihhvFED//ef/hf)no.(f) (::)
+  after:  a(c) ru(c)í(ef)na,(fv_//hhvFE/fef) (;) et(f) dæ(hg)mó(hv_//gh/ihi)ni(fe)o(f) (;) me(ec)ri(e)di(f)á(dXfv_//ih//dXihhvFED//ef/hf)no.(f) (::)
+  before: et(e) o(e)stén(gh)dam(f) il(fef//hi)li(hgi) (,3) (kxjkiih) *(;)
+  after:  et(e) o(e)stén(gh)dam(f) il(fef//hi)li(hgi) (,3) (kXjkiih) *(;)
+
+== tr--saepe_expugnaverunt--dominican--id_5139.gabc
+  before: ex(gh)pu(f)gna(ixgi)vé(i)runt(ih) me(g) (;) a(g) iu(hg/hj)ven(ghf)tú(f!hj)te(j) me(jijHG)(;)(jjvHG/ixhiGF)(;)(iyhjh//ig)a.(ghhg) (::)
+  after:  ex(gh)pu(f)gna(iXgi)vé(iXi)runt(iXih) me(g) (;) a(g) iu(hg/hj)ven(ghf)tú(f!hj)te(j) me(iYjijHG)(;)(jjvHG/iXhiGF)(;)(iYhjh//ig)a.(ghhg) (::)
+  before: Sæ(ixfg/hi)pe(hgh) ex(gf/gh)pu(gh)gna(iygh/jij)vé(j)runt(hj) (,6) me(jjvIH//ivHG/hg) (;) a(g) iu(hg/hj)ven(ghf)tú(f!hj)te(j) me(jijHG)(;)(jjvHG/ixhiGF)(;)(iyhjh//ig)a.(ghhg) (::)
+  after:  Sæ(iXfg/iXhi)pe(hgh) ex(gf/gh)pu(gh)gna(iYgh/jij)vé(j)runt(hj) (,6) me(jjvIH//ivHG/hg) (;) a(g) iu(hg/hj)ven(ghf)tú(f!hj)te(j) me(jijHG)(;)(jjvHG/iXhiGF)(;)(iYhjh//ig)a.(ghhg) (::)
+  before: su(f)pra(f) dor(hj)sum(gh/jij) me(jhj)um(jjvIH//ivHG/hg) (;) fa(g)bri(g)ca(g)vé(hg/hj)runt(ghf) pec(f!hj)ca(j)tó(ji/jvHG)(;)(jjvHG/ixhiGF)(;)(iyhjh//ig)res.(ghhg) (::)
+  after:  su(f)pra(f) dor(hj)sum(gh/jij) me(jhj)um(jjvIH//ivHG/hg) (;) fa(g)bri(g)ca(g)vé(hg/hj)runt(ghf) pec(f!hj)ca(j)tó(ji/jvHG)(;)(jjvHG/iXhiGF)(;)(iYhjh//ig)res.(ghhg) (::)

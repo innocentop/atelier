@@ -1,0 +1,190 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+ \fancypagestyle{plain}{ %
+\fancyhf{} % remove everything
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}}
+
+
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part} {\normalfont\Huge\sc\center}{\thechapter}{1em}{}
+\titleformat{\chapter} {\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section} {\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection} {\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[noautomatic,nonewpage]{imakeidx}
+
+
+\makeindex[name=incipit,title=Index]
+\indexsetup{level=\section,toclevel=section,noclearpage}
+
+\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Vesperale O.P. 2017}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+
+
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+%%Combination
+ 
+\pagestyle{fancy}
+
+\chapter{Sanctoral}
+\section[St. Agnes]{{\normalfont\normalsize\itshape January 21}\\ St. Agnes}
+\section[The Conversion of St. Paul the Apostle]{{\normalfont\normalsize\itshape January 25}\\ The Conversion of St. Paul the Apostle}
+\section[The Presentation of the Lord]{{\normalfont\normalsize\itshape February 2}\\ The Presentation of the Lord}
+\section[The Chair of St. Peter the Apostle]{{\normalfont\normalsize\itshape February 22}\\ The Chair of St. Peter the Apostle}
+\section[St. Joseph]{{\normalfont\normalsize\itshape March 19}\\ St. Joseph}
+\section[The Annunciation of the Lord]{{\normalfont\normalsize\itshape March 25}\\ The Annunciation of the Lord}
+\section[St. Mark]{{\normalfont\normalsize\itshape April 25}\\ St. Mark}
+\section[St. Catherine of Siena]{{\normalfont\normalsize\itshape April 29}\\ St. Catherine of Siena}
+\section[St. Joseph the Worker]{{\normalfont\normalsize\itshape May 1}\\ St. Joseph the Worker}
+\section[Sts. Philip and James]{{\normalfont\normalsize\itshape May 3}\\ Sts. Philip and James}
+\section[St. Matthias]{{\normalfont\normalsize\itshape May 14}\\ St. Matthias}
+\section[The Visitation of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape May 31}\\ The Visitation of the Blessed Virgin Mary}
+\section[The Blessed Virgin Mary, Mother of the Church]{{\normalfont\normalsize\itshape Monday after Pentecost}\\ The Blessed Virgin Mary, Mother of the Church}
+\section[St. Barnabas]{{\normalfont\normalsize\itshape June 11}\\ St. Barnabas}
+\section[The Nativity of St. John the Baptist]{{\normalfont\normalsize\itshape June 24}\\ The Nativity of St. John the Baptist}
+\section[Sts. Peter and Paul]{{\normalfont\normalsize\itshape June 29}\\ Sts. Peter and Paul}
+\section[St. Thomas]{{\normalfont\normalsize\itshape July 3}\\ St. Thomas}
+\section[St. Benedict]{{\normalfont\normalsize\itshape July 11}\\ St. Benedict}
+\section[St. Mary Magdalene]{{\normalfont\normalsize\itshape July 22}\\ St. Mary Magdalene}
+\section[St. James]{{\normalfont\normalsize\itshape July 25}\\ St. James}
+\section[Sts. Joachim and Anne]{{\normalfont\normalsize\itshape July 26}\\ Sts. Joachim and Anne}
+\section[Sts. Martha, Mary, and Lazarus]{{\normalfont\normalsize\itshape July 29}\\ Sts. Martha, Mary, and Lazarus}
+\section[St. Ignatius of Loyola]{{\normalfont\normalsize\itshape July 31}\\ St. Ignatius of Loyola}
+\section[The Transfiguration of the Lord]{{\normalfont\normalsize\itshape August 6}\\ The Transfiguration of the Lord}
+\section[St. Dominic]{{\normalfont\normalsize\itshape August 8}\\ St. Dominic}
+\section[St. Lawrence]{{\normalfont\normalsize\itshape August 10}\\ St. Lawrence}
+\section[The Assumption of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape August 15}\\ The Assumption of the Blessed Virgin Mary}
+\section[St. Bernard]{{\normalfont\normalsize\itshape August 20}\\ St. Bernard}
+\section[The Queenship of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape August 22}\\ The Queenship of the Blessed Virgin Mary}
+\section[St. Bartholomew]{{\normalfont\normalsize\itshape August 24}\\ St. Bartholomew}
+\section[St. Augustine]{{\normalfont\normalsize\itshape August 28}\\ St. Augustine}
+\section[The Passion of St. John the Baptist]{{\normalfont\normalsize\itshape August 29}\\ The Passion of St. John the Baptist}
+\section[St. Gregory the Great]{{\normalfont\normalsize\itshape September 3}\\ St. Gregory the Great}
+\section[The Nativity of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape September 8}\\ The Nativity of the Blessed Virgin Mary}
+\section[St. John Chrysostom]{{\normalfont\normalsize\itshape September 13}\\ St. John Chrysostom}
+\section[The Exaltation of the Holy Cross]{{\normalfont\normalsize\itshape September 14}\\ The Exaltation of the Holy Cross}
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Hail_Cross_all-holy}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Salve crux}, Heribert von Rothenburg, d. 1042; Melody DOH 23 (12.12.12.12).
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_banners_of_the_King_go_forth--exaltation}
+\section[Our Lady of Sorrows]{{\normalfont\normalsize\itshape September 15}\\ Our Lady of Sorrows}
+\section[St. Matthew]{{\normalfont\normalsize\itshape September 21}\\ St. Matthew}
+\section[Sts. Michael, Gabriel, and Raphael, Archangels]{{\normalfont\normalsize\itshape September 29}\\ Sts. Michael, Gabriel, and Raphael, Archangels}
+\section[St. Jerome]{{\normalfont\normalsize\itshape September 30}\\ St. Jerome}
+\section[The Holy Guardian Angels]{{\normalfont\normalsize\itshape October 2}\\ The Holy Guardian Angels}
+\section[St. Francis of Assisi]{{\normalfont\normalsize\itshape October 4}\\ St. Francis of Assisi}
+\section[Our Lady of the Rosary]{{\normalfont\normalsize\itshape October 7}\\ Our Lady of the Rosary}
+\section[St. Teresa of Jesus]{{\normalfont\normalsize\itshape October 15}\\ St. Teresa of Jesus}
+\section[St. Luke]{{\normalfont\normalsize\itshape October 18}\\ St. Luke}
+\section[Sts. Simon and Jude]{{\normalfont\normalsize\itshape October 28}\\ Sts. Simon and Jude}
+\section[All Saints]{{\normalfont\normalsize\itshape November 1}\\ All Saints}
+\section[St. Martin of Tours]{{\normalfont\normalsize\itshape November 11}\\ St. Martin of Tours}
+\section[The Dedication of the Basilicas of Sts. Peter and Paul]{{\normalfont\normalsize\itshape November 18}\\ The Dedication of the Basilicas of Sts. Peter and Paul}
+\section[The Presentation of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape November 21}\\ The Presentation of the Blessed Virgin Mary}
+\section[St. Andrew]{{\normalfont\normalsize\itshape November 30}\\ St. Andrew}
+\section[St. Ambrose]{{\normalfont\normalsize\itshape December 7}\\ St. Ambrose}
+\section[The Immaculate Conception of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape December 8}\\ The Immaculate Conception of the Blessed Virgin Mary}
+\section[Our Lady of Guadalupe]{{\normalfont\normalsize\itshape December 12}\\ Our Lady of Guadalupe}
+\section[St. Stephen]{{\normalfont\normalsize\itshape December 26}\\ St. Stephen}
+\section[St. John]{{\normalfont\normalsize\itshape December 27}\\ St. John}
+\section[The Holy Innocents]{{\normalfont\normalsize\itshape December 28}\\ The Holy Innocents}
+
+\end{document}

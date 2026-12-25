@@ -1,0 +1,477 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+ \fancypagestyle{plain}{ %
+\fancyhf{} % remove everything
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}}
+
+
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part} {\normalfont\Huge\sc\center}{\thechapter}{1em}{}
+\titleformat{\chapter} {\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section} {\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection} {\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[noautomatic,nonewpage]{imakeidx}
+
+
+\makeindex[name=incipit,title=Index]
+\indexsetup{level=\section,toclevel=section,noclearpage}
+
+\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Vesperale O.P. 2017}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+
+
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+%%Combination
+ 
+\pagestyle{fancy}
+
+\chapter{Sanctoral}
+
+\section[St. Agnes]{{\normalfont\normalsize\itshape January 21}\\ St. Agnes}
+
+\subsection{Office of Readings}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Radiant_and_burning}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Igne divini}, Bl. Alphonsus of Salerno, O.S.B., d. 1085; Melody 64 (11.11.11.5).
+
+\subsection{Lauds and Vespers}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_virgin_Agnes_shed_her_blood}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Agnes beatæ}, Attributed to St. Ambrose, 340–397; Melody 44 (8.8.8.8).
+
+\section[The Conversion of St. Paul the Apostle]{{\normalfont\normalsize\itshape January 25}\\ The Conversion of St. Paul the Apostle}
+
+\subsection{Office of Readings}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Hard_pressed_beneath_a_weight_of_ills}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Pressi malorum}, c. 1795; Melody 60 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Illustrious_Teacher_Paul}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Doctor egregie}, Verses 2 and 3, 8–9th c.; Melody 34 (12.12.12.12).
+
+\subsection{Vespers}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Together_let_the_Church_extol}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Excelsam Pauli}, St. Peter Damian, O.S.B. Camald., c. 1007–1072; Melody 60 (8.8.8.8).
+
+\section[The Presentation of the Lord]{{\normalfont\normalsize\itshape February 2}\\ The Presentation of the Lord}
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Observing_fully_rites_prescribed}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Legis sacratæ}, Attributed to St. Paulinus of Aquileia, c. 726–802; Melody 34A (12.12.12.12.12).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Zion_waiting_for_the_Lord}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Adorna Sion}, Peter Abelard, c. 1079–1142; Melody 56 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Truths_once_predicted_by_the_noble_prophets}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Quod chorus vatum}, Attributed to Rabanus Maurus, O.S.B., c. 780–856; Melody 8 (11.11.11.5).
+
+\section[The Chair of St. Peter the Apostle]{{\normalfont\normalsize\itshape February 22}\\ The Chair of St. Peter the Apostle}
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Good_Shepherd_Peter--chair_of_st_peter}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Iam bone pastor (Chair of St. Peter)}, Verses 1 and 3, 8–9th c.; Melody 34 (12.12.12.12).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Peter_the_blessed}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Petrus beatus}, Attributed to St. Paulinus of Aquileia, c. 726–802; Melody 34A (12.12.12.12.12).
+
+\subsection{Vespers}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_Voice_of_God_O_Fisherman}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Divina vox}, Anselmo Lentini, O.S.B., 1901–1989; Melody 60 (8.8.8.8).
+
+\section[St. Joseph]{{\normalfont\normalsize\itshape March 19}\\ St. Joseph}
+
+\subsection{Vespers}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_high_hosts_honor_you_Joseph}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te Ioseph}, Girolamo Casanate, O.P., 1620–1700; Melody 28 (12.12.12.8).
+
+\subsection{Office of Readings}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Singing_with_gladness}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Iste quem læti}, Girolamo Casanate, O.P., 1620–1700; Melody 33 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Joseph_high_honor_of_the_saints}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Cælitum Ioseph}, Girolamo Casanate, O.P., 1620–1700; Melody 33 (11.11.11.5).
+
+\section[The Annunciation of the Lord]{{\normalfont\normalsize\itshape March 25}\\ The Annunciation of the Lord}
+
+\subsection{First Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_every_age_and_time_confess}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Agnoscat omne}, 7–8th c.; Melody 56 (8.8.8.8).
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Once_blind_and_wayward_mortal_powers}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Iam cæca vis}, Prudentius, c. 348–405; Melody 56 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_light_that_brings_salvations_dawn}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O lux salutis}, Unknown author; Melody 56 (8.8.8.8).
+
+\subsection{Second Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Hail_O_star_of_ocean}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Ave maris stella}, c. 7–8th c.; Melody 55 (6.6.6.6).
+
+\section[St. Mark]{{\normalfont\normalsize\itshape April 25}\\ St. Mark}
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_blessed_Mark_the_Apostles_friend}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O vir beate (St. Mark)}, Anselmo Lentini, O.S.B., 1901–1989; Melody 21 (8.8.8.8).
+
+\subsection{Lauds and Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Mark_on_your_feast_day}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Mentibus lætis}, Anselmo Lentini, O.S.B., 1901–1989; Melody 8 (11.11.11.5).
+
+\section[St. Catherine of Siena]{{\normalfont\normalsize\itshape April 29}\\ St. Catherine of Siena}
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Catherine_wise_Virgin}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Virgo prudentum}, 14th c.; Melody 8 (11.11.11.5).
+
+\subsection{Lauds and Vespers}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Catherine_light_for_all_the_Church}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te Catharina}, 14th c.; Melody 44 (8.8.8.8).
+
+\section[St. Joseph the Worker]{{\normalfont\normalsize\itshape May 1}\\ St. Joseph the Worker}
+
+\subsection{Office of Readings}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Joseph_our_father}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te pater Ioseph}, Evaristo D’Anversa, d. 1968; Melody 33 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--As_dawn_swift_herald_of_the_sun}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Aurora solis nuntia}, Evaristo D’Anversa, d. 1968; Melody 23 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_high_hosts_honor_you_Joseph}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te Ioseph}, Girolamo Casanate, O.P., 1620–1700; Melody 28 (12.12.12.8).
+
+\section[Sts. Philip and James]{{\normalfont\normalsize\itshape May 3}\\ Sts. Philip and James}
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Philip_shining_with_renown}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Philippe summæ}, Anselmo Lentini, O.S.B., 1901–1989; Melody 21 (8.8.8.8).
+
+\section[St. Matthias]{{\normalfont\normalsize\itshape May 14}\\ St. Matthias}
+
+\subsection{Office of Readings (Easter Time)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Matthias_by_Gods_holy_will--easter_time}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Matthia sacratissimo}, Anselmo Lentini, O.S.B., 1901–1989; Melody 21 (8.8.8.8).
+
+\subsection{Lauds (Ordinary Time)}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Matthias_by_Gods_holy_will--ordinary_time}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Matthia sacratissimo}, Anselmo Lentini, O.S.B., 1901–1989; Melody 60 (8.8.8.8).
+
+\section[The Visitation of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape May 31}\\ The Visitation of the Blessed Virgin Mary}
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Come_Lady_noble_and_sublime}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Veni præcelsa}, 14th c.; Melody 56 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Mary_noble_Mother_come}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Veniens mater}, c. 16th c.; Melody 56 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Virgin_Mary_made_Gods_holy_Mother}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Concito gressu}, Anselmo Lentini, O.S.B., 1901–1989; Melody 8 (11.11.11.5).
+
+\section[The Blessed Virgin Mary, Mother of the Church]{{\normalfont\normalsize\itshape Monday after Pentecost}\\ The Blessed Virgin Mary, Mother of the Church}
+
+\subsection{Office of Readings}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Mary_Virgin_Mother_blest}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O virgo mater}, Anselmo Lentini, O.S.B., 1901–1989; Melody 58 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Virgin_gleaming_star_of_love}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Quæ caritatis}, Anselmo Lentini, O.S.B., 1901–1989; Melody 58 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Virgin_Mother_of_the_Church}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Virgo mater Ecclesiæ}, Based on a 15th c. trope on the Salve Regina, emended by the Congregation for Divine Worship and Discipline of the Sacraments, 2018; Melody 58 (8.8.8.8).
+
+\section[St. Barnabas]{{\normalfont\normalsize\itshape June 11}\\ St. Barnabas}
+
+\subsection{Office of Readings}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Barnabas_the_Apostles_friend}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O vir beate (St. Barnabas)}, Anselmo Lentini, O.S.B., 1901–1989; Melody 61 (8.8.8.8).
+
+\subsection{Lauds and Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Greatly_we_honor}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Barnabæ clarum}, Anselmo Lentini, O.S.B., 1901–1989; Melody 64 (11.11.11.5).
+
+\section[The Nativity of St. John the Baptist]{{\normalfont\normalsize\itshape June 24}\\ The Nativity of St. John the Baptist}
+
+\subsection{Vespers}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--John_great_and_holy_help_your_faithful}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Ut queant laxis}, Attributed to Paul the Deacon, c. 720–799; Melody 33 (11.11.11.5).
+
+\subsection{Office of Readings}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--You_fled_the_turmoil_of_the_crowded_city}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Antra deserti}, Attributed to Paul the Deacon, c. 720–799; Melody 33 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Greatest_of_prophets}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O nimis felix}, Attributed to Paul the Deacon, c. 720–799; Melody 33 (11.11.11.5).
+
+\section[Sts. Peter and Paul]{{\normalfont\normalsize\itshape June 29}\\ Sts. Peter and Paul}
+
+\subsection{First Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_golden_radiance}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Aurea luce}, 8–9th c.; Melody 34 (12.12.12.12).
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--This_happy_feast_day}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Felix per omnes}, Attributed to St. Paulinus of Aquileia, c. 726–802; Melody 34A (12.12.12.12.12).
+
+\subsection{Lauds}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_Apostles_passion_sanctifies}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Apostolorum passio}, St. Ambrose, 340–397; Melody 59 (8.8.8.8).
+
+\subsection{Second Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_blessed_city_Rome}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O Roma felix}, Attributed to St. Paulinus of Aquileia, c. 726–802; Melody 34A (12.12.12.12.12).
+
+\section[St. Thomas]{{\normalfont\normalsize\itshape July 3}\\ St. Thomas}
+
+\subsection{Lauds}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Thomas_filled_with_greatest_light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Qui luce splendes}, Anselmo Lentini, O.S.B., 1901–1989; Melody 60 (8.8.8.8).
+
+\section[St. Benedict]{{\normalfont\normalsize\itshape July 11}\\ St. Benedict}
+
+\subsection{Office of Readings and Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--For_your_high_merits_Benedict}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Inter æternas}, St. Peter the Venerable of Cluny, c. 1092–1156; Melody 64 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Venerable_teacher}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Legifer prudens}, Anselmo Lentini, O.S.B., 1901–1989; Melody 64 (11.11.11.5).
+
+\section[St. Mary Magdalene]{{\normalfont\normalsize\itshape July 22}\\ St. Mary Magdalene}
+
+\subsection{Office of Readings and Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Mary_blest_woman_Magdalas_great_glory}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Magdalæ sidus}, Anselmo Lentini, O.S.B., 1901–1989; Melody 8 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_dawn_arises_clear_and_bright}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Aurora surgit}, Anselmo Lentini, O.S.B., 1901–1989; Melody 44 (8.8.8.8).
+
+\section[St. James]{{\normalfont\normalsize\itshape July 25}\\ St. James}
+
+\subsection{Lauds}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_James_our_hymns_with_joyful_praise}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te nostra lætis}, Anselmo Lentini, O.S.B., 1901–1989; Melody 60 (8.8.8.8).
+
+\section[Sts. Joachim and Anne]{{\normalfont\normalsize\itshape July 26}\\ Sts. Joachim and Anne}
+
+\subsection{Office of Readings and Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_festive_anthems}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Dum tuas festo}, c. 17th c.; Melody 64 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_morning_star_now_chases_night}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Nocti succedit}, c. 15th c.; Melody 61 (8.8.8.8).
+
+\section[Sts. Martha, Mary, and Lazarus]{{\normalfont\normalsize\itshape July 29}\\ Sts. Martha, Mary, and Lazarus}
+
+\subsection{Office of Readings and Vespers}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_grateful_hymns_we_sing_your_praise}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te gratulantes}, Anselmo Lentini, O.S.B., 1901–1989; Melody 44 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Martha_we_bring_you_earnest_prayers}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Quas tibi laudes}, Anselmo Lentini, O.S.B., 1901–1989; Melody 64 (11.11.11.5).
+
+\section[St. Ignatius of Loyola]{{\normalfont\normalsize\itshape July 31}\\ St. Ignatius of Loyola}
+
+\subsection{Lauds and Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_praise_resound_to_celebrate}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Magnæ cohortis}, Anselmo Lentini, O.S.B., 1901–1989; Melody 46 (8.8.8.8).
+
+\section[The Transfiguration of the Lord]{{\normalfont\normalsize\itshape August 6}\\ The Transfiguration of the Lord}
+
+\subsection{Office of Readings}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--In_splendor_far_beyond_the_sun}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Cælestis formam}, c. 13th c.; Melody 45 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--How_sweet_the_thought_of_Jesus_name}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Dulcis Iesu}, 12–13th c.; traditionally attributed to St. Bernard of Clairvaux, O.Cist., 1090–1153; Melody 45 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Jesus_born_true_Light_from_Light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O nata lux}, c. 9th c.; Melody 45 (8.8.8.8).
+
+\section[St. Dominic]{{\normalfont\normalsize\itshape August 8}\\ St. Dominic}
+
+\subsection{Lauds and Vespers}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_praise_resound_for_Dominic}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Novus athleta}, Constantinus Medici, O.P., d. 1257; Melody 45 (8.8.8.8).
+
+\section[St. Lawrence]{{\normalfont\normalsize\itshape August 10}\\ St. Lawrence}
+
+\subsection{Office of Readings and Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--We_sing_the_triumph}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Martyris Christi}, c. 10th c.; Melody 8 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--When_Lawrence_came_to_martyrdom}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{In martyris Laurentii}, Prudentius, c. 348–405; Melody 45 (8.8.8.8).
+
+\section[The Assumption of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape August 15}\\ The Assumption of the Blessed Virgin Mary}
+
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--New_star_of_heaven}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Gaudium mundi}, St. Peter Damian, O.S.B. Camald., c. 1007–1072; Melody 50 (11.11.11.5).
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Majestic_as_the_golden_dawn}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Aurora velut}, St. Peter Damian, O.S.B. Camald., c. 1007–1072; Melody 56 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_fairest_Virgin}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Solis o Virgo}, Vittorio Genovesi, S.J., d. 1967; Melody 50 (11.11.11.5).
+
+\section[St. Bernard]{{\normalfont\normalsize\itshape August 20}\\ St. Bernard}
+
+\subsection{Lauds and Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Bernard_heavens_noble_jewel}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Bernarde gemma cælitum}, Anselmo Lentini, O.S.B., 1901–1989; Melody 46 (8.8.8.8).
+
+\section[The Queenship of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape August 22}\\ The Queenship of the Blessed Virgin Mary}
+
+\subsection{Office of Readings}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Virgin_Mary_heavenly_Queen}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Rerum supremo}, Vittorio Genovesi, S.J., d. 1967; Melody 58 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_with_such_glorious_light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O quam glorifica}, c. 9th c.; Melody DOH 45 (11.11.11.11).
+
+\subsection{Vespers}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_heavenly_Queen_we_fly_to_you}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Mole gravati}, c. 12th c.; Melody 58 (8.8.8.8).
+
+\section[St. Bartholomew]{{\normalfont\normalsize\itshape August 24}\\ St. Bartholomew}
+
+\subsection{Lauds}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Within_Gods_vast_eternal_courts}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Relucens inter principes}, Anselmo Lentini, O.S.B., 1901–1989; Melody 60 (8.8.8.8).
+
+\section[St. Augustine]{{\normalfont\normalsize\itshape August 28}\\ St. Augustine}
+
+\subsection{Lauds and Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Shining_in_heaven}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Fulget in cælis}, Eckbert of Schönau, d. 1184; Melody 8 (11.11.11.5).
+
+\section[The Passion of St. John the Baptist]{{\normalfont\normalsize\itshape August 29}\\ The Passion of St. John the Baptist}
+
+\subsection{Office of Readings and Vespers}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_great_Forerunner_of_Gods_grace}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Præcessor almus}, St. Bede the Venerable, O.S.B., c. 672–735; Melody 61 (8.8.8.8).
+
+\section[St. Gregory the Great]{{\normalfont\normalsize\itshape September 3}\\ St. Gregory the Great}
+
+\subsection{Lauds and Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Apostle_to_the_Angles_land}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Anglorum iam apostolus}, St. Peter Damian, O.S.B. Camald., c. 1007–1072; Melody 46 (8.8.8.8).
+
+\section[The Nativity of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape September 8}\\ The Nativity of the Blessed Virgin Mary}
+
+\subsection{Office of Readings and Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Mother_blest_of_God_most_high}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Beata Dei genetrix}, St. Peter Damian, O.S.B. Camald., c. 1007–1072; Melody 56 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_holy_Lady_heavenly_Queen}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O sancta mundi}, c. 10th c.; Melody 56 (8.8.8.8).
+
+\section[St. John Chrysostom]{{\normalfont\normalsize\itshape September 13}\\ St. John Chrysostom}
+
+\subsection{Lauds and Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--John_great_and_holy_noble-minded_Bishop}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Laude te cives}, Anselmo Lentini, O.S.B., 1901–1989; Melody 64 (11.11.11.5).
+
+\section[The Exaltation of the Holy Cross]{{\normalfont\normalsize\itshape September 14}\\ The Exaltation of the Holy Cross}
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Hail_Cross_all-holy}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Salve crux}, Heribert von Rothenburg, d. 1042; Melody 34 (12.12.12.12).
+
+\subsection{Lauds}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_wondrous_standard_of_the_Cross}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Signum crucis}, c. 10th c.; Melody 45 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_banners_of_the_King_go_forth--exaltation}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Vexilla regis}, Venantius Fortunatus, c. 530–600; Melody 19 (8.8.8.8).
+
+\section[Our Lady of Sorrows]{{\normalfont\normalsize\itshape September 15}\\ Our Lady of Sorrows}
+
+\subsection{Office of Readings}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Mary_stood_the_grieving_Mother}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Stabat mater}, Attributed to Iacopone da Todi, c. 1230–1306; Melody: \textsc{Stabat mater}, from the Mainz \textit{Gesangbuch}, 1661; DOH 503 (8.8.7).
+
+\subsection{Lauds}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Font_of_love_O_fairest_Mother}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Eia mater}, Attributed to Iacopone da Todi, c. 1230–1306; Melody: \textsc{Stabat mater}, from the Mainz \textit{Gesangbuch}, 1661; DOH 505 (8.8.7).
+
+\subsection{Vespers}\greannotation{VI}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Glorious_Virgin_Queen_of_virgins}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Virgo virginum}, Attributed to Iacopone da Todi, c. 1230–1306; Melody: \textsc{Stabat mater}, from the Mainz \textit{Gesangbuch}, 1661; DOH 507 (8.8.7).
+
+\section[St. Matthew]{{\normalfont\normalsize\itshape September 21}\\ St. Matthew}
+
+\subsection{Lauds}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Levi_blest_with_great_renown}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Præclara qua tu}, Anselmo Lentini, O.S.B., 1901–1989; Melody 60 (8.8.8.8).
+
+\section[Sts. Michael, Gabriel, and Raphael, Archangels]{{\normalfont\normalsize\itshape September 29}\\ Sts. Michael, Gabriel, and Raphael, Archangels}
+
+\subsection{Office of Readings}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--We_honor_you_with_hymns_of_praise}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Festiva vos archangeli}, Anselmo Lentini, O.S.B., 1901–1989; Melody 60 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Christ_the_splendor_of_the_Father}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Tibi Christe}, Wrongly attributed to Rabanus Maurus, O.S.B., c. 780–856; Melody 49 (8.7.8.7.8.7).
+
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Christ_we_implore_you}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Angelum pacis}, c. 10th c.; Melody 50 (11.11.11.5).
+
+\section[St. Jerome]{{\normalfont\normalsize\itshape September 30}\\ St. Jerome}
+
+\subsection{Lauds and Vespers}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_glad_praise_on_this_feast}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Festiva canimus}, Anselmo Lentini, O.S.B., 1901–1989; Melody 63 (12.12.12.8).
+
+\section[The Holy Guardian Angels]{{\normalfont\normalsize\itshape October 2}\\ The Holy Guardian Angels}
+
+\subsection{Office of Readings}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Eternal_Maker_of_the_world}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Æterne rerum conditor qui mare}, c. 15th c.; Melody 9 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_perfect_Maker_of_the_world}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Orbis patrator}, 16–17th c.; Melody 9 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_us_praise_angel_hosts}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Custodes hominum}, Attributed to St. Robert Bellarmine, S.J., 1542–1621; Melody 63 (12.12.12.8).
+
+\section[St. Francis of Assisi]{{\normalfont\normalsize\itshape October 4}\\ St. Francis of Assisi}
+
+\subsection{Lauds and Vespers}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_radiant_glory_Francis_shines}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{In cælesti collegio}, c. 15th c.; Melody 45 (8.8.8.8).
+
+\section[Our Lady of the Rosary]{{\normalfont\normalsize\itshape October 7}\\ Our Lady of the Rosary}
+
+\subsection{Lauds and Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Virgin_Mother_we_acclaim}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te gestientem}, Eustachio Sirena, O.P., 19th c.; Melody 56 (8.8.8.8).
+
+\section[St. Teresa of Jesus]{{\normalfont\normalsize\itshape October 15}\\ St. Teresa of Jesus}
+
+\subsection{Lauds}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_herald_of_the_King_on_high}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Regis superni}, Pope Urban VIII, 1568–1644; Melody 44 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--This_day_resplendent_as_a_dove}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Hæc est dies}, Pope Urban VIII, 1568–1644; Melody 44 (8.8.8.8).
+
+\section[St. Luke]{{\normalfont\normalsize\itshape October 18}\\ St. Luke}
+
+\subsection{Office of Readings}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_blessed_Luke_the_Apostles_friend}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O vir beate (St. Luke)}, Anselmo Lentini, O.S.B., 1901–1989; Melody 60 (8.8.8.8).
+
+\subsection{Lauds and Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_ringing_praises_Luke}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Plausibus Luca}, Anselmo Lentini, O.S.B., 1901–1989; Melody 8 (11.11.11.5).
+
+\section[Sts. Simon and Jude]{{\normalfont\normalsize\itshape October 28}\\ Sts. Simon and Jude}
+
+\subsection{Lauds}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_this_our_joyful_hymn_extol}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Commune vos apostoli}, Anselmo Lentini, O.S.B., 1901–1989; Melody 60 (8.8.8.8).
+
+\section[All Saints]{{\normalfont\normalsize\itshape November 1}\\ All Saints}
+
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Christ_Redeemer_of_the_world}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Christe redemptor omnium conserva}, Helisachar, 9th c.; Melody 4 (8.8.8.8).
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Christ_kind_and_gracious}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Christe cælorum habitator}, c. 10th c.; Melody 50 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Jesus_Savior_of_the_world}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Iesu salvator}, 10th c.; Melody 4 (8.8.8.8).
+
+\section[St. Martin of Tours]{{\normalfont\normalsize\itshape November 11}\\ St. Martin of Tours}
+
+\subsection{Office of Readings and Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--This_holy_witness}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Iste confessor}, 8th c.; Melody 64 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Martin_bless_us_on_your_feast}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Martine par apostolis}, St. Odo of Cluny, c. 878–942; Melody 61 (8.8.8.8).
+
+\section[The Dedication of the Basilicas of Sts. Peter and Paul]{{\normalfont\normalsize\itshape November 18}\\ The Dedication of the Basilicas of Sts. Peter and Paul}
+
+\subsection{Lauds and Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Good_Shepherd_Peter_Illustrious_Teacher_Paul}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Iam bone pastor (Sts. Peter and Paul)}, 8–9th c.; Melody 34 (12.12.12.12).
+
+\section[The Presentation of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape November 21}\\ The Presentation of the Blessed Virgin Mary}
+
+\subsection{Office of Readings}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Hail_O_Mother_gracious_and_merciful}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Salve Mater}, 13–14th c.; Melody DOH 122 (10.10.10.10).
+
+\subsection{Lauds}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Mary_Virgin_royal_Queen}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Maria virgo regia}, 12–13th c.; Melody 58 (8.8.8.8).
+
+\section[St. Andrew]{{\normalfont\normalsize\itshape November 30}\\ St. Andrew}
+
+\subsection{Lauds}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Andrew_once_a_fisherman}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Captator olim piscium}, St. Peter Damian, O.S.B. Camald., c. 1007–1072; Melody 60 (8.8.8.8).
+
+\section[St. Ambrose]{{\normalfont\normalsize\itshape December 7}\\ St. Ambrose}
+
+\subsection{Lauds}\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_us_together_praise_in_song--st_ambrose}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Fortem piumque}, G. Battista Amalteo, d. 1573; Melody 61 (8.8.8.8).
+
+\section[The Immaculate Conception of the Blessed Virgin Mary]{{\normalfont\normalsize\itshape December 8}\\ The Immaculate Conception of the Blessed Virgin Mary}
+
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Virgin_Mother_of_our_God}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Præclara custos}, 17th c.; Melody 56 (8.8.8.8).
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--We_sing_of_you_most_pure_and_fair}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te dicimus}, Attributed to Pope Leo XIII, 1810–1903; Melody 56 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_festive_praise_and_grateful_hymns}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{In plausu grati}, 15th c.; Melody 56 (8.8.8.8).
+
+\section[Our Lady of Guadalupe]{{\normalfont\normalsize\itshape December 12}\\ Our Lady of Guadalupe}
+
+\subsection{Office of Readings and Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Heart_of_the_household_pilgrim_with_your_people}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Eres mujer de casa}, Unknown author; Melody 8 (11.11.11.5).
+
+\subsection{Vespers}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_how_our_Ladys_brightness_shines}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Morenez de morena hermosura}, Unknown author; Melody 56 (8.8.8.8).
+
+\section[St. Stephen]{{\normalfont\normalsize\itshape December 26}\\ St. Stephen}
+
+\subsection{Office of Readings}\greannotation{III}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_honor_let_us_celebrate}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Festum celebre}, c. 13th c.; Melody 3 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Christ_life_and_goodness_entered_his_creation}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Christus est vita}, 9th c.; Melody 8 (11.11.11.5).
+
+\section[St. John]{{\normalfont\normalsize\itshape December 27}\\ St. John}
+
+\subsection{Office of Readings}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Chaste_holy_guardian}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Virginis virgo}, St. Peter Damian, O.S.B. Camald., c. 1007–1072; Melody 8 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{III}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_blessed_hosts_of_Seraphim}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Cohors beata}, Charles Rose, 18th c.; Melody 3 (8.8.8.8).
+
+\section[The Holy Innocents]{{\normalfont\normalsize\itshape December 28}\\ The Holy Innocents}
+
+\subsection{Office of Readings}\greannotation{III}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_us_with_hymns_and_songs_acclaim}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Hymnum canentes}, St. Bede the Venerable, O.S.B., c. 672–735; Melody 3 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{III}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_troubled_tyrant_hears_with_dread}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Audit tyrannus}, Prudentius, c. 348–405; Melody 3 (8.8.8.8).
+
+\end{document}

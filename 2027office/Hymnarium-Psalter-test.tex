@@ -1,0 +1,301 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+ \fancypagestyle{plain}{ %
+\fancyhf{} % remove everything
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}}
+
+
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part} {\normalfont\Huge\sc\center}{\thechapter}{1em}{}
+\titleformat{\chapter} {\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section} {\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection} {\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[noautomatic,nonewpage]{imakeidx}
+
+
+\makeindex[name=incipit,title=Index]
+\indexsetup{level=\section,toclevel=section,noclearpage}
+
+\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Vesperale O.P. 2017}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+
+
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+%%Combination
+ 
+\pagestyle{fancy}
+
+\chapter{Four-Week Psalter during Ordinary Time}
+
+\section{Sunday, Weeks I and III}
+
+\subsection{First Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_Creator_of_the_world}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Deus creator}, St. Ambrose, 340–397; Melody 7 (8.8.8.8).
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--On_this_the_first_of_all_the_days}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Primo dierum}, 6–7th c.; Melody 69 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}\greannotation{IV}\label{hymn:this-day}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--This_day_more_sacred_than_the_rest}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Dies ætasque}, Unknown author, c. 12th c.; Melody 69 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Eternal_Author_of_the_world}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Æterne rerum conditor noctem}, St. Ambrose, 340–397; Melody 69 (8.8.8.8).
+
+\subsection{Second Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Sublime_Creator_of_the_light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Lucis creator}, Attributed to St. Gregory the Great, c. 540–604; Melody 11 (8.8.8.8).
+
+\section{Monday, Weeks I and III}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_weary_limbs_refreshed_once_more}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Somno refectis}, 6–7th c.; Melody 66 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Godhead_everlasting_light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Æterna lux divinitas}, Unknown author; Melody 66 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Splendor_of_the_Fathers_light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Splendor paternæ}, St. Ambrose, 340–397; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_wondrous_Maker_of_the_sky}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Immense cæli}, Attributed to St. Gregory the Great, c. 540–604; Melody 14 (8.8.8.8).
+
+\section{Tuesday, Weeks I and III}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Christ_you_share_the_Fathers_light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Consors paterni}, 6–7th c.; Melody 66 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_most_holy_Trinity}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O sacrosancta Trinitas}, 10–11th c.; Melody 66 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Now_dawn_proclaims_the_suns_approach}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Pergrata mundo}, Anselmo Lentini, O.S.B., 1901–1989; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_mighty_Author_of_the_world}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Telluris ingens}, Attributed to St. Gregory the Great, c. 540–604; Melody 14 (8.8.8.8).
+
+\section{Wednesday, Weeks I and III}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Sublime_Creator_of_all_things}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Rerum creator}, 6–7th c.; Melody 66 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--We_offer_you_exultant_praise}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Scientiarum Domino}, 13–14th c.; Melody 66 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_night_and_darkness_clouded_gloom}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Nox et tenebræ}, Prudentius, c. 348–405; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Most_holy_God_in_heaven_above}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Cæli Deus sanctissime}, Attributed to St. Gregory the Great, c. 540–604; Melody 14 (8.8.8.8).
+
+\section{Thursday, Weeks I and III}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--While_dark_and_gloomy_night_conceals}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Nox atra rerum}, 6–7th c.; Melody 66 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Christ_your_servants_humbly_pray}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Christe precamur}, 7–8th c.; Melody 66 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Behold_the_fiery_sun_arise}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Sol ecce surgit}, Prudentius, c. 348–405; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_of_awesome_power_and_might}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Magnæ Deus}, Attributed to St. Gregory the Great, c. 540–604; Melody 14 (8.8.8.8).
+
+\section{Friday, Weeks I and III}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_most_holy_Three_in_One}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Tu Trinitatis}, c. 6–7th c.; Melody 66 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Christ_exalted_Love_draw_near}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Adesto Christe}, Attributed to St. Bede the Venerable, O.S.B., c. 672–735; Melody 66 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Eternal_glory_of_the_skies}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Æterna cæli gloria}, 7–8th c.; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_who_shaped_the_human_race}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Plasmator hominis}, Attributed to St. Gregory the Great, c. 540–604; Melody 14 (8.8.8.8).
+
+\section{Saturday, Weeks I and III}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_supreme_and_merciful}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Summæ Deus}, 6–7th c.; Melody 66 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Author_of_eternal_praise}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Auctor perennis}, Unknown author; Melody 66 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Now_dawn_unfolds_across_the_sky}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Aurora iam spargit}, 7–8th c.; Melody 71 (8.8.8.8).
+
+\section{Sunday, Weeks II and IV}
+
+\subsection{First Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_the_source_of_all_that_is}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Rerum Deus fons}, Unknown author; Melody 7 (8.8.8.8).
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--At_this_the_midnight_hour_we_rise}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Mediæ noctis}, 5th c.; Melody 69 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}{\centering\small\textit{The hymn} This Day, More Sacred than the Rest \textit{(p.~\pageref{hymn:this-day}) may also be used.}\par}\nopagebreak\vspace{3pt}\nopagebreak\greannotation{VII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Hail_O_day_of_all_days}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Salve dies}, Adam of St. Victor, 12th c.; Melody DOH 91 (10.10.10.4).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Lo_night_is_waning}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Ecce iam noctis}, Attributed to Alcuin, O.S.B., c. 735–804; Melody 8 (11.11.11.5).
+
+\subsection{Second Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_light_O_blessed_Trinity}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O lux beata Trinitas}, 7–8th c.; Melody 11 (8.8.8.8).
+
+\section{Monday, Weeks II and IV}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--This_is_for_us_that_very_hour}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Ipsum nunc nobis}, 5th c.; Melody 66 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Christ_our_salvation}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Vita sanctorum}, Walafrid Strabo, O.S.B., c. 808–849; Melody 12 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_of_splendor_source_of_light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Lucis largitor}, Before 6th c.; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Light_ever-radiant}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Luminis fons}, Alcuin, O.S.B., c. 735–804; Melody 12 (11.11.11.5).
+
+\section{Tuesday, Weeks II and IV}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Waking_in_darkness_let_us_all_keep_vigil}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Nocte surgentes}, 8–9th c.; Melody 12 (11.11.11.5).
+
+\subsection{Office of Readings (Day)}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--God_we_beseech_you}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Ad preces nostras}, c. 10th c.; Melody 12 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Eternal_Maker_of_the_light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Æterne lucis conditor}, c. 5–6th c.; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Creator_sovereign_Prince_of_time}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Sator princepsque}, 7–8th c.; Melody 14 (8.8.8.8).
+
+\section{Wednesday, Weeks II and IV}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Christ_our_Creator}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{O sator rerum}, c. 10th c.; Melody 12 (11.11.11.5).
+
+\subsection{Office of Readings (Day)}\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Christ_life_and_goodness_light_of_truth}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Christe lux vera}, c. 10th c.; Melody 12 (11.11.11.5).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Creator_of_the_radiant_sky}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Fulgentis auctor}, 5–6th c.; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Behold_the_slowly_setting_sun}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Sol ecce lentus}, Anselmo Lentini, O.S.B., 1901–1989; Melody 14 (8.8.8.8).
+
+\section{Thursday, Weeks II and IV}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_winged_herald_of_the_day}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Ales diei}, Prudentius, c. 348–405; Melody 66 (8.8.8.8).
+
+\subsection{Office of Readings (Day)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Awaken_us_to_love_for_you}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Amoris sensus}, c. 10th c.; Melody 66 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Now_sunrise_fills_the_sky_with_light}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Iam lucis}, c. 8th c.; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_gracious_God_who_fashioned_day}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Deus qui claro}, 7–8th c.; Melody 14 (8.8.8.8).
+
+\section{Friday, Weeks II and IV}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--As_the_cockerel_with_his_crowing}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Galli cantu}, Gottschalk of Fulda, O.S.B., c. 808–868; Melody 54 (8.7.8.7.8.7).
+
+\subsection{Office of Readings (Day)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Draw_near_Creator_of_the_world}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Adesto rerum conditor}, Before 6th c.; Melody 66 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_the_light_of_heaven_above}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Deus qui cæli}, 5–6th c.; Melody 71 (8.8.8.8).
+
+\subsection{Vespers}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Eleven_hours_have_come_and_gone}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Horis peractis}, Unknown author; Melody 14 (8.8.8.8).
+
+\section{Saturday, Weeks II and IV}
+
+\subsection{Office of Readings (Night or Dawn)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Light_eternal_Light_almighty}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Lux æterna}, Gottschalk of Fulda, O.S.B., c. 808–868; Melody 54 (8.7.8.7.8.7).
+
+\subsection{Office of Readings (Day)}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_sole_unbegotten_source}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Deus de nullo}, c. 14th c.; Melody 66 (8.8.8.8).
+
+\subsection{Lauds}\greannotation{I}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--As_daylight_fills_the_sky_once_more}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Diei luce}, 7–8th c.; Melody 71 (8.8.8.8).
+
+\chapter{Daytime Prayer during Ordinary Time}
+
+\section{Weeks I and III}
+
+\subsection{Terce (Sundays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Now_Holy_Spirit_come_descend--sunday}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Nunc Sancte nobis Spiritus}, Unknown author, very ancient; traditionally attributed to St. Ambrose, 340–397; Melody 9 (8.8.8.8).
+
+\subsection{Terce (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Now_Holy_Spirit_come_descend--weekdays}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Nunc Sancte nobis Spiritus}, Unknown author, very ancient; traditionally attributed to St. Ambrose, 340–397; Melody 13 (8.8.8.8).
+
+\subsection{Sext (Sundays)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_mighty_Ruler_God_of_truth--sunday}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Rector potens verax Deus}, Unknown author, very ancient; traditionally attributed to St. Ambrose, 340–397; Melody 10 (8.8.8.8).
+
+\subsection{Sext (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_mighty_Ruler_God_of_truth--weekdays}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Rector potens verax Deus}, Unknown author, very ancient; traditionally attributed to St. Ambrose, 340–397; Melody 13 (8.8.8.8).
+
+\subsection{None (Sundays)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_our_firm_and_steadfast_strength--sunday}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Rerum Deus tenax}, Unknown author, very ancient; traditionally attributed to St. Ambrose, 340–397; Melody 10 (8.8.8.8).
+
+\subsection{None (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_God_our_firm_and_steadfast_strength--weekdays}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Rerum Deus tenax}, Unknown author, very ancient; traditionally attributed to St. Ambrose, 340–397; Melody 13 (8.8.8.8).
+
+\section{Weeks II and IV}
+
+\subsection{Terce (Sundays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--We_keep_the_order_of_the_day--sunday}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Certum tenentes}, Before 6th c.; Melody 9 (8.8.8.8).
+
+\subsection{Terce (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--We_keep_the_order_of_the_day--weekdays}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Certum tenentes}, Before 6th c.; Melody 13 (8.8.8.8).
+
+\subsection{Sext (Sundays)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_us_sing_praises_to_the_Lord--sunday}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Dicamus laudes}, Before 6th c.; Melody 10 (8.8.8.8).
+
+\subsection{Sext (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Let_us_sing_praises_to_the_Lord--weekdays}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Dicamus laudes}, Before 6th c.; Melody 13 (8.8.8.8).
+
+\subsection{None (Sundays)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Three_times_the_cycle_of_the_hours--sunday}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Ternis horarum}, Before 6th c.; Melody 10 (8.8.8.8).
+
+\subsection{None (Weekdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Three_times_the_cycle_of_the_hours--weekdays}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Ternis horarum}, Before 6th c.; Melody 13 (8.8.8.8).
+
+\end{document}

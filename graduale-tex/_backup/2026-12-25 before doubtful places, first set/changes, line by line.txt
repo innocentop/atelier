@@ -1,0 +1,9 @@
+=== gr--pacifice_loquebantur--dominican--id_5768.gabc
+-et(hhv) in(h) i(ih//ijh/ih)(;)(ijij//hi/jij)ra(jh//jki//hhv/fgf) (;) mo(f)lé(gXfe/gXfg)sti(fe) (,1) e(df)rant(fhFE//gYfgFE) mi(ded)hi.(d!fh) (;) (d!fh//hvGE) (,1) (dfefeed) (::) 
++et(hhv) in(h) i(ih//ijh/ih)(;)(ijij//hi/jij)ra(jh//jki//hhv/fgf) (;) mo(f)lé(gXfe/gXfg)sti(fe) (,1) e(df)rant(fhFE//gXfgFE) mi(ded)hi.(d!fh) (;) (d!fh//gYhvGE) (,1) (dfefeed) (::) 
+=== gr--exsurge_domine_et_intende--dominican--id_5882.gabc
+-in(d) cau(dg!hv)sam(g) me(gv_//d!fgFE)(;)(iXfh!ivHG)am.(ghg) (,3) (iYhiHG/hf//gffe) (::) 
++in(d) cau(dg!hv)sam(g) me(gv_//d!fgFE)(;)(iXfh!ivHG)am.(ghg) (,3) (iXhiHG/hf//gffe) (::) 
+=== in--nos_autem--dominican--id_6834-two-line.gabc
+-in(e) quo(g) est(h) sa(iXhi)lus,(h) (;) vi(jj)ta,(hg) (;) et(gh) re(hg)sur(f)ré(e!fg)cti(g)o(iYgiHG) no(gf/gfg)stra:(d) (:) 
++in(e) quo(g) est(h) sa(iXhi)lus,(h) (;) vi(jj)ta,(hg) (;) et(gh) re(hg)sur(f)ré(e!fg)cti(g)o(iXgiHG) no(gf/gfg)stra:(d) (:) 

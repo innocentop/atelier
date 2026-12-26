@@ -1,0 +1,24 @@
+=== an--responsum--dominican.gabc
+-book:Processionarium O.P. (Suarez), 1950, p. 70;
++book:Processionarium O.P. (Suarez), 1949, p. 70;
+=== re--libera_me_domine--dominican--omitting--verses.gabc
+-book:Processionarium O.P. (Suarez), 1950, pp. 283ff.;
++book:Processionarium O.P. (Suarez), 1949, pp. 283ff.;
+=== an--ave_gratia_plena--dominican.gabc
+-book:Processionarium O.P. (Suarez), 1950, p. 68;
++book:Processionarium O.P. (Suarez), 1949, p. 68;
+=== re--cives_apostolorum--dominican.gabc
+-book:Processionarium O.P. (Suarez), 1950, pp. 142–143;
++book:Processionarium O.P. (Suarez), 1949, pp. 142–143;
+=== re--libera_me_domine--dominican--verses_1_and_2.gabc
+-book:Processionarium O.P. (Suarez), 1950, pp. 283ff.;
++book:Processionarium O.P. (Suarez), 1949, pp. 283ff.;
+=== an--adorna_thalamum--dominican.gabc
+-book:Processionarium O.P. (Suarez), 1950, p. 69;
++book:Processionarium O.P. (Suarez), 1949, p. 69;
+=== an--hodie_beata_virgo_nunc_dimitis.gabc
+-book:Processionarium O.P. (Suarez), 1950, p. 71;
++book:Processionarium O.P. (Suarez), 1949, p. 71;
+=== re--libera_me_domine--dominican.gabc
+-book:Processionarium O.P. (Suarez), 1950, pp. 283ff.;
++book:Processionarium O.P. (Suarez), 1949, pp. 283ff.;

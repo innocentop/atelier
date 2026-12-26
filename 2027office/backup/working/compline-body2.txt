@@ -1,0 +1,31 @@
+\chapter{Proper of Time: Compline}
+
+\section{Advent through December 16}
+
+\subsection{Compline}{\centering\small\textit{On weekdays the melody for weekdays in Ordinary Time (p.~\pageref*{hymn:te-lucis-weekdays}) may be used.}\par}\nopagebreak\vspace{3pt}\nopagebreak\greannotation{IV}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--To_you_before_the_close_of_light--advent}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te lucis ante terminum}, 5–6th c.; Melody 1 (8.8.8.8).
+
+\section{Advent from December 17}
+
+\subsection{Compline}{\centering\small\textit{On weekdays the melody for weekdays in Ordinary Time (p.~\pageref*{hymn:te-lucis-weekdays}) may be used.}\par}\nopagebreak\vspace{3pt}\nopagebreak\greannotation{IV}\label{hymn:o-christ-resplendent}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Christ_resplendent_as_the_day--advent}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Christe qui splendor}, 5–6th c.; Melody 1 (8.8.8.8).
+
+\section{Christmas Time before Epiphany}
+
+\subsection{Compline}\greannotation{III}\label{hymn:te-lucis-christmas}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--To_you_before_the_close_of_light--christmas}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te lucis ante terminum}, 5–6th c.; Melody 3 (8.8.8.8).
+
+\section{Epiphany to Baptism of the Lord}
+
+\subsection{Compline}{\centering\small\textit{The hymn} O Christ, Resplendent as the Day \textit{(p.~\pageref*{hymn:o-christ-resplendent}) is sung, to the melody of} To You before the Close of Light \textit{for Christmas Time (p.~\pageref*{hymn:te-lucis-christmas}).}\par}
+
+\section{Lent until Saturday of Week V}
+
+\subsection{Compline (Weeks I, III, and V)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--To_you_before_the_close_of_light--lent}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te lucis ante terminum}, 5–6th c.; Melody 16 (8.8.8.8).
+
+\subsection{Compline (before Week I, Weeks II and IV, and Holy Week)}\greannotation{II}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Christ_resplendent_as_the_day--lent}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Christe qui splendor}, 5–6th c.; Melody 16 (8.8.8.8).
+
+\chapter{Compline during Ordinary Time}{\centering\small\textit{The hymn} O Christ, Resplendent as the Day \textit{(p.~\pageref*{hymn:o-christ-resplendent}) may also be used.}\par}\nopagebreak
+
+\subsection{Compline (Saturdays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--To_you_before_the_close_of_light--saturday}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te lucis ante terminum}, 5–6th c.; Melody 7 (8.8.8.8).
+
+\subsection{Compline (Sundays)}\greannotation{VIII}\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--To_you_before_the_close_of_light--sunday}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te lucis ante terminum}, 5–6th c.; Melody 11 (8.8.8.8).
+
+\subsection{Compline (Weekdays)}\greannotation{VIII}\label{hymn:te-lucis-weekdays}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--To_you_before_the_close_of_light--weekdays}\nopagebreak\vspace{5pt}\nopagebreak Text: \textit{Te lucis ante terminum}, 5–6th c.; Melody 14 (8.8.8.8).

@@ -1,0 +1,5 @@
+delim_0 "\\idxdots "
+delim_1 "\\idxdots "
+item_01 "\n    \\par\\nobreak\\subitem "
+item_x1 "\n    \\par\\nobreak\\subitem "
+item_1 "\n    \\par\\nobreak\\subitem "

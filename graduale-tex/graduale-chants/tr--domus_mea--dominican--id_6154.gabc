@@ -1,8 +1,11 @@
 name:Domus mea;
 office-part:Tractus;
-mode:2;
+occasion:In anniversario dedicationis ecclesie;
+commentary:Cf. Is 56:7; Mt 7:8, 24–25;
+manuscript:Rome, SS XIV L1, fol. 349r; London, BL Add. 23935, fols. 414v–415r; Salamanca, SAL.-CL.01, fol. 134v;
 book:Graduale O.P. (Suarez), 1950, p. 355;
 transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
 (f3) Do(f)mus(f) me(efEC)a(efe//fgf) (,1) (ef/hg//hvGF/gf) *(;) 
 do(ef/hhi)mus(h) (,3) o(h)ra(h)ti(hg)ó(fe)nis(e!fgf//ggf//g!hiffe) (;) vo(gh)cá(f)bi(fef//hi)tur,(hg/hiih) (;) di(ef)cit(eh) Dó(g!hih)mi(hvGF)nus.(fggf) (::) 
@@ -10,6 +13,6 @@ do(ef/hhi)mus(h) (,3) o(h)ra(h)ti(hg)ó(fe)nis(e!fgf//ggf//g!hiffe) (;) vo(gh)c�
 <sp>V/</sp>. In(ef) e(hihhf//ghggf)(,3)(hihhg//ijiig//hig//hf)a(f) (;) o(hhg)mnis,(f) qui(f) pe(f)tit,(i) (,3) ác(hhg)ci(fe)pit:(e!fgf//ggf//g!hiffe) (:) 
 et(e) qui(e) quæ(gh)rit,(f) (,1) ín(fg)ve(f)nit:(f) (;) et(fg) pul(f)sán(fef//hi)ti(hg/hiih) (;) a(ef)pe(eh)ri(g!hih)é(hvGF)tur.(fggf) (::) 
 
-<sp>V/</sp>. Hæc(h!iji) est(kxiji//jkIH) (;) (jji//jvIH//jijiif) (;) do(f)mus(fe) Dó(h!ij)mi(jvIHG//hvGFg)ni(gf) (;) fír(hV>)mi(h)ter(f) æ(f)di(f)fi(h)cá(hvGF)ta:(fe//ggf//g!hiffe) (:) 
-be(gh)ne(f) fun(f)dá(fef//hi)ta(hi) est(hgi) (,6) (kxjkiih) *(;) 
+<sp>V/</sp>. Hæc(h!iji) est(kXiji//kXjkIH) (;) (jji//jvIH//jijiif) (;) do(f)mus(fe) Dó(h!ij)mi(jvIHG//hvGFg)ni(gf) (;) fír(hV>)mi(h)ter(f) æ(f)di(f)fi(h)cá(hvGF)ta:(fe//ggf//g!hiffe) (:) 
+be(gh)ne(f) fun(f)dá(fef//hi)ta(hi) est(hgi) (,6) (kXjkiih) *(;) 
 su(hihhg)pra(fe) fir(fhf~)mam(g) (,3) pe(ih/ivHFg)(;)(hjijHGF)tram.(fe//fhhv//ijIGh) (;) (gh/jvIG//hvGF/ggf) (::)

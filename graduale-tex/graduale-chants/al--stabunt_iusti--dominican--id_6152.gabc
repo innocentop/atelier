@@ -1,12 +1,15 @@
 name:Stabunt iusti;
 office-part:Alleluia;
-mode:2;
+occasion:Sanctorum apostolorum philippi et Iacobi;
+commentary:Sap 5:1;
+manuscript:Rome, SS XIV L1, fol. 351v; London, BL Add. 23935, fol. 418v; Salamanca, SAL.-CL.01, fol. 137r;
 book:Graduale O.P. (Suarez), 1950, p. 465;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
-(f3) Al(fh)le(gvFEh)lú(gf~)ia.(f) (::) 
+(f3) Al(fh)le(gvFEh)lú(gf~)ia.(f) *(;) 
 (ig/hvGF//gvFEf) (;) (ig/hvGF//gvFE/fccb) (;) (ffv//ef/gvgf) (::) 
 
-<sp>V/</sp>. Sta(fg//hvGF/fe)bunt(h!ij) (,3) iu(kxkvJI//hvGF//ghf)sti(f) (;) in(fh) ma(ghGFf)gna(e) (,3) con(h!ij)stán(kvJI/ih~)ti(iki)a(j) (;) (kxfj/kvJI//jvIHGF) (:) 
-ad(fgff)vér(e)sus(g!hi) e(ih)os,(ghGF//gvFEf) (;) qui(fvEC/ef) se(f!ghffef) (::) 
+<sp>V/</sp>. Sta(fg//hvGF/fe)bunt(h!ij) (,3) iu(kXkvJI//hvGF//ghf)sti(f) (;) in(fh) ma(ghGFf)gna(e) (,3) con(h!ij)stán(kYkvJI/ih~)ti(iki)a(j) (;) (kXfj/kXkvJI//jvIHGF) (:) 
+ad(fgff)vér(e)sus(g!hi) e(ih)os,(ghGF//gvFEf) (;) qui(fvEC/ef) se(f!ghffef) *(;) 
 an(fh)gu(gvFE)sti(gf)a(h)vé(gf)runt.(fv_//gvFE/fccb) (;) (ffv//ef/gvgf) (::)

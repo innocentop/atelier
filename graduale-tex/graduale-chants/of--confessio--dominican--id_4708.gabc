@@ -1,9 +1,12 @@
 name:Confessio;
 office-part:Offertorium;
-mode:4;
+occasion:In die sancti laurentii martyris;
+commentary:Ps 95:6;
+manuscript:Rome, SS XIV L1, fol. 353v; London, BL Add. 23935, fol. 421v; Salamanca, SAL.-CL.01, fol. 139r;
 book:Graduale O.P. (Suarez), 1950, p. 545;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:4;
 %%
-(c4) Con(f)fés(f)si(ixg!hih)o,(hg) (::) 
-et(gf~) pul(hjjh)chri(giHG)tú(f)do(ev_//gfgffe) (;) in(df/gf) con(f)spé(f/hghg)ctu(dgFE) (,4) e(ffv//ghGD//ffv/ghgh)ius:(h) (:) 
-sán(hf~)cti(g)tas,(ixgiHG/hffe) (;) et(fg) ma(f)gni(fg)fi(hvGF)cén(ixgiHGh)ti(ef/gfg)a(fgFED) (;) in(ef) san(ed~)cti(ef)fi(ed)ca(ef)ti(e)ó(d)(,4)(hiHG//hvGE)ne(ghghg//ffd//fd//ffv) (;) e(ghgh)ius.(hvGFE/fe) (,4) (gfgffe) (::)
+(c4) Con(f)fés(f)si(iXg!hih)o,(hg) *(,3) 
+et(gf~) pul(hjjh)chri(iXgiHG)tú(f)do(ev_//gfgffe) (;) in(df/gf) con(f)spé(f/hghg)ctu(dgFE) (,4) e(ffv//ghGD//ffv/ghgh)ius:(h) (:) 
+sán(hf~)cti(g)tas,(iXgiHG/hffe) (;) et(fg) ma(f)gni(fg)fi(hvGF)cén(iXgiHGh)ti(ef/gfg)a(fgFED) (;) in(ef) san(ed~)cti(ef)fi(ed)ca(ef)ti(e)ó(d)(,4)(iXhiHG//hvGE)ne(ghghg//ffd//fd//ffv) (;) e(ghgh)ius.(hvGFE/fe) (,4) (gfgffe) (::)

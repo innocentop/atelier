@@ -1,0 +1,63 @@
+Files with doubtful flats that have no row in the sheet
+
+al--aedificans--dominican--id_5516.gabc	Flats to review: Allelúia ♮?
+al--ave_virginum_gemma--dominican--id_6419.gabc	Flats to review: Allelúia ♮?, Imélda ♭?, Ave ♮?, gloriósa ♮?
+al--averte_faciem--dominican--id_4930.gabc	Flats to review: meum ♮?
+al--concaluit--dominican--id_5437.gabc	Flats to review: mea ♭?
+al--converte_nos--dominican--id_5479.gabc	Flats to review: Allelúia ♮?, avérte ♭?, nobis ♮?
+al--de_excelso--dominican--id_6501.gabc	Flats to review: Allelúia ♮?, meis ♭?, me ♮?
+al--dedisti--dominican--id_6336.gabc	Flats to review: Allelúia ♮?, mihi ♭?, déxtera ♭?, me ♮?
+al--diadema_spineum--dominican--id_6260.gabc	Flats to review: venerémur ♮?, Glóriæ ♮?
+al--magnificat_immac_cord_b_m_v--dominican--id_5121.gabc	Flats to review: ánima ♮?, Dóminum ♮?, exsultávit ♭?
+al--qui_confidunt--dominican--id_7103.gabc	Flats to review: commovébitur ♮?
+al--sacerdos_sit--dominican--id_5057.gabc	Flats to review: Allelúia ♮?
+al--salvabo_populum--dominican--id_5286.gabc	Flats to review: meum ♮?
+al--usque_modo--dominican--id_5323.gabc	Flats to review: meo ♭?
+al--vado_ad_eum--dominican--id_7022.gabc	Flats to review: tristítia ♮?
+co--brachia--dominican--id_6847.gabc	Flats to review: iustos ♮?
+co--christus_semel--dominican--id_5189.gabc	Flats to review: apparébit ♮?, salútem ♭?
+co--contra_spem--dominican--id_6090.gabc	Flats to review: dictum ♮?
+co--laetabimur--dominican--id_6160--english.gabc	Flats to review: exalted ♮?
+co--laudate_dominum--dominican--id_4900.gabc	Flats to review: in ♭?, ætérnum ♭?, Allelúia ♮?
+co--si_quis_sitit--dominican--id_5051.gabc	Flats to review: allelúia ♮?
+co--venite_post_me--dominican--id_7007--en.gabc	Flats to review: leaving ♭?, their ♭?
+gr--exsurge_domine_et_intende--dominican--id_5882.gabc	Flats to review: meam ♮?
+gr--exsurge_domine_quare_obdormis--dominican--id_6508.gabc	Flats to review: nostræ ♮?, noster ♮?
+gr--unam_petii_v_beati--dominican--id_4764.gabc	Flats to review: te (impossible flat on G removed)
+gr--unam_petii_v_ut_videam--visitem--dominican--id_4740.gabc	Flats to review: diébus ♮?, meæ ♮?
+in--accipite--dominican--id_6064.gabc	Flats to review: meus ♮?
+in--adeamus_ps_erucvtavit--dominican--id_5195.gabc	Flats to review: auxílio ♭?, opportúno ♮?, allelúia ♮?
+in--adeamus_ps_levavi--dominican--id_7070.gabc	Flats to review: auxílio ♭?, allelúia ♮?
+in--adjutor--dominican--id_5757.gabc	Flats to review: sancto ♮?, inténde ♮?
+in--adorate_deum--dominican--id_5980--en.gabc	Flats to review: heard ♮?
+in--cantate_domino--dominican--id_6037--english.gabc	Flats to review: ever ♮?
+in--dedit_illi--dominican--id_5331.gabc	Flats to review: arénam ♮?
+in--deus_israel--dominican--id_4300--en.gabc	Flats to review: Israel ♮?, them ♭?
+in--deus_misereatur--dominican--id_7034.gabc	Flats to review: Deus ♮?
+in--eduxit_eos--dominican--id_5722.gabc	Flats to review: legem ♮?
+in--humiliavit--dominican--id_5822.gabc	Flats to review: Dómini ♮?
+in--iusti_decantaverunt--dominican--id_6424.gabc	Flats to review: noster ♮?
+in--lex_veritatis--dominican--id_6167.gabc	Flats to review: iníquitas ♮?, iniquitáte ♮?
+in--nos_autem--dominican--id_6834-two-line.gabc	Flats to review: resurréctio ♮?
+in--nos_autem_all_all--dominican--id_7245.gabc	Flats to review: salus ♮?
+in--omnis_terra--dominican--id_5228--english.gabc	Flats to review: God ♮?
+in--sitivit--dominican--id_5197.gabc	Flats to review: Amen ♮?
+in--vidi_civitatem--dominican--id_5357.gabc	Flats to review: viro ♮?
+of--amina_nostra--dominican--id_5206.gabc	Flats to review: de ♮?
+of--confirma_hoc--dominican--id_5529.gabc	Flats to review: ófferent ♮?
+of--custodi_me--dominican--id_7181.gabc	Flats to review: iníquis ♭?, éripe ♮?
+of--de_necessitatibus--dominican--id_4929.gabc	Flats to review: siluérunt ♮?
+of--domine_exaudi--dominican--id_6677.gabc	Flats to review: exáudi ♮?, avértas ♮?
+of--erit_vobis--dominican--id_4932.gabc	Flats to review: allelúia ♮?
+of--holocaustum--dominican--id_5628.gabc	Flats to review: tuam ♮?
+of--in_conspectu_angelorum--dominican--id_6990.gabc	Flats to review: tuum ♮?
+of--introibo_in_domum--dominican--id_4770.gabc	Flats to review: nómini ♮?
+of--lauda_jerusalem--dominican--id_5712.gabc	Flats to review: tuis ♭?
+tr--ab_ortu_solis--dominican.gabc	Flats to review: occásum ♮?
+tr--annuntiate--dominican--id_6415.gabc	Flats to review: fecit ♮?
+tr--ego_sum--dominican--id_6712.gabc	Flats to review: Veni ♮?
+tr--laudabo--dominican--id_4836.gabc	Flats to review: Adiuva (flat was on the wrong line)
+tr--misericors--dominican--id_5680.gabc	Flats to review: nostras ♮?
+tr--notus_in_judaea--dominican--id_7069.gabc	Flats to review: habitátio ♮?
+tr--qui_regis_israel--dominican--id_5251.gabc	Flats to review: et ♮?
+tr--tu_gloria--dominican--id_7029.gabc	Flats to review: nostri ♮?

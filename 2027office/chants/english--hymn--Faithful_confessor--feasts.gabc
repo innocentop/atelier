@@ -1,4 +1,14 @@
-name:Faithful confessor (Feasts);
+name: Faithful confessor (Feasts);
+office-part: hymn;
+occasion: Common of One Pastor, Lauds (Feasts);
+meter: 11.11.11.5;
+commentary: Latin: Inclitus rector (English translation: ICEL);
+author: St. Vitalis of Savigny, O.S.B., c. 1060–1122;
+book: Hymnarium O.P., melody 8;
+language: English;
+transcriber: Innocent Smith;
+transcription-date: 2026-12-23;
+mode: 1;
 %%
 (c4)
 Faith(h)ful(g) con(h)fes(gf)sor,(e) *(;1) fa(f)ther(g) wise(e) and(f) pru(e)dent,(d) (;)

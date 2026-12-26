@@ -1,16 +1,23 @@
 name:In nomine Iesu (ps. Laudate);
 office-part:Introitus;
-mode:3;
+occasion:Feria quarta maioris hebdomade;
+commentary:Phil 2:10, 11; V. Ps 134:3;
+manuscript:Rome, SS XIV L1, fol. 337v; London, BL Add. 23935, fols. 398r–398v; Salamanca, SAL.-CL.01, fol. 123v;
 book:Graduale O.P. (Suarez), 1950, p. 40;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:3;
 %%
-(c4) In(ed~) nó(g)mi(hj)ne(j) (::) 
+(c4) In(ed~) nó(g)mi(hj)ne(j) *() 
 Ie(ij)su(jj) (;) om(j)ne(j) ge(j)nu(j) fle(hig)ctá(hj/kjjv)tur,(ji) (:) 
 cæ(hg)lé(hi)sti(h)um,(h) (,3) ter(hji)ré(jijh)stri(hg//hihi)um,(ih) (;) et(g) in(hj)fer(j)nó(ikjjv)rum:(ji) (:) 
 et(i) óm(k)nis(l) lin(k)gua(j) (,3) con(g)fi(hi)te(i)á(hv_//gh/jgh)tur,(ghGFE) (;) qui(ef!gh)a(g) Dó(gh)mi(g)nus(g) Ie(g)sus(g) Chri(hg/hihi)stus(ih) (;) in(hg~) gló(hj)ri(g)a(g) est(g) (,4) De(e!fh)i(h) Pa(gfhGF//gvFE)tris.(e) (::) 
 
-<sp>V/</sp>. Lau(g)da(hj)te(j) Dó(j)mi(j)num(j) (,3) quó(j)ni(j)am(j) bo(jk)nus(j) est(j) Dó(j)mi(ih)nus:(hj) (::) 
+<sp>V/</sp>. Lau(g)da(hj)te(j) Dó(j)mi(j)num(j) (,3) quó(j)ni(j)am(j) bo(jk)nus(j) est(j) Dó(j)mi(ih)nus:(hj) *(:) 
 psál(g)li(hj)te(j) nó(j)mi(j)ni(j) e(j)ius(j) (,3) quó(j)ni(ji)am(hg) su(h)á(i)ve.(gh) (::) 
 
-Gló(g)ri(hj)a(j) Pa(j)tri,(j) et(j) Fí(j)li(j)o,(j) (,6) et(j) Spi(j)rí(jk)tu(j)i(j) San(ih)cto.(hj) *(:)
-Si(g)cut(hj) e(j)rat(j) in(j) prin(j)cí(j)pi(j)o,(j) (,6) et(j) nunc,(jk) et(j) sem(ih)per,(hj) (:) et(g) in(hj) sǽ(j)cu(j)la(j) sæ(j)cu(ji)ló(hg)rum.(h) A(i)men.(gh) (::)
+Gló(g)ri(hj)a(j) Pa(j)tri,(j) et(j) Fí(j)li(j)o,(j) (,6)
+et(j) Spi(j)rí(jk)tu(j)i(j) San(ih)cto.(hj) *(:)
+Si(g)cut(hj) e(j)rat(j) in(j) prin(j)cí(j)pi(j)o,(j) (,6)
+et(j) nunc,(jk) et(j) sem(ih)per,(hj) (:)
+et(g) in(hj) sǽ(j)cu(j)la(j)
+sæ(j)cu(ji)ló(hg)rum.(h) A(i)men.(gh) (::)

@@ -1,12 +1,15 @@
 name:Laudate, pueri;
 office-part:Alleluia;
-mode:4;
+occasion:Sabbato post pascha;
+commentary:Ps 112:1;
+manuscript:Rome, SS XIV L1, fol. 342r; London, BL Add. 23935, fol. 404v; Salamanca, SAL.-CL.01, fol. 127v;
 book:Graduale O.P. (Suarez), 1950, p. 217;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:4;
 %%
-(c4) Al(dffv)le(ef)lú(ghGF/gh>)ia.(h) (::) 
+(c4) Al(dffv)le(ef)lú(ghGF/gh>)ia.(h) *(;) 
 (jvHG//hd/fv) (;) (fg/hg//hd/fv) (,4) (fg!hvGF//hgge) (::) 
 
-<sp>V/</sp>. Lau(h)dá(h)te(g/ixivHG/hffe) (;) pú(fd/ef//ghhg)e(fg)ri(g) (,3) Dó(h)mi(g)num:(ghghf) (:) 
-lau(eV>)dá(ege//ghGF/gvFE)te(f) (,1) no(e!fg)men(gdf) (::) 
+<sp>V/</sp>. Lau(h)dá(h)te(g/iXivHG/hffe) (;) pú(fd/ef//ghhg)e(fg)ri(g) (,3) Dó(h)mi(g)num:(ghghf) (:) 
+lau(eV>)dá(ege//ghGF/gvFE)te(f) (,1) no(e!fg)men(gdf) *(;) 
 Dó(e!fg)mi(gfh)ni.(h) (;) (jvHG//hd/fv) (,4) (fg!hvGF//hgge) (::)

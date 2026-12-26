@@ -1,9 +1,13 @@
 name:Misereris omnium;
 office-part:Introitus;
-mode:1;
+occasion:Feria quarta. In capite ieiunii;
+commentary:Sap 11:24–25, 27; V. Ps 56:2;
+manuscript:Rome, SS XIV L1, fol. 328v; London, BL Add. 23935, fol. 385v; Salamanca, SAL.-CL.01, fol. 115v;
 book:Graduale O.P. (Suarez), 1950, p. 70;
-transcriber:Innocent Smith, op (reedited by Innocent Smith from mss;
+transcriber:Innocent Smith, op;
+mode:1;
 %%
+% Reedited from the mss
 (c4)Mi(f)se(ghg)ré(h)ris(g) *()
 óm(f!gh)ni(h)um,(h) Dó(hgh)mi(f)ne,(fd) (:)
 et(f) ni(fg!/hgh)hil(gf) o(f)dí(fg)sti(gf) e(d)ó(dc/d!ef)rum,(ed) (,4) quæ(dg) fe(fgf)cí(ded)sti:(d) (:)

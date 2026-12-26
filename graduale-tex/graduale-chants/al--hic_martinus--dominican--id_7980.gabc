@@ -1,10 +1,14 @@
 name:Hic Martinus;
 office-part:Alleluia;
-mode:1;
+occasion:Sancti Martini episcopi et confessoris;
+commentary:Ecclesia;
+manuscript:Rome, SS XIV L1, fol. 355v; London, BL Add. 23935, fol. 424r; Salamanca, SAL.-CL.01, fol. 140v;
 book:Graduale O.P. (Suarez), 1950, p. 614;
+transcriber:ed. Innocent Smith, op;
+mode:1;
 %%
-(c4) Al(cd fg>)le(edf,1efd ed)lú(cd~)ia.(d :: fghhfixhg/ivHGF,4deddc;cd/ffv ghhf;hghFEC dfED) (::) 
-<sp>V/</sp>. Hic(cd/fg) Mar(edf,4efd ed)tí(cd)nus,(d) (;) pau(fgh)per(hf) et(ixhg/ivHGF,4deddc) (,1) mó(cd/fg)di(ed ffd)cus,(d) (:) 
+(c4) Al(cd fg>)le(edf,1efd ed)lú(cd~)ia.(d) *(;) (fghhfiXhg/iXivHGF,4deddc;cd/ffv ghhf;hghFEC dfED) (::) 
+<sp>V/</sp>. Hic(cd/fg) Mar(edf,4efd ed)tí(cd)nus,(d) (;) pau(fgh)per(hf) et(iXhg/iXivHGF,4deddc) (,1) mó(cd/fg)di(ed ffd)cus,(d) (:) 
 cæ(h)lum(g) di(h)ves(g) (,4) in(f)gré(fhhg/hhv;fh hvGFgvFED)di(cd)tur,(d) (:) 
-hym(dcf hfixhiGFh;df/hf/hiGFh,3hhgh)nis(gf) (;) cæ(efg)lés(edf,1efd ed)ti(cd)bus(d) (::) 
+hym(dcf hfiXhiGFh;df/hf/iXhiGFh,3hhgh)nis(gf) (;) cæ(efg)lés(edf,1efd ed)ti(cd)bus(d) *(;) 
 ho(cd/fg)no(edf,1efd ed)rá(cd)tur(d) (::)

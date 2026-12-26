@@ -1,11 +1,14 @@
 name:Levabo oculos;
 office-part:Offertorium;
-mode:8;
+occasion:Feria secunda hebdomade prime quadragesime;
+commentary:Ps 118:18, 26, 73;
+manuscript:Rome, SS XIV L1, fols. 329v–330r; London, BL Add. 23935, fol. 387v; Salamanca, SAL.-CL.01, fol. 116v;
 book:Graduale O.P. (Suarez), 1950, p. 85;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) Le(df)vá(f!ghg)bo(g) (::) 
+(c4) Le(df)vá(f!ghg)bo(g) *() 
 ó(gh)cu(g)los(g) me(g)os,(gffg) (:) 
 et(d) con(fhg)si(h)de(g)rá(fg/hg)bo(hggf) (;) mi(g)ra(h)bí(jij)li(hg)a(g) tu(ghf)a,(gv_//jjvIH//ijIH) (,3) Dó(hg)mi(gh/jhi)ne,(hg) (:) 
-ut(fg) dó(gj//kl)ce(jh)as(jkj) (jjvHGF) (,3) (ixg!hihhg~) me(hg) (;) iu(g)stí(hjg/hg)ti(fg)as(iygjji) (,6) tu(jkj//ki/jh//ggf//ghgh)as:(hjhhf) (:) 
-da(d!fg) mi(ixg!hiHGh)hi(hg) (,3) in(ixhihig)tel(gf~)lé(fg/hgh)ctum,(hjjvHG) (;) et(ge~) di(gv_//fgfg)scam(d!fg//fgDCd) (;) man(cd)dá(f!ghg//hvGF)ta(gv_//jjvIH//ijIH) (,3) tu(g!hiHGh)a.(hg) (::)
+ut(fg) dó(gj//kl)ce(jh)as(jkj) (jjvHGF) (,3) (iXg!hihhg~) me(hg) (;) iu(g)stí(hjg/hg)ti(fg)as(iYgjji) (,6) tu(jkj//ki/jh//ggf//ghgh)as:(hjhhf) (:) 
+da(d!fg) mi(iXg!hiHGh)hi(hg) (,3) in(iXhihig)tel(gf~)lé(fg/hgh)ctum,(hjjvHG) (;) et(ge~) di(gv_//fgfg)scam(d!fg//fgDCd) (;) man(cd)dá(f!ghg//hvGF)ta(gv_//iYjjvIH//ijIH) (,3) tu(g!hiHGh)a.(hg) (::)

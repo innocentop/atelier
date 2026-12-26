@@ -1,9 +1,11 @@
 name:Postula a me;
 office-part:Offertorium;
-mode:4;
+commentary:Ps 2:8;
 book:Graduale O.P. (Suarez), 1950, p. 610;
-transcriber:Antonio González Fernández (Edited Innocent Smith, op) [adapted to match OP version of Tui sunt caeli];
+transcriber:Antonio González Fernández (ed. Innocent Smith, op);
+mode:4;
 %%
+%adapted to match OP version of Tui sunt caeli
 (c4) Pó(c)stu(dfe)la(f) *() 
 a(e!fgFE//fvED) me,(fd/efe) (;)
 et(f) da(dfe)bo(fg) ti(g)bi(gefvED/gvFE) gen(hvGF//gvFE)tes(e) (;)

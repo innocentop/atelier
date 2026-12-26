@@ -1,10 +1,13 @@
 name:Tu es Petrus;
 office-part:Tractus;
-mode:2;
+occasion:In cathedra sancti petri;
+commentary:Mt 16:18–19;
+manuscript:Rome, SS XIV L1, fols. 350v–351r; London, BL Add. 23935, fol. 417v; Salamanca, SAL.-CL.01, fol. 136v;
 book:Graduale O.P. (Suarez), 1950, p. 396;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
-(f3) Tu(f) es(f) Pe(f)trus,(efEC//efe//fgf) (,4) (ef/hg//hvGF/gf) (::) 
+(f3) Tu(f) es(f) Pe(f)trus,(efEC//efe//fgf) (,4) (ef/hg//hvGF/gf) *(;) 
 et(e) su(ef!hi)per(h) hanc(hg) pe(fe)tram(e!fgf//ggf//g!hiffe) (:) 
 æ(e)di(gh)fi(f)cá(fef//hi)bo(hg/hiih) (;) Ec(i)clé(e)si(f)am(h) me(hvGF)am.(fggf) (::) 
 
@@ -14,6 +17,6 @@ et(e) ti(gh)bi(f) da(fef//hi)bo(hg/hiih) (;) cla(hihhg)ves(fe) re(h)gni(h) cæ(g
 <sp>V/</sp>. Quod(ef)cúm(fhhv//ijhhg)(;)(ihhggf//ghgh)que(gf) (;) li(h)gá(h)ve(hvGF)ris(f) (;) su(f)per(h) ter(jiif//hhf)(,3)(jvIH/hvGF)ram,(fe//ggf//g!hiffe) (:) 
 e(gh)rit(f) li(f)gá(fef//hi)tum(hg/hiih) (;) et(ef) in(eh) cæ(g!hihhvGF)lis.(fggf) (::) 
 
-<sp>V/</sp>. Et(h) quod(i)cúm(jiih~)que(iji/kxjkIH) (;) (jji//jvIH//jijiif) (;) sól(h)vé(hvGF)ris(f) (;) su(f)per(h) ter(jiif//hhf)(,3)(jvIH/hvGF)ram,(fe//ggf//g!hiffe) (:) 
-e(gh)rit(f) so(f)lú(fef//hi)tum(hgi) (,5) (kxjkiih) (::) 
+<sp>V/</sp>. Et(h) quod(i)cúm(jiih~)que(iji/kXjkIH) (;) (jji//jvIH//jijiif) (;) sól(h)vé(hvGF)ris(f) (;) su(f)per(h) ter(jiif//hhf)(,3)(jvIH/hvGF)ram,(fe//ggf//g!hiffe) (:) 
+e(gh)rit(f) so(f)lú(fef//hi)tum(hgi) (,5) (kXjkiih) (::) 
 et(hiHGE) in(fhfg) cæ(ihiHFg)(;)(hjijHGF)lis.(fe//fhhv//ijIGh) (;) (gh!jvIG//hvGF/ggf) (::)

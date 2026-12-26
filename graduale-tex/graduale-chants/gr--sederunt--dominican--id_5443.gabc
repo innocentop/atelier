@@ -1,14 +1,17 @@
 name:Sederunt;
 office-part:Responsorium;
-mode:5;
+occasion:Sancti stephani prothomartyris;
+commentary:Ps 118:23, 86; V. Ps 108:26;
+manuscript:Rome, SS XIV L1, fol. 349v; London, BL Add. 23935, fol. 415v; Salamanca, SAL.-CL.01, fol. 135r;
 book:Graduale O.P. (Suarez), 1950, p. 386;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:5;
 %%
-(c4) Se(d)dé(ffv//hgh)runt(gf) (::) 
-prín(f!gh)ci(h)pes,(hg/ixivHG//ffhGF/gf) (:) 
-et(h) ad(hg~)vér(f)sum(h) me(jkj//kjjv/hih) (,3) lo(h)que(j)bán(ji~)tur,(h) (:) 
+(c4) Se(d)dé(ffv//hgh)runt(gf) *() 
+prín(f!gh)ci(h)pes,(hg/iXivHG//ffhGF/gf) (:) 
+et(h) ad(hg~)vér(f)sum(h) me(jkj//kjjv/iYhih) (,3) lo(h)que(j)bán(ji~)tur,(h) (:) 
 et(h) i(j)ní(kl)qui(k) per(j)se(j)cú(j)ti(ij) sunt(hg~) me.(fhg) (;) (jki/jh) (,3) (fhghggf) (z0::c3)
 
-<sp>V/</sp>. Ad(d)iu(d)va(f) me,(gxg) Dó(h)mi(h)ne(ih//hhfh//ijhhv) (;) (ijIH) (,3) (ijHF) (,3) (g!hvFD) (;) (fd//fvED) (,4) (fd/ef//hhv//ig/hf//hi//kkh) (:) 
-De(f!hi)us(ih//jki//hhf) (;) me(hf/hhv)us,(hv//f!hi) (,3) (h!ijh//hiih) (::) 
+<sp>V/</sp>. Ad(d)iu(d)va(f) me,(gXg) Dó(h)mi(h)ne(ih//hhfh//ijhhv) (;) (ijIH) (,3) (ijHF) (,3) (gYg!hvFD) (;) (fd//fvED) (,4) (fd/ef//hhv//ig/hf//hi//kkh) (:) 
+De(f!hi)us(ih//jki//hhf) (;) me(hf/hhv)us,(hv//f!hi) (,3) (h!ijh//hiih) *(;) 
 sal(d)vum(d) me(d) fac(d) (;) prop(de)ter(d) mi(d)se(d)ri(d)cór(dfED)di(ef)am(f) (;) tu(fhGF/h)am.(hhffv//dfefeed) (::)

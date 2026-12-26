@@ -1,13 +1,16 @@
 name:Juravit Dominus;
 office-part:Alleluia;
-mode:1;
+occasion:Commune confessoris pontificis;
+commentary:Ps 109:4;
+manuscript:Rome, SS XIV L1, fol. 359v; London, BL Add. 23935, fol. 429v; Salamanca, SAL.-CL.01, fol. 144r;
 book:Graduale O.P. (Suarez), 1950, p. 490;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Al(cd~)le(dv_//ege//fvED)lú(eg)(,4)(f!ghGE//fvEC//eed~)ia.(d) (::) 
-(ixhhg//ivHG//hggvFED) (;) (ced) (e!fg//hhe) (;) (eg/hg/fvED) (,1) (fvEDC//eed) (::) 
+(c4) Al(cd~)le(dv_//ege//fvED)lú(eg)(,4)(f!ghGE//fvEC//eed~)ia.(d) *(;) 
+(iXhhg//iXivHG//hggvFED) (;) (ced) (e!fg//hhe) (;) (eg/hg/fvED) (,1) (fvEDC//eed) (::) 
 
-<sp>V/</sp>. Iu(dh)rá(ixhg//hiHGh)vit(fe) (,1) Dó(e!gh)mi(evDC)nus,(de) (;) et(eg/hg//ffv) non(ed) (,1) pœ(c)ni(e!fgf)té(ed)bit(cd) e(deed)um:(d) (:) 
+<sp>V/</sp>. Iu(dh)rá(iXhg//iXhiHGh)vit(fe) (,1) Dó(e!gh)mi(evDC)nus,(de) (;) et(eg/hg//ffv) non(ed) (,1) pœ(c)ni(e!fgf)té(ed)bit(cd) e(deed)um:(d) (:) 
 Tu(cd) es(d) sa(ef/gh)cér(ev_//gf/eed~)dos(d) (;) in(hhf//hhvGE//fvEDC) (,1) æ(de/fg//hgh)tér(ev_//gf/eed~)num(d) (:) 
-se(dede)cún(c)dum(e) ór(gh/jgh)(,4)(egf/eed)(;)(eg!hvGFED)di(cd)nem(d) (::) 
+se(dede)cún(c)dum(e) ór(gh/jgh)(,4)(egf/eed)(;)(eg!hvGFED)di(cd)nem(d) *(;) 
 Mel(cd)chi(d!eg)se(efED)dech.(eg) (,4) (hvGFEed) (::)

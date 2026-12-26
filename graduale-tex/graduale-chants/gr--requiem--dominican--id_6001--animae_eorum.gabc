@@ -1,11 +1,14 @@
 name:Requiem;
 office-part:Responsorium;
-mode:2;
+occasion:In commemoratione omnium defunctorum;
+commentary:IV Esdr 2:34, 35; V. Ecclesia;
+manuscript:Rome, SS XIV L1, fol. 355r; London, BL Add. 23935, fol. 423v; Salamanca, SAL.-CL.01, fol. 140r;
 book:Graduale O.P. (Suarez), 1950, p. 115*;
 transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
 (c3) Ré(egf)qui(f)em(f) *(,3) 
-æ(f)tér(hf/hhvFE//ge/fg)nam(f) (;) do(hf//h!ij)na(hvGF) e(f)is,(gxfe/gvFE) (,1) Dó(ed//fef)mi(f)ne:(fd/ef) (;) (hhvFE//fh/ihhv/fgf) (:) 
+æ(f)tér(hf/hhvFE//ge/fg)nam(f) (;) do(hf//h!ij)na(hvGF) e(f)is,(gXfe/gXgvFE) (,1) Dó(ed//fef)mi(f)ne:(fd/ef) (;) (hhvFE//fh/ihhv/gYfgf) (:) 
 et(hhv) lux(h) per(h)pé(hg//h!ijHG//hhg)(;)(ihiHF)tu(f)a(fhFE) (;) (fhhf//hhvGF/heed) (:) 
 lú(d!ef//hvGFg)ce(e)at(f) e(hf/hi)is.(i) (;) (hi/jvIHGF//ghf) (::) 
 

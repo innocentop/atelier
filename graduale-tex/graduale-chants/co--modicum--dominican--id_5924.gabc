@@ -1,11 +1,14 @@
 name:Modicum;
 office-part:Communio;
-mode:8;
+occasion:Dominica secunda post octavam pasche;
+commentary:Io 16:16;
+manuscript:Rome, SS XIV L1, fol. 342v; London, BL Add. 23935, fol. 405v; Salamanca, SAL.-CL.01, fols. 128r–128v;
 book:Graduale O.P. (Suarez), 1950, p. 226;
 transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
 (c4) Mo(f!gh)di(g)cum,(g) *(,3)
-et(f) non(f) vi(ghg)dé(h)bi(g)tis(gfg) me,(d) (;) al(gh)le(f)lú(ixhihhg~)ia:(g) (:) 
-í(jjk)te(j)rum(j) mó(ixjh/ij)di(hiHGh)cum,(hg) (;) et(g) vi(gf)dé(g)bi(h)tis(iyjhi) me:(g) (:) 
+et(f) non(f) vi(ghg)dé(h)bi(g)tis(gfg) me,(d) (;) al(gh)le(f)lú(iXhihhg~)ia:(g) (:) 
+í(jjk)te(j)rum(j) mó(iXjh/iXij)di(iXhiHGh)cum,(hg) (;) et(g) vi(gf)dé(g)bi(h)tis(iYjhi) me:(g) (:) 
 qui(g!hiHGh)a(hg) (,4) va(g)do(f) ad(e) Pa(f)trem,(dfc) (:) 
 al(g)le(h)lú(j)ia,(i) (,3) al(j)le(hjIG)lú(ghg)ia.(g) (::)

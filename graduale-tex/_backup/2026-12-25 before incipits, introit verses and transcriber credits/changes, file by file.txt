@@ -1,0 +1,1226 @@
+al--adjuva_nos--dominican--id_6408.gabc
+   opening: (c3) Al(e)le(ef//efe//df)lú(hji~)ia.(i) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--aedificans--dominican--id_5516.gabc
+   opening: (c4) Al(dc~)le(f)lú(ixgfi)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--aemulor--dominican--id_4865.gabc
+   opening: (c4) Al(cd)le(d)lú(efeed//e!fg//gvFE/fd)ia.(cd~) (d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--amavit_eum--dominican--id_7042.gabc
+   opening: (f3) Al(ef~)le(fhfg)(,4)(hig//hffe)lú(fhf~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--angelus_domini--dominican--id_6824.gabc
+   opening: (c4) Al(cd)le(ef//ghhg)lú(fg)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--antoninus--dominican--id_5453.gabc
+   opening: (c4) Al(e!fg)le(fe)lú(fd,3g!hiHG/hj)ia.(j) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--assumpta_est--vatican.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--attendite--dominican--id_4902.gabc
+   opening: (c2) Al(d!efe~)le(dv_//efEDC,1ddc)lú(fv_//gh//ivGF//gih~)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--ave_maria--vatican.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--ave_virginum_gemma--dominican--id_6419.gabc
+   opening: (c4) Al(fd~)le(e/fg)lú(hgh)ia.(h/ixih/ggf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--averte_faciem--dominican--id_4930.gabc
+   opening: (c4) Al(dh)le(gvFE)(,4)(gh/ijIH)lú(hihhg~)ia.(gh) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--beati_qui_habitant--dominican--id_6759.gabc
+   opening: (c4) Al(dfddc~)le(fgf)lú(gh~)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--beatus_es_simon--dominican--id_5257.gabc
+   opening: (c4) Al(cd~)le(deDC)lú(ed//fgeed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--beatus_vir_qui_suffert--dominican--id_6890.gabc
+   opening: (c3) Al(d!fh)le(hf)lú(fv_//hih~)ia.(ih) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--beatus_vir_qui_timet--dominican--id_5359.gabc
+   opening: (c3) Al(d!fh)le(hf)lú(fv_//hih~)ia.(ih) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--beatus_vir_sanctus_martinus--vatican.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--bene_fundata_est--vatican.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--benedicite_domino--vatican.gabc
+   opening: c4) AL(fd~)LE(e!fg)LÚ(hgh)IA.(ixhiHGgf)  *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--benedictus_qui_venit--solesmes_1974.gabc
+   opening: L(e)le(f)lú(hi~)ia.(ih/iggf.) (,) (hv.iji./ef/h_f//hv.ghe/hhh.f!gwhf.) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--candor_est--dominican--id_6131.gabc
+   opening: (c4) Al(d)le(ff)lú(fgf/ixivHGh)ia.(hv_//fgf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--concaluit--dominican--id_5437.gabc
+   opening: (c4) Al(cd/fg>)le(edf,1efd//ed)lú(cd~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--confiteantur_domino--dominican--id_5433.gabc
+   opening: (c2) Al(c)le(ce/gf)lú(ef//gvFE/fg~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--confitemini_quoniam_in_rog--dominican--id_6693.gabc
+   opening: (c4) Al(f)le(g)lú(hjji~)ia.(jki//jvHG) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--de_quacumque--dominican--id_6599.gabc
+   opening: (c4) Al(cd)le(dv_//efeed)(,4)(e!fg//gvFE/fd)lú(cd~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--dedisti--dominican--id_6336.gabc
+   opening: (c4) Al(cd!fg)le(edf,1efd/ed)lú(cd~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--diadema_spineum--dominican--id_6260.gabc
+   opening: (c4) Al(dffe~)le(dc)lú(fv_//ghGE//gvFE/ed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--diffusa_est--dominican--id_5784.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--diligam_te--dominican--id_5400.gabc
+   opening: (c3) Al(d)le(d!fh//hghGF)lú(e)(,4)(hhvGF//g!hi)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--dispersit--dominican--id_5816.gabc
+   opening: (c4) Al(d!efe~)le(ddc)lú(fv_//ghGFgh~)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--disposui_testamentum--dominican--id_6571.gabc
+   opening: (f3) Al(ef~)le(f)lú(hi~)ia.(i) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--fac_nos_innocuam--dominican--id_4830.gabc
+   opening: (c4) Al(dffv)le(e!fgED)(,1)(fd)lú(ixfg/hig//he//fgf~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--felix_ex_fructu--dominican--id_5207.gabc
+   opening: (c3) Al(d)le(gxf!gh//igh)(,3)(d!ef//gef)lú(feed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--fiat_pax--dominican--id_6147.gabc
+   opening: (c4) Al(f)le(egFE//fvED/ed)lú(gh!ij)ia.(ih) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--fortitudo_mea--dominican--id_4870.gabc
+   opening: (c4) Al(d!h>)le(hvGFE)lú(feed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--fulgebunt_iusti--dominican--id_21117.gabc
+   opening: (c4) Al(cd~)le(d//efED)lú(ege//fgFEed~){ia}.(d) *(;)
+   transcriber:Pierre-Ambroise (ed. Innocent Smith, op);
+al--haec_dies--dominican--id_4755.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--herodes--dominican--id_5585.gabc
+   opening: (c4) Laus(dffv) tu(e!fgED/fd)a(d) (;) De(ixfg/hig//he//fgf)us.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--herodes_alleluia--dominican.gabc
+   opening: (c4) Al(dffv)le(e!fgED)(,1)(fd)lú(ixfg/hig//he//fgf~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--hi_sunt--dominican--id_5538.gabc
+   opening: (f3) Al(ef~)le(f)lú(hi~)ia.(i) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--hic_est_discipulus--dominican--id_5188.gabc
+   opening: (f3) Al(ef~)le(f)lú(hi~)ia.(i) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--hic_martinus--dominican--id_7980.gabc
+   opening: efd ed)lú(cd~)ia.(d :: fghhfixhg/ivHGF,4deddc;cd/ffv ghhf;hghFEC dfED) *(;)
+al--hodie_maria--dominican--id_5733.gabc
+   opening: (c4) Al(ef!gh)le(g)lú(ev_//gf/eed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--iesus_autem--dominican--id_6861.gabc
+   opening: (c2) Al(c)le(cfe)lú(fg~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--in_conspectu_tibi_domine--dominican--id_5176.gabc
+   opening: (c4) Al(cd~)le(dfde)lú(ecd)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--in_multitudine--dominican--id_7206.gabc
+   opening: (c4) Al(ggd/gh!ij)le(hg)lú(hfg)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--in_te_domine--dominican--id_5743.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--inter_natos--dominican.gabc
+   opening: ia.(d :: ge/fde ; e/gh//ghg//fgFD//e/ed//gf//d/dc ; f/fv//ghGE//fe/ed) *(;)
+al--ioseph_fili_david--dominican--id_6110.gabc
+   opening: (f3) Al(ef~)le(fhfg//hf/gef)(;)(kxfj//kvJI//jvIH)lú(ij~)ia.(j) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--ipse_est_directus--dominican--id_6733.gabc
+   opening: (c3) Al(ef)le(e//d!fh//efe)lú(df//hvGF/ij)ia.(i) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--isti_sunt_duae_olivae--dominican--id_6911.gabc
+   opening: (c4) Al(dc~)le(ed//fgED)(,4)(efEDd)lú(cd~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--isti_sunt_qui_venerunt--dominican--id_6538.gabc
+   opening: (c4) Al(cd)le(ef//ghhg)lú(fg)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--iubilate_deo--dominican--id_5892.gabc
+   opening: (c2) Al(c)le(cfe)lú(fg~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--iuravit_dominus--dominican--id_5499.gabc
+   opening: (c4) Al(cd~)le(dv_//ege//fvED)lú(eg)(,4)(f!ghGE//fvEC//eed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--iusti_epulentur--dominican--id_9871.gabc
+   opening: (c4) Al(dffv)le(e!fgED,1fd)lú(ixfg//hig//he//fgf~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--iustus_germinabit--dominican--id_6895.gabc
+   opening: (c4) Al(d)le(ffv)lú(gf//ghgh)ia.(hf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--laetabitur--dominican--id_6582.gabc
+   opening: (c3) Al(d)le(efd//effe)lú(df//hvGF/hV>)ia.(e) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--laudate_pueri--dominican--id_6433.gabc
+   opening: (c4) Al(dffv)le(ef)lú(ghGF/gh>)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--levita_laurentius--dominican--id_5870.gabc
+   opening: (c3) Al(d)le(efd//effe)lú(df//hvGFh>)ia.(e) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--liberasti--dominican--id_5831.gabc
+   opening: (c2) Al(cd)le(c)lú(cfe//gh)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--magnificat_immac_cord_b_m_v--dominican--id_5121.gabc
+   opening: (c4) Al(d)le(ff)lú(ixfgf/ivHGh)ia.(hv_//fgf//ivGF/hhf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--magnificat_visit_b_m_v--dominican--id_5906.gabc
+   opening: (c3) Al(d)le(gxf!gh//igh)(,3)(d!ef//gef)lú(feed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--magnus_sanctus_paulus--dominican--id_5497.gabc
+   opening: (c4) Al(dffv)le(e!fgED)(,1)(fd)lú(ixfg/hig//he//fgf~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--mirabilis_dominus--dominican--id_9856.gabc
+   opening: (c4) Al(d!efe~)le(ddc)lú(f//ghGF/gh~)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--miserere_mei--dominican--id_5167.gabc
+   opening: (c3) Al(ef)le(e)lú(ehg//ij)ia.(i) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--modicum--dominican--id_5498.gabc
+   opening: (c4) Al(ef/gh)le(g)lú(ev_//gvFE/ed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--nimis_honorati_sunt--dominican--id_5348.gabc
+   opening: (c4) Al(gf~)le(e!fg//hiHG)lú(fg/hvhg~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--non_vos_me_elegistis--dominican--id_9878.gabc
+   opening: (f3) Al(ef~)le(fhfg//hf/gef,3kxfjkvJI//jvIH)lú(ij~)ia.(j) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--o_beata_agnes--dominican--id_5039.gabc
+   opening: (c4) Al(cd~)le(dv_//efeed)lú(d)(,4)(gge//fgFEe)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--omnia_detrimentum--dominican--id_4858.gabc
+   opening: (c4) Al(ef)le(dg)lú(gi//gh/jjk)ia.(i) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--optime_pater--dominican--id_6833.gabc
+   opening: (c4) Al(cd)le(dv_//efeed)(,4)(e!fg//gvFE/fd)lú(cd~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--ostende_mihi--dominican--id_5674.gabc
+   opening: (c4) Al(f)le(fgh)lú(gh!jvHGj)ia(j) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--paraclitus_spiritus--dominican--id_6095.gabc
+   opening: (c4) Al(dffv)le(e!fgED)(,1)(fd)lú(ixfg//hig//he//fgf~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--pascha_nostrum--dominican--id_7076.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--pauper_et_inops--dominican--id_6540.gabc
+   opening: (c4) Al(d/ff)le(ef)lú(ghGFgh)ia.(hjHG) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--pie_pater--dominican--id_5397.gabc
+   opening: (c3) Al(d)le(efd//eed)lú(d)ia.(gxgvFE//feed~) (d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--posui_adiutorium--dominican--id_6959.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--primus_ad_sion--dominican--id_6102.gabc
+   opening: (c3) Al(d/fh)le(hf)lú(fv_//hih~)ia.(ih) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--propitius_esto--dominican--id_4979.gabc
+   opening: (c4) Al(cd~)le(dv_//efddc)lú(ed//ffd~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--qui_confidunt--dominican--id_7103.gabc
+   opening: (c4) Al(dh>)le(hvGFE)lú(feed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--qui_facit_angelos--dominican--id_6556.gabc
+   opening: (f3) Al(ef~)le(fv_//gh/iv//jvIG//hvGF)lú(fe//iih)ia.(gf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--qui_sanat--dominican--id_6382.gabc
+   opening: (c4) Al(f)le(fd//ghffe)lú(fd)(,4)(gh/jvHG//hj~)ia.(j) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--repleti_fructu--dominican--id_6558.gabc
+   opening: (f3) Al(ef~)le(fhfg)(,3)(hig//hffe)lú(fhf~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--repleti_sumus--dominican--id_6183.gabc
+   opening: (c2) Al(cd)le(c//b!df//cdc)lú(bd//fvED/gh)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--sacerdos_sit--dominican--id_5057.gabc
+   opening: (c4) Al(dfddc~)le(fgf)lú(gh~)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--salvabo_populum--dominican--id_5286.gabc
+   opening: (c4) Al(ghg//f~)le(efde//fggv)lú(fhhg~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--salve_mater--dominican--id_7208.gabc
+   opening: (c4) Al(cd)le(ef!ghhg)lú(gi/jh/ivHG)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--sancti_et_justi--dominican--id_5648.gabc
+   opening: (c2) Al(cd)le(cv//b!df,1cdc)lú(bd//fvED//gh)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--sancti_tui--dominican--id_6943.gabc
+   opening: (f3) Al(ef~)le(f)lú(hi~)ia.(i) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--sapientiam--dominican--id_5300.gabc
+   opening: (c3) Al(e)le(ef)lú(fgf~)ia.(e) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--si_testimonium--dominican--id_6391.gabc
+   opening: (c4) Al(e)le(egf/efED/eed)lú(g!hi!jv)ia.(ih) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--solve_iubente_deo--dominican--id_5185.gabc
+   opening: (c4) Al(cd~)le(d!efEC)lú(ed//fgeed~)ia.(d) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--specie_tua--dominican--id_5114.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--spiritus_sanctus_procedens--dominican--id_7233.gabc
+   opening: (f3) Al(c)le(ef//efef//hvGF)lú(ef~)ia.(f) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--stabunt_iusti--dominican--id_6152.gabc
+   opening: (f3) Al(fh)le(gvFEh)lú(gf~)ia.(f) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--surge_aquilo--dominican--id_5970.gabc
+   opening: (f3) Al(f!ghg~)le(fe//ffe)lú(hi/kxjkj/ij~)ia.(j) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--surrexit_dominus_de--dominican--id_5535.gabc
+   opening: (c4) Al(c)le(d)lú(ed/ixhi)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--surrexit_pastor--dominican--id_5767.gabc
+   opening: (c4) Al(d)le(efED//gvFE)lú(de~)ia.(e) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--te_martyrum--dominican--id_4992.gabc
+   opening: (c4) Al(cd)le(ef//ghhg)lú(gi/jh//jvIH/hg~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--turris_fortissima--dominican--id_5593.gabc
+   opening: (c3) Al(d!fh)le(hf)lú(fv_//hih~)ia.(ih) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--usque_modo--dominican--id_5323.gabc
+   opening: (f3) Al(e)le(fh)lú(ghggf~)ia.(fg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--vado_ad_eum--dominican--id_7022.gabc
+   opening: (c4) Al(dh)le(gvFE)(,4)(gh/ijIH)lú(hihhg~)ia.(gh) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--veni_electa_mea--dominican--id_5685.gabc
+   opening: (c4) Al(c)le(d)lú(ed/ixhi)ia.(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--vere_tu_es_rex--dominican--id_5536.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--video_caelos--dominican--id_4822.gabc
+   opening: (f3) Al(ef~)le(f)lú(hi~)ia.(i) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--vidimus_stellam--dominican--id_6342.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+al--virga_iesse--dominican--id_6155.gabc
+   opening: (c4) Al(d)le(gg)lú(ghg//jvIH//ig)(,4)(hf/gffe~)ia.(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--amen_dico_vobis_quod_uni--vatican.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--amen_dico_vobis_quod_vos--dominican--id_4856.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--beatus_qui_audit--dominican--id_6557.gabc
+   opening: (c4) Be(d)á(fhg)tus,(g) *(,3)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--benedic_anima_mea--dominican--id_5873.gabc
+   opening: (c4) Be(e!fg)né(hgh)dic(gf//ge/fd) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--brachia--dominican--id_6847.gabc
+   opening: (c4) Brá(f!gh)chi(g)a(g) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--christus_semel--dominican--id_5189.gabc
+   opening: (c4) Chri(ffg)stus(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--contra_spem--dominican--id_6090.gabc
+   opening: (f3) Con(f)tra(e!ghGFg) spem(gf) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--cor_meum--dominican--id_4848.gabc
+   opening: (c4) Cor(fg) me(gffv)um,(df) *(,1)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--cum_venerit--dominican--id_6726.gabc
+   opening: (c3) Cum(eh) vé(hgh)ne(gxfgFD)rit(d) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--descendit_iesus--dominican--id_5464.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--dilectus_meus--dominican--id_6929.gabc
+   opening: (c4) Di(h)lé(hf/ghg)ctus(e) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--ecce_quomodo--dominican--id_6790.gabc
+   opening: (c4) Ec(d)ce(dfe) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--ecce_sic_benedicetur--dominican--id_5537.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--ecce_virgo_alleluia--dominican--id_5369.gabc
+   opening: (c4) Ec(d)ce(dfe) Vir(fg>)go(d) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--ego_dilecto_meo--dominican--id_6658.gabc
+   opening: (c4) E(g)go(f) di(e)lé(ghgh)cto(g) me(egffv)o,(ed) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--felices_sensus--dominican--id_6332.gabc
+   opening: (c4) Fe(d)lí(f)ces(fe) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--foderunt--dominican--id_5170.gabc
+   opening: (f3) Fo(h)dé(hhv)runt(fh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--iacob_autem--dominican--id_7212.gabc
+   opening: (c4) Ia(c)cob(d) au(ixdh/iv)tem(h) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--imitatores--dominican--id_4814.gabc
+   opening: (c4) I(d)mi(ff)ta(f)tó(ghgh)res(g) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--laudate_dominum--dominican--id_4900.gabc
+   opening: (c3) Lau(fh~)dá(h)te(hg) Dó(h)mi(f)num,(fd) *(,1)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--memor_esto--dominican--id_6279.gabc
+   opening: (f3) Me(f)mor(ef) e(fg)sto,(f) *(,4)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--miserere_mei--dominican--id_6829.gabc
+   opening: (c4) Mi(f)se(gh)ré(ixhi)re(h) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--o_quam_speciosa--dominican--id_7067.gabc
+   opening: (f3) O(fh) quam(h) spe(h)ci(g)ó(hg)sa(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--per_signum_crucis--dominican.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--quae_est_ista--dominican--id_7228.gabc
+   opening: (c3) Quæ(ig) est(ij) i(ij)sta(i) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--quam_dulcia--dominican--id_4714.gabc
+   opening: (c4) Quam(ed~) dúl(g)ci(hj)a(j) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--qui_me_dignatus_est--dominican--id_6300.gabc
+   opening: (c4) Qui(d) me(ffv) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--redime_me--dominican--id_6994.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--religio_munda--dominican--id_6149.gabc
+   opening: (c4) Re(d)lí(fhg)gi(g)o(g) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--sacerdos_magnus--dominican--id_4703.gabc
+   opening: (f3) Sa(f)cér(fh)dos(hf) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--si_quis_sitit--dominican--id_5051.gabc
+   opening: (c4) Si(fd) quis(ffg) si(f)tit,(ghg) *(,3)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--tu_dominaris--dominican--id_6637.gabc
+   opening: (c4) Tu(g) do(hji)mi(jk)ná(h!ijIHGh)ris(hg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--unus_panis--dominican--id_6486.gabc
+   opening: (c3) U(i)nus(ig) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--valde_mirabilis--dominican--id_5623.gabc
+   opening: (c4) Val(gg)de(g) mi(g)rá(g)bi(gh)lis(hvGF//gh!ijg) es,(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--veste_sancta--dominican--id_7048.gabc
+   opening: (c4) Ve(f!gh)ste(g) san(f)cta(ghg) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--videte--dominican--id_6938.gabc
+   opening: (c4) Vi(d)dé(fhg)te(gh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+co--visitasti_terram--dominican--id_5846.gabc
+   opening: (c4) Vi(d)si(ef)tá(g)sti(g) ter(fe)ram,(d) *(,1)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--a_summo_caelo--dominican--id_5311.gabc
+   opening: (c3) A(c) sum(ef)mo(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--ab_occultis_meis--dominican--id_7082.gabc
+   opening: (c3) Ab(c) oc(c)cúl(ef)tis(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--adiutor_in_opportunitatibus--dominican--id_5142.gabc
+   opening: (c4) Ad(g!hj)iú(jjg//hjHG//hjh/ij)tor(j) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--adiuvabit_eam--dominican--id_5531.gabc
+   opening: (c3) Ad(d)iu(fh)vá(hhv)bit(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--benedicite_dominum--dominican--id_6214.gabc
+   opening: (c4) Be(f)ne(ffc)dí(d!efe)ci(f)te(ffd/ffv) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--benedicta_et_venerabilis--dominican--id_6984.gabc
+   opening: (c4) Be(fe)ne(fg)dí(g)cta(g) (,3) (ffv/ded) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--constitues_eos--dominican--id_9858.gabc
+   opening: (c4) Con(d)stí(ffv)tu(fv//ghgh)es(h) e(g)os(gf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--deus_sanguinem--dominican--id_5724.gabc
+   opening: (c4) De(deDCde)us(d) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--deus_vitam_meam--dominican--id_9850.gabc
+   opening: (c4) De(fhg)us,(g) *(,3)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--domine_praevenisti--dominican--id_7142.gabc
+   opening: (c4) Dó(fe)mi(fg)ne,(g) (,4) (ffv/ded) *(,1)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--ecce_sacerdos_v_non_est_inv--dominican--id_5515.gabc
+   opening: (c4) Ec(ffg)ce(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--eruditus--dominican--id_5041.gabc
+   opening: (c4) E(fe)ru(fg)dí(g)tus(g) (,4) (ffv/ded) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--exaltent_eum--dominican--id_5552.gabc
+   opening: (c3) E(c)xál(ef)tent(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--exiit_sermo--dominican--id_5351.gabc
+   opening: (c4) E(ffg)xi(f)it(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--exsultabit_cor_meum--dominican--id_6605.gabc
+   opening: (c3) Ex(c)sul(e)tá(egf)bit(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--exsultabunt_sancti--dominican--id_6720.gabc
+   opening: (c3) Ex(c)sul(c)tá(egf)bunt(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--exsurge_domine_et_intende--dominican--id_5882.gabc
+   opening: (c4) Ex(c)súr(dfe)ge,(f) *(,4)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--exsurge_domine_fer_opem--dominican--id_5916.gabc
+   opening: (c3) Ex(e)súr(fhg)ge,(h) *(,3)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--exsurge_domine_quare_obdormis--dominican--id_6508.gabc
+   opening: (c3) Ex(d)súr(ef)ge,(f) *(,4)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--gloriosus_deus--dominican--id_9869.gabc
+   opening: (f3) Glo(c)ri(c)ó(ef)sus(fhf//gvFE/fe) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--haec_dies_v_benedictus--dominican--id_6051.gabc
+   opening: (c3) Hæc(fe/gxgvFE/fd//fh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--haec_dies_v_dextera--dominican--id_6124.gabc
+   opening: (c3) Hæc(fe/gxgvFE/fd//fh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--haec_dies_v_dicant_nunc--dominican--id_5670.gabc
+   opening: (c3) Hæc(fe/gxgvFE/fd//fh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--haec_dies_v_lapidem--dominican--id_6450.gabc
+   opening: (c3) Hæc(fe/gxgvFE/fd//fh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--in_omnem_terram--dominican--id_6831.gabc
+   opening: (c3) In(c) o(ef)mnem(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--in_sole_posuit--dominican--id_6394.gabc
+   opening: (c3) In(c) so(ef)le(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--inflammatum_est--dominican--id_5010.gabc
+   opening: (c4) In(f)flam(ffc)má(dfe)tum(ege//ghg//ffd) est(ffv) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--inveni_david--dominican--id_6727.gabc
+   opening: (c4) In(dc~)vé(deDCde)ni(d) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--iuravit_dominus--dominican--id_6123.gabc
+   opening: (c4) Iu(ffc)rá(dfe)vit(ffd/ffv) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--iustorum_animae--dominican--id_9870.gabc
+   opening: (c4) Iu(d)stó(ffv)rum(fh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--iustus_ut_palma--dominican--id_6266.gabc
+   opening: (c3) Iu(egf)stus,(f) *(,4)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--laudate_pueri--dominican--id_5092.gabc
+   opening: (c4) Lau(ffv//ghGF)dá(fgf)te(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--nimis_honorati_sunt--dominican--id_6863.gabc
+   opening: (c3) Ni(egf)mis(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--posuisti_domine--dominican--id_6960.gabc
+   opening: (c4) Po(c)su(d)í(ixdh!iv)sti(h) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--priusquam--dominican.gabc
+   opening: (c4) Pri(f/fg)ús(f)quam(fgf~) te(f) *()
+gr--probasti_domine--dominican--id_6885.gabc
+   opening: (c4) Pro(d)bá(ffv)sti,(fh) *(,3)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--qui_operatus_est--dominican--id_6125.gabc
+   opening: (c4) Qui(fgf) o(f)pe(gh)rá(ixhih)tus(g) est(fgffv/ded) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--sederunt--dominican--id_5443.gabc
+   opening: (c4) Se(d)dé(ffv//hgh)runt(gf) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--specie_tua--dominican--id_5634.gabc
+   opening: (c4) Spé(ffv)ci(f)e(fe/gh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--speciosus_forma--dominican--id_6753.gabc
+   opening: (c3) Spe(e)ci(fhg)ó(hhv)sus(h) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--tollite_portas--dominican--id_5441.gabc
+   opening: (c3) Tól(egf)li(f)te(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+gr--unam_petii_v_beati--dominican--id_4764.gabc
+   opening: (c4) U(ffg)nam(f) pé(ghgh)ti(g)i(fgFD) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--accipite--dominican--id_6064.gabc
+   opening: (c4) Ac(gd)cí(f!gh)pi(g)te(g) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--adeamus_ps_erucvtavit--dominican--id_5195.gabc
+   opening: (c3) A(d)de(f)á(hhi)mus(h) *()
+   psalm verse: *(:) at the mediant
+in--adeamus_ps_levavi--dominican--id_7070.gabc
+   opening: (c3) A(d)de(f)á(hhi)mus(h) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--adjutor--dominican--id_5757.gabc
+   opening: (c4) Ad(g)iú(g)tor,(hj) *(,6)
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--audivit_dominus--dominican--id_5731.gabc
+   opening: (c3) Au(e)dí(hg)vit(h) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--benedicite_dominum--dominican--id_6138.gabc
+   opening: (c3) Be(e)ne(e)dí(fh)ci(h)te(h) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--caritas_dei_nostris_per--dominican--id_5033.gabc
+   opening: (c4) Ca(gj)ri(j)tas(j) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--cibavit_eos_frumenti--dominican--id_4726.gabc
+   opening: (f3) Ci(c)bá(efe)vit(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--circumdederunt_me--dominican--id_7148.gabc
+   opening: (c3) Cir(df~)cum(f)de(f)de(f)runt(feefe~) me(d) *(;)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--clamaverunt_ad_te--dominican--id_4274.gabc
+   opening: (c4)Cla(c)ma(d)vé(ixdh!iv)runt(h) *()
+   psalm verse: *(:) at the mediant
+in--confessio--dominican--id_5471.gabc
+   opening: (c4) Con(ed~)fés(g)si(hj)o(j) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--convertisti_planctum--dominican--id_21136.gabc
+   opening: (c4) Con(ffv)ver(ed~)tí(ghg)sti(hj) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Pierre-Ambroise (ed. Innocent Smith, op);
+in--cum_sanctificatus--dominican--id_5545.gabc
+   opening: (c4) Cum(ffv) san(ed~)cti(gh)fi(g)cá(hj)tus(j) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--de_necessitatibus--dominican--id_6706.gabc
+   opening: (c4) De(dfe) ne(f)ces(dfe)si(f)tá(e!fg)ti(g)bus(gh) *(;)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--dedit_illi--dominican--id_5331.gabc
+   opening: (c4) De(eef)dit(dg) il(gjHGj)li(j) *(;)
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--deus_dum_egredereris--dominican--id_6664.gabc
+   opening: (c4) De(g)us,(gd) *(,1)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--deus_in_nomine--dominican--id_5739.gabc
+   opening: (c4) De(fgf)us(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--deus_misereatur--dominican--id_7034.gabc
+   opening: (c4) De(g)us(gd) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--dicit_dominus_petro--dominican--id_6111.gabc
+   opening: (c4) Di(fgf)cit(e!fg) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--dispersit--dominican--id_6304.gabc
+   opening: (c4) Di(g)spér(gjHGj)sit,(j) *(,6)
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--domine_refugium--dominican--id_4894.gabc
+   opening: (c3) Do(d)mi(f)ne,(h) *(,3)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--dum_medium--dominican--id_5312.gabc
+   opening: (c4) Dum(cd) mé(dgf/gh)di(g)um(g) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--dum_sanctificatus--vatican-op.gabc
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--ecce_oculi--vatican.gabc
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--eduxit_dominus--dominican--id_5227.gabc
+   opening: (c3) E(e)dú(hg)xit(h) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--eduxit_eos--dominican--id_5722.gabc
+   opening: (c4) E(f)dú(g)xit(d) e(f)os(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--effusum_est--dominican--id_5983.gabc
+   opening: (c3) Ef(ef)fú(f)sum(fdfe) est(e) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--ego_autem_in_domino--dominican--id_4296.gabc
+   opening: (c4) E(f)go(gh) au(h)tem(h) *()
+   psalm verse: *(:) at the mediant
+in--ego_autem_sicut_oliva--dominican--id_21131.gabc
+   opening: (c4) E(ef)go(dg) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Pierre-Ambroise (ed. Innocent Smith, op);
+in--emisi_vos--dominican--id_6370.gabc
+   opening: (c4) E(d!fg)mí(ghg)si(fh/ji) vos(ih) *(;)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--exaudi_deus--dominican--id_5065.gabc
+   opening: (c3) Ex(f)áu(f)di(e) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--exaudivit--dominican--id_5645.gabc
+   opening: (c4) Ex(d)au(ffv)dí(fg)vit(g) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--exspecta_dominum--dominican--id_6466.gabc
+   opening: (c3) Ex(e)spé(hg)cta(h) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--exsultat_gaudio--dominican--id_6877.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--exsultate_deo--dominican--id_6539.gabc
+   opening: (c2) Ex(d)sul(dbc)tá(dc//ffg)te(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--exsurge--dominican--id_4294.gabc
+   opening: (c4) Ex(d)súr(dffe~)ge,(dcd) *(,1)
+   psalm verse: *(:) at the mediant
+in--fac_mecum--dominican--id_6860.gabc
+   opening: (f3) Fac(f!hih) me(hg)cum,(f) *(,3)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--gaudeamus_beatae_n--dominican--id_4291.gabc
+   opening: (c4)Gau(c)de(d)á(ixdh!iv)mus(h) *()
+   psalm verse: *(:) at the mediant
+in--gaudeamus_coronae_domini--dominican--id_4290.gabc
+   opening: (c4)Gau(c)de(d)á(ixdh!iv)mus(h) *()
+   psalm verse: *(:) at the mediant
+in--humiliavit--dominican--id_5822.gabc
+   opening: (c4) Hu(e)mi(ed)li(g)á(hj)vit(j) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--in_deo_laudabo--dominican--id_5209.gabc
+   opening: (c4) In(g) De(hj)o(j) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--in_ecclesiis--dominican--id_9883.gabc
+   opening: (c4) In(d) ec(f)clé(ffg)si(f)is(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--in_medio--dominican--no_alleluia.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--in_nomine_jesu_ps_domine--dominican--id_7108.gabc
+   opening: (c4) In(ed~) nó(g)mi(hj)ne(j) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--in_nomine_jesu_ps_laudate--dominican--id_5934.gabc
+   opening: (c4) In(ed~) nó(g)mi(hj)ne(j) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--in_virtute_tua--dominican--id_6794.gabc
+   opening: (c3) In(e) vir(ef)tú(f)te(f) tu(fdfe)a,(e) *(,4)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--intret_in_conspectu--dominican--id_6735.gabc
+   opening: (c4) In(f)tret(ffv/ded) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--introduxit_vos--dominican--id_7049.gabc
+   opening: (c4) In(d)tro(d)dú(d!fg)xit(gf) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--invocavit_dominum--dominican--id_4980.gabc
+   opening: (c3) In(e)vo(hh)cá(fe)vit(fd) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--iudica_domine--dominican--id_6958.gabc
+   opening: (c4) Iu(dfe)di(f)ca,(f) *(,4)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--iuravit--dominican--id_7010.gabc
+   opening: (c3) Iu(ef)rá(fdfe)vit(e) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--iusti_decantaverunt--dominican--id_6424.gabc
+   opening: (c4) Iu(ff)sti(ed) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--iusti_epulentur--dominican--id_5505.gabc
+   opening: (c4) Iu(ffg)sti(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--laetentur--dominican--id_5438.gabc
+   opening: (c3) Læ(eh)tén(g!hi)tur(i) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--laudate_pueri--dominican--id_6659.gabc
+   opening: (c4) Lau(dc~)dá(c!dfED)te(df) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--lex_domini--dominican--id_4282.gabc
+   opening: (c4)Lex(hg) Dó(ixgiHG)mi(hggfg)ni(gf) *(;)
+   psalm verse: *(:) at the mediant
+in--lex_veritatis--dominican--id_6167.gabc
+   opening: (c4) Lex(d/fg) ve(gh)ri(f)tá(fh/ji)tis(ih) *(;)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--liberator_meus--dominican--id_6899.gabc
+   opening: (c4) Li(g)be(g)rá(g)tor(hj) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--loquetur_dominus--dominican--id_9857.gabc
+   opening: (c4) Lo(g)qué(gjHGj)tur(j) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--me_exspectaverunt--dominican--id_5273.gabc
+   opening: (f3) Me(hf) ex(hhv)spe(h)cta(h)vé(hih)runt(h) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--meditatio_cordi--dominican--id_4281.gabc
+   opening: (c4)Me(h)di(hfg)tá(hg/jvIH)ti(h)o(h) *(;)
+   psalm verse: *(:) at the mediant
+in--memento_nostri--dominican--id_4280.gabc
+   opening: (c4)Me(d)mén(dffdfe~)to(c) *()
+   psalm verse: *(:) at the mediant
+in--mihi_autem_absit_v_vivo_ego--dominican--id_6267.gabc
+   opening: (c4) Mi(ffv)hi(df) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--miserere_mihi_quoniam_conculcavit--dominican--id_5012.gabc
+   opening: (c4) Mi(ef)se(dg)ré(h)re(gjh) *()
+   psalm verse: *(:) at the mediant
+in--multae_tribulationes--dominican--id_5050.gabc
+   opening: (f3) Mul(f)tæ(efEC) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--ne_timeas--dominican--id_9875.gabc
+   opening: (c2) Ne(cf) tí(e!fg)me(g)as(g) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--nunc_scio--dominican--id_6534.gabc
+   opening: (c4) Nunc(ffd//gvFE) sci(g)o(h) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--prope_es_tu--dominican--id_4277.gabc
+   opening: (c4) Pro(dfe)pe(f) *()
+   psalm verse: *(:) at the mediant
+in--protexisti_me--dominican--id_4864.gabc
+   opening: (c2) Pro(cd)te(c)xí(c!df)sti(f) me,(gfg) *(,3)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--recordare--dominican--id_5337.gabc
+   opening: (f3) Re(f)cor(hf)dá(gh)re,(h) *(,3)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--redemisti_nos--dominican--id_7096.gabc
+   opening: (c4) Re(ef)de(dge)mí(eg)sti(gh) nos,(h) *(,3)
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--redime_me--dominican--id_6261.gabc
+   opening: (f3) Re(f)di(hg)me(h) me,(i) *(,6)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--repleatur_os_meum--dominican--id_6170.gabc
+   opening: (c4) Re(ef)ple(dg)á(hjHG/hjjv)tur(j) *(;)
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--sacerdotes_dei--dominican--id_5778.gabc
+   opening: (c2) Sa(d)cer(dbc)dó(dc/ffg)tes(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--sacerdotes_tui--dominican--id_5925.gabc
+   opening: (c4) Sa(ff)cer(dfe)dó(ef/ghf)tes(dfe) *(;)
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--salus_autem--dominican--id_4889.gabc
+   opening: (c4) Sa(h)lus(f) au(gf~)tem(dcd) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--salve_radix_sancta--dominican--id_6011.gabc
+   opening: (f3) Sal(ce/fh)ve(f) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--salvos_nos_fac--dominican--id_6476.gabc
+   opening: (f3) Sal(c)vos(ef) nos(f) fac,(fhffe) *(,4)
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--sancti_tui--dominican--id_6578.gabc
+   opening: (c4) San(f)cti(ffv/ded) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--sapientiam--dominican--id_5872.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--scio_cui_credidi--dominican--id_6636.gabc
+   opening: (c4) Sci(h)o(ghg) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--sederunt--dominican--id_4969.gabc
+   opening: (c4) Se(ffvDC//fdf//gfg)dé(hgh)runt(h) *(;)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--sermo_meus--dominican--id_5436.gabc
+   opening: (c4) Ser(ffvDC//dff//hghf~)mo(f) *(;)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--sicut_oculi--dominican--id_5313.gabc
+   opening: (c4) Si(fgf)cut(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--sitivit--dominican--id_5197.gabc
+   opening: (f3) Si(ef)tí(f)vit(fhffe) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--spiritus_domini_replevit_all_all--dominican--id_4707.gabc
+   opening: (c4) Spí(d)ri(fhg)tus(gh) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--spiritus_super_me--dominican--id_6022.gabc
+   opening: (c4) Spí(dc)ri(c!dfED)tus(df) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--stabant--dominican--id_6514.gabc
+   opening: (c4) Sta(df)bant(ffv) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--suscitabo--dominican--id_5064.gabc
+   opening: (c4) Su(ffv)sci(dg)tá(hjHGj)bo(j) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--tenuisti--dominican--id_5773.gabc
+   opening: (c2) Te(cd)nu(c)í(c!df)sti(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--veni_et_ostende--dominican--id_4276.gabc
+   opening: (f3)Ve(ce!/fh)ni,(f) *(,4)
+   psalm verse: *(:) at the mediant
+in--venite_audite--dominican--id_6161.gabc
+   opening: (c3) Ve(fde)ní(fe//hvGFg)te,(f) *(,3)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--venite_benedicti--dominican--id_6897.gabc
+   opening: (c3) Ve(eh)ní(g!hi)te,(i) *(,6)
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--verba_mea--dominican--id_5005.gabc
+   opening: (c3) Ver(d)ba(d) me(f)a(h) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--victricem_manum--dominican--id_6528.gabc
+   opening: (c4) Vi(g)ctrí(hj)cem(j) *()
+   psalm verse: *(:) at the mediant
+   Gloria Patri: line breaks only
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--viderunt_ingressus--dominican--id_5113.gabc
+   opening: (f3) Vi(c)dé(e!fh)runt(f) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+in--vidi_civitatem--dominican--id_5357.gabc
+   opening: (c4) Vi(d!fg)di(g) *()
+   psalm verse: *(:) at the mediant
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--ab_ortu_solis--dominican--id_6216.gabc
+   opening: (c3) Ab(d) or(gxde!fg)tu(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--adducam_eos--dominican--id_5763.gabc
+   opening: (c4) Ad(d)dú(ff)cam(fhg) e(ghf)os(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--afferentur_regi_virgines--dominican--id_21098.gabc
+   opening: (c4) Af(d)fe(dfd)rén(f)tur(efg) *()
+of--afferte--dominican--id_6547.gabc
+   opening: (c3) Af(h)fér(fh)te(hhh//hv//hhh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--amina_nostra--dominican--id_5206.gabc
+   opening: (f3) A(ce)ni(ef)ma(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--anima_mea--dominican--id_6570.gabc
+   opening: (c4) A(cd)ni(df)ma(e!fgFE) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--ave_gratia_plena--dominican--id_6507.gabc
+   opening: (c4) A(d/fff/gvFD)ve,(dc) *(,1)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--ave_regina_caelorum--dominican--id_7216.gabc
+   opening: (c4) A(ffvDC//dffv//hgh)ve,(fgf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--beata_es_virgo--dominican--id_7238.gabc
+   opening: (c4) Be(f)á(g)ta(gh/jh//ggf//ghg) es(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--benedictus_es_et_non_tradas--dominican--id_5675.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--calix_benedictionis--dominican--id_4955.gabc
+   opening: (c4) Ca(g!hj)lix(j) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--christus--dominican--id_5292.gabc
+   opening: (c4) Chri(gh/jij)stus(i) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--confessio--dominican--id_4708.gabc
+   opening: (c4) Con(f)fés(f)si(ixg!hih)o,(hg) *(,3)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--confitebuntur--dominican--id_5269.gabc
+   opening: (c2) Con(c)fi(ce/gf)te(f)bún(fgf)tur(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--confortamini--dominican--id_5817.gabc
+   opening: (c4) Con(cd)for(df)tá(e!fgFE)mi(fvED)ni,(fd/efe) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--custodi_me--dominican--id_7181.gabc
+   opening: (c4) Cu(d)stó(d)di(cd) me,(ffv) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--de_necessitatibus--dominican--id_4929.gabc
+   opening: (c4) De(fgffe) ne(c)ces(d)si(f)tá(ffv)ti(fg/hgh)bus(hg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--de_terra_longinqua--dominican--id_6107.gabc
+   opening: (c4) De(cd) ter(ixdh!iv)ra(h) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--det_vobis--dominican--id_5075.gabc
+   opening: (c4) Det(e!gh) vo(hiHG)bis(gh/ihi) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--doctrinam--dominican--id_5922.gabc
+   opening: (c4) Do(dfd)ctrí(eef/dgf//ff//fvDC//dfDC//dfd!ef)nam(f) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--domine_ad_adjuvandum--dominican--id_5835.gabc
+   opening: (c4) Dó(ixfh/ivHG//hvGF//hjjv//kvJH)mi(iyh!ijh)ne,(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--domine_deus_salutis--dominican--id_5134.gabc
+   opening: (c4) Dó(df)mi(gf)ne,(g) *(,3)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--domine_exaudi--dominican--id_6677.gabc
+   opening: (c4) Dó(df)mi(gf)ne,(ixg!hih) *(,3)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--domine_fac_mecum--dominican--id_6189.gabc
+   opening: (c3) Dó(h)mi(f)ne,(fhhi) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--domine_quis_habitabit--dominican--id_5993.gabc
+   opening: (c4) Dó(df)mi(f!ghg)ne,(gv_//ffg) *(,4)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--ego_dilecto--dominican--id_4880.gabc
+   opening: (f3) E(ce/fh)go(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--eripe_me_deus--dominican--id_5570.gabc
+   opening: (c2) E(cd)ri(c)pe(dc/dffe//fg/hgh) me(hg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--eripe_me_domine--dominican--id_5024.gabc
+   opening: (c4) E(e!fg)ri(hgh)pe(gfg) me(efd) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--erit_vobis--dominican--id_4932.gabc
+   opening: (c4) E(dgf/gh)rit(g) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--exaudi_deus--dominican--id_5299.gabc
+   opening: (c3) Ex(f)áu(fehffe~)di,(e) *(,4)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--exsulta_satis--dominican--id_6555.gabc
+   opening: (c4) Ex(g)súl(gjji~)ta(h) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--exsultabunt_sancti--dominican--id_21112.gabc
+   opening: (c4) Ex(d)sul(dfd~)tá(f)bunt(efg) *()
+   transcriber:Pierre-Ambroise (ed. Innocent Smith, op);
+of--factus_est_dominus--dominican--id_5008.gabc
+   opening: (c4) Fa(df/gvFD)ctus(dc) est(d) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--filiae_regum--dominican--id_5801.gabc
+   opening: (c3) Fí(ehhv)li(h)æ(h) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--gloria_et_honore--dominican--id_5797.gabc
+   opening: (c4) Gló(f)ri(ixfg/hihi)a(ih) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--gloriabuntur--dominican--id_5512.gabc
+   opening: (c4) Glo(dffv)ri(fgFD)a(dffgf)bún(cd//ffgf)tur(f) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--holocaustum--dominican--id_5628.gabc
+   opening: (c4) Ho(fg)lo(f)cáu(fg!hvGFg)stum(gf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--honora_dominum--dominican--id_5833.gabc
+   opening: (c3) Ho(d)nó(f)ra(hh) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--in_conspectu_angelorum--dominican--id_6990.gabc
+   opening: (c4) In(f) con(gh)spé(hgh)ctu(hf/gh) (,6) (jhjg//ffd//fddc) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--in_die_solemnitatis--dominican--id_5745.gabc
+   opening: (c4) In(c) di(dfe//ffe//gf/gvFEf)e(fe) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--in_odorem--dominican--id_5935.gabc
+   opening: (c4) In(f) o(dfd)dó(fv_//e!fgFE//fvED)rem(fd/efe) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--insurrexerunt--dominican--id_7164.gabc
+   opening: (c4) In(d)sur(d)re(dfd)xé(f)runt(e!fg) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--intonuit_de_caelo--dominican--id_4843.gabc
+   opening: (c4) In(d)tó(df)nu(fg/hgh)it(hg) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--introibo_ad_altare--dominican--id_6024.gabc
+   opening: (c4) In(d)tro(dfd)í(f)bo(e/fg) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--introibo_in_domum--dominican--id_4770.gabc
+   opening: (c4) In(e)tro(e)í(ege//ghg//ffd//gvFE)bo(f) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--inveni_david--dominican--id_5070.gabc
+   opening: (c3) In(c)vé(e!fg)ni(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--iubilate_deo_omnis_terra--dominican--id_6611.gabc
+   opening: (c3) Iu(d)bi(d)lá(fhFE//fhe)te(d) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--laetamini--dominican--id_5126.gabc
+   opening: (c4) Læ(d)tá(df/gvFD)mi(d!efc)ni(c) *(;)
+of--lauda_jerusalem--dominican--id_5712.gabc
+   opening: (c4) Lau(ce/ge//ghGF//fvED)da(fd/efe) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--levabo_oculos--dominican--id_6420.gabc
+   opening: (c4) Le(df)vá(f!ghg)bo(g) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--lignum--dominican--id_5710.gabc
+   opening: (c4) Li(fhggfg)gnum(gf) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--meditabar--dominican--id_5315.gabc
+   opening: (f3) Me(e)di(f)tá(fhhegf)bar(f) *()
+of--meditabor_alleluia--dominican--id_4854.gabc
+   opening: (f3) Me(e)di(f)tá(fhhegf)bor(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--miserere_mei--dominican--id_4947.gabc
+   opening: (c4) Mi(g)se(hj)ré(j)re(ijHG) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--multiplicata_sunt--dominican--id_4697.gabc
+   opening: (f3) Mul(c)ti(e!fg)pli(e)cá(ce)ta(ce/fef) sunt(fe) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--non_participentur--dominican--id_4988.gabc
+   opening: (f3) Non(c) par(e!fh)ti(h)ci(hf)pén(hih)tur(hhvGE//f!ghGF) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--oratio_mea--dominican--id_5076.gabc
+   opening: (c3) O(bd)rá(de)ti(e)o(e) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--oravi_deum--dominican--id_6545.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--posuisti--dominican--id_6358.gabc
+   opening: (c4) Po(f)su(g)í(gv_//hjh//ggf//ghg)sti(g) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--praecepta_domini--dominican--id_6796.gabc
+   opening: (c4) Præ(d)cép(ffg)ta(f) Dó(f)mi(f!ghGFg)ni(gf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--quando_orabas--dominican--id_6675.gabc
+   opening: (f3) Quan(ce!fh)do(f) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--reges_tharsis--dominican--id_6426.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--repleti--dominican--id_5938.gabc
+   opening: (c4) Re(dcd)plé(df)ti(fg) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--respice_in_me--dominican--id_4877.gabc
+   opening: (f3) Ré(c)spi(efef)ce(f//ef/hhg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--stetit_angelus--dominican--id_5330.gabc
+   opening: (c4) Ste(ffvDC//dffv//hgh)tit(fgf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--stetit_pontifex--dominican--id_6869.gabc
+   opening: (c4) Ste(ffvDC//dffv//hgh)tit(fgf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--tulerunt_iesum--dominican--id_6335.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--venite_filii--dominican--id_7088.gabc
+   opening: (c4) Ve(c!df)ní(f)te,(e!fg) *(,4)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--viam_mandatorum--dominican--id_5852.gabc
+   opening: (c4) Vi(ixfh!ivHG//hvGF,3hjjv//kvJH/iyijh)am(h) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+of--vir_erat--vatican.gabc-id=3434.gabc
+   opening: 
+(c3) Vir(c) e(e!fg)rat(f)  *(,4)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--annuntiate--dominican--id_6415.gabc
+   opening: (c4) An(d)nun(fg~)ti(gf)á(g)te(gv_//ff//fd/ec cd!fvv//g) (,3) (hjhhg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--attende_caelum--dominican--id_4813.gabc
+   opening: (c3) At(e)tén(e!fgf)de(effe) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--ave_maria--dominican--id_6982.gabc
+   opening: (f3) A(f)ve,(efEC//efe//fgf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--beatus_vir--dominican--id_7125.gabc
+   opening: (c3) Be(e)á(e!fgf)tus(effe) vir,(e) *(,1)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--benedicant_te--dominican--id_6647.gabc
+   opening: (c3) Be(e)ne(e)dí(e!fgf)cant(effe) te,(e) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--caeli_distillaverunt--dominican--id_4729.gabc
+   opening: (f3) Cæ(f)li(efEC//efe//ffe) (,3) (f!ghg//hf//ghghf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--confitemini--dominican--id_4695.gabc
+   opening: (f3) Con(f)fi(f)té(f)mi(efEC)ni(efe//fgf) (,4) (efe//fgf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--de_necessitatibus--dominican--id_7055.gabc
+   opening: (f3) De(f) ne(efEC)ces(efe)si(fh)tá(h)ti(hf)bus(hi) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--de_profundis--dominican--id_4725.gabc
+   opening: (c3) De(e) pro(e)fún(e!fgf)dis(effe) *()
+tr--desiderium--dominican--id_6463.gabc
+   opening: (c4) De(f)si(f)dé(fg!hvhg)ri(hggf)um(fg!hvhg//hvGF/gf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--ecce_sic_benedicetur--dominican--id_5644.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--ego_sum--dominican--id_6712.gabc
+   opening: (c4) E(g)go(g) sum(gv_//ff//fd/ec//cd!fvv//g) (,3) (hjhhg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--exsurge_domine--dominican--id_6708.gabc
+   opening: (e)súr(gh/jh!ij)ge,(kj//jj//jvHGF) (;) (gh/jj//jvIG/hg/h!ijIH/ivHG/hg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--factus_es_spes_mea--dominican--id_6325.gabc
+   opening: (c4) Fa(g)ctus(g/hih) es(g/hhg) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--gaude_maria--dominican--id_6067.gabc
+   opening: (f3) Gau(f)de,(feec/eb) (,1) (bc!d!ef//ghggf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--jubilate_deo--dominican--id_6495.gabc
+   opening: (c3) Iu(e)bi(e)lá(e!fgf)te(effe) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--laudabo--dominican--id_4836.gabc
+   opening: (f3) Lau(f)dá(efEC)bo(efe/ffe) (,4) (f!ghg//hf//ghghf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--laudate--dominican--id_7201.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--misericors--dominican--id_5680.gabc
+   opening: (f3) Mi(f)sé(f)ri(efEC)cors(ef//ef/hg/hvGF/ggf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--notus_in_judaea--dominican--id_7069.gabc
+   opening: (c3) No(e!fgf)tus(effe) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--parasti--dominican--id_6025.gabc
+   opening: (c3) Pa(e)rá(e!fgf)sti(effe) *()
+tr--persequar--dominican--id_6931.gabc
+   opening: (f3) Per(f)se(efEC)quar(ef/ef/hg/hvvGF/ggf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--qui_regis_israel--dominican--id_5251.gabc
+   opening: (c4) Qui(g) re(g!hih)gis(ghhg) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--qui_seminant--dominican--id_4978.gabc
+   opening: (c4) Qui(d) sé(fg)mi(ge//fgDCd)nant(fgf) (,3) (ixfg/ih//ivHG/hg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--quid_mihi_est--dominican--id_6182.gabc
+   opening: (f3) Quid(f) mi(f)hi(efEC) est(efe//fgf) (,4) (ef/hg//hvGF/gf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--saepe_expugnaverunt--dominican--id_5139.gabc
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--stabat_sancta_maria--dominican--id_5406.gabc
+   opening: (f3) Sta(f)bat(efEC//efe//fgf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--surge_domine--dominican--id_4829.gabc
+   opening: (c4) Sur(g)ge,(gv_//ffd/fc) (,4) (cd//ffg//hjhhg) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--tu_es_petrus--dominican--id_7023.gabc
+   opening: (f3) Tu(f) es(f) Pe(f)trus,(efEC//efe//fgf) (,4) (ef/hg//hvGF/gf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--tu_es_vas_electionis--dominican--id_5125.gabc
+   opening: (f3) Tu(c) es(ef) vas(fd//efCBc) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--tu_gloria--dominican--id_7029.gabc
+   opening: (c4) Tu(d) gló(fg)ri(g)a(ge/fgDCd) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--tuam_crucem--dominican--id_5465.gabc
+   opening: (c3) Tu(e)am(e) Cru(e!fgf)cem(effe) *()
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--veni_sponsa_christi--dominican--id_6032.gabc
+   opening: (f3) Ve(f)ni,(efEC) *(,1)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+tr--vere_languores--dominican--id_5630.gabc
+   opening: (f3) Ve(f)re(efEC//efe//fgf) *(;)
+   transcriber:Andrew Hinkley (ed. Innocent Smith, op);

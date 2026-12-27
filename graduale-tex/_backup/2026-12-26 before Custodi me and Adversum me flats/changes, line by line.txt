@@ -1,0 +1,8 @@
+=== of--custodi_me--dominican--id_7181.gabc
+-et(f) ab(f) ho(f)mí(iXhf//iXhig)ni(fe)bus(f) (;) i(f)ní(iXfh!ivHF//gvFD)quis(cffd) (;) é(f)ri(f)pe(iXhf//iXhiGF) (,3) (iXhiHF//gvFD//cffd) (;) (cf/ghhv) (,3) (iYivHF/gvFD) me.(dc//ffd) (::)
++et(f) ab(f) ho(f)mí(iXhf//iXhig)ni(fe)bus(f) (;) i(f)ní(iXfh!ivHF//gvFD)quis(cffd) (;) é(f)ri(f)pe(iXhf//iXhiGF) (,3) (iXhiHF//gvFD//cffd) (;) (cf/ghhv) (,3) (iXivHF/gvFD) me.(dc//ffd) (::)
+=== co--adversum_me--dominican--id_5409.gabc
+-tem(gYfg)pus(fe) be(f)ne(d)plá(gXfgf)ci(e)ti(hffv) De(ded)us,(d) (:) 
++tem(gXfg)pus(fe) be(f)ne(d)plá(gXfgf)ci(e)ti(hffv) De(ded)us,(d) (:) 
+=== gr--custodi_me--dominican--id_6572.gabc
++user-notes:Verse, tui: the flat is editorial. Rome, London and Salamanca have no flat here. It follows the same figure in Gloriosus Deus, Miserere mei Deus and Timete Dominum;

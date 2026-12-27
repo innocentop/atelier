@@ -1,0 +1,9 @@
+=== of--confirma_hoc--dominican--id_5529.gabc
+-ti(df/gef)bi(f) (,4) óf(ef/iYhihhg)fe(hggfg)rent(fe) (,4) re(df/gffv)ges(fe) (;) mú(fgf)ne(f!ghf)ra,(f!ghg) *(:) al(iXh)le(hf//iXih/iXigh)lú(f)ia.(ev_//gfgffe) <alt>Infra Septuag. sic terminatur:</alt>(::) *() mú(fgf)ne(f!ghf)ra.(fe//gfgffe) (::)
++ti(df/gef)bi(f) (,4) óf(ef/iXhihhg)fe(hggfg)rent(fe) (,4) re(df/gffv)ges(fe) (;) mú(fgf)ne(f!ghf)ra,(f!ghg) *(:) al(iXh)le(hf//iXih/iXigh)lú(f)ia.(ev_//gfgffe) <alt>Infra Septuag. sic terminatur:</alt>(::) *() mú(fgf)ne(f!ghf)ra.(fe//gfgffe) (::)
+=== in--inclina_domine--dominican--id_4285.gabc
+-Dó(hjjh)mi(hg)ne,(gf) (;) au(gh)rem(h) tu(iYhgih)am(h) ad(hih) me,(h) (;) et(h) ex(fg/hfg)áu(d)di(d!efd) me:(d) (:) 
++Dó(hjjh)mi(hg)ne,(gf) (;) au(gh)rem(h) tu(iXhgih)am(h) ad(iXhih) me,(h) (;) et(h) ex(fg/hfg)áu(d)di(d!efd) me:(d) (:) 
+=== of--confirma_hoc--dominican--id_5529--alleluia.gabc
+-ti(df/gef)bi(f) (,4) óf(iXef/iXhihhg)fe(hggfg)rent(fe) (,4) re(df/gffv)ges(fe) (;) mú(fgf)ne(f!ghf)ra,(f!ghg) (:) al(h)le(iXhf//iXih/iXigh)lú(f)ia.(ev_//gfgffe) (::)
++ti(df/gef)bi(f) (,4) óf(ef/iXhihhg)fe(hggfg)rent(fe) (,4) re(df/gffv)ges(fe) (;) mú(fgf)ne(f!ghf)ra,(f!ghg) (:) al(h)le(iXhf//iXih/iXigh)lú(f)ia.(ev_//gfgffe) (::)

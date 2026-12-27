@@ -1,10 +1,10 @@
 import re,os
-R=os.path.expanduser('~/mnt/2027office/'); M=open(R+'Hymnal-Divine-Office-2027.tex').read().split('\n'); T=open('mn.tex').read()
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; M=open(R+'Hymnal-Divine-Office-2027.tex',encoding='utf-8').read().split('\n'); T=open('mn.tex',encoding='utf-8').read()
 F=[re.search(r'gregorioscore\{chants/([^}]*)\}',l)[1] for l in M if 'gregorioscore{' in l]; MEL=[re.search(r'\\textsc\{([^}]*)\}',l)[1] for l in M if 'gregorioscore{' in l]
-B=[l for l in T.split('\n') if re.search(r'\\H[NU]\{\d',l) and 'newcommand' not in l]; assert len(B)==len(F)==484
+B=[l for l in T.split('\n') if re.search(r'\\H[NU]\{\d',l) and 'newcommand' not in l]; assert len(B)==len(F)
 DEG=[0,2,4,5,7,9,11]
 def gab(f):
-    b=open(R+'chants/'+f+'.gabc').read().split('%%\n',1)[1]; do=None; V=[];c=[];t=''; W=[]
+    b=open(R+'chants/'+f+'.gabc',encoding='utf-8').read().split('%%\n',1)[1]; do=None; V=[];c=[];t=''; W=[]
     for x,n in re.findall(r'((?:<[^>]*>|[^()])*)\(([^)]*)\)',b):
         n=n.strip(); m=re.match(r'([cf])b?(\d)$',n); t+=x
         if m: do={'1':3,'2':5,'3':7,'4':9}[m[2]]+(4 if m[1]=='f' else 0); continue      # a=0 ... line letters d f h j

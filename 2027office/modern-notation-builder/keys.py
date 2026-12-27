@@ -1,6 +1,6 @@
 """Choose one written key per melody. Notes are read as sounding an octave lower (men)."""
 import re,os,collections
-R=os.path.expanduser('~/mnt/2027office/'); SRC=R+'Hymnal-Divine-Office-2027.tex'
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; SRC=R+'Hymnal-Divine-Office-2027.tex'
 DEG=[0,2,4,5,7,9,11]
 TK=re.compile(r'((?:<[^>]*>|[^()])*)\(([^)]*)\)')
 def clef(b):
@@ -30,10 +30,10 @@ def tokens(b,do0):
 SH={0:0,2:1,5:3,-5:-3,-2:-1,-3:-2,3:2}
 ACC={0:0,2:2,5:-1,-5:1,-2:-2,-3:3,3:-3}
 def table():
-    s=open(SRC).read(); M={}
+    s=open(SRC,encoding='utf-8').read(); M={}
     for l in s.split('\n'):
         if 'gregorioscore{' not in l: continue
-        f=re.search(r'chants/([^}]*)\}',l)[1]; k=re.search(r'\\textsc\{([^}]*)\}',l)[1]; b,do=clef(open(R+'chants/'+f+'.gabc').read().split('%%\n',1)[1])
+        f=re.search(r'chants/([^}]*)\}',l)[1]; k=re.search(r'\\textsc\{([^}]*)\}',l)[1]; b,do=clef(open(R+'chants/'+f+'.gabc',encoding='utf-8').read().split('%%\n',1)[1])
         d=M.setdefault(k,dict(p=[],b=[0,0],n=0)); d['n']+=1
         for x,n in tokens(b,do):
             if n[:1] in ':;,': continue

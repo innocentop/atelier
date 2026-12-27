@@ -1,11 +1,11 @@
 """Hymnal for the Divine Office: builds the modern-notation edition from the master file and its GABC chants."""
-import re,os,sys,math,itertools
-from fontTools.ttLib import TTFont
-import keys,clefs
+import re,os,sys,math,itertools,json
+import keys
 from keys import R,TK,SH,ACC,clef,notes
-s=open(keys.SRC).read()
+s=open(keys.SRC,encoding='utf-8').read()
 # the chant master numbers its hymns itself; here the numbers are set by the builder
 s=re.sub(r'%% hymn numbers: counted automatically.*?\\modeannotation\{#1\}\}\n\n','',s,flags=re.S).replace('{\\hourheading}','{}').replace('\\hymnnumber','').replace('no.~\\ref*{','p.~\\pageref*{')
+s=re.sub(r'%% an hour that has only a cross-reference.*?\\makeatother\n\n','',s,flags=re.S)
 L=s.split('\n')
 KEY,_=keys.table()
 def over(k,sh): KEY[k]=(sh,KEY[k][1],ACC[sh]-(1 if KEY[k][1] else 0))
@@ -13,17 +13,17 @@ for k,sh in {'Melody 25':-5,'Melody 26':-5}.items(): over(k,sh)
 for k in list(KEY):
     if 'doh' in k and '24' in k or 'doh' in k and re.search(r'\b25\b',k): over(k,0)
     if 'doh' in k and '87' in k: over(k,-5)
-F=TTFont(os.path.expanduser('~/mnt/Fonts/MinionPro-Regular-Modified.otf')); cm=F.getBestCmap(); hm=F['hmtx']; em=F['head'].unitsPerEm
+FD=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'fontdata.json'),encoding='utf-8')); hm=FD['widths']; em=FD['em']
 FS=10.5
 def plain(t):
     t=t.replace('\\kern0.12em{}','\u200a'); return re.sub(r'\\[a-z]+|[{}]','',t)
-def tw(t): return sum((em*.12 if c=='\u200a' else hm[cm.get(ord(c),'space')][0]) for c in plain(t))/em*FS
+def tw(t): return sum((em*.12 if c=='\u200a' else hm.get(c,FD['space'])) for c in plain(t))/em*FS
 W=324.0; SP=4.7; NH=1.32*SP; LH=12.4; GAP=9.0; TOP=13.0; BOT=3.5; G1=0.62*SP
 isb=lambda n:n[0] in ';:,'
 r1=lambda v:('%.1f'%v).rstrip('0').rstrip('.') if abs(v)>=.05 else '0'
 # ---------- reading
 def parse(f):
-    b,do=clef(open(R+'chants/'+f+'.gabc').read().split('%%\n',1)[1]); V=[];c=[];pre=''
+    b,do=clef(open(R+'chants/'+f+'.gabc',encoding='utf-8').read().split('%%\n',1)[1]); V=[];c=[];pre=''
     for x,n in keys.tokens(b,do):
         n=re.sub(r'[Z\s]','',n)
         if not n: pre+=x; continue
@@ -344,8 +344,8 @@ if __name__=='__main__':
             for tag,hs in(('F',hd),('M',[] if any(L[k].startswith('\\commonref') for k in hd) else hd)):
                 o+='\\clearpage\n'+'\n\n'.join(strip(L[k]) for k in hs)+'\n\n'+sub+strip(rest)+'\\par\\typeout{PROBE %d %s \\the\\pagetotal\\space\\the\\pagedepth}x\n'%(num[i],tag)
             o+='\\setbox0\\hbox{\\normalfont\\large\\sc %s}\\setbox1\\vbox{\\hsize=324pt\\parindent=17pt %s}\\typeout{SIZE %d \\the\\wd0\\space\\the\\dimexpr\\ht1+\\dp1\\relax}\n'%(t,at,num[i])
-        open('probe.tex','w').write(o+'\\end{document}'); sys.exit()
-    pt=lambda x:float(x.replace('pt','')); pl=open('probe.log').read().replace('\n','')if False else open('probe.log').read()
+        open('probe.tex','w',encoding='utf-8').write(o+'\\end{document}'); sys.exit()
+    pt=lambda x:float(x.replace('pt','')); pl=open('probe.log',encoding='utf-8',errors='replace').read().replace('\n','')if False else open('probe.log',encoding='utf-8',errors='replace').read()
     TH=pt(re.search(r'TEXTHEIGHT (\S+)',pl)[1]); hh={(int(a),b):pt(c)+pt(d) for a,b,c,d in re.findall(r'PROBE (\d+) ([FM]) (\S+?pt) ?(\S+?pt)',pl)}; sz={int(a):(pt(b),pt(c)) for a,b,c in re.findall(r'SIZE (\d+) (\S+?pt) ?(\S+?pt)',pl)}
     assert len(sz)==len(num)==len(hh)/2,(len(sz),len(hh))
     import json
@@ -355,7 +355,7 @@ if __name__=='__main__':
     for i in num:
         k=num[i]; f=re.search(r'gregorioscore\{chants/([^}]*)\}',L[i])[1]; mel=re.search(r'\\textsc\{([^}]*)\}',L[i])[1]; sub,rest,at=parts(i)
         up=bool(sub) and (324-sz[k][0])/2>36            # is there room for the number beside the heading?
-        ex=(0 if up else 19)+(13 if '<alt>' in open(R+'chants/'+f+'.gabc').read() else 0); tail=sz[k][1]+5.5
+        ex=(0 if up else 19)+(13 if '<alt>' in open(R+'chants/'+f+'.gabc',encoding='utf-8').read() else 0); tail=sz[k][1]+5.5
         tk=TUCK.get(k,0)
         if tk:
             q=build(f,mel,TH-hh[k,'F']-ex-1-tk,TH-20,tail,TH-hh[k,'M']-ex-1-tk)
@@ -417,7 +417,7 @@ if __name__=='__main__':
 \newcommand{\NEED}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1pt \newpage\fi}
 \newcommand{\AT}[1]{\nointerlineskip\vskip5pt #1}
 \makeatother
-'''.replace('@CLEF@',re.sub(r'(\.\d\d)\d',r'\1',clefs.OPT[1][1]))
+'''.replace('@CLEF@',FD['clef'])
     j=t.index('\\begin{document}'); t=t[:j]+MAC+t[j:]
     def rep(a,b):
         global t
@@ -427,4 +427,4 @@ if __name__=='__main__':
     rep('\\vspace*{70pt}','\\vspace*{38pt}')
     t=t.replace('hymns-index','hymns-index-modern').replace('hymns-index-modern.ist','hymns-index.ist')
     rep('\n\\chapter{Proper of Time}','\n\\chapter{Proper of Time}\\makeatletter\\@openrightfalse\\makeatother % later chapters may begin on either side')
-    open('mn.tex','w').write(t); print('hymns',n,'blocks',stat,'size',len(t),'page refs left',set(re.findall(r'\\pageref\*?\{([^}]*)\}',t)))
+    open('mn.tex','w',encoding='utf-8').write(t); print('hymns',n,'blocks',stat,'size',len(t),'page refs left',set(re.findall(r'\\pageref\*?\{([^}]*)\}',t)))

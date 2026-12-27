@@ -149,6 +149,13 @@ item_1 "\n    \\par\\nobreak\\subitem "
 \let\modeannotation\greannotation
 \renewcommand{\greannotation}[1]{\ifhymnnumbered\else\hymnnumber\fi\modeannotation{#1}}
 
+%% an hour that has only a cross-reference stays at the foot of the page with its own day,
+%% so that the next page opens with the new day (the higher heading) rather than with the tail of the last one
+\makeatletter
+\let\hoursubsection\subsection
+\renewcommand{\subsection}[1]{\@ifnextchar\bgroup{\begingroup\renewcommand{\bottomtitlespace}{.05\textheight}\hoursubsection{#1}\endgroup}{\hoursubsection{#1}}}
+\makeatother
+
 %% attributions beneath the scores: every line indented, ragged right, no hyphenation, melody and meter kept together
 \newcommand{\attribution}[1]{{\edef\attrindent{\the\parindent}\raggedright\setlength{\leftskip}{\attrindent}\hyphenpenalty=10000\exhyphenpenalty=10000\interlinepenalty=10000\relax #1\par}}
 

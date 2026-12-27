@@ -1,0 +1,84 @@
+=== al--adjuva_nos--dominican--id_6408.gabc
+-name:Adjuva nos;
++name:Adiuva nos;
+=== al--deus_iudex--dominican--id_4749.gabc
+-name:Deus judex;
++name:Deus iudex;
+=== al--iubilate_deo--dominican--id_5892.gabc
+-name:Jubilate Deo;
++name:Iubilate Deo;
+=== al--iuravit_dominus--dominican--id_5499.gabc
+-name:Juravit Dominus;
++name:Iuravit Dominus;
+=== al--iustus_germinabit--dominican--id_6895.gabc
+-name:Justus germinabit;
++name:Iustus germinabit;
+=== al--iustus_ut_palma--dominican--id_5678.gabc
+-name:Justus ut palma;
++name:Iustus ut palma;
+=== al--posui_adiutorium--dominican--id_6959.gabc
+-name:Posui adjutorium;
++name:Posui adiutorium;
+=== al--solve_iubente_deo--dominican--id_5185.gabc
+-name:Solve, jubente Deo;
++name:Solve, iubente Deo;
+=== al--tollite_iugum--dominican--id_5588.gabc
+-name:Tollite jugum;
++name:Tollite iugum;
+=== co--feci_iudicium.gabc
+-name:Feci judicium;
++name:Feci iudicium;
+=== co--iustorum_animae--dominican--id_6276.gabc
+-name:Justorum animae;
++name:Iustorum animae;
+=== co--iustus_dominus--dominican--id_5956.gabc
+-name:Justus Dominus;
++name:Iustus Dominus;
+=== co--semel_iuravi--dominican--id_5851.gabc
+-name:Semel juravi;
++name:Semel iuravi;
+=== gr--adiutor_in_opportunitatibus--dominican--id_5142.gabc
+-name:Adjutor in opportunitatibus;
++name:Adiutor in opportunitatibus;
+=== in--deus_in_adiutorium--dominican--id_6354.gabc
+-name:Deus, in adjutorium;
++name:Deus, in adiutorium;
+=== in--exaudi_domine__adiutor--dominican--id_5565.gabc
+-name:Exaudi, Domine... adjutor;
++name:Exaudi, Domine... adiutor;
+=== in--iudica_domine--dominican--id_6958.gabc
+-name:Judica, Domine;
++name:Iudica, Domine;
+=== in--iuravit--dominican--id_7010.gabc
+-name:Juravit;
++name:Iuravit;
+=== in--iusti_decantaverunt--dominican--id_6424.gabc
+-name:Justi decantaverunt;
++name:Iusti decantaverunt;
+=== in--iusti_epulentur--dominican--id_5505.gabc
+-name:Justi epulentur;
++name:Iusti epulentur;
+=== of--domine_ad_adjuvandum--dominican--id_5835.gabc
+-name:Domine, ad adjuvandum;
++name:Domine, ad adiuvandum;
+=== of--iubilate_deo_omnis_terra--dominican--id_6611.gabc
+-name:Jubilate Deo, omnis terra;
++name:Iubilate Deo, omnis terra;
+=== of--iubilate_deo_universa--dominican--id_4862--english.gabc
+-name:Jubilate Deo, universa;
++name:Iubilate Deo, universa;
+=== of--iubilate_deo_universa--dominican--id_4862.gabc
+-name:Jubilate Deo, universa;
++name:Iubilate Deo, universa;
+=== of--iustitiae_domini--dominican--id_6109.gabc
+-name:Justitiae Domini;
++name:Iustitiae Domini;
+=== of--iustus_ut_palma--dominican--id_5857.gabc
+-name:Justus ut palma;
++name:Iustus ut palma;
+=== tr--jubilate_deo--dominican--id_6495.gabc
+-name:Jubilate Deo;
++name:Iubilate Deo;
+=== in--confessio--dominican--id_5471.gabc
+-et(j) pul(j)cri(jh)tú(h!ijh)do(iXhgiHGh) (;) in(ef) con(g)spé(iYhg/jij)ctu(gh) e(hkj)ius:(ikjjv) (:) 
++et(j) pul(j)chri(jh)tú(h!ijh)do(iXhgiHGh) (;) in(ef) con(g)spé(iYhg/jij)ctu(gh) e(hkj)ius:(ikjjv) (:) 

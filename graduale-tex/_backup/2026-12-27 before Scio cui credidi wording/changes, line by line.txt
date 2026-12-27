@@ -1,0 +1,9 @@
+=== in--deus_israel--dominican--id_4300.gabc
+-con(h)iún(hjjh)gat(iYihig) vos:(hg) (;) et(hig) i(f)pse(e!fg) sit(ghFEf) vo(d)bís(ded)cum,(d) (;) qui(d) mi(d)sér(f!gh)tus(g) est(g) du(h)ó(iXhig)bus(f) ú(f!gh)ni(h)cis:(h) (:) 
++con(h)iún(hjjh)gat(iXihig) vos:(hg) (;) et(iXhig) i(f)pse(e!fg) sit(ghFEf) vo(d)bís(ded)cum,(d) (;) qui(d) mi(d)sér(f!gh)tus(g) est(g) du(h)ó(iXhig)bus(f) ú(f!gh)ni(h)cis:(h) (:) 
+=== in--scio_cui_credidi--dominican--id_6636.gabc
+-et(fefd) cer(f!gh)tus(d!efd) sum(d) (;) qui(d)a(d) po(f!gh)tens(g) est(fgffv/ded) (;) de(d)pó(f)si(ef)tum(dc) me(fh)um(gh) ser(ghg~)vá(f!ghGFg)re(gf) (;) in(g) il(gffe)lum(c) di(df!gh)em,(h) (;) iu(ed)stus(f) iu(ded)dex.(d) (::) 
++et(fefd) cer(f!gh)tus(d!efd) sum(d) (;) qui(d)a(d) po(f!gh)tens(g) est(fgffv/ded) (;) de(d)pó(f)si(ef)tum(dc) me(fh)um(gh) ser(ghg~)vá(f!ghGFg)re(gf) (;) in(gffvEC//df!gh) il(ed)lum(f) di(ded)em.(d) (::) 
+=== in--adjutor--dominican--id_5757.gabc
+-name:Adjutor;
++name:Adiutor;

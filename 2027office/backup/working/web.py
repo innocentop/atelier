@@ -7,7 +7,7 @@ def r(a,b,n=1):
     assert s.count(a)==n,(s.count(a),a); s=s.replace(a,b)
 r("        o+='\\\\N{%s}{%s}'%(r1(x-NH/2),r1(y1(p)))","        o+='\\\\I{%d}{-1}\\\\N{%s}{%s}'%(i,r1(x-NH/2),r1(y1(p)))")
 r("        o+=('\\\\N' if q['b'] else '\\\\H')+","        o+='\\\\I{%d}{%d}'%(q['i'],v)+('\\\\N' if q['b'] else '\\\\H')+")
-r("    by=ty-9-max(4*SP,hb*SP/2+4);" if "    by=ty-9-max" in s else "by=ty-9-max(4*SP,hb*SP/2+4);","by=ty-9-max(4*SP,hb*SP/2+4) if org else 0;")
+r("    by=ty-(9 if WORDS else 5)-max(4*SP,hb*SP/2+4);" if "    by=ty-9-max" in s else "by=ty-(9 if WORDS else 5)-max(4*SP,hb*SP/2+4);","by=ty-(9 if WORDS else 5)-max(4*SP,hb*SP/2+4) if org else 0;")
 r("    for i in range(5): o+=rule(0,by+i*SP-.2,width,.4)\n","    if org:\n     for i in range(5): o+=rule(0,by+i*SP-.2,width,.4)\n")
 r("    o+=rule(-.4,by-.2,.6,4*SP-by+.4)+","    if org: o+=rule(-.4,by-.2,.6,4*SP-by+.4)+")
 r("+'\\\\A{%s}{%s}{%s}'%(r1(19+z*4.9),r1(by+(P-2)*SP/2),g)","+('\\\\A{%s}{%s}{%s}'%(r1(19+z*4.9),r1(by+(P-2)*SP/2),g) if org else '')")
@@ -25,7 +25,7 @@ s=s[:i]+'''        def cut(ph):
             return cut(ph[:best[1]])+cut(ph[best[1]:]) if best else [ph]
         parts=cut(ph)
 '''+s[j:]
-exec(s)
+exec(s.replace('WORDS=False','WORDS=True'))
 A+=json.load(open(B+'acc-doh.json',encoding='utf-8'))     # versions from the Divine Office Hymnal, for the website only
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -72,7 +72,7 @@ def shapes(x,nmel):
 S={};O={}
 import io,contextlib
 for m in A:
-    if 'DOH' in m['name'] or not m['name'].startswith('Melody'): continue
+    if 'DOH' in m['name'] or not m['name'].startswith('Melody'): continue   # the version kept for comparison is added by the site
     n=m['name'].split()[-1]; S[n]=[];O[n]=[]; L=len(m['mel'])
     # an Amen on a line of its own is numbered from nought: mark it
     def go(mm,w):
@@ -85,7 +85,7 @@ for m in A:
         got=sorted((z[0],z[1]) for q in res for z in q['n'] if z[2]==-1); assert got==[(0,i) for i in range(L)]+[(1,i) for i in range(len(m['am']))],(n,got[-6:])
         return res
     for W in(504.0,300.0):
-        solo=dict(m,org=[[],[]],oam=[[],[]]); S[n].append(go(solo,0)); O[n].append([go(m,0)])
+        solo=dict(m,org=[[],[]],oam=[[],[]]); S[n].append(go(solo,0)); O[n].append([go(m,0),go(m,1)])
 dump=lambda o,f:open(f,'w').write(json.dumps(o,separators=(',',':')))
 dump(dict(paths=paths,m=S),'modern.json'); dump(O,'organ.json')
 print(len(S),len(paths),os.path.getsize('modern.json'),os.path.getsize('organ.json'),max(q['w'] for x in S.values() for y in x for q in y))

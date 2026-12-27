@@ -1,8 +1,11 @@
 name:Nonne decem;
 office-part:Antiphona;
-mode:8;
+occasion:Dominica quartadecima post festum trinitatis;
+commentary:Lc 17:17, 18, 19;
+manuscript:Rome, SS XIV L1, fol. 271r; London, BL Add. 23935, fol. 309r; Salamanca, SAL.-CL.01, fols. 41r–41v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 594;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
 (c4) Non(f)ne(fg) de(g)cem(g) *() 
 mun(g)dá(h)ti(g) sunt?(h) (;) Et(g) no(h)vem(g) u(h)bi(g) sunt?(f) (:) 

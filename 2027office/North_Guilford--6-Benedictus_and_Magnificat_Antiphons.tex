@@ -1,0 +1,244 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=9pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=9pt, footskip=20pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+
+ \fancypagestyle{centernumber}{ %
+\fancyhf{} % remove everything
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+\fancypagestyle{plain}{%
+\fancyhf{}    %pagestyle definition
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+%%Blank page before new chapter
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\begin{center}
+\phantom{I gave you all the clues.}
+\end{center}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{1}
+
+%%Variation 1.9.18 3:45 pm
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part}{\normalfont\Huge\sc\center}{\thepart}{1em}{}
+\titleformat{\chapter}{\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section}{\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\fontsize{13}{15.6}\sc\center}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[nonewpage]{imakeidx}
+
+\makeindex[name=Antiphons,title=Antiphons,columns=1]
+\makeindex[name=Canticles,title=Canticles,columns=1]
+\makeindex[name=Hymns,title=Hymns,columns=1]
+\makeindex[name=Prayers,title=Prayers,columns=1]
+\makeindex[name=Psalms,title=Psalms,columns=1]
+\makeindex[name=Responsories,title=Responsories,columns=1]
+\makeindex[name=Varia,title=Varia,columns=1]
+
+\indexsetup{level=\section*,toclevel=section,noclearpage,firstpagestyle=fancy,headers={{Indices}{\indexname}}}
+
+%\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Common Tones for the Divine Office}}
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+% section title pages: heading larger, in the middle of the page (as in the Compline book)
+\newcommand{\sectionpage}[1]{{\titleformat{\chapter}{\normalfont\fontsize{24}{33}\selectfont\sc\center}{}{0pt}{}\titlespacing*{\chapter}{0pt}{190pt}{0pt}#1}}
+% start on the next left-hand (even) page, so that a two-page setting faces as a spread
+\newcommand{\cleartoleftpage}{\clearpage\ifodd\value{page}\hbox{}\thispagestyle{empty}\newpage\fi}
+% section for the table of contents and the running head only, without a visible heading
+\newcommand{\hiddensection}[1]{\phantomsection\addcontentsline{toc}{section}{#1}\markright{#1}}
+\newcommand{\guidesection}[1]{\gdef\guideseason{#1}\global\guidefirsttrue{\renewcommand{\sectionmark}[1]{\markboth{Suggested Psalm Tones: ##1}{Suggested Psalm Tones: ##1}}\section{#1}}}
+% rubrics: italic, at the left margin
+\newcommand{\rubric}[1]{{\noindent\textit{#1}\par}\vspace{3pt}}
+% after an invitatory antiphon: the pages of the invitatory psalms in the same mode
+\newcommand{\invitatorypages}[1]{\par\nopagebreak\vspace{6pt}{\centering\small Psalm 95, p.~\pageref{Psalm 95 (Mode #1)}.\par}}
+% headings and chants that stay together on one page
+\newenvironment{keep}{\par\addvspace{15pt plus 4pt}\noindent\begin{minipage}{\textwidth}\renewcommand{\bottomtitlespace}{0pt}}{\end{minipage}\par}
+% space around headings
+\titlespacing*{\section}{0pt}{16pt plus 4pt}{3pt}
+\titlespacing*{\subsection}{0pt}{14pt plus 4pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{12pt plus 4pt}{2pt}
+\titlespacing*{\paragraph}{0pt}{10pt plus 2pt}{1pt}
+\makeatletter
+% chant spacing: slightly closer words and lines than the GregorioTeX defaults
+\newcommand{\commonchantspacing}{\grechangedim{spacelinestext}{3.48471ex}{fixed}\grechangedim{baselineskip}{50pt plus 3pt minus 1pt}{scalable}\grechangedim{interwordspacetext}{0.15 cm plus 0.05 cm minus 0.05 cm}{scalable}\grechangedim{intersyllablespacenotes}{0.23 cm}{scalable}\grechangedim{interwordspacenotes}{0.265 cm plus 0.05 cm minus 0.05 cm}{scalable}\grechangedim{interwordspacetext@bars}{0.16 cm}{scalable}}
+% notation without words (psalm-tone formulas above the text of a psalm)
+\newcommand{\psalmchantspacing}{\grechangedim{spaceabovelines}{0cm}{scalable}\grechangedim{spacelinestext}{1.2ex}{fixed}\grechangedim{baselineskip}{36pt plus 2pt}{scalable}}
+% the Benedictus and Magnificat: more room between the lines
+\newcommand{\canticlechantspacing}{\grechangedim{baselineskip}{58pt plus 3pt minus 1pt}{scalable}}
+% the Our Father and Pater noster: more room between the lines
+\newcommand{\prayerchantspacing}{\grechangedim{baselineskip}{54pt plus 2pt minus 2pt}{scalable}}
+% closer words, where one word would otherwise be left alone on the last line
+\newcommand{\tightchantspacing}{\grechangedim{interwordspacetext}{0.10 cm plus 0.05 cm minus 0.02 cm}{scalable}\grechangedim{intersyllablespacenotes}{0.16 cm}{scalable}\grechangedim{interwordspacenotes}{0.175 cm plus 0.05 cm minus 0.02 cm}{scalable}\grechangedim{interwordspacetext@bars}{0.10 cm}{scalable}}
+\makeatother
+\commonchantspacing
+% a column of psalm tones
+\newenvironment{tonecolumn}{\begin{minipage}[t]{0.47\textwidth}\renewcommand{\bottomtitlespace}{0pt}}{\end{minipage}}
+% choral tones (Michael O’Connor, O.P.)
+\input{varia/choral_tones--macros}
+% layout of the Psalm Tone Guide
+\input{varia/psalm_tone_guide--macros}
+
+% North Guilford workshop booklets: a plain cover, and blank pages at the end up to a multiple of four
+\newcommand{\bookletcover}[1]{\thispagestyle{empty}\vspace*{190pt}{\centering\normalfont\fontsize{24}{33}\selectfont\scshape #1\par}\vfill{\centering\textsc{Common Tones for the Divine Office}\par\vspace{4pt}\textit{Provisional version (December 27, 2026)}\par}\clearpage}
+\newcommand{\bookletend}{\clearpage\directlua{local n=tex.count["c@page"]-1 while math.fmod(n,4)>0 do tex.print("\string\\null\string\\thispagestyle{empty}\string\\newpage") n=n+1 end}}
+\begin{document}
+
+
+%%%Initial Matter within Body (20 May 2011)
+\raggedbottom
+
+\newcommand{\lectio}[3]{%
+  \makebox[0pt][l]{#1}%
+  \makebox[\textwidth][c]{#2}%
+  \makebox[0pt][r]{\normalsize{\textnormal{#3}}}}
+
+
+\bookletcover{Benedictus and Magnificat\\ Antiphons}\markboth{Benedictus and Magnificat Antiphons}{}
+\cleartoleftpage \section{Mode I}
+\rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode1--4-line} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+\begin{keep} \subsection{Ash Wednesday}
+ \paragraph{Vespers: Magnificat Antiphon} \greannotation{I} \grecommentary[4pt]{Matthew 6:3} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)When(h) you(g) give(f) alms,(g) (;) do(g) not(g) let(g) your(g) left(g) hand(g) know(g) what(g) your(g) right(g) hand(e) is(c) do(d)ing.(d) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\begin{keep} \subsection{Easter Sunday of the Resurrection of the Lord}
+ \paragraph{Vespers: Magnificat Antiphon} \greannotation{I} \grecommentary[4pt]{John 20:19} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)On(h) the(h) eve(h)ning(h) of(h) that(h) first(h) day(h) of(g) the(f) week,(g) (;) while(g) the(g) doors(g) were(g) locked(g) where(g) the(g) dis(g)ci(g)ples(f) were(g) gath(h)ered,(h) (:) Je(f)sus(f) stood(f) in(f) their(f) midst(f) and(f) said(f) to(g) them:(f) (;) Peace(g) be(g) with(g) you,(g) al(e)le(c)lu(d)ia.(d) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\clearpage \section{Mode II}
+\rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode2--4-line} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+\begin{keep} \subsection{Thursday after Ash Wednesday}
+ \paragraph{Vespers: Magnificat Antiphon} \greannotation{II} \grecommentary[4pt]{Luke 9:24; cf. John 12:25} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(f3)Who(f)ev(f)er(f) los(f)es(f) his(f) life(f) for(f) my(e) sake,(f) (;) will(g) find(g) it(g) in(g) e(g)ter(g)ni(g)ty,(g) says(g) the(e) Lord.(f) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\begin{keep} \subsection{The Ascension of the Lord}
+ \paragraph{Second Vespers: Magnificat Antiphon} \greannotation{II} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(f3)O(f) King(f) of(f) glo(f)ry,(f) Lord(f) of(e) hosts,(f) (;) who(h) to(h)day(h) has(h) as(h)cend(h)ed(h) in(h) tri(h)umph(h) a(h)bove(h) all(g) the(f) heav(g)ens,(g) (:) do(h) not(h) leave(h) us(h) be(h)hind(g) as(h) or(i)phans,(i) (;) but(g) send(g) us(g) the(g) prom(g)ise(g) of(g) the(g) Fa(g)ther,(g) the(g) Spir(g)it(g) of(g) truth,(g) al(g)le(e)lu(f)ia.(f) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\clearpage \section{Mode III}
+\rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode3--4-line} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+\begin{keep} \subsection{Monday of the Fifth Week of Lent}
+ \paragraph{Lauds: Benedictus Antiphon} \greannotation{III} \grecommentary[4pt]{John 8:12} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)Who(i)ev(i)er(i) fol(i)lows(i) me(i) will(i) not(i) walk(i) in(j) dark(i)ness,(i) (;) but(h) will(h) have(h) the(h) light(h) of(h) life,(h) says(g) the(f) Lord.(e) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\begin{keep} \subsection{Fourth Sunday of Easter}
+ \paragraph{First Vespers: Magnificat Antiphon (Year A)} \greannotation{III} \grecommentary[7pt]{John 10:1–2, 4} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)A(i)men,(i) I(i) say(i) to(j) you:(i) (;) The(j) one(j) who(j) en(j)ters(j) through(j) the(j) gate(j) is(j) the(j) shep(j)herd(j) of(i) the(h) sheep.(i) (:) He(g) goes(g) be(g)fore(g) them,(g) and(g) the(g) sheep(h) fol(g)low(g) him,(g) (;) be(h)cause(h) they(h) know(h) his(h) voice,(h) al(g)le(f)lu(e)ia.(e) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\clearpage \section{Mode IV}
+\rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode4--4-line} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+\begin{keep} \subsection{Thursday of Holy Week}
+ \paragraph{Lauds: Benedictus Antiphon} \greannotation{IV} \grecommentary[4pt]{Luke 22:15} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)With(h) long(h)ing(h) I(h) have(e) de(g)sired(h) (;) to(h) eat(h) this(h) Pass(h)o(h)ver(h) with(h) you(h) be(h)fore(g) I(h) suf(e)fer.(e) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\begin{keep} \subsection{First Sunday of Lent}
+ \paragraph{Second Vespers: Magnificat Antiphon (Year A)} \greannotation{IV} \grecommentary[4pt]{Matthew 4:10–11; cf. Deuteronomy 6:13} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)Je(h)sus(h) said:(h) Be(e)gone,(g) Sa(h)tan!(h) (;) For(i) it(i) is(i) writ(i)ten:(i) The(i) Lord(i) your(i) God(i) shall(i) you(i) a(g)dore,(h) (;) and(j) him(j) a(j)lone(j) shall(i) you(h) serve.(i) (;) Then(h) An(h)gels(h) came(h) and(h) min(h)is(h)tered(g) to(h) him.(e) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\clearpage \section{Mode V}
+\rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode5--4-line} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+\begin{keep} \subsection{First Sunday of Lent}
+ \paragraph{Lauds: Benedictus Antiphon (Year A)} \greannotation{V} \grecommentary[4pt]{Matthew 4:4; cf. Deuteronomy 8:3} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c3)Man(h) does(h) not(h) live(h) on(h) bread(h) a(f)lone,(h) (;) but(f) on(f) ev(f)ery(f) word(f) that(f) comes(f) forth(f) from(f) the(f) mouth(e) of(f) God.(d) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\begin{keep} \subsection{Wednesday of the Sixth Week of Easter}
+ \paragraph{Lauds: Benedictus Antiphon} \greannotation{V} \grecommentary[4pt]{John 16:12–13} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c3)I(h) have(h) yet(h) man(h)y(h) things(h) to(f) tell(h) you,(h) (;) but(i) you(i) can(i)not(i) bear(h) them(f) now;(h) (:) when(f) the(f) Spir(f)it(f) of(e) truth(f) comes,(h) (;) he(f) will(f) teach(f) you(f) all(f) truth,(f) al(e)le(f)lu(d)ia.(d) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\clearpage \section{Mode VI}
+\rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode6--4-line} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+\begin{keep} \subsection{Saturday of the Seventh Week of Easter}
+ \paragraph{Lauds: Benedictus Antiphon} \greannotation{VI} \grecommentary[4pt]{Matthew 28:20} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)Be(f)hold,(f) I(f) am(f) with(e) you(d) al(f)ways,(f) (;) e(h)ven(h) to(h) the(h) end(h) of(h) the(h) age,(h) al(g)le(h)lu(f)ia.(f) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\begin{keep} \subsection{Fifth Sunday of Easter}
+ \paragraph{Second Vespers: Magnificat Antiphon (Year A)} \greannotation{VI} \grecommentary[4pt]{John 14:8–9} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)Lord,(f) show(f) us(f) the(f) Fa(f)ther,(f) and(f) that(f) will(f) be(f) e(f)nough(e) for(d) us.(f) (;) Je(f)sus(f) said(f) to(f) him:(f) Have(f) I(f) been(f) with(f) you(f) for(f) so(f) long(e) a(f) time,(g) (:) and(h) you(h) still(h) do(h) not(h) know(g) me,(ixi) Phil(h)ip?(h) (;) Who(h)ev(h)er(h) has(h) seen(h) me(h) has(h) seen(h) the(h) Fa(h)ther,(h) al(g)le(h)lu(f)ia.(f) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\clearpage \section{Mode VII}
+\rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode7--4-line} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+\begin{keep} \subsection{Ash Wednesday}
+ \paragraph{Lauds: Benedictus Antiphon} \greannotation{VII} \grecommentary[4pt]{Matthew 6:16} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c3)When(i) you(g) fast,(i) (;) do(h) not(h) ap(h)pear(h) gloom(h)y(h) like(f) the(g) hyp(e)o(e)crites.(e) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\begin{keep} \subsection{Tuesday within the Octave of Easter}
+ \paragraph{Lauds: Benedictus Antiphon} \greannotation{VII} \grecommentary[7pt]{John 20:16–17} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c3)Je(i)sus(i) said:(g) Mar(i)y.(i) (;) She(k) turned(k) and(k) said(k) to(k) him:(j) Rab(h)bou(i)ni.(i) (:) And(h) he(h) said(h) to(h) her:(h) Do(h) not(g) touch(f) me,(g) (;) for(h) I(h) have(h) not(h) yet(h) as(h)cend(h)ed(h) to(h) my(h) Fa(h)ther,(h) al(f)le(g)lu(e)ia.(e) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\clearpage \section{Mode VIII}
+\rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.} \grecommentary[0pt]{} \gresetinitiallines{0} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \gresetlyriccentering{syllable} \psalmchantspacing \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gregorioscore{chants/meinrad-tone--Mode8--4-line} \commonchantspacing \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable}
+\begin{keep} \subsection{Friday after Ash Wednesday}
+ \paragraph{Vespers: Magnificat Antiphon} \greannotation{VIII} \grecommentary[4pt]{Matthew 9:15} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)When(g) the(g) Bride(g)groom(g) is(g) tak(g)en(g) a(g)way(e) from(f) them,(g) (;) in(h) those(h) days(h) the(h) wed(h)ding(h) guests(h) will(i) fast.(g) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\begin{keep} \subsection{Pentecost Sunday}
+ \paragraph{First Vespers: Magnificat Antiphon} \greannotation{VIII} \grecommentary[0pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.05cm}{scalable} \gresetlyriccentering{syllable} \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \gabcsnippet{(c4)Come,(g) Ho(g)ly(g) Spir(g)it,(g) fill(g) the(g) hearts(g) of(e) your(f) faith(g)ful(g) (;) and(h) en(h)kin(h)dle(h) in(h) them(h) the(h) fire(h) of(h) your(g) love,(h) (:) who,(h) by(h) means(h) of(h) di(f)verse(h) lan(j)guag(j)es,(j) (;) gath(h)ered(h) the(h) na(h)tions(h) in(h)to(h) the(h) u(h)ni(h)ty(h) of(h) faith,(h) al(h)le(i)lu(g)ia.(g) (::)} \grechangedim{maxbaroffsettextleft}{0.6 cm}{scalable} \end{keep}
+\bookletend
+\end{document}

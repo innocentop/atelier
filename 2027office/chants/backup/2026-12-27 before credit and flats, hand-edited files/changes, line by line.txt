@@ -1,0 +1,365 @@
+=== an--iste_puer--dominican--id_4837--euouae.gabc
++occasion:Sancti iohannis baptiste;
++commentary:Lc 1:15, 66;
++manuscript:Rome, SS XIV L1, fol. 291v; London, BL Add. 23935, fol. 335r; Salamanca, SAL.-CL.01, fol. 60r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 828;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 828;
+-transcriber:Andrew Hinkley;
+-(c4) I(c)ste(d) pu(ixdh!iv)er(h) *() 
+-ma(h)gnus(gf) co(g)ram(hf) Dó(g)mi(fe)no:(d) (;) nam(d) et(g) ma(g)nus(f) e(g)ius(fe) cum(d) i(fe)pso(cd) est.(d) (::) (hr g) †(;3) (hr ixi g h) *(;) (hr g f d::)
++(c4) I(c)ste(d) pu(iXdh!iv)er(h) *() 
++ma(h)gnus(gf) co(g)ram(hf) Dó(g)mi(fe)no:(d) (;) nam(d) et(g) ma(g)nus(f) e(g)ius(fe) cum(d) i(fe)pso(cd) est.(d) (::) (hr g) †(;3) (hr iXi g h) *(;) (hr g f d::)
+=== an--si_offers--dominican--id_6761--euouae.gabc
++occasion:Dominica sexta post festum trinitatis;
++commentary:Mt 5:23–24;
++manuscript:Rome, SS XIV L1, fol. 270v; London, BL Add. 23935, fol. 308r; Salamanca, SAL.-CL.01, fol. 40v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 586;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 586;
+-transcriber:Andrew Hinkley;
+-mu(d)nus(f) tu(fvED)um(d) (,1) an(dV>)te(d) al(fV>)tá(d!efd)re,(d) (;) et(dc) re(f)cor(g)dá(h)tus(g) fú(f)e(ghg)ris(ixhih) (;) qui(f)a(g) fra(h)ter(gf) tu(g)us(d) (,1) ha(g)bet(f) á(f)li(fe)quid(d) ad(dc)vér(d)sum(efe) te:(d) (:) 
+-re(ixhi)lín(h)que(g) i(h)bi(g) mu(h)nus(j) tu(iyjvIH)um(h) (,3) an(hg)te(h) al(jV>)tá(hih)re,(h) (:) 
++mu(d)nus(f) tu(fvED)um(d) (,1) an(dV>)te(d) al(fV>)tá(d!efd)re,(d) (;) et(dc) re(f)cor(g)dá(h)tus(g) fú(f)e(ghg)ris(iXhih) (;) qui(f)a(g) fra(h)ter(gf) tu(g)us(d) (,1) ha(g)bet(f) á(f)li(fe)quid(d) ad(dc)vér(d)sum(efe) te:(d) (:) 
++re(iXhi)lín(h)que(g) i(h)bi(g) mu(h)nus(j) tu(iYjvIH)um(h) (,3) an(hg)te(h) al(jV>)tá(hih)re,(h) (:) 
+=== an--post_triduum--dominican--id_4852--euouae.gabc
++commentary:Lc 2:46;
++book:Antiphonarium O.P. (Gillet), 1933, p. 383;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 383;
+-transcriber:Andrew Hinkley;
+=== an--caput_draconis--dominican--id_6321.gabc
++occasion:In octava epyphanie;
++manuscript:Rome, SS XIV L1, fol. 239v; London, BL Add. 23935, fol. 265v; Salamanca, SAL.-CL.01, fol. 10v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 386;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 386;
+-transcriber:Andrew Hinkley;
+=== an--descendit_iesus_ii--dominican--id_4798--euouae.gabc
++commentary:Lc 2:51;
++book:Antiphonarium O.P. (Gillet), 1933, p. 380;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 380;
+-transcriber:Andrew Hinkley;
+=== an--domine_ut_video--dominican--id_5225--euouae.gabc
++occasion:Feria sexta hebdomade tertie quadragesime;
++commentary:Io 4:19–20;
++manuscript:Rome, SS XIV L1, fol. 250v; London, BL Add. 23935, fol. 281r; Salamanca, SAL.-CL.01, fol. 21r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 439;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 439;
+-transcriber:Andrew Hinkley;
+=== an--magnum_haereditatis--dominican--id_5421--euouae.gabc
++occasion:In circumcisione domini;
++manuscript:Rome, SS XIV L1, fols. 238r–238v; London, BL Add. 23935, fol. 263v; Salamanca, SAL.-CL.01, fol. 9r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 356;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 356;
+-transcriber:Andrew Hinkley;
+=== an--domine_si_fuisses--dominican--id_5096--euouae.gabc
++occasion:Feria sexta hebdomade quarte quadragesime;
++commentary:Io 11:32, 39, 17;
++manuscript:Rome, SS XIV L1, fol. 251v; London, BL Add. 23935, fol. 282v; Salamanca, SAL.-CL.01, fol. 22r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 449;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 449;
+-transcriber:Andrew Hinkley;
+=== an--ille_homo--dominican--id_4805--euouae.gabc
++occasion:Feria quarta hebdomade quarte quadragesime;
++commentary:Io 9:11, 6, 25;
++manuscript:Rome, SS XIV L1, fol. 251v; London, BL Add. 23935, fol. 282v; Salamanca, SAL.-CL.01, fol. 22r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 447;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 447;
+-transcriber:Andrew Hinkley;
+=== an--vobis_datum_est_nosse_mysterium--dominican--id_6126--euouae.gabc
++occasion:Dominica in sexagesima;
++commentary:Lc 8:10;
++manuscript:Rome, SS XIV L1, fol. 245r; London, BL Add. 23935, fol. 273v; Salamanca, SAL.-CL.01, fol. 15v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 404;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 404;
+-transcriber:Andrew Hinkley;
+=== an--convocatis--dominican--id_7097--euouae.gabc
++occasion:Feria quinta infra octavam pentecostes;
++commentary:Lc 9:1–2;
++manuscript:Rome, SS XIV L1, fol. 264v; London, BL Add. 23935, fol. 300r; Salamanca, SAL.-CL.01, fol. 34v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 527;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 527;
+-transcriber:Andrew Hinkley;
+-Ie(d)sus(e) du(f)ó(g)de(f)cim(g) A(ghg)pó(fe)sto(de)lis,(e) (;) de(ixdh!iv)dit(h) il(gh)lis(h) vir(gf~)tú(gh)tem(h) et(gf~) po(g)te(ghg)stá(e!fg)tem(g) (;) su(g)per(g) óm(g)ni(fd)a(e) dæ(fg)mo(fe)ni(de)a,(e) (;) et(efEDd) ut(c) lan(d)guó(ef)res(g) cu(de)rá(e)rent:(e) (:) 
++Ie(d)sus(e) du(f)ó(g)de(f)cim(g) A(ghg)pó(fe)sto(de)lis,(e) (;) de(iXdh!iv)dit(h) il(gh)lis(h) vir(gf~)tú(gh)tem(h) et(gf~) po(g)te(ghg)stá(e!fg)tem(g) (;) su(g)per(g) óm(g)ni(fd)a(e) dæ(fg)mo(fe)ni(de)a,(e) (;) et(efEDd) ut(c) lan(d)guó(ef)res(g) cu(de)rá(e)rent:(e) (:) 
+=== an--accepit_autem--dominican--id_5661--euouae.gabc
++occasion:Dominica sextadecima post festum trinitatis;
++commentary:Lc 7:16;
++manuscript:Rome, SS XIV L1, fol. 271v; London, BL Add. 23935, fol. 309r; Salamanca, SAL.-CL.01, fol. 41v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 596;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 596;
+-transcriber:Andrew Hinkley;
+=== rb--redime_me--dominican--id_5690.gabc
++occasion:Feria secunda per annum;
++manuscript:Rome, SS XIV L1, fol. 241v; London, BL Add. 23935, fol. 268r; Salamanca, SAL.-CL.01, fol. 12r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 161;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 161;
+-transcriber:Andrew Hinkley;
+-<sp>V/</sp>. Pes(h) e(ixhi)nim(h) me(h)us(g) (,3) ste(h)tit(g) in(f) vi(g)a(h) re(fg)cta:(f) (;) in(f) ec(f)clé(g)si(f)is(f) be(f)ne(f)dí(f)cam(g) te,(fe) Dó(f)mi(g)ne.(ghg) (::) 
++<sp>V/</sp>. Pes(h) e(iXhi)nim(h) me(h)us(g) (,3) ste(h)tit(g) in(f) vi(g)a(h) re(fg)cta:(f) (;) in(f) ec(f)clé(g)si(f)is(f) be(f)ne(f)dí(f)cam(g) te,(fe) Dó(f)mi(g)ne.(ghg) (::) 
+-<sp>V/</sp>. Gló(ixhi)ri(h)a(h) Pa(h)tri,(h) et(h) Fí(gh)li(g)o,(g) (;) et(g) Spi(g)rí(gh)tu(g)i(f) San(gV>)cto.(gh) (::) 
++<sp>V/</sp>. Gló(iXhi)ri(h)a(h) Pa(h)tri,(h) et(h) Fí(gh)li(g)o,(g) (;) et(g) Spi(g)rí(gh)tu(g)i(f) San(gV>)cto.(gh) (::) 
+=== an--erunt_prava--dominican--id_6322--euouae.gabc
++occasion:Dominica quarta in adventu domini;
++commentary:Is 40:4;
++manuscript:Rome, SS XIV L1, fol. 234v; London, BL Add. 23935, fol. 257v; Salamanca, SAL.-CL.01, fol. 5v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 326;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 326;
+-transcriber:Andrew Hinkley;
+-(c4) E[The crooked shall become straight,](c)runt(d) pra(ixdh!iv)va(h) *() 
++(c4) E[The crooked shall become straight,](c)runt(d) pra(iXdh!iv)va(h) *() 
+- (hr g) †(;3) (hr ixi g h) *(;) (hr g f d::)
++ (hr g) †(;3) (hr iXi g h) *(;) (hr g f d::)
+=== an--qui_maior--dominican--id_5521--euouae.gabc
++occasion:Feria tertia hebdomade secunde quadragesime;
++commentary:Mt 23:11, 12;
++manuscript:Rome, SS XIV L1, fol. 248v; London, BL Add. 23935, fol. 278v; Salamanca, SAL.-CL.01, fol. 19v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 428;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 428;
+-transcriber:Andrew Hinkley;
+=== an--ego_sum_ostium--dominican--id_6385--euouae.gabc
++occasion:Feria tertia infra octavam pentecostes;
++commentary:Io 10:9;
++manuscript:Rome, SS XIV L1, fol. 264r; London, BL Add. 23935, fol. 299v; Salamanca, SAL.-CL.01, fol. 34r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 525;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 525;
+-transcriber:Andrew Hinkley;
+=== an--te_deum_patrem--dominican--id_6122--euouae.gabc
++occasion:In festo sancte trinitatis;
++manuscript:Rome, SS XIV L1, fol. 265v; London, BL Add. 23935, fol. 301v; Salamanca, SAL.-CL.01, fol. 35v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 538;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 538;
+-transcriber:Andrew Hinkley;
+-to(e)to(f) cor(gf)de(e) et(fg) o(f)re(ed) con(c)fi(df)té(efe)mur,(d) (;) lau(d!fh)dá(hvGFg)mus,(fe) (;) at(ixdh!iv)que(h) be(h)ne(gf)dí(gh)ci(gvFE)mus:(e) (;) ti(fe)bi(de) gló(e)ri(dc)a(c) (,1) in(eg/hg) sǽ(fe)cu(de)la.(e) (::)
++to(e)to(f) cor(gf)de(e) et(fg) o(f)re(ed) con(c)fi(df)té(efe)mur,(d) (;) lau(d!fh)dá(hvGFg)mus,(fe) (;) at(iXdh!iv)que(h) be(h)ne(gf)dí(gh)ci(gvFE)mus:(e) (;) ti(fe)bi(de) gló(e)ri(dc)a(c) (,1) in(eg/hg) sǽ(fe)cu(de)la.(e) (::)
+=== an--cum_venerit_paraclitus--dominican--id_5382--euouae.gabc
++occasion:Dominica infra octavas ascensionis;
++commentary:Io 15:26;
++manuscript:Rome, SS XIV L1, fol. 262v; London, BL Add. 23935, fol. 298r; Salamanca, SAL.-CL.01, fol. 32v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 512;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 512;
+-transcriber:Andrew Hinkley;
+=== an--magnum_mysterium--dominican--id_5533.gabc
++occasion:In octava epyphanie;
++manuscript:Rome, SS XIV L1, fol. 240r; London, BL Add. 23935, fol. 265v; Salamanca, SAL.-CL.01, fol. 10v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 386;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 386;
+-transcriber:Andrew Hinkley;
+=== an--hodie_completi_sunt--dominican--id_7113--euouae.gabc
++occasion:In die pentecostes;
++commentary:Mc 16:16 [Qui crediderit ...];
++manuscript:Rome, SS XIV L1, fol. 263v; London, BL Add. 23935, fol. 299r; Salamanca, SAL.-CL.01, fol. 33v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 523;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 523;
+-transcriber:Andrew Hinkley;
+-hó(ixdh!iv)di(hg)e(gh) (,3) Spí(h)ri(hg)tus(gf) San(gi>)ctus(hih) (;) in(d) i(f)gne(d) di(d)scí(dg)pu(f)lis(fe) ap(d)pá(fe)ru(dc)it:(c) (;) et(cd) trí(dc)bu(d)ens(ef) e(dc)is(c) (,1) cha(e)rí(fgf)sma(ed)tum(efe) do(d)na:(d) (:) 
+-mi(ixdh!iv)sit(h) e(hg)os(gh) (,3) in(h) u(h)ni(hg)vér(h)sum(ji) %%this should be natural
++hó(iXdh!iv)di(hg)e(gh) (,3) Spí(h)ri(hg)tus(gf) San(iYgi>)ctus(hih) (;) in(d) i(f)gne(d) di(d)scí(dg)pu(f)lis(fe) ap(d)pá(fe)ru(dc)it:(c) (;) et(cd) trí(dc)bu(d)ens(ef) e(dc)is(c) (,1) cha(e)rí(fgf)sma(ed)tum(efe) do(d)na:(d) (:) 
++mi(iXdh!iv)sit(h) e(hg)os(gh) (,3) in(h) u(h)ni(hg)vér(h)sum(iYji) %%this should be natural
+-Qui(fe) cre(d)dí(e)de(f)rit,(ixghg/hih) (;) et(hg) bap(e)ti(gh)zá(fe)tus(d) fú(fe)e(dc)rit,(c) (;) sal(cd)vus(fgFE) e(ghg)rit,(fvEDC) (,1) al(eg)le(efe)lú(d)ia.(d) (::)
++Qui(fe) cre(d)dí(e)de(f)rit,(iXghg/iXhih) (;) et(hg) bap(e)ti(gh)zá(fe)tus(d) fú(fe)e(dc)rit,(c) (;) sal(cd)vus(fgFE) e(ghg)rit,(fvEDC) (,1) al(eg)le(efe)lú(d)ia.(d) (::)
+=== an--apud_dominum--dominican--id_6821.gabc
++occasion:In natali domini;
++commentary:Ps 129:7;
++manuscript:Rome, SS XIV L1, fol. 237r; London, BL Add. 23935, fol. 261v; Salamanca, SAL.-CL.01, fol. 8r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 345;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 345;
+-transcriber:Andrew Hinkley;
+-mi(hi)se(j)ri(h)cór(i)di(i)a:(i) (;) et(gi) co(g)pi(h)ó(fe)sa(fe) (,1) a(d)pud(e) e(gxfg)um(h) re(hg)démp(f)ti(f)o.(f) (::) (ir h) †(;3) (ir h j i) *(;) (ir j h f::)
++mi(hi)se(j)ri(h)cór(i)di(i)a:(i) (;) et(gi) co(g)pi(h)ó(fe)sa(fe) (,1) a(d)pud(e) e(gXfg)um(h) re(gXhg)démp(f)ti(f)o.(f) (::) (ir h) †(;3) (ir h j i) *(;) (ir j h f::)
+=== an--angelus_autem_domini--dominican--id_6988--euouae.gabc
++occasion:In die pasche;
++commentary:Mt 28:2;
++manuscript:Rome, SS XIV L1, fol. 258r; London, BL Add. 23935, fols. 291r–291v; Salamanca, SAL.-CL.01, fol. 28r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 483;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 483;
+-transcriber:Andrew Hinkley;
+=== an--rubum_quem_viderat--dominican--id_6282--euouae.gabc
++occasion:In circumcisione domini;
++manuscript:Rome, SS XIV L1, fol. 238r; London, BL Add. 23935, fol. 263r; Salamanca, SAL.-CL.01, fol. 9r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 353;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 353;
+-transcriber:Andrew Hinkley;
+-Mó(gvFDef)y(f)ses(f) in(e)com(f)bú(g)stum,[/](g) (;) con[we acknowledge the preservation of your praiseworthy virginity:](g)ser(g)vá(g)tam(f) a(g)gnó(h)vi(gh)mus(e) (;) tu(dh)am(h) lau(hV>)dá(ixhi)bi(hg)lem(g) vir(gV>)gi(g)ni(gf)tá(e)tem:[/](ef) (:) 
++Mó(gvFDef)y(f)ses(f) in(e)com(f)bú(g)stum,[/](g) (;) con[we acknowledge the preservation of your praiseworthy virginity:](g)ser(g)vá(g)tam(f) a(g)gnó(h)vi(gh)mus(e) (;) tu(dh)am(h) lau(hV>)dá(iXhi)bi(hg)lem(g) vir(gV>)gi(g)ni(gf)tá(e)tem:[/](ef) (:) 
+=== rb--inclina_cor_meum--dominican--id_7105.gabc
++occasion:Dominica prima post octavas epyphanie;
++commentary:Ps 118:36–37;
++manuscript:Rome, SS XIV L1, fol. 240v; London, BL Add. 23935, fol. 267r; Salamanca, SAL.-CL.01, fol. 11v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 44;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 44;
+-transcriber:Andrew Hinkley;
+=== an--si_iniquitates--dominican--euouae.gabc
++occasion:In officio defunctorum;
++commentary:Ps 129:3;
++manuscript:Rome, SS XIV L1, fol. 306v; London, BL Add. 23935, fol. 355r; Salamanca, SAL.-CL.01, fol. 74v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 1014;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 1014;
+-transcriber:Andrew Hinkley;
+=== rb--redemisti_nos_lent.gabc
++commentary:Ap 5:9;
++book:Antiphonarium O.P. (Gillet), 1933, p. 161;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 161;
+-transcriber:Andrew Hinkley;
+-<sp>V/</sp>. Ex(ixhi) om(h)ni(h) tri(h)bu,(h) et(h) lin(gh)gua,(g) (;) et(g) pó(g)pu(g)lo,(g) et(g) na(g)ti(f)ó(gh)ne.(hg) (::)
++<sp>V/</sp>. Ex(iXhi) om(h)ni(h) tri(h)bu,(h) et(h) lin(gh)gua,(g) (;) et(g) pó(g)pu(g)lo,(g) et(g) na(g)ti(f)ó(gh)ne.(hg) (::)
+-<sp>V/</sp>. Gló(ixhi)ri(h)a(h) Pa(h)tri,(h) et(h) Fí(gh)li(g)o,(g) (;) et(g) Spi(g)rí(gh)tu(g)i(f) San(gV>)cto.(gh) (::) 
++<sp>V/</sp>. Gló(iXhi)ri(h)a(h) Pa(h)tri,(h) et(h) Fí(gh)li(g)o,(g) (;) et(g) Spi(g)rí(gh)tu(g)i(f) San(gV>)cto.(gh) (::) 
+=== an--amen_dico_quia_non--dominican--id_4893--euouae.gabc
++commentary:Lc 21:32–33;
++book:Antiphonarium O.P. (Gillet), 1933, p. 605;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 605;
+-transcriber:Andrew Hinkley;
+-Cæ(f!gh)lum(ixhg/hiHG) (,4) et(f) ter(ef)ra(g) tran(fe~)sí(de)bunt,(dc) (;) ver(d)ba(d) au(c)tem(df) me(ffg)a(f) (,4) non(f) tran(f)sí(f)bunt,(ef) di(g)cit(fe) Dó(d)mi(d)nus.(d) (::)
++Cæ(f!gh)lum(iXhg/iXhiHG) (,4) et(f) ter(ef)ra(g) tran(fe~)sí(de)bunt,(dc) (;) ver(d)ba(d) au(c)tem(df) me(ffg)a(f) (,4) non(f) tran(f)sí(f)bunt,(ef) di(g)cit(fe) Dó(d)mi(d)nus.(d) (::)
+=== an--qui_vult_venire--dominican--id_5543--euouae.gabc
++occasion:In communi unius martyris extra tempus paschale;
++commentary:Mt 16:24;
++manuscript:Rome, SS XIV L1, fol. 313r; London, BL Add. 23935, fol. 363v; Salamanca, SAL.-CL.01, fol. 81r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 53*;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 53*;
+-transcriber:Andrew Hinkley;
+-post(f!gh) me,(hg) (,3) áb(ixih)ne(g)get(g) se(g)me(g)tí(fh)psum,(g) (;) et(g) tol(g)lat(g) cru(e)cem(g) su(hg)am,(fg) (,4) et(e) se(c)quá(eg)tur(ef) me.(d) (::) <i>T.P.</i> me,(dc) al(d)le(efe)lú(d)ia.(d) (::)
++post(f!gh) me,(hg) (,3) áb(iXih)ne(g)get(g) se(g)me(g)tí(fh)psum,(g) (;) et(g) tol(g)lat(g) cru(e)cem(g) su(hg)am,(fg) (,4) et(e) se(c)quá(eg)tur(ef) me.(d) (::) <i>T.P.</i> me,(dc) al(d)le(efe)lú(d)ia.(d) (::)
+=== an--alias_oves_habeo--dominican--id_6496.gabc
++occasion:Dominica prima post octavas pasche;
++commentary:Io 10:16;
++manuscript:Rome, SS XIV L1, fol. 261r; London, BL Add. 23935, fol. 295v; Salamanca, SAL.-CL.01, fol. 31r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 495;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 495;
+-transcriber:Andrew Hinkley;
+-et(hi) il(j)las(i) o(ih)pór(gV>)tet(g) me(f) ad(f)dú(f)ce(exdeDCd)re,(dc) (;) et(f) vo(f)cem(g) me(h)am(g) áu(f)di(ef)ent,(f) (:) 
+-et(hjIHGF) fi(g)et(h) u(gf)num(f) o(fd)ví(exevDC)le,(c) (;) et(fg/hig) u(h)nus(g) pa(f)stor,(fg) al(h)le(g)lú(f)ia.(f) (::)
++et(hi) il(j)las(i) o(ih)pór(gV>)tet(g) me(f) ad(f)dú(f)ce(eXdeDCd)re,(dc) (;) et(f) vo(f)cem(g) me(h)am(g) áu(f)di(eYef)ent,(f) (:) 
++et(hjIHGF) fi(g)et(h) u(gf)num(f) o(fd)ví(eXevDC)le,(c) (;) et(fg/hig) u(h)nus(g) pa(f)stor,(fg) al(h)le(g)lú(f)ia.(f) (::)
+=== an--nonne_decem--dominican--id_6328--euouae.gabc
++occasion:Dominica quartadecima post festum trinitatis;
++commentary:Lc 17:17, 18, 19;
++manuscript:Rome, SS XIV L1, fol. 271r; London, BL Add. 23935, fol. 309r; Salamanca, SAL.-CL.01, fols. 41r–41v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 594;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 594;
+-transcriber:Andrew Hinkley;
+=== an--responsum_accepit--dominican--id_7146--mode_7.gabc
++occasion:In purificatione beate marie;
++commentary:Lc 2:26;
++manuscript:Rome, SS XIV L1, fol. 284r; London, BL Add. 23935, fol. 325v; Salamanca, SAL.-CL.01, fol. 53v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 695;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 695;
+-transcriber:Andrew Hinkley;
+=== an--obtulerunt_pro_eo--dominican--id_6302--euouae.gabc
++occasion:In purificatione beate marie;
++commentary:cf. Lc 2:24;
++manuscript:Rome, SS XIV L1, fol. 284r; London, BL Add. 23935, fol. 325v; Salamanca, SAL.-CL.01, fol. 53v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 696;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 696;
+-transcriber:Andrew Hinkley;
+=== an--si_iniquitates--dominican.gabc
++book:Antiphonarium O.P. (Gillet), 1933, p. 1014;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 1014;
+-transcriber:Andrew Hinkley;
+=== an--repleti_sunt--dominican--id_5332--euouae.gabc
++occasion:In die pentecostes;
++commentary:Act 2:4;
++manuscript:Rome, SS XIV L1, fol. 263v; London, BL Add. 23935, fol. 298v; Salamanca, SAL.-CL.01, fol. 33v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 518;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 518;
+-transcriber:Andrew Hinkley;
+=== an--oves_meae--dominican--id_6644--euouae.gabc
++occasion:Feria quarta de passione;
++commentary:Io 10:27;
++manuscript:Rome, SS XIV L1, fol. 253r; London, BL Add. 23935, fol. 284v; Salamanca, SAL.-CL.01, fol. 23r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 456;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 456;
+-transcriber:Andrew Hinkley;
+=== an--serve_nequam--dominican--id_5557--euouae.gabc
++occasion:Dominica vicesima secunda post festum trinitatis;
++commentary:Mt 18:32–33;
++manuscript:Rome, SS XIV L1, fol. 271v; London, BL Add. 23935, fol. 309v; Salamanca, SAL.-CL.01, fol. 42r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 601;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 601;
+-transcriber:Andrew Hinkley;
+=== an--nos_autem_gloriari--dominican--id_7037.gabc
++occasion:In exaltatione sancte crucis;
++commentary:cf. Gal 6:14;
++manuscript:Rome, SS XIV L1, fol. 304r; London, BL Add. 23935, fol. 351v; Salamanca, SAL.-CL.01, fol. 72r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 803;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 803;
+-transcriber:Andrew Hinkley;
+=== an--quodcumque--dominican--id_5245--euouae.gabc
++occasion:In cathedra sancti petri;
++commentary:Mt 16:19; Io 21:15;
++manuscript:Rome, SS XIV L1, fol. 285v; London, BL Add. 23935, fol. 327v; Salamanca, SAL.-CL.01, fol. 55r;
++book:Antiphonarium O.P. (Gillet), 1933, p. 666;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 666;
+-transcriber:Andrew Hinkley;
+=== an--dabit_illi--dominican--id_7024--euouae.gabc
++commentary:Lc 1:32–33;
++book:Antiphonarium O.P. (Gillet), 1933, p. 998;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 998;
+-transcriber:Andrew Hinkley;
+-Dó(dc)mi(f)nus(g) De(f!gh)us(h) (,6) se(ixih)dem(g) Da(ef)vid,(g) pa(g)tris(d) e(d)ius:(c) (;) et(c) re(d)gná(f)bit(fe) in(g) do(hg)mo(f) Ia(f)cob(ef) in(g) æ(fe)tér(df)num,(fc) (;) et(cd) re(f)gni(f) e(fg)ius(f) non(fe) e(g)rit(f) fi(fe)nis,(dc) al(d)le(efe)lú(d)ia.(d) (::)
++Dó(dc)mi(f)nus(g) De(f!gh)us(h) (,6) se(iXih)dem(g) Da(ef)vid,(g) pa(g)tris(d) e(d)ius:(c) (;) et(c) re(d)gná(f)bit(fe) in(g) do(hg)mo(f) Ia(f)cob(ef) in(g) æ(fe)tér(df)num,(fc) (;) et(cd) re(f)gni(f) e(fg)ius(f) non(fe) e(g)rit(f) fi(fe)nis,(dc) al(d)le(efe)lú(d)ia.(d) (::)
+=== an--beati_pacifici--dominican--id_5147--euouae.gabc
++occasion:In communi unius vel plurimorum apostolorum extra tempus paschale;
++commentary:Mt 5:9, 8;
++manuscript:Rome, SS XIV L1, fol. 311v; London, BL Add. 23935, fol. 362r; Salamanca, SAL.-CL.01, fol. 79v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 35*;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 35*;
+-transcriber:Andrew Hinkley;
+-pa(g)cí(f)fi(gh)ci,(h) (,3) be(hg)á(ixi)ti(h) mun(g)do(g) cor(fh)de:(g) (;) quó(g)ni(e)am(g) i(hg)psi(fg) (,4) De(ec)um(eg) vi(fe)dé(d)bunt.(d) (::)
++pa(g)cí(f)fi(gh)ci,(h) (,3) be(hg)á(iXi)ti(h) mun(g)do(g) cor(fh)de:(g) (;) quó(g)ni(e)am(g) i(hg)psi(fg) (,4) De(ec)um(eg) vi(fe)dé(d)bunt.(d) (::)
+=== an--hodie_beata_virgo--dominican--id_5416--euouae.gabc
++occasion:In purificatione beate marie;
++commentary:Lc 2:28 [accepit eum ...];
++manuscript:Rome, SS XIV L1, fol. 284v; London, BL Add. 23935, fol. 326r; Salamanca, SAL.-CL.01, fol. 53v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 698;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 698;
+-transcriber:Andrew Hinkley;
+=== an--vim_virtutis--dominican--id_6036--euouae.gabc
++occasion:Dominica tertia in quadragesima;
++commentary:cf. Sap 16:22, 23; 19:6;
++manuscript:Rome, SS XIV L1, fol. 250r; London, BL Add. 23935, fol. 280r; Salamanca, SAL.-CL.01, fol. 20v;
++book:Antiphonarium O.P. (Gillet), 1933, p. 434;
++transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+-book:Antiphonarium O.P. (Gillet), 1933, p. 434;
+-transcriber:Andrew Hinkley;
+-vir(h)tú(hj)tis(h) su(h)æ(ixhg/hiHGg) (,4) o(fg)blí(h)tus(g) est(fe) i(g)gnis:(df) (;) ut(f) pú(f)e(e)ri(d) tu(fg)i(g) (,4) li(g)be(c)ra(d)rén(ef)tur(g) il(fe)lǽ(d)si.(d) (::)
++vir(h)tú(hj)tis(h) su(h)æ(iXhg/iXhiHGg) (,4) o(fg)blí(h)tus(g) est(fe) i(g)gnis:(df) (;) ut(f) pú(f)e(e)ri(d) tu(fg)i(g) (,4) li(g)be(c)ra(d)rén(ef)tur(g) il(fe)lǽ(d)si.(d) (::)

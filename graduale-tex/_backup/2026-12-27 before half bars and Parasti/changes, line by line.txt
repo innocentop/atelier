@@ -1,0 +1,15 @@
+=== tr--domine_audivi--dominican--id_5694.gabc
+-et(e) lau(gh)dis(f) e(fef/hi)ius(hgi) (;) (kXjkiih) *(:) 
++et(e) lau(gh)dis(f) e(fef/hi)ius(hgi) (;) (kXjkiih) *(;) 
+=== tr--eripe_me--dominican--id_7143.gabc
+-et(e) ha(e)bi(e)tá(gh)bunt(f) re(fef//hi)cti(hgi) (,5) (kXjkiih) *(:) 
++et(e) ha(e)bi(e)tá(gh)bunt(f) re(fef//hi)cti(hgi) (,5) (kXjkiih) *(;) 
+=== tr--quasi_stella--dominican--id_7081.gabc
+-<sp>V/</sp>. Qua(i)si(jvIHi) vas(hvGFE) au(feed~)ri(d) (,1) só(f!hih//kvJI)li(h)dum,(i) (;) or(i)ná(j!kl)tum(kvJI) om(hh)ni(i) lá(jkJI)pi(h)de(i) *(:) 
++<sp>V/</sp>. Qua(i)si(jvIHi) vas(hvGFE) au(feed~)ri(d) (,1) só(f!hih//kvJI)li(h)dum,(i) (;) or(i)ná(j!kl)tum(kvJI) om(hh)ni(i) lá(jkJI)pi(h)de(i) *(;) 
+=== tr--saepe_expugnaverunt--dominican--id_5139.gabc
+-Dó(f)mi(g)nus(h) iu(j)stus(igh) (,3) con(gfg//hjij)cí(jhj)det(jjvIH//ivHG/hg) *(:) 
++Dó(f)mi(g)nus(h) iu(j)stus(igh) (,3) con(gfg//hjij)cí(jhj)det(jjvIH//ivHG/hg) *(;) 
+=== tr--parasti--dominican--id_6025.gabc
+-vi(fe//hhv//efED)tæ(df/h) (,3) me(h)æ.(hghFE//eev/feede) (;) (ehhiHGF/fe//efED) (;) (fhGF//gffe) (::)
++vi(fe//hhv//efED)tæ(df/h) me(h)æ.(hghFE//eev/feede) (;) (ehhiHGF/fe//efED) (;) (fhGF//gffe) (::)

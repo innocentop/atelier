@@ -11,8 +11,8 @@ KEY,_=keys.table()
 def over(k,sh): KEY[k]=(sh,KEY[k][1],ACC[sh]-(1 if KEY[k][1] else 0))
 for k,sh in {'Melody 25':-5,'Melody 26':-5}.items(): over(k,sh)
 for k in list(KEY):
-    if 'doh' in k and '24' in k or 'doh' in k and re.search(r'\b25\b',k): over(k,0)
-    if 'doh' in k and '87' in k: over(k,-5)
+    if k in('Melody 72','Melody 73'): over(k,0)   # Divine Office Hymnal 24 and 25, the Dies irae
+    if k=='Melody 75': over(k,-5)
 FD=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'fontdata.json'),encoding='utf-8')); hm=FD['widths']; em=FD['em']
 FS=10.5
 def plain(t):
@@ -185,7 +185,7 @@ MODES=[(12.4,9.0,13.0,3.5,False),(12.4,9.0,13.0,3.5,True),(11.7,6.5,13.0,3.5,Fal
 MODES.append((13.4,15.0,14.5,4.5,True))   # 16: generous, for the Dies irae
 BLOCK=lambda m:30 if m==16 else 16 if m%10<5 else 9   # between groups of verses
 # the last only to save a hymn from a third page
-FLOWING=('MELODY DOH 24','MELODY DOH 25')   # the Dies irae: always as continuous music, with generous spacing
+FLOWING=('MELODY 72','MELODY 73')   # the Dies irae: always as continuous music, with generous spacing
 def build(f,mel,avail1,avail,tail,avail1b=None,minp=1):
     """avail1: room on the first page; avail: on a following page; tail: height of the attribution.
        returns (pages, alts, mode) with pages = [[piece,...],...], piece = list of systems"""

@@ -1,6 +1,8 @@
+import functools
 """Organ accompaniments for the melodies of the Hymnal: two staves with one verse between them."""
 import json,re,math,os,sys,itertools
 A=json.load(open(sys.argv[1],encoding='utf-8')); FD=json.load(open(os.path.expanduser('~/mnt/2027office/modern-notation-builder/fontdata.json'),encoding='utf-8'))
+WORDS=False     # the printed accompaniments carry no words; the website's do
 FS=11; W=504.0; SP=4.7; NH=6.2; G1=.62*SP
 tw=lambda t:sum(FD['widths'].get(c,FD['space']) for c in t)/FD['em']*FS
 r1=lambda v:('%.1f'%v).rstrip('0').rstrip('.') if abs(v)>=.05 else '0'
@@ -36,10 +38,10 @@ def system(ns,ids,org,syl,key,number=None,full=True,measure=False):
         for e in tr: nw.add(e[0])
     prev=None; BX={}
     for j,i in enumerate(ids):
-        s,f,k,q,d,bar,rr,ep,sep,nl=ns[i]; fresh=prev is None or ns[prev][2]!=k; raw=re.sub(r'^(\s*)\d+\.\s*',r'\1',syl[k]).rstrip('-') if fresh and k<len(syl) else ''; w=raw.strip(); many=j+1<n0 and ns[ids[j+1]][2]==k; tl=NH/2+1 if many else tw(w)/2
+        s,f,k,q,d,bar,rr,ep,sep,nl=ns[i]; fresh=prev is None or ns[prev][2]!=k; raw=re.sub(r'^(\s*)\d+\.\s*',r'\1',syl[k]).rstrip('-') if WORDS and fresh and k<len(syl) else ''; w=raw.strip(); many=j+1<n0 and ns[ids[j+1]][2]==k; tl=NH/2+1 if many else tw(w)/2
         p,l,a=key(s,f); ac=None
         if st.get(l,0)!=a: ac=a; st[l]=a
-        if j: x+=(19 if fresh else 13.5)+(6 if ac is not None else 0)+(2 if any(e[0]==i for t in org[1:] for e in t) else 0)
+        if j: x+=((19 if fresh else 13.5) if WORDS else (16.5 if fresh else 11.8))+(6 if ac is not None else 0)+(2 if any(e[0]==i for t in org[1:] for e in t) else 0)
         if w:
             need=te+(4 if raw[:1].isspace() else 7)+tl
             if x<need: x=need
@@ -71,7 +73,7 @@ def system(ns,ids,org,syl,key,number=None,full=True,measure=False):
             if ch: hold.append((ch,e[0]<a0,e1>b0+1))
     low=min([h[0] for h in heads]+[q['p'] for q in V if q['v']==0]); ty=min(-8,low*SP/2-6)-9.5
     # the bass staff counts from its own lowest line: G2 lies twelve steps under the lowest line of the treble
-    hb=max([q['p']+12 for q in V if q['v']]+[8]); by=ty-9-max(4*SP,hb*SP/2+4); yb=lambda p:by+(p+12)*SP/2; y1=lambda p:p*SP/2
+    hb=max([q['p']+12 for q in V if q['v']]+[8]); by=ty-(9 if WORDS else 5)-max(4*SP,hb*SP/2+4); yb=lambda p:by+(p+12)*SP/2; y1=lambda p:p*SP/2
     o='\\K{%s}'%r1(width); top=4*SP+3
     for i in range(5): o+=rule(0,by+i*SP-.2,width,.4)
     o+=rule(-.4,by-.2,.6,4*SP-by+.4)+'\\T{3}{%s}{\\MG{clefs.F}}'%r1(by+3*SP)
@@ -129,7 +131,7 @@ def system(ns,ids,org,syl,key,number=None,full=True,measure=False):
         if not sp and pe is not None: o+='\\T{%s}{%s}{-}'%(r1((pe+xx-tw('-'))/2),r1(ty))
         o+='\\T{%s}{%s}{%s}'%(r1(xx),r1(ty),esc(w)); pe=xx+tw(w)
     last=ids[-1]
-    if last+1<len(ns) and ns[last+1][2]<len(syl) and ns[last+1][2]!=ns[last][2] and not syl[ns[last+1][2]][:1].isspace() and syl[ns[last][2]].strip(): o+='\\T{%s}{%s}{-}'%(r1(pe+1.2),r1(ty))
+    if WORDS and last+1<len(ns) and ns[last+1][2]<len(syl) and ns[last+1][2]!=ns[last][2] and not syl[ns[last+1][2]][:1].isspace() and syl[ns[last][2]].strip(): o+='\\T{%s}{%s}{-}'%(r1(pe+1.2),r1(ty))
     lb=min([yb(q['p']) for q in V if q['v']]+[by])-7
     return '\\Y{%s}{%s}{12}{%s}'%(r1(top+2),r1(-lb),o),top+2-lb
 def phrases(ns):
@@ -138,7 +140,26 @@ def phrases(ns):
         c.append(i)
         if x[9] or x[5]=='::': o.append(c); c=[]
     return o+([c] if c else [])
+def lines2(m):
+    # the same lines for both settings, with the same number of phrases in each where that can be done
+    from plan import plan
+    key=Key(m['sh'],m['key']); ns=m['mel']; ms=lambda ids:max(system(ns,ids,m['org'][w],m['syl'],key,measure=True) for w in(0,1)); P=[]
+    def add(ph):
+        if ms(ph)<=W: P.append(ph); return
+        best=None
+        for z in range(4,len(ph)-3):
+            a=ph[z-1];b=ph[z]
+            if ns[a][2]==ns[b][2]: continue
+            c=abs(z-len(ph)/2)-(6 if ns[a][5] else 0)
+            if best is None or c<best[0]: best=(c,z)
+        add(ph[:best[1]]); add(ph[best[1]:])
+    for ph in phrases(ns): add(ph)
+    ms2=functools.lru_cache(None)(lambda a,b:ms(sum(P[a:b],[])))
+    cc=plan([ns[p[-1]][5] for p in P],lambda a,b:ms2(a,b)<=W,lambda a,b:ms2(a,b)/W); L=[sum(P[a:b],[]) for a,b in zip(cc,cc[1:])]
+    m['_cc']=[b-a for a,b in zip(cc,cc[1:])]
+    return [(l,ms(l)>.5*W) for l in L]
 def setting(m,w):
+    if not WORDS: return [system(m['mel'],l,m['org'][w],m['syl'],Key(m['sh'],m['key']),full=f) for l,f in lines2(m)]
     key=Key(m['sh'],m['key']); ns=m['mel']; L=[]; cur=[]
     for ph in phrases(ns):
         if system(ns,ph,m['org'][w],m['syl'],key,measure=True)>W:     # a long phrase breaks at a bar or between words
@@ -157,6 +178,9 @@ def setting(m,w):
                 cur=p
     L.append(cur); am=m['am']; out=[]
     aw=system(am,list(range(len(am))),m['oam'][w],m['asyl'],key,measure=True); lw=system(ns,L[-1],m['org'][w],m['syl'],key,measure=True)
+    if not WORDS:     # in print one Amen serves both settings
+        for l in L: t=system(ns,l,m['org'][w],m['syl'],key,measure=True); out.append(system(ns,l,m['org'][w],m['syl'],key,full=t>.5*W))
+        return out
     if lw+aw-34<=W:   # the Amen on the last line
         n=len(ns); K=max(x[2] for x in ns)+1; sy=(m['syl']+['']*K)[:K]; ns2=ns+[[*x[:2],x[2]+K,*x[3:]] for x in am]; sy=sy+[' '+m['asyl'][0]]+m['asyl'][1:]
         og=[a+[[e[0]+n,*e[1:]] for e in b] for a,b in zip(m['org'][w],m['oam'][w])]
@@ -166,19 +190,41 @@ def setting(m,w):
         for l in L: t=system(ns,l,m['org'][w],m['syl'],key,measure=True); out.append(system(ns,l,m['org'][w],m['syl'],key,full=t>.5*W))
         out.append(system(am,list(range(len(am))),m['oam'][w],[m['asyl'][0]]+m['asyl'][1:],key,full=False))
     return out
-R=['','I','II','III','IV','V','VI','VII','VIII']; H=671.0; pages=[]; toc=[]
+R=['','I','II','III','IV','V','VI','VII','VIII']; H=671.0; pages=[]; toc=[]; SC=[]
+BOX=json.load(open(os.path.expanduser('~/mnt/2027office/backup/working/chref-box.json'))) if not WORDS else {}; CS=.78
 for m in A:
     inc=esc(re.sub(r' \(Melody \w+\)','',m['title'])) if m['title'] else ''; h0=m['hy'][0] if m['hy'] else None
     sub=(('\\textit{%s}'%inc if m['lang']=='la' else inc)+(', no.~%d'%h0[0] if h0 else '')) if inc else ''
-    head='{\\centering\\fontsize{21}{23}\\selectfont\\textsc{%s}\\par}\\vskip3pt{\\centering %s\\par}\\vskip2pt{\\centering\\small Mode~%s%s\\par}\\vskip12pt '%(m['name'].replace('Melody DOH','Divine Office Hymnal, Melody'),sub or '\\strut',R[m['mode']],', '+m['meter'] if m['meter'] else '')
-    S=[setting(m,0)]; hh=62; pg=[]
-    one=lambda g:hh+sum(x[1] for x in S[0])+g*(len(S[0])-1)
-    put=lambda w,L,g:('\\vskip%.1fpt '%g).join(S[w][q][0] for q in L)
-    g=next((g for g in(20,16,13,11,9,7,5,3,1.5) if one(g)<=698),None)
-    if g: pg=[head+put(0,range(len(S[0])),g)]
+    # the heading on the left, the melody in chant notation on the right
+    bx=BOX[m['name']]; CS=max(.5,min(272/bx[5],135/bx[6])); cw=bx[5]*CS; ch=bx[6]*CS; lw=504-cw-18; nm=m['name']; rag='\\raggedright\\hyphenpenalty=10000 '
+    big=21; lines=lambda t,k:max(1,math.ceil(tw(re.sub(r'\\\\\w+|[{}~]',' ',t))*k/(lw*.93))) if t else 0
+    hl=(big+2)+2+12+(15 if m.get('src') else 0)
+    head='\\hbox to 504pt{\\vtop{\\vskip0pt\\hsize=%.1fpt\\parindent=0pt%s{\\fontsize{%d}{%d}\\selectfont\\textsc{%s}\\par}\\vskip3pt%s{\\small Mode~%s%s\\par}}\\hfil\\vtop{\\vskip0pt\\hbox{\\includegraphics[page=%d,trim=%.1fpt %.1fpt %.1fpt %.1fpt,clip,scale=%.4f]{chref.pdf}}}}\\vskip14pt '%(lw,rag,big,big+2,nm,'{Divine Office Hymnal, %s%s\\par}\\vskip2pt'%(m['src'],' (\\textit{Stabat mater})' if m['name']=='Melody 80' else '') if m.get('src') else '',R[m['mode']],', '+m['meter'] if m['meter'] else '',bx[0],bx[1]-1,bx[2]-1,bx[3]-1,bx[4]-1,CS)
+    hd=max(hl,ch+2)+16
+    hh=hd; pg=[]; g=None
+    lab=['Based on the Divine Office Hymnal, melody~%s'%m['doh'] if m.get('doh') else 'In the style of the Divine Office Hymnal','Simpler']
+    # both settings on one page: the staves shrink a little if they must
+    for sc,gs in((1,(18,16,13,11,9,7)),(.94,(11,9,7)),(.88,(11,9,7)),(.82,(11,9,7,5.5)),(.76,(11,9,7,5.5)),(.72,(9,7,5.5)),(.68,(9,7,5.5,4))):
+        W=504.0/sc; S=[[(t if sc==1 else '\\par\\nointerlineskip\\noindent\\scalebox{%.2f}{\\vbox{\\hsize=%.2fpt %s}}\\par '%(sc,W,t),h*sc) for t,h in setting(m,w)] for w in(0,1)]
+        AM=[(t if sc==1 else '\\par\\nointerlineskip\\noindent\\scalebox{%.2f}{\\vbox{\\hsize=%.2fpt %s}}\\par '%(sc,W,t),h*sc) for t,h in [system(m['am'],list(range(len(m['am']))),m['oam'][0],m['asyl'],Key(m['sh'],m['key']),full=False)]]
+        amen='\\vskip16pt {\\noindent\\textit{Amen}\\par}\\nobreak\\vskip5pt '+AM[0][0]; one=lambda g:hh+42+22+36+AM[0][1]+sum(x[1] for w in S for x in w)+g*(len(S[0])+len(S[1])-2)
+        g=next((g for g in gs if one(g)<=694),None)
+        if m['name'] in('Melody 71','Melody 72','Melody 76'): g=None   # two facing pages, larger notes; this also keeps 73 and 77 on facing pages
+        if g: break
+    if not g:
+        # each setting on a page of its own
+        wrap=lambda t:t if sc==1 else '\\par\\nointerlineskip\\noindent\\scalebox{%.2f}{\\vbox{\\hsize=%.2fpt %s}}\\par '%(sc,W,t)
+        for sc in(1,.94,.88,.82,.76,.72):
+            W=504.0/sc; S=[[(wrap(t),h*sc) for t,h in setting(m,w)] for w in(0,1)]; t,h=system(m['am'],list(range(len(m['am']))),m['oam'][0],m['asyl'],Key(m['sh'],m['key']),full=False)
+            S[1].append(('\\vskip10pt{\\noindent\\textit{Amen}\\par}\\nobreak\\vskip5pt '+wrap(t),h*sc+32))
+            if all(20+(hh if w==0 else 0)+sum(q[1] for q in S[w])+5*(len(S[w])-1)<=H for w in(0,1)): break
+        print('two pages at',sc,end=' ')
+    SC.append((m['name'],sc if g else 0)); print(m['name'].replace('Melody ',''),sc if g else 'pp',''.join(map(str,m['_cc'])),end=' | ')
+    put=lambda w,L,g:('{\\noindent\\textit{%s}\\par}\\nobreak\\vskip5pt '%lab[w] if L[0]==0 else '')+('\\vskip%.1fpt '%g).join(S[w][q][0] for q in L)
+    if g: pg=[head+put(0,range(len(S[0])),g)+'\\vskip22pt '+put(1,range(len(S[1])),g)+amen]
     else:
-        for w in(0,):      # over two pages or more, evenly divided
-            n=len(S[w]); hs=[x[1] for x in S[w]]; top=hh; need=lambda c,z,g:sum(hs[c:z])+g*(z-c-1)+(top if c==0 else 0)
+        for w in(0,1):      # over two pages or more, evenly divided
+            n=len(S[w]); hs=[x[1] for x in S[w]]; top=20+(hh if w==0 else 0); need=lambda c,z,g:sum(hs[c:z])+g*(z-c-1)+(top if c==0 else 0)
             for k in range(1,9):
                 best=None
                 for cuts in itertools.combinations(range(1,n),k-1):
@@ -188,20 +234,23 @@ for m in A:
             cc=best[1]
             for t in range(k):
                 c,z=cc[t],cc[t+1]; g=min(16,5+(H-need(c,z,5))/max(1,z-c-1)); pg.append((head if w==0 and t==0 else '')+put(w,range(c,z),g))
-    toc.append((m['name'],sub,len(pages)+1)); pages+=[(m['name'],p) for p in pg]
+    toc.append((m,len(pages)+1)); pages+=[(m['name'],p) for p in pg]
 src=open(os.path.expanduser('~/gen/mock/mnt_.tex'),encoding='utf-8').read(); i=src.index('%%%%%%%%%% Modern notation'); mac=src[i:src.index('\\begin{document}',i)]
 pre='''\\documentclass[11pt]{article}
 \\usepackage[letterpaper,left=54pt,right=54pt,top=40pt,bottom=46pt,headheight=0pt,headsep=0pt,footskip=26pt]{geometry}
-\\usepackage{luaotfload}\\usepackage{fontspec}
+\\usepackage{graphicx}\\usepackage{luaotfload}\\usepackage{fontspec}
 \\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It,BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
 \\usepackage[hidelinks]{hyperref}\\hypersetup{pdftitle={Organ Accompaniments for the Hymnal for the Divine Office}}
 \\setlength{\\parindent}{0pt}\\setlength{\\parskip}{0pt}\\raggedbottom
-'''+mac.replace('\\renewcommand{\\bottomtitlespace}{.07\\textheight}','').replace('to 324pt','to 504pt').replace('\\hsize=324pt','\\hsize=504pt').replace('\\fontsize{10.5}{#3}','\\fontsize{11}{#3}').replace('\\renewcommand{\\H}','\\renewcommand{\\H}')
+'''+mac.replace('\\renewcommand{\\bottomtitlespace}{.07\\textheight}','').replace('to 324pt','to \\hsize').replace('{\\rlap{','{\\rlap{').replace('\\hsize=324pt','\\hsize=504pt').replace('\\fontsize{10.5}{#3}','\\fontsize{11}{#3}').replace('\\renewcommand{\\H}','\\renewcommand{\\H}')
 pre=re.sub(r'\\newcommand\{\\HU\}.*?\\prevdepth=\\dimen0 \}\n','',pre,flags=re.S)
 b='\\begin{document}\\pagenumbering{roman}\\thispagestyle{empty}\\vspace*{150pt}{\\centering\\fontsize{30}{36}\\selectfont\\textsc{Organ Accompaniments}\\par\\vskip16pt\\Large for the\\par\\vskip12pt\\fontsize{24}{28}\\selectfont\\textsc{Hymnal for the Divine Office}\\par}\\vfill{\\small English translation of the hymns © International Commission on English in the Liturgy Corporation. All rights reserved.\\par}\\newpage\n'
 b+='{\\centering\\fontsize{21}{25}\\selectfont\\textsc{Contents}\\par}\\vskip12pt '
-rows=['\\hbox to 504pt{\\makebox[92pt][l]{%s}%s\\leaders\\hbox to 6pt{\\hss.\\hss}\\hfill \\hyperlink{p%d}{%d}}'%(a.replace('Melody DOH','DOH'),(c+' ') if c else '',p,p) for a,c,p in toc]
-for z in range(0,len(rows),44): b+='\\par '.join(rows[z:z+44])+'\\newpage\n'
+rows=['\\hbox to \\hsize{%s (%s) \\leaders\\hbox to 6pt{\\hss.\\hss}\\hfill \\hyperlink{p%d}{%d}}'%(m['name'],m['meter'],p,p) for m,p in toc]
+col=lambda q:'\\vtop{\\hsize=234pt\\parindent=0pt\\fontsize{11}{15}\\selectfont '+'\\par '.join(q)+'\\par}'
+z=(len(rows)+1)//2; b+='\\vskip8pt\\hbox to 504pt{'+col(rows[:z])+'\\hfil'+col(rows[z:])+'}\\newpage\n'
 b+='\\pagenumbering{arabic}\n'
 for k,(n,p) in enumerate(pages): b+='\\typeout{ACC %d %s}\\raisebox{0pt}[0pt][0pt]{\\hypertarget{p%d}{}}\\par\\nointerlineskip %s\\newpage\n'%(k+1,n,k+1,p)
 open('acc.tex','w',encoding='utf-8').write(pre+b+'\\end{document}'); json.dump([(n) for n,_ in pages],open('pages.json','w')); print(len(A),'melodies',len(pages),'pages')
+
+import collections; print('scale',collections.Counter(z for _,z in SC),[n for n,z in SC if z in(0,.76)])

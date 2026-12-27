@@ -1,9 +1,12 @@
 name:Iste puer;
 office-part:Antiphona;
-mode:1;
+occasion:Sancti iohannis baptiste;
+commentary:Lc 1:15, 66;
+manuscript:Rome, SS XIV L1, fol. 291v; London, BL Add. 23935, fol. 335r; Salamanca, SAL.-CL.01, fol. 60r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 828;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) I(c)ste(d) pu(ixdh!iv)er(h) *() 
-ma(h)gnus(gf) co(g)ram(hf) Dó(g)mi(fe)no:(d) (;) nam(d) et(g) ma(g)nus(f) e(g)ius(fe) cum(d) i(fe)pso(cd) est.(d) (::) (hr g) †(;3) (hr ixi g h) *(;) (hr g f d::)
+(c4) I(c)ste(d) pu(iXdh!iv)er(h) *() 
+ma(h)gnus(gf) co(g)ram(hf) Dó(g)mi(fe)no:(d) (;) nam(d) et(g) ma(g)nus(f) e(g)ius(fe) cum(d) i(fe)pso(cd) est.(d) (::) (hr g) †(;3) (hr iXi g h) *(;) (hr g f d::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(gvFED)</eu> (::)

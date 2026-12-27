@@ -63,7 +63,7 @@ def system(ns,ids,org,syl,key,number=None,full=True,measure=False):
     for v,tr in enumerate(org):
         for z,e in enumerate(tr):
             nx=tr[z+1] if z+1<len(tr) else None; e1=(nx[0]+(1 if nx[1] else 0)) if nx else len(ns)     # sounding on every note before e1
-            if e1<=a0 or e[0]>b0: continue
+            if e1<=a0 or e[0]>b0 or e[2] is None: continue     # None: the voice rests
             p,l,a=key(e[2],e[3]); ch=[]
             for i in ids:
                 if i!=e[0] and not(e[0]<i<e1 and i in again): continue
@@ -101,7 +101,7 @@ def system(ns,ids,org,syl,key,number=None,full=True,measure=False):
     for q in sorted(V,key=lambda q:(q['i'],q['off'],q['v'])):
         x,p,v=q['x'],q['p'],q['v']; yy=yb if v else y1; j=q['j']
         if v==0 and abs(heads[j][0]-p)==1 and not q['off']: x-=NH+.6
-        if v==0 and heads[j][0]==p: x-=0
+        if v==0 and heads[j][0]==p and not q['off']: x+=NH-.4      # a unison with the melody: side by side
         if v==1:
             bs=[z for z in V if z['v']==2 and z['j']==j and z['off']==q['off'] and abs(z['p']-p)==1]
             if bs: x+=NH+.6
@@ -171,14 +171,14 @@ for m in A:
     inc=esc(re.sub(r' \(Melody \w+\)','',m['title'])) if m['title'] else ''; h0=m['hy'][0] if m['hy'] else None
     sub=(('\\textit{%s}'%inc if m['lang']=='la' else inc)+(', no.~%d'%h0[0] if h0 else '')) if inc else ''
     head='{\\centering\\fontsize{21}{23}\\selectfont\\textsc{%s}\\par}\\vskip3pt{\\centering %s\\par}\\vskip2pt{\\centering\\small Mode~%s%s\\par}\\vskip12pt '%(m['name'].replace('Melody DOH','Divine Office Hymnal, Melody'),sub or '\\strut',R[m['mode']],', '+m['meter'] if m['meter'] else '')
-    S=[setting(m,0),setting(m,1)]; lab=['Simple','For the last verse']; hh=62; pg=[]
-    one=lambda g:hh+42+22+sum(x[1] for w in S for x in w)+g*(len(S[0])+len(S[1])-2)
-    put=lambda w,L,g:('{\\noindent\\textit{%s}\\par}\\nobreak\\vskip5pt '%lab[w] if L[0]==0 else '')+('\\vskip%.1fpt '%g).join(S[w][q][0] for q in L)
-    g=next((g for g in(13,11,9,7,5,3,1.5) if one(g)<=698),None)
-    if g: pg=[head+put(0,range(len(S[0])),g)+'\\vskip22pt '+put(1,range(len(S[1])),g)]
+    S=[setting(m,0)]; hh=62; pg=[]
+    one=lambda g:hh+sum(x[1] for x in S[0])+g*(len(S[0])-1)
+    put=lambda w,L,g:('\\vskip%.1fpt '%g).join(S[w][q][0] for q in L)
+    g=next((g for g in(20,16,13,11,9,7,5,3,1.5) if one(g)<=698),None)
+    if g: pg=[head+put(0,range(len(S[0])),g)]
     else:
-        for w in(0,1):      # each setting on its own page or pages, evenly divided
-            n=len(S[w]); hs=[x[1] for x in S[w]]; top=20+(hh if w==0 else 0); need=lambda c,z,g:sum(hs[c:z])+g*(z-c-1)+(top if c==0 else 0)
+        for w in(0,):      # over two pages or more, evenly divided
+            n=len(S[w]); hs=[x[1] for x in S[w]]; top=hh; need=lambda c,z,g:sum(hs[c:z])+g*(z-c-1)+(top if c==0 else 0)
             for k in range(1,9):
                 best=None
                 for cuts in itertools.combinations(range(1,n),k-1):

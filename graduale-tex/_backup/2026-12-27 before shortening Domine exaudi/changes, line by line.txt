@@ -1,0 +1,5 @@
+=== of--domine_exaudi--dominican--id_6677.gabc
++user-notes:Ends at perveniat, as in Rome, London and Salamanca. The Graduale O.P. of 1950 continues with ne avertas faciem tuam a me;
+-et(fg) cla(hjHG)mor(hjHGh) (,3) me(gffd//gh/jggf//iXg!hi)us(hg) (;) ad(fg) te(hjhhgh) per(gd~)vé(fhGE)ni(fgFE)at:(e) (:) 
+-ne(dg) a(g)vér(hjhhg//iYhjij)tas(ji) (;) fá(jjh//jjh//jjlk)ci(kj)em(jvIH) (,3) tu(jkJIH/ij)am(i) (;) a(gh) me.(gh/jijHGi) (,3) (hjhj//ki/jhhg) (;) (hjjh//ji/jhhg/hf) (;) (hjjvHG//hiGE) (,4) (ggv/fge) (::)
++et(fg) cla(hjHG)mor(hjHGh) (,3) me(gffd//gh/jggf//iXg!hi)us(hg) (;) ad(fg) te(hjhhgh) per(gd~)vé(fhGE)ni(fgFE)at.(e) (::)

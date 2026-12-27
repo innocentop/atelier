@@ -85,7 +85,7 @@ for m in A:
         got=sorted((z[0],z[1]) for q in res for z in q['n'] if z[2]==-1); assert got==[(0,i) for i in range(L)]+[(1,i) for i in range(len(m['am']))],(n,got[-6:])
         return res
     for W in(504.0,300.0):
-        solo=dict(m,org=[[],[]],oam=[[],[]]); S[n].append(go(solo,0)); O[n].append([go(m,0),go(m,1)])
+        solo=dict(m,org=[[],[]],oam=[[],[]]); S[n].append(go(solo,0)); O[n].append([go(m,0)])
 dump=lambda o,f:open(f,'w').write(json.dumps(o,separators=(',',':')))
 dump(dict(paths=paths,m=S),'modern.json'); dump(O,'organ.json')
 print(len(S),len(paths),os.path.getsize('modern.json'),os.path.getsize('organ.json'),max(q['w'] for x in S.values() for y in x for q in y))

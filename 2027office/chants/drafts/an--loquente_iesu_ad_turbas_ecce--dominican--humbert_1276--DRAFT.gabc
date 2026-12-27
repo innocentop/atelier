@@ -7,12 +7,12 @@ manuscript-reference:Cantus 003635;
 book:Antiphonarium O.P. (Gillet), 1933, p. 602;
 language:Latin;
 transcriber:DRAFT by Claude;
-mode:;
-user-notes:DRAFT, not checked. Read by machine from the printed book. Share of its notes also found in the manuscripts: Rome 88%, London 97%, Salamanca 89%. 2 syllables left without notes.;
+mode:3;
+user-notes:DRAFT, not checked. Read from the printed book. Share of its notes also found in the manuscripts: Rome 88%, London 97%, Salamanca 89%. The printed book and the manuscripts have “adoravit” and “impone manum tuam super eam”, the OCO has “adorabat” and “impone ei manum”.;
 annotation:DRAFT;
 %%
-(c4) Lo(e)quen(ed)te(g) *()
-Ie(hj)su(j) ad(jk/ji) tur(h)bas,(g) (;) ec(g)ce(h) prin(j)ceps(i) u(gh)nus(ih) ac(g)ces(ef/ed/e)sit(ed) (;) et(f/ed) ad(e)o(f)ra(g)bat(f) e(gh)um(gf) di(e)cens:(e) (:)
-Do(j/ji)mi(hi)ne,(i) (;) fi(ik)li(i)a(i) me(ih)a(i) mo(ih)do(j) de(h)func(g)ta(hg) est.(g) (:)
-Sed(gd) ve(g!hj)ni,(j) (;) im(j)po(ik)ne(j) (;) e()i() ma(ji/h/gh/g)num(ed/g/hg/fh) (;) et(g) vi(e)vet,(ef) al(g)le(gf)lu(e)ia.(e) (::)
+(c4) Lo(e)quén(ed)te(g) *()
+Ie(hj)su(j) ad(jkJI) tur(h)bas,(g) (;) ec(g)ce(h) prin(j)ceps(i) u(gh)nus(ih) ac(g)cés(efED/e)sit(ed) (;) et(fvED) a(e)do(f)rá(g)vit(f) e(gh)um(gf) di(e)cens:(e) (:)
+Dó(j/ji)mi(hi)ne,(i) (;) fí(ik)li(i)a(i) me(ih)a(i) mo(ih)do(j) de(h)fún(g)cta(hg) est.(g) (:)
+Sed(gd) ve(g!hj)ni,(j) (;) im(j)pó(ik)ne(j) ma(ji)num(h) tu(gh)am(g) (,4) su(ed)per(g) e(hg)am(fh) (;) et(g) vi(e)vet,(ef) al(g)le(gf)lú(e)ia.(e) (::)
 <eu>E(j) u(j) o(ji) u(hi) a(h) e.(gh)</eu> (::)

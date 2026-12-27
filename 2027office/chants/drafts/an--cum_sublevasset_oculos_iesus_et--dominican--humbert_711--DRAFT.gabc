@@ -7,14 +7,14 @@ manuscript-reference:Cantus 002036;
 book:Antiphonarium O.P. (Gillet), 1933, p. 445;
 language:Latin;
 transcriber:DRAFT by Claude;
-mode:;
-user-notes:DRAFT, not checked. Read by machine from the printed book. Share of its notes also found in the manuscripts: Rome 81%, London 89%, Salamanca 82%.;
+mode:1;
+user-notes:DRAFT, not checked. Read from the printed book. Share of its notes also found in the manuscripts: Rome 80%, London 88%, Salamanca 80%. The printed book and the manuscripts have “Hoc autem dicebat tentans eum”, which is not in the OCO.;
 annotation:DRAFT;
 %%
-(f3) Cum(f) sub(e)le(fh)vas(h)set(fgf) *()
-o(ef)cu(hi)los(gf) Ie(hg)sus(f) (:)
-et(e) vi(f)dis(kXf!jk)set(j) (,6) ma(j)xi(i)mam(hg) mul(hi)ti(hg)tu(fg)di(fe)nem(e) (;) ve(e)ni(ef)en(f)tem(f) ad(hg~) se,(hi) (;) di(ef)xit(h) ad(ih~) Phi(f)lip(ef)pum:(f) (:)
-Un(kYf!jk)de(j) e(j)me(ji)mus(ih) pa(iki)nes(jkj) (;) ut(gh) man(i)du(gf)cent(hg/f) (:)
-hi?(f/h/g/fe/hj/iji/hg~/ef/f/f) (:)
-I(h/h)pse(f) e(g/fe/f)nim(fe) (,1) sci(ef)e(h/hi)bat(h) (;) quid(hj/ij) es(ji)set(gf) fac(ghg)tu(f)rus.(f) (::)
+(f3) Cum(f) sub(e)le(fh)vás(h)set(fgf) *()
+ó(ef)cu(hi)los(gf) Ie(hg)sus(f) (:)
+et(e) vi(f)dís(kXf!jk)set(j) (,6) má(j)xi(i)mam(hg) mul(hi)ti(hg)tú(fg)di(fe)nem(e) (;) ve(e)ni(ef)én(fe~)tem(f) ad(hg~) se,(hi) (;) di(ef)xit(h) ad(ih~) Phi(f)líp(ef)pum:(f) (:)
+Un(kXf!jk)de(j) e(j)mé(ji)mus(ih) pa(iki)nes(jkj) (;) ut(gh) man(ih~)dú(gf)cent(hg) hi?(f) (:)
+Hoc(f) au(h)tem(g) di(fe)cé(hj)bat(iji) ten(hg~)tans(ef) e(f)um:(f) (:)
+i(hh)pse(f) e(gvFE/f)nim(fe) (,1) sci(ef)é(h/hi)bat(h) (;) quid(hjij) es(ji)set(gf) fac(ghg)tú(f)rus.(f) (::)
 <eu>E(j) u(j) o(i) u(h) a(ij) e.(i)</eu> (::)

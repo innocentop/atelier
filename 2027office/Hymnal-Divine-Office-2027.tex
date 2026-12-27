@@ -174,9 +174,9 @@ item_1 "\n    \\par\\nobreak\\subitem "
 \newcommand{\hymnalsource}{\jobname.tex}
 \newcommand{\loadcatalog}{\directlua{hymnalcatalog=hymnalcatalog or dofile(kpse.find_file("hymnal-catalog.lua","tex")) hymnalcatalog.source="\hymnalsource"}}
 \newcommand{\melodycatalog}{\loadcatalog\directlua{hymnalcatalog.catalog()}}
-\newcommand{\authorindex}{\loadcatalog\begin{multicols}{2}\small\indexjustific\directlua{hymnalcatalog.authors()}\end{multicols}}
+\newcommand{\authorindex}{\loadcatalog{\setlength{\columnsep}{24pt}\setlength{\columnseprule}{.5pt}\begin{multicols}{2}\small\indexjustific\directlua{hymnalcatalog.authors()}\end{multicols}}}
 \newcommand{\hymnno}[1]{\textbf{#1}}
-\newcommand{\melodyscore}[1]{{\gresetinitiallines{0}\gresetlastline{justified}\grechangestaffsize{14}\grechangedim{spacelinestext}{-0.12cm}{scalable}\grechangedim{spacebeneathtext}{0cm}{scalable}\grechangedim{spaceabovelines}{0.12cm}{scalable}\gregorioscore{chants/melody--#1}}}
+\newcommand{\melodyscore}[1]{{\gresetinitiallines{0}\gresetlastline{justified}\grechangestaffsize{14}\grechangedim{spacelinestext}{-0.12cm}{scalable}\grechangedim{spacebeneathtext}{0cm}{scalable}\grechangedim{spaceabovelines}{0.12cm}{scalable}\grechangedim{baselineskip}{38pt plus 2pt}{fixed}\gregorioscore[a]{chants/melody--#1}}}
 \newcommand{\melodyentry}[4]{\par\addvspace{13pt plus 6pt}\vbox{\hsize=\textwidth\parindent=0pt
   \hbox to \hsize{{\large\textsc{Melody #1}}\quad{\small #2}\hfil{\small #3}}\nobreak\vskip2pt
   \melodyscore{#1}\par\nobreak\vskip3pt

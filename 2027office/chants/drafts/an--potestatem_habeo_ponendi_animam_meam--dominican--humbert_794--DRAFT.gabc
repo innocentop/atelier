@@ -7,10 +7,10 @@ manuscript-reference:Cantus 004349;
 book:Antiphonarium O.P. (Gillet), 1933, p. 466;
 language:Latin;
 transcriber:DRAFT by Claude;
-mode:;
-user-notes:DRAFT, not checked. Read by machine from the printed book. Share of its notes also found in the manuscripts: Rome 90%, London 83%. The OCO gives mode 4; this draft ends on A. Check the clef and the end.;
+mode:4;
+user-notes:DRAFT, not checked. Read from the printed book. Share of its notes also found in the manuscripts: Rome 90%, London 83%. The printed book gives mode 4, this draft ends on A.;
 annotation:DRAFT;
 %%
-(c3) Po(e)te(f)sta(h)tem(h) *()
-ha(h)be(ij)o(i) po(i)nen(h)di(i) a(j)ni(i)mam(h) me(i)am(i) (;) et(gi/hg) (,4) i(f)te(e)rum(fe) (;) su(de)men(f)di(h) e(f)am.(f) (::)
+(c3) Po(e)te(f)stá(h)tem(h) *()
+há(h)be(ij)o(i) po(i)nén(h)di(i) á(j)ni(i)mam(h) me(i)am(i) (;) et(giHG) í(f)te(e)rum(fe) (;) su(de)mén(f)di(h) e(f)am.(f) (::)
 <eu>E(i) u(h) o(i) u(j) a(h) e.(f)</eu> (::)

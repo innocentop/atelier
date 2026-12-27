@@ -4,7 +4,7 @@
     python3 build.py            rebuild the book
     python3 build.py --settle   also work out again which hymns to open over two pages (slower)
 
-Reads   ../Hymnal-Divine-Office-2027.tex and ../chants/
+Reads   ../Hymnal-Divine-Office-2027.tex, ../hymnal-catalog.lua and ../chants/
 Writes  ../Hymnal-Divine-Office-2027--Modern-Notation.tex and .pdf
         (the previous versions are copied to ../backup/ first)
 Needs   Python 3 and a TeX installation with LuaLaTeX and the lilyglyphs package.

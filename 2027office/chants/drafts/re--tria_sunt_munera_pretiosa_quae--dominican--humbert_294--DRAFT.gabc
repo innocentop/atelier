@@ -6,14 +6,14 @@ manuscript-reference:Cantus 007777;
 book:Matutinum O.P. (Gillet), 1936, p. 65;
 language:Latin;
 transcriber:DRAFT by Claude;
-mode:;
-user-notes:DRAFT, not checked. Read by machine from the printed book. Share of its notes also found in the manuscripts: Rome 76%, London 93%, Salamanca 72%. 2 syllables left without notes.;
+mode:1;
+user-notes:DRAFT, not checked. Read from the printed book. Share of its notes also found in the manuscripts: Rome 77%, London 94%, Salamanca 73%.;
 annotation:DRAFT;
 %%
-(c4) Tri(dc)a(f) sunt(ghg) mu(h)ne(g)ra(f) pre(h)ti(g)o(iXgjii/iXhi)sa,(iXih) (;) quæ(h) ob(f)tu(ghg)le(h)runt(g) Ma(h)gi(fh) Do(gh)mi(fvED)no(dfd/dc) (;) in(fgFED) di(f!gh)e(hghg/fgFE) i(def/ef)sta,(ed) (:)
-et(d) ha(f!gh)bent(g) in(gh) se(iXhf/iXhiGFf/ded) (;) di(d)vi(fgf)na(fd) my(f!gh)ste(hghg/fg)ri(fe/fg/fg)a:(gf) *(:)
-In(cd) (:)
-au(iYd!hi)ro(h) (,3) o(h)sten(h)di(g)tur(g) Re(h)gis(f) po(hj)ten(j/ihih)ti(gh/ijIHi)a:(ih) (:)
-in(f!gh) tu(iXhi/iXhi)re(hg) (,4) Sa(f)cer(ghg~)do(h)tem(g) ma(h)gnum(f) con(h)si(gh)de(fvED)ra,(dfDCded) (:)
-Et(fe) in(fg) myr(ghGFE/fg/fg)rha(gf) (,1) Do(f)mi(g)ni(f)cam(gfefED) se(d)pul(dg/fef)tu(dc/d!ef)ram.(ed) (::) <sp>V/</sp>.() Sa(h)lu(h)tis(hg/hg/gf) no(g)stræ(bg) auc(g)to(gh)rem(g) (;) Ma(gh)gi(g) ve(g)ne(g)ra(g)ti(g) sunt(hf) in(gh) (,3) cu()na(gh/h)bu(iXhih)lis,(h) (:)
-et(gf) de(iYgi) the(i)sau(h!ij)ris(h) su(gh)is(g) (;) my(g)sti(g)cas(hf) e(gh)i(gh) mu(h)ne(iXhih)rum(h) (,3) spe(h)ci(h)es(h/ghg) ob(gf)tu(f!gh)le(hvGFEgh)runt.(gf) (::)
+(c4) Tri(dc)a(f) sunt(ghg) *()
+mú(h)ne(g)ra(f) pre(h)ti(g)ó(iXgji/ihi)sa,(ih) (;) quæ(h) ob(f)tu(ghg)lé(h)runt(g) Ma(h)gi(fh) Dó(gh)mi(fvED)no(dfd/dc) (;) in(fgFED) di(f!gh)e(hg/hfgFE) i(de/fef)sta,(ed) (:)
+et(d) ha(f!gh)bent(g) in(gh) se(iXhf/hig/f/fded) (;) di(d)ví(fgf)na(fd) my(f!gh)sté(hg/hfg)ri(fe/fgfg)a:(gf) *(:)
+In(cd) au(iXd!hi)ro(h) (,3) o(h)stén(h)di(g)tur(g) Re(h)gis(f) po(hj)tén(iYjvIH/ih)ti(gh/ijIH/i)a:(ih) (:)
+in(f!gh) tu(iXhihi)re(hg) (,4) Sa(f)cer(ghg~)dó(h)tem(g) ma(h)gnum(f) con(h)sí(gh)de(fvED)ra,(dfDC/ded) (:)
+Et(fe) in(fg) myr(ghGFE/fgfg)rha(gf) (,4) Do(f)mí(g)ni(f)cam(gefED) se(d)pul(dgFE/f)tú(dc/d!ef)ram.(ed) (::) <sp>V/</sp>.() Sa(h)lú(h)tis(hg/hg/gf) no(g)stræ(g) auc(g)tó(gh)rem(g) (;) Ma(gh)gi(g) ve(g)ne(g)rá(g)ti(g) sunt(hf) in(gh) cu(gh)ná(h)bu(iXhih)lis,(h) (:)
+et(gf) de(iYgi) the(i)sáu(h!ij)ris(h) su(gh)is(g) (;) mý(g)sti(g)cas(hf) e(gh)i(gh) mú(h)ne(iXhih)rum(h) (,3) spé(h)ci(h)es(hghg) ob(gf)tu(f!gh)lé(hvGFE/gh)runt.(gf) (::)

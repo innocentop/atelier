@@ -94,11 +94,11 @@ local function hymns()
       if l:find('^\\subsection{') then hour = after(l, '\\subsection') end
       if l:find('\\gregorioscore{chants/', 1, true) then
         local h = {n = #H + 1, hour = hour}
-        if se and CYCLES[ch] then h.occ = ch; h.hour = se .. ', ' .. hour else h.occ = se or ch end
+        if se and CYCLES[ch] then h.occ = ch; h.day = se else h.occ = se or ch end; h.day = h.day or ''
         local at = after(l, '\\attribution') or ''
         h.melody = at:match('\\textsc{Melody[ ~](%w+)}')
         local ix = l:match('\\index%[hymns%-index%](%b{})') or '{@}'
-        h.line = (ix:sub(2, -2):match('@(.*)$') or ''):gsub('!.*$', '')
+        h.line = (ix:sub(2, -2):match('@(.*)$') or ''):gsub('"!', '\1'):gsub('!.*$', ''):gsub('\1', '!'):gsub('"(.)', '%1')
         at = at:gsub('\\mbox{\\textsc{Melody.*$', ''):gsub('\\textsc{Melody.*$', ''):gsub(' English text from .*$', '')
         local lat, rest = at:match('^\\textit(%b{}),?%s*(.*)$')
         h.latin = lat and lat:sub(2, -2) or ''; h.credit = trim(rest or at)
@@ -138,20 +138,34 @@ function C.catalog()
     if not g then texio.write_nl('hymnal-catalog: chants/melody--' .. m .. '.gabc is missing') end
     local date, book, src = f('date'), f('book'), {}
     if date ~= '' then src[1] = date end
-    if not book:find('^Hymnarium') and book ~= '' then src[#src + 1] = book end
+    if not book:find('^Hymnarium') and book ~= '' then src[#src + 1] = book:gsub('DOH ', '\\textsc{doh}~') end
     -- occasions in the order of the book, with the hours and hymn numbers under each
     local occ, oo = {}, {}
     for _, h in ipairs(use[m]) do
       local o = occ[h.occ]
-      if not o then o = {hours = {}, at = {}}; occ[h.occ] = o; oo[#oo + 1] = h.occ end
-      if not o.at[h.hour] then o.at[h.hour] = {}; o.hours[#o.hours + 1] = h.hour end
-      table.insert(o.at[h.hour], h.n)
+      if not o then o = {}; occ[h.occ] = o; oo[#oo + 1] = h.occ end
+      local d = o[h.day]
+      if not d then d = {at = {}, day = h.day}; o[h.day] = d; o[#o + 1] = d end
+      if not d.at[h.hour] then d.at[h.hour] = {}; d[#d + 1] = h.hour end
+      table.insert(d.at[h.hour], h.n)
     end
     local parts = {}
     for _, k in ipairs(oo) do
-      local o, t = occ[k], {}
-      for _, hr in ipairs(o.hours) do t[#t + 1] = (hr ~= '' and hr .. '~' or '') .. ranges(o.at[hr]) end
-      parts[#parts + 1] = '\\textit{' .. k .. ':} ' .. table.concat(t, CYCLES[k] and '; ' or ', ') .. '.'
+      local days, all = {}, nil         -- a qualification shared by all the hours goes with the occasion
+      for _, d in ipairs(occ[k]) do for _, hr in ipairs(d) do
+        local q = hr:match(' (%(.*%))$') or ''
+        if all == nil then all = q elseif all ~= q then all = '' end
+      end end
+      for _, d in ipairs(occ[k]) do
+        local t, last = {}, nil
+        for _, hr in ipairs(d) do      -- “Lauds (Solemnities) 1, (Feasts) 2”: an hour is named once
+          local name, paren = hr:match('^(.-) (%(.*%))$'); name = name or hr
+          local show = all ~= '' and name or (paren and name == last) and paren or hr; last = name
+          t[#t + 1] = (show ~= '' and show .. '~' or '') .. ranges(d.at[hr])
+        end
+        days[#days + 1] = (d.day ~= '' and d.day .. ', ' or '') .. table.concat(t, ', ')
+      end
+      parts[#parts + 1] = '\\textit{' .. k .. (all ~= '' and ' ' .. all or '') .. ':} ' .. table.concat(days, '; ') .. '.'
     end
     tex.print('\\melodyentry{' .. m .. '}{' .. f('meter') .. ', Mode~' .. (ROMAN[tonumber(f('mode')) or 0] or '') .. '}{' .. table.concat(src, ', ') .. '}{' .. table.concat(parts, ' ') .. '}')
   end
@@ -175,7 +189,7 @@ local function author(c)
   if how == '' then
     local low = x:gsub('~', ' ')
     if low:find('^unknown author') or low:find('^before ') or low:find('^verses ') or low:find('^based on ') or low:find('^c%. %d') or low:find('^%d') then
-      local s = low:match('(before %d+th c)$') or low:match('(%d+–?%d*%a%a c)$') or low:match('a (%d+%a%a c)[%. ]') or low:match('(c%. %d%d%d%d)$')
+      local s = low:match('(before %d+th c)$') or low:match('(%d+–%d+%a%a c)$') or low:match('(%d+%a%a c)$') or low:match('a (%d+%a%a c)[%. ]') or low:match('(c%. %d%d%d%d)$')
       if s and s:find('c$') then s = s .. '.' end
       return nil, s or 'Undated'
     end

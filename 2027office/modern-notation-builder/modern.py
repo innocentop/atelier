@@ -418,10 +418,32 @@ if __name__=='__main__':
 \newcommand{\AT}[1]{\nointerlineskip\vskip5pt #1}
 \makeatother
 '''.replace('@CLEF@',FD['clef'])
+    # the Melody Catalog: hymnal-catalog.lua makes the text; the melodies are engraved here, from chants/melody--N.gabc
+    CS=.74; W0=W; cat=''
+    for mel in sorted({re.search(r'\\textsc\{([^}]*)\}',L[i])[1] for i in num}):
+        nm=re.split('[ ~]',mel)[1]; b,do=clef(open(R+'chants/melody--%s.gabc'%nm,encoding='utf-8').read().split('%%\n',1)[1]); ln=[[]]
+        for x,n_ in keys.tokens(b,do):
+            n_=n_.strip()
+            if n_ in('z','Z'): ln.append([])
+            elif n_: ln[-1].append(Slot(bar=n_) if isb(n_) else Slot(raw=notes(n_,do),tx=[('',True)]))
+        W=324/CS; o=''
+        def fit(l):       # a line too long for the page is divided at the bar nearest its middle
+            if engrave(l,['1'],Key(mel),'measure')>=0: return [l]
+            bs=[k for k,q in enumerate(l[:-1]) if q.bar]
+            k=min(bs,key=lambda k:abs(k-len(l)/2)) if bs else len(l)//2
+            return fit(l[:k+1])+fit(l[k+1:])
+        for l in [y for l in ln if l for y in fit(l)]:
+            q,ht,dp,_=engrave(l,['1'],Key(mel)); lo=float(re.match(r'\\Y\{[^}]*\}\{([^}]*)\}',q)[1])-13+1.5
+            q=re.sub(r'\\V\{[^}]*\}\{[^}]*\}\{[^}]*\}','',q); q=re.sub(r'^(\\Y\{[^}]*\})\{[^}]*\}',lambda m:m[1]+'{%s}'%r1(max(lo,2)),q); o+=('\\G{7}' if o else '')+q
+        cat+='\\expandafter\\def\\csname melody@%s\\endcsname{%s}\n'%(nm,o)
+    W=W0
     j=t.index('\\begin{document}'); t=t[:j]+MAC+t[j:]
+    t=re.sub(r'\\newcommand\{\\melodyscore\}.*',lambda m:'\\newcommand{\\melodyscore}[1]{\\vskip5pt\\hbox to \\hsize{\\scalebox{%s}{\\vbox{\\hsize=%.1fpt\\csname melody@#1\\endcsname}}\\hss}}'%(CS,324/CS),t,1)
+    k=t.index('\\melodycatalog\n',t.index('\\chapter{Melody Catalog}')); t=t[:k]+cat+t[k:]
     def rep(a,b):
         global t
         assert t.count(a)==1,(a,t.count(a)); t=t.replace(a,b)
+    rep('{\\hymnalsource}{\\jobname.tex}','{\\hymnalsource}{Hymnal-Divine-Office-2027.tex}')
     rep('pdftitle={Hymnal for the Divine Office}','pdftitle={Hymnal for the Divine Office: Modern Notation}')
     rep('\\textsc{Dominican Tradition}\n','\\textsc{Dominican Tradition}\\\\ \\vspace{12pt} \\large \\textsc{in Modern Notation}\n')
     rep('\\vspace*{70pt}','\\vspace*{38pt}')

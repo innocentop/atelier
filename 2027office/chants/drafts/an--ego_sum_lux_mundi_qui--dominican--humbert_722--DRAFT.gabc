@@ -7,10 +7,10 @@ manuscript-reference:Cantus 002592;
 book:Antiphonarium O.P. (Gillet), 1933, p. 449;
 language:Latin;
 transcriber:DRAFT by Claude;
-mode:;
-user-notes:DRAFT, not checked. Read by machine from the printed book. Share of its notes also found in the manuscripts: Rome 76%, London 91%, Salamanca 98%. 3 syllables left without notes.;
+mode:8;
+user-notes:DRAFT, not checked. Read from the printed book. Share of its notes also found in the manuscripts: Rome 74%, London 91%, Salamanca 98%. The printed book and the manuscripts have “ambulat” and end “dicit Dominus”, the OCO has “ambulabit” and ends “alleluia”.;
 annotation:DRAFT;
 %%
 (c4) E(f)go(fg) sum(g) *()
-lux(h) mun(j)di:(ijh) (;) qui(g) se(hi)qui(g)tur(h) me,(ghg) (;) non(f) am(gh)bu(h)la(h)bit() in(hg) te(h!iji)ne(hg)bris,(g) (;) sed(g) ha(g)be(h)bit(g) lu(g)men(g) vi(fe)tæ,() al(d)le()lu(e)ia.(f/gh/hg) (::)
+lux(h) mun(j)di:(ijh) (;) qui(g) sé(hi)qui(g)tur(h) me,(ghg) (;) non(f) ám(gh)bu(h)lat(h) in(hg) té(h!iji)ne(hg)bris,(g) (;) sed(g) ha(g)bé(h)bit(g) lu(g)men(g) vi(fe)tæ,(d) (,1) di(e)cit(f) Dó(gh)mi(hg)nus.(g) (::)
 <eu>E(j) u(j) o(i) u(j) a(h) e.(g)</eu> (::)

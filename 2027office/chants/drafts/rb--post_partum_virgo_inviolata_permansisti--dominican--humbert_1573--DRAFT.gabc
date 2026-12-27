@@ -6,8 +6,9 @@ manuscript-reference:Cantus 007400;
 book:Antiphonarium O.P. (Gillet), 1933, p. 10*;
 language:Latin;
 transcriber:DRAFT by Claude;
-mode:;
-user-notes:DRAFT, not checked. Read by machine from the printed book. Share of its notes also found in the manuscripts: Rome 79%, London 93%, Salamanca 100%. 1 syllable left without notes.;
+mode:6;
+user-notes:DRAFT, not checked. Read from the printed book. Share of its notes also found in the manuscripts: Rome 87%, London 97%, Salamanca 95%. The printed book and the manuscripts have “* Alleluia, alleluia” after “permansisti”, the OCO puts the asterisk before “inviolata” and has no alleluia.;
 annotation:DRAFT;
 %%
-(c4) Post(f) par(f)tum,(f) Vir(g)go,(f) *(,4) In(f)vi(f)o(f)la(f)ta(f) per(f)man(e)si(g)sti.(h/h/hg) (::) <sp>V/</sp>.() De(f)i(f) Ge(g)ne(f)trix,(f) (,4) in(f)ter(f)ce(f)de(f) pro(e) no(g)bis.(h) (::)
+(c4) Post(f) par(f)tum,(f) Vir(g)go,(f) (,3) in(f)vi(f)o(f)lá(f)ta(f) per(f)man(e)sí(g)sti.(h) *(;)
+Al(h)le(hg)lú(gf~)ia,(f) (,1) al(d)le(fg)lú(gf~)ia.(f) (::) <sp>V/</sp>.() De(f)i(f) Gé(g)ni(f)trix,(f) (,3) in(f)ter(f)cé(f)de(f) pro(e) no(g)bis.(h) (::)

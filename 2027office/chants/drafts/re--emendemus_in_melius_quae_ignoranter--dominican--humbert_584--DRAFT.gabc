@@ -6,14 +6,14 @@ manuscript-reference:Cantus 006653;
 book:Antiphonarium O.P. (Gillet), 1933, p. 413;
 language:Latin;
 transcriber:DRAFT by Claude;
-mode:;
-user-notes:DRAFT, not checked. Read by machine from the printed book. Share of its notes also found in the manuscripts: Rome 90%, London 95%, Salamanca 79%. 1 syllable left without notes.;
+mode:2;
+user-notes:DRAFT, not checked. Read from the printed book. Share of its notes also found in the manuscripts: Rome 90%, London 95%, Salamanca 80%.;
 annotation:DRAFT;
 %%
-(f3) E(c)men(c)de(e!fg)mus(f) in(h) me(h/gh)li(fg)us(fe) (;) quæ(e) i(f)gno(h)ran(h/gvFE/fg)ter(f) (,4) pec(fh/ig/hg)ca(f)vi(f!gh/gf/g)mus:(gf) (:)
-ne(f) sub(h)i(hi)to(i) (,3) præ(i)oc(i)cu(ih)pa(iji/hi)ti(f) di(fi)e(hg) (:)
-mor(hi)tis(f) (;) quæ(f)ra(fi)mus(hg) spa(hi)ti(h/gf)um(f) (,3) pæ(e)ni(fg)ten(fg)ti(e)æ,(ec) (:)
-et(c) in(ef)ve(f)ni(fg)re(fe) (,4) non(fh/ig/hg) pos(f)si(f!gh/gf/g)mus:(gf) *(:)
-At(fe)ten(f)de,(hg) Do(hi)mi(h/gf)ne,(f) (;) et(e) mi(fg)se(g)re(f/ef/fe/e)re,(cb/cf/ed/e/dc/dc) (:)
-qui(f)a(f) pec(f)ca(fh/g/e)vi(h/h)mus(ig/hg) (,3) ti(f!gh/gf/g)bi.(gf) (::) <sp>V/</sp>.() Pec(f)ca(e!fh/hi)vi(h)mus(h) (,3) cum(h) pa(hg)tri(hi)bus(gh) (,3) no(f!ghg)stris:(gf) (:)
-in(f)iu(ef)ste(f) (,4) e(fg)gi(f)mus,(f) (;) in(f)i(f)qui(f)ta(f!gh/gvFE)tem(f) fe(hg/hih)ci(h/gf/g)mus.(fe) (::)
+(f3) E(c)men(c)dé(e!fg)mus(f) *()
+in(h) mé(hgh)li(fg)us(fe) (;) quæ(e) i(f)gno(h)rán(hvGFE/fg)ter(f) (,4) pec(fh/ig/hg)cá(f)vi(f!ghGF/g)mus:(gf) (:)
+ne(f) sú(h)bi(hi)to(i) (,3) præ(i)oc(i)cu(ih)pá(ijhi)ti(f) di(fi)e(hg) mor(hi)tis(f) (;) quæ(f)rá(fi)mus(hg) spá(hi)ti(hvGF)um(f) (,3) pæ(e)ni(fg)tén(fg)ti(e)æ,(ec) (:)
+et(c) in(ef)ve(f)ní(fg)re(fe) (,4) non(fh/ig/hg) pos(f)sí(f!ghGF/g)mus:(gf) *(:)
+At(fe)tén(f)de,(hg) Dó(hi)mi(hvGF)ne,(f) (;) et(e) mi(fg)se(g)ré(fef)re,(fe/evCB/,4/cfED/evDC/dc) (:)
+qui(f)a(f) pec(f)cá(fhGE)vi(hh)mus(ig/hg) (,3) ti(f!ghGF/g)bi.(gf) (::) <sp>V/</sp>.() Pec(f)cá(ef/h/hi)vi(h)mus(h) (,3) cum(h) pá(hg)tri(hi)bus(gh) (,3) no(f!ghg)stris:(gf) (:)
+in(f)iú(ef)ste(f) é(fg)gi(f)mus,(f) (;) in(f)i(f)qui(f)tá(f!ghGFE)tem(f) fé(hg/hih)ci(hvGF/g)mus.(fe) (::)

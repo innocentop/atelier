@@ -6,10 +6,11 @@ manuscript-reference:Cantus 005453;
 book:Antiphonarium O.P. (Gillet), 1933, p. 121;
 language:Latin;
 transcriber:DRAFT by Claude;
-mode:;
-user-notes:DRAFT, not checked. Read by machine from the printed book. Share of its notes also found in the manuscripts: Rome 75%, London 97%, Salamanca 98%. 2 syllables left without notes.;
+mode:7;
+user-notes:DRAFT, not checked. Read from the printed book. Share of its notes also found in the manuscripts: Rome 75%, London 97%, Salamanca 98%. The printed book and the manuscripts have “inter mulieres, florens”, “fragrans” and “sancta Dei Genitrix”, the OCO has “in mulieribus, flores”, “oles” and “ad tuum Filium”.;
 annotation:DRAFT;
 %%
-(c3) Vir(e)go(g) Ma(h)ri(ij)a,(i) *()
-non(j) est(k) ti(j)bi(i) si(j)mi(i)lis(g) na(h)ta(ij) in(j) mun(i)do(i) (;) in(i/i/hvGF) mu(g)li(f)e(e)ri(e)bus;() flo(h)res(g) ut(h) ro(ij/i)sa,(j) o(k)les() si(j)cut(i) (;) li(j)li(ih)um;(g) (;) o(h)ra(ij) pro(j) no(i)bis(i) (,6) ad(i) tu(i)um(hvGF) Fi(g)li(f)um.(e/de/e) (::)
+(c3) Vir(e)go(g) Ma(h)rí(ij)a,(i) *()
+non(j) est(k) ti(j)bi(i) sí(j)mi(i)lis(g) na(h)ta(ij) in(j) mun(i)do(i) (;) in(i)ter(ivHGF) mu(g)lí(f)e(e)res,(e) (:)
+flo(h)rens(g) ut(h) ro(ij)sa,(i) (;) frá(j)grans(k) si(j)cut(i) lí(j)li(ih)um;(g) (;) o(h)ra(ij) pro(j) no(i)bis,(i) (,6) san(i)cta(ivHGF) De(g)i(f) Gé(e)ni(de)trix.(e) (::)
 <eu>E(i) u(i) o(j) u(i) a(h) e.(gf)</eu> (::)

@@ -1,12 +1,14 @@
 name:O Rex gloriae;
 office-part:Antiphona;
-mode:2;
+occasion:In die ascensionis domini;
+manuscript:Rome, SS XIV L1, fol. 262v; London, BL Add. 23935, fols. 297r–297v; Salamanca, SAL.-CL.01, fol. 32r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 510;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
-(f3) O(fhhg) (,3) Rex(hf) gló(gf)ri(ef)æ,(f) (::) 
+(f3) O(fhhg) (,3) Rex(hf) gló(gf)ri(ef)æ,(f) *(;) 
 Dó(e)mi(fh)ne,(hg) vir(fg)tú(f)tum,(e) (:) 
-qui(f) tri(cf)um(f)phá(g)tor(f) hó(gf)di(ef)e(f) (;) su(e)per(fh) o(hg~)mnes(fe) cæ(gh)los(f) (,4) a(h)scen(h)dí(kxhj!kvJI)sti:(ji) (:) 
+qui(f) tri(cf)um(f)phá(g)tor(f) hó(gf)di(ef)e(f) (;) su(e)per(fh) o(hg~)mnes(fe) cæ(gh)los(f) (,4) a(h)scen(h)dí(kXhj!kvJI)sti:(ji) (:) 
 ne(g) de(ij)re(i)lín(h)quas(hg) nos(fh) (,3) ór(h)pha(fgFEf)nos,(fe) (:) 
 sed(f) mit(h)te(hg) pro(f)mís(g)sum(h) Pa(fg)tris(fe) in(ef) nos,(fvEC) (;) Spí(e)ri(f)tum(h) ve(h)ri(h)tá(hg)tis,(fe) al(f)le(ghg)lú(f)ia.(f) (::)
 <eu>E(h) u(h) o(h) u(g) a(e) e.(f)</eu> (::)

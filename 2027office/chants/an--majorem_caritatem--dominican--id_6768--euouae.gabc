@@ -1,9 +1,12 @@
 name:Maiorem caritatem;
 office-part:Antiphona;
-mode:1;
+occasion:In communi unius vel plurimorum apostolorum extra tempus paschale;
+commentary:Io 15:13;
+manuscript:Rome, SS XIV L1, fol. 311v; London, BL Add. 23935, fol. 362r; Salamanca, SAL.-CL.01, fol. 79v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 34*;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Ma(ddv)ió(c)rem(d) (::) 
-ca(f)ri(e)tá(d)tem(dc) (,4) ne(f)mo(f) ha(ixfh!ivHG)bet,(hg) (;) ut(h) á(h)ni(g)mam(fe) su(fg)am(g) (,3) po(hf)nat(g) quis(fe) pro(c) a(e)mí(ge)cis(fe) su(d)is.(d) (::)
+(c4) Ma(ddv)ió(c)rem(d) *() 
+ca(f)ri(e)tá(d)tem(dc) (,4) ne(f)mo(f) ha(iXfh!ivHG)bet,(hg) (;) ut(h) á(h)ni(g)mam(fe) su(fg)am(g) (,3) po(hf)nat(g) quis(fe) pro(c) a(e)mí(ge)cis(fe) su(d)is.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

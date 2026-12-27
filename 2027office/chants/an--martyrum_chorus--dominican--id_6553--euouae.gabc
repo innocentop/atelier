@@ -1,9 +1,12 @@
 name:Martyrum chorus;
 office-part:Antiphona;
-mode:8;
+occasion:In communi plurimorum martyrum extra tempus paschale;
+commentary:Ps 148:1;
+manuscript:Rome, SS XIV L1, fol. 314r; London, BL Add. 23935, fol. 365r; Salamanca, SAL.-CL.01, fol. 82r, later replacement;
 book:Antiphonarium O.P. (Gillet), 1933, p. 66*;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) Már(j)ty(i)rum(j) (::) 
+(c4) Már(j)ty(i)rum(j) *() 
 cho(hg)rus,(h) (;) lau(gf~)dá(g)te(h) Dó(j)mi(h)num(ij) in(h) ex(fg)cél(g)sis.(g) (::)
 <eu>E(j) u(j) o(h) u(j) a(k) e.(j)</eu> (::)

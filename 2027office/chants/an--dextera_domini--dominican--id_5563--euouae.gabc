@@ -1,9 +1,12 @@
 name:Dextera Domini;
 office-part:Antiphona;
-mode:8;
+occasion:Dominica secunda in quadragesima;
+commentary:Ps 117:16;
+manuscript:Rome, SS XIV L1, fol. 248v; London, BL Add. 23935, fols. 278r–278v; Salamanca, SAL.-CL.01, fol. 19r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 425;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c3) Déx(h)te(hg)ra(fe) (::) 
+(c3) Déx(h)te(hg)ra(fe) *() 
 Dó(fg)mi(f)ni(e) (,1) fe(f)cit(e) vir(d)tú(ef)tem:(f) (;) déx(h)te(hg)ra(fe) Dó(fg)mi(f)ni(e) (,1) ex(e)al(d)tá(ef)vit(fe) me.(e) (::)
 <eu>E(h) u(h) o(f) u(h) a(i) e.(h)</eu> (::)

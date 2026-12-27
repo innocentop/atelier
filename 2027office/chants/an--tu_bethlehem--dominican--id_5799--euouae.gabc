@@ -1,10 +1,13 @@
 name:Tu Bethlehem;
 office-part:Antiphona;
-mode:3;
+occasion:Feria tertia hebdomade tertie adventus;
+commentary:Mt 2:6;
+manuscript:Rome, SS XIV L1, fols. 233r–233v; London, BL Add. 23935, fol. 255v; Salamanca, SAL.-CL.01, fol. 4v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 321;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:3;
 %%
-(c3) Tu(e) Béth(fh)le(h)hem(h) (::) 
+(c3) Tu(e) Béth(fh)le(h)hem(h) *() 
 ter(hg)ra(fh) Iu(hg)da(e) (,4) non(eg) e(f)ris(e) mí(c)ni(de)ma:(e) (:) 
 ex(e) te(f) e(h)nim(h) é(h)xi(f)et(h) dux(e) (;) qui(e) re(f)gat(e) pó(e)pu(e)lum(e) me(e)um(ed) Is(e)ra(ed)el.(c) (::)
 <eu>E(h) u(h) o(h) u(f) a(h) e.(gf)</eu> (::)

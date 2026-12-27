@@ -1,9 +1,12 @@
 name:Petite et dabitur;
 office-part:Antiphona;
-mode:1;
+occasion:Feria secunda et tertia in rogationibus;
+commentary:Mt 7:7;
+manuscript:Rome, SS XIV L1, fol. 261v; London, BL Add. 23935, fol. 296v; Salamanca, SAL.-CL.01, fol. 31v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 501;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Pé(c)ti(cd)te(d) (::) 
-et(ef) dá(ge)bi(gh)tur(fe) vo(d)bis;(d) (;) quǽ(f)ri(f)te(ixghg/hih) (,3) et(h) in(g)ve(f)ni(ed)é(fg)tis;(ed) (;) pul(fe~)sá(d)te,(d) (,1) et(fe) a(d)pe(e)ri(f)é(g)tur(f) vo(fe)bis,(dc) al(d)le(efe)lú(d)ia.(d) (::)
+(c4) Pé(c)ti(cd)te(d) *() 
+et(ef) dá(ge)bi(gh)tur(fe) vo(d)bis;(d) (;) quǽ(f)ri(f)te(iXghg/iXhih) (,3) et(h) in(g)ve(f)ni(ed)é(fg)tis;(ed) (;) pul(fe~)sá(d)te,(d) (,1) et(fe) a(d)pe(e)ri(f)é(g)tur(f) vo(fe)bis,(dc) al(d)le(efe)lú(d)ia.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(gvFED)</eu> (::)

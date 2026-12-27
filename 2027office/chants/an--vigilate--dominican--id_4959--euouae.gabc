@@ -1,9 +1,11 @@
 name:Vigilate;
 office-part:Antiphona;
-mode:4;
+occasion:Feria quinta hebdomade tertie adventus;
+manuscript:Rome, SS XIV L1, fol. 233v; London, BL Add. 23935, fols. 255v–256r; Salamanca, SAL.-CL.01, fol. 4v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 323;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:4;
 %%
-(c4) Vi(e)gi(f)lá(g)te(f) (::) 
+(c4) Vi(e)gi(f)lá(g)te(f) *() 
 á(g)ni(f)mo:(ef/ghg) (;) in(ef) pró(g)xi(fe)mo(df) est(fc) (,1) Dó(f)mi(d)nus(c) De(fd)us(f) no(g)ster.(e) (::)
 <eu>E(h) u(g) o(h) u(ih) a(gf) e.(e)</eu> (::)

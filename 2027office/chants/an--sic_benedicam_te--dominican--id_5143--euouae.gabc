@@ -1,9 +1,12 @@
 name:Sic benedicam te;
 office-part:Antiphona;
-mode:7;
+occasion:Dominica prima in quadragesima;
+commentary:Ps 62:5;
+manuscript:Rome, SS XIV L1, fol. 247r; London, BL Add. 23935, fol. 276v; Salamanca, SAL.-CL.01, fol. 17v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 416;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:7;
 %%
-(c3) Sic(e) be(g)ne(h)dí(i)cam(h) te(g) (::) 
+(c3) Sic(e) be(g)ne(h)dí(i)cam(h) te(g) *() 
 in(f) vi(g)ta(fgf) me(e)a,(e) (,4) Dó(h)mi(hvGF)ne:(ghg) (;) et(g) in(h) nó(iji)mi(h)ne(gh) tu(f)o(f) (,1) le(d)vá(e)bo(f) ma(g)nus(f) me(e)as.(e) (::)
 <eu>E(i) u(i) o(j) u(i) a(h) e.(gf)</eu> (::)

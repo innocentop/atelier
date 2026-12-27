@@ -1,10 +1,13 @@
 name:Haec est domus;
 office-part:Antiphona;
-mode:1;
+occasion:In dedicatione ecclesie et in anniversario eiusdem;
+commentary:Mt 7:25 [fundata... ];
+manuscript:Rome, SS XIV L1, fol. 273r; London, BL Add. 23935, fol. 311r; Salamanca, SAL.-CL.01, fol. 43r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 20*;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Hæc(d) est(d) do(c)mus(d) (::) 
+(c4) Hæc(d) est(d) do(c)mus(d) *() 
 Dó(f)mi(d)ni(dc) (,1) fír(fh)mi(h)ter(gh) æ(fg)di(h)fi(g)cá(fg)ta:(d) (:) 
 be(cd)ne(f) fun(f)dá(fg)ta(f) est(f) (,3) su(e)pra(f) fir(g)mam(fe) pe(d)tram.(d) (::) <i>T.P.</i> tram,(dc) al(d)le(efe)lú(d)ia.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

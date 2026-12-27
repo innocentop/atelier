@@ -1,10 +1,10 @@
-% https://gregobase.net/chant/9974
-name: Intret oratio;
-office-part: Antiphona;
-mode: 5;
-annotation: Ant.;
-annotation: 5.;
-book: Antiphonarium O.P. (Gillet), 1933, p. 290;
-transcriber: Andrew Hinkley;
+name:Intret oratio;
+office-part:Antiphona;
+commentary:Ps 87:3;
+book:Antiphonarium O.P. (Gillet), 1933, p. 290;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:5;
+annotation:Ant.;
+annotation:5.;
 %%
-(c3) () <i>Ant.</i>() In(f)tret(d) (::) o(f)rá(h)ti(g)o(f) me(gh)a(h) (;4) in(h) con(h)spé(h)ctu(h) tu(h)o,(e) Dó(f)mi(e)ne.(d) (::)
+(c3) () In(f)tret(d) *() o(f)rá(h)ti(g)o(f) me(gh)a(h) (,4) in(h) con(h)spé(h)ctu(h) tu(h)o,(e) Dó(f)mi(e)ne.(d) (::)

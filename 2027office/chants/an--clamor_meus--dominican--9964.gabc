@@ -1,10 +1,9 @@
-% https://gregobase.net/chant/9964
-name: Clamor meus;
-office-part: Antiphona;
-mode: 8;
-annotation: Ant.;
-annotation: 8.;
-book: Antiphonarium O.P. (Gillet), 1933, p. 277;
-transcriber: Andrew Hinkley;
+name:Clamor meus;
+office-part:Antiphona;
+book:Antiphonarium O.P. (Gillet), 1933, p. 277;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
+annotation:Ant.;
+annotation:8.;
 %%
-(c3) () <i>Ant.</i>() Cla(h)mor(hf) me(fi)us,(i) (::) Dó(hi)mi(hg)ne,(e) ad(;4) te(f) (h) per(gh)vé(f)ni(e)at:(f) (;) non(e) a(g)vér(ef)tas(f) fá(g)ci(h)em(i) tu(hf)am(g) a(f) me.(e) (::)
+(c3) () Cla(h)mor(hf) me(fi)us,(i) *(,3) Dó(hi)mi(hg)ne,(e) ad(,4) te(f) (h) per(gh)vé(f)ni(e)at:(f) (;) non(e) a(g)vér(ef)tas(f) fá(g)ci(h)em(i) tu(hf)am(g) a(f) me.(e) (::)

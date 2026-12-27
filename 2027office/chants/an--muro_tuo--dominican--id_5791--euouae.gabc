@@ -1,10 +1,12 @@
 name:Muro tuo;
 office-part:Antiphona;
-mode:1;
+occasion:In sabbatis ad magnificat. Hystoria Vidi dominum;
+manuscript:Rome, SS XIV L1, fol. 270r; London, BL Add. 23935, fol. 307v; Salamanca, SAL.-CL.01, fol. 40r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 582;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Mu(c)ro(d) tu(ixdh!iv)o(h) (::) 
-in(h)ex(h)pu(h)gná(h)bi(h)li(ixhg!hiHG) (;) cir(f)cum(g)cín(h)ge(g) nos,(f) Dó(gh)mi(fe)ne,(d) (:) 
+(c4) Mu(c)ro(d) tu(iXdh!iv)o(h) *() 
+in(h)ex(h)pu(h)gná(h)bi(h)li(iXhg!hiHG) (;) cir(f)cum(g)cín(h)ge(g) nos,(f) Dó(gh)mi(fe)ne,(d) (:) 
 et(f) ar(c)mis(df) tu(ffg)æ(f) po(fh)tén(hg)ti(fg)æ(f) (;) pró(f!ghg)te(h)ge(g) nos(f) sem(f)per,(ef) De(g)us(fe) no(d)ster.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(gvFED)</eu> (::)

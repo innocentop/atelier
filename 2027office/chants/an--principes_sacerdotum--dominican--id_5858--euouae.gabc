@@ -1,10 +1,13 @@
 name:Principes sacerdotum;
 office-part:Antiphona;
-mode:1;
+occasion:Feria sexta de passione;
+commentary:Mt 26:3, 4, 5;
+manuscript:Rome, SS XIV L1, fol. 253r; London, BL Add. 23935, fol. 284v; Salamanca, SAL.-CL.01, fol. 23v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 458;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Prín(dd)ci(c)pes(d) (::) 
-sa(f)cer(e)dó(d)tum(dfddc) (;) con(dc~)sí(f)li(gh)um(ixhih) fe(g)cé(ig)runt,(h) (;) ut(h) Ie(g)sum(f) oc(e)cí(c)de(d)rent.(d) (:) 
-Di(d)cé(d)bant(g) au(fg)tem:(dfddc) (;) Non(f) in(f) di(ixhi)e(g) fe(ig)sto,(h) (;) ne(h) for(g)te(f) tu(f)múl(g)tus(ixgiHG) (,4) fí(c)e(d)ret(f) in(gvFE) pó(d)pu(cd)lo.(d) (::)
+(c4) Prín(dd)ci(c)pes(d) *() 
+sa(f)cer(e)dó(d)tum(dfddc) (;) con(dc~)sí(f)li(gh)um(iXhih) fe(g)cé(iXig)runt,(h) (;) ut(h) Ie(g)sum(f) oc(e)cí(c)de(d)rent.(d) (:) 
+Di(d)cé(d)bant(g) au(fg)tem:(dfddc) (;) Non(f) in(f) di(iXhi)e(g) fe(iXig)sto,(h) (;) ne(h) for(g)te(f) tu(f)múl(g)tus(iXgiHG) (,4) fí(c)e(d)ret(f) in(gvFE) pó(d)pu(cd)lo.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

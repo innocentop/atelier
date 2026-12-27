@@ -1,12 +1,14 @@
-% https://gregobase.net/chant/9976
-name: In illa die;
-office-part: Antiphona;
-mode: 8;
-mode-differentia: a;
-annotation: Ant.;
-annotation: 8 a.;
-book: Antiphonarium O.P. (Gillet), 1933, p. 293;
-transcriber: Andrew Hinkley;
+name:In illa die;
+office-part:Antiphona;
+occasion:Dominica prima in adventu domini;
+commentary:Ioel 4:18;
+manuscript:Rome, SS XIV L1, fol. 231r; London, BL Add. 23935, fol. 251v; Salamanca, SAL.-CL.01, fol. 2v;
+book:Antiphonarium O.P. (Gillet), 1933, p. 293;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
+mode-differentia:a;
+annotation:Ant.;
+annotation:8 a.;
 %%
-(c4) In(g) il(gf~)la(gh) di(h)e(g) (::) stil(g)lá(g)bunt(g) mon(g)tes(hi) dul(g)cé(h)di(g)nem,(f) (;) et(f) col(g)les(h) flu(j)ent(g) lac(h) et(g) mel,(gvFD) (;1) al(fe~)le(fg)lú(g)ia.(g) (::)
+(c4) In(g) il(gf~)la(gh) di(h)e(g) *() stil(g)lá(g)bunt(g) mon(g)tes(hi) dul(g)cé(h)di(g)nem,(f) (;) et(f) col(g)les(h) flu(j)ent(g) lac(h) et(g) mel,(gvFD) (,1) al(fe~)le(fg)lú(g)ia.(g) (::)
 <eu>E(j) u(j) o(i) u(j) a(h) e.(g)</eu> (::)

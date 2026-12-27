@@ -1,9 +1,12 @@
 name:Qui post me venit;
 office-part:Antiphona;
-mode:4;
+occasion:Feria quinta hebdomade secunde adventus;
+commentary:cf. Io 1:27;
+manuscript:Rome, SS XIV L1, fol. 232v; London, BL Add. 23935, fol. 254r; Salamanca, SAL.-CL.01, fol. 3v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 304;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:4;
 %%
-(c3) Qui(e) post(f) me(h) (::) 
+(c3) Qui(e) post(f) me(h) *() 
 ve(hi)nit,(i) (,3) an(h)te(i) me(jh) fa(i)ctus(i) est:(i) (;) cu(g)ius(i) non(g) sum(h) di(fe)gnus(f) (,1) cal(e)ce(d)a(e)mén(f)ta(h) sól(f)ve(f)re.(f) (::)
 <eu>E(i) u(h) o(i) u(j) a(h) e.(f)</eu> (::)

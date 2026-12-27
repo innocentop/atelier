@@ -1,10 +1,13 @@
 name:Semen est;
 office-part:Antiphona;
-mode:3;
+occasion:Per ebdomadam post sexagesimam;
+commentary:Lc 8:11; cf. Mt 7:24;
+manuscript:Rome, SS XIV L1, fol. 245r; London, BL Add. 23935, fol. 273v; Salamanca, SAL.-CL.01, fol. 15v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 405;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:3;
 %%
-(c4) Se(g)men(hj) est(j) (::) 
+(c4) Se(g)men(hj) est(j) *() 
 ver(ji~)bum(hj) De(ji)i,(g) (;) sa(g)tor(hi) au(h)tem(g) Chri(e!fg)stus:(g) (:) 
 o(g)mnis(i) qui(h) au(ji~)dit(hg) e(h!iwji)um,(hg) (;) ma(g)né(h)bit(gf) in(g) æ(gf)tér(e)num.(e) (::)
 <eu>E(j) u(j) o(j) u(h) a(j) e.(ih)</eu> (::)

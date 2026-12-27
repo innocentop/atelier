@@ -1,9 +1,12 @@
 name:Vado ad eum;
 office-part:Antiphona;
-mode:1;
+occasion:Dominica tertia post octavas pasche;
+commentary:Io 16:5, 6;
+manuscript:Rome, SS XIV L1, fol. 261r; London, BL Add. 23935, fol. 296r; Salamanca, SAL.-CL.01, fol. 31r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 499;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(f3) Va(ffv)do(e) (::) 
-ad(f) e(h)um(g) qui(h) mi(i)sit(hg) me:(fhffe) (;) sed(h) qui(j)a(i) hæc(kxji/jkJI) lo(hi)cú(j)tus(i) sum(h) vo(i)bis,(f) (;) tri(i)stí(h)ti(hg)a(f) im(g)plé(f)vit(e) cor(ef) ve(h)strum,(gh) al(i)le(hg)lú(f)ia.(f) (::)
+(f3) Va(ffv)do(e) *() 
+ad(f) e(h)um(g) qui(h) mi(i)sit(hg) me:(fhffe) (;) sed(h) qui(j)a(i) hæc(kXji/kXjkJI) lo(hi)cú(j)tus(i) sum(h) vo(i)bis,(f) (;) tri(i)stí(h)ti(hg)a(f) im(g)plé(f)vit(e) cor(ef) ve(h)strum,(gh) al(i)le(hg)lú(f)ia.(f) (::)
 <eu>E(j) u(j) o(i) u(h) a(ij) e.(i)</eu> (::)

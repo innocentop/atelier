@@ -1,8 +1,11 @@
 name:Domine clamavi;
 office-part:Antiphona;
-mode:8;
+occasion:Feria sexta per annum;
+commentary:Ps 140:1;
+manuscript:Rome, SS XIV L1, fol. 243r; London, BL Add. 23935, fol. 270v; Salamanca, SAL.-CL.01, fol. 13v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 259;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c3) <i>Ant.</i>() Dó(h)mi(h)ne,(g) (::) 
+(c3) Dó(h)mi(h)ne,(g) *(,3) 
 clá(h)ma(f)vi(e) ad(g) te,(h) ex(fe)áu(f)di(e) me.(e) (::)

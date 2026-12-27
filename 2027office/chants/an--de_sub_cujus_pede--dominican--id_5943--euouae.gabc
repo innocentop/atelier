@@ -1,9 +1,12 @@
 name:De sub cuius pede;
 office-part:Antiphona;
-mode:7;
+occasion:Sancti clementis pape et martyris;
+commentary:Ps 45:5 [fluminis...];
+manuscript:Rome, SS XIV L1, fol. 310r; London, BL Add. 23935, fols. 359v–360r; Salamanca, SAL.-CL.01, fol. 78r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 1047;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:7;
 %%
-(c3) De(i) sub(g) cu(i)ius(j) pe(i)de(i) (::) 
+(c3) De(i) sub(g) cu(i)ius(j) pe(i)de(i) *() 
 fons(i) vi(g)vus(h) e(gf)má(e)nat:(e) (;) flú(h)mi(h)nis(h) ím(h)pe(h)tus(h) læ(h)tí(f)fi(h)cat(gf) (,1) ci(e)vi(f)tá(g)tem(f) De(e)i.(e) (::)
 <eu>E(i) u(i) o(j) u(i) a(h) e.(gi)</eu> (::)

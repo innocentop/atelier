@@ -1,10 +1,13 @@
 name:Amen... dico... quia;
 office-part:Antiphona;
-mode:8;
+occasion:Dominica secunda post octavas pasche;
+commentary:Io 16:20;
+manuscript:Rome, SS XIV L1, fol. 261r; London, BL Add. 23935, fol. 295v; Salamanca, SAL.-CL.01, fol. 31r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 497;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) A(g)men,(g) a(h)men(gf) (::) 
+(c4) A(g)men,(g) a(h)men(gf) *() 
 di(h)co(hji) vo(g)bis,(g) (;) qui(g)a(g) plo(g)rá(gh)bi(g)tis(g) et(g) flé(hvGF)bi(g)tis(gh) vos:(f) (:) 
 mun(g)dus(g) au(gf~)tem(g) gau(h)dé(jk)bit,(ji/jkj) (;) vos(j) au(k)tem(j) con(j)tri(ji)sta(hg)bí(hi)mi(h)ni;(g) (:) 
 sed(g) tri(g)stí(ge)ti(g)a(g) ve(fe)stra(f) (,1) ver(d)té(ef)tur(gh) in(h) gáu(g)di(fg)um,(gvFD) (,1) al(fe~)le(fg)lú(g)ia.(g) (::)

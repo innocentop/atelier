@@ -1,9 +1,12 @@
 name:Lex per Moysen;
 office-part:Antiphona;
-mode:1;
+occasion:Feria tertia ante nativitatem domini, in laudibus;
+commentary:Io 1:17;
+manuscript:Rome, SS XIV L1, fol. 235r; London, BL Add. 23935, fol. 258r; Salamanca, SAL.-CL.01, fol. 6r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 315;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Lex(dd) per(c) Móy(d)sen(ef) (::) 
+(c4) Lex(dd) per(c) Móy(d)sen(ef) *() 
 da(g)ta(fe) est:(d) (;) grá(f)ti(g)a(h) et(g) vé(fg)ri(f)tas(f) (;) per(f) Ie(f)sum(g) Chri(e)stum(fe) fa(d)cta(cd) est.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

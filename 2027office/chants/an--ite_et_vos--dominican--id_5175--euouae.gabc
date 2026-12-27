@@ -1,9 +1,12 @@
 name:Ite et vos;
 office-part:Antiphona;
-mode:8;
+occasion:Dominica in septuagesima;
+commentary:Mt 20:4;
+manuscript:Rome, SS XIV L1, fol. 244r; London, BL Add. 23935, fol. 272r; Salamanca, SAL.-CL.01, fol. 15r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 397;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) I(j)te(ji) (::) 
+(c4) I(j)te(ji) *() 
 et(hg~) vos(h) (,3) in(gf) ví(gh)ne(i)am(h) me(g)am,(g) (;) et(g) quod(e) iu(g)stum(g) fú(f)e(e)rit,(d) (,1) da(f)bo(gh) vo(g)bis.(g) (::)
 <eu>E(j) u(j) o(h) u(j) a(k) e.(j)</eu> (::)

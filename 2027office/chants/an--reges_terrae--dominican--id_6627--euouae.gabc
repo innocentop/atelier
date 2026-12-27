@@ -1,9 +1,12 @@
 name:Reges terrae;
 office-part:Antiphona;
-mode:1;
+occasion:Dominica quarta in quadragesima;
+commentary:Ps 148:11;
+manuscript:Rome, SS XIV L1, fol. 251r; London, BL Add. 23935, fol. 282r; Salamanca, SAL.-CL.01, fol. 21v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 442;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Re(f)ges(e) ter(d)ræ,(d) (::) 
+(c4) Re(f)ges(e) ter(d)ræ,(d) *(,1) 
 et(d) om(e)nes(f) pó(g)pu(h)li,(ghg) (,1) lau(ef)dá(g)te(fe) De(d)um.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(g) e.(h)</eu> (::)

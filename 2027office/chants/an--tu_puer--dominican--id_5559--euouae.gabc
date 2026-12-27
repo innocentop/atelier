@@ -1,9 +1,12 @@
 name:Tu puer;
 office-part:Antiphona;
-mode:3;
+occasion:Per octavas sancti iohannis baptiste;
+commentary:Lc 1:76;
+manuscript:Rome, SS XIV L1, fol. 291v; London, BL Add. 23935, fol. 335v; Salamanca, SAL.-CL.01, fol. 60v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 831;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:3;
 %%
-(c4) Tu(gj) pu(j)er(ji) (::) 
+(c4) Tu(gj) pu(j)er(ji) *() 
 Pro(hj)phé(ji)ta(g) (,3) Al(g)tís(g)si(hi)mi(h) vo(g)cá(e)be(fg)ris:(g) (;) præ(h)i(j)bis(j) an(j)te(j) Dó(h)mi(j)num(g) (,3) pa(g)rá(h)re(gf) vi(g)as(gf) e(e)ius.(e) (::)
 <eu>E(j) u(j) o(j) u(h) a(j) e.(ih)</eu> (::)

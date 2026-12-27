@@ -1,9 +1,12 @@
 name:Domine mi Rex;
 office-part:Antiphona;
-mode:3;
+occasion:In decollatione sancti iohannis baptiste;
+commentary:Mt 14:8 [da mihi... ];
+manuscript:Rome, SS XIV L1, fol. 301v; London, BL Add. 23935, fol. 348v; Salamanca, SAL.-CL.01, fol. 70r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 922;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:3;
 %%
-(c4) Dó(j)mi(j)ne,(i) (::) 
+(c4) Dó(j)mi(j)ne,(i) *(,6) 
 mi(h!iji) rex,(g) (;) da(j) mi(j)hi(i) in(hg~) di(hgh)sco(ef) (,1) ca(g)put(h) Io(g)án(ef)nis(g) Bap(gf)tí(e)stæ.(e) (::)
 <eu>E(j) u(j) o(j) u(h) a(j) e.(ih)</eu> (::)

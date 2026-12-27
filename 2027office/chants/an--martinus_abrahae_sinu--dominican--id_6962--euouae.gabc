@@ -1,10 +1,13 @@
 name:Martinus Abrahae sinu;
 office-part:Antiphona;
-mode:8;
+occasion:Sancti martini episcopi;
+commentary:Sulp. Severus, Epist. 3,21;
+manuscript:Rome, SS XIV L1, fol. 308v; London, BL Add. 23935, fol. 358r; Salamanca, SAL.-CL.01, fol. 76v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 1022;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) Mar(gd)tí(fg)nus(g) (::) 
+(c4) Mar(gd)tí(fg)nus(g) *() 
 A(gh)bra(g)hæ(g) si(g)nu(g) (,3) læ(gh)tus(g) ex(ge)cí(f!gh)pi(fe)tur:(d) (::) 
 Mar(d)tí(fg)nus,(gf) (,3) hic(h) pau(hj)per(h) et(gf) mó(gh)di(hg)cus,(g) (;) cæ(ji)lum(h) di(j)ves(ji) in(hg~)gré(h)di(g)tur:(f) (;) hy(f)mnis(g) cæ(h)lé(hj)sti(h)bus(gf) ho(gh)no(h)rá(g)tur.(g) (::)
 <eu>E(j) u(j) o(i) u(j) a(h) e.(g)</eu> (::)

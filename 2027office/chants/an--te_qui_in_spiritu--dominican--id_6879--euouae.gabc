@@ -1,9 +1,11 @@
 name:Te qui in Spiritu;
 office-part:Antiphona;
-mode:7;
+occasion:In octava epyphanie;
+manuscript:Rome, SS XIV L1, fol. 239v; London, BL Add. 23935, fol. 265v; Salamanca, SAL.-CL.01, fol. 10v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 385;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:7;
 %%
-(c3) Te,(ei) (::) 
+(c3) Te,(ei) *(,3) 
 qui(i) in(i) Spí(i)ri(h)tu(hg) (,3) et(i) i(j)gne(i) pu(h)rí(i)fi(hi)cas(e) (,1) hu(d)má(f)na(h) con(g)tá(f)gi(e)a,(f) (;) De(h)um(i) ac(k) Re(j)demp(i)tó(h)rem(g) (,3) om(h)nes(f) glo(e)ri(gh)fi(f)cá(e)mus.(e) (::)
 <eu>E(i) u(i) o(j) u(i) a(h) e.(gi)</eu> (::)

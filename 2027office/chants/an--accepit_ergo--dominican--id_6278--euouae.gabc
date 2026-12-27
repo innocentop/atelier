@@ -1,9 +1,12 @@
 name:Accepit ergo;
 office-part:Antiphona;
-mode:1;
+occasion:Dominica quarta in quadragesima;
+commentary:Io 6:11;
+manuscript:Rome, SS XIV L1, fol. 251r; London, BL Add. 23935, fol. 282r; Salamanca, SAL.-CL.01, fol. 21v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 443;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Ac(d)cé(d)pit(f) er(d)go(dc) (::) 
+(c4) Ac(d)cé(d)pit(f) er(d)go(dc) *() 
 Ie(f)sus(g) pa(f!gh)nes(hg) (;) et(f) cum(g) grá(h)ti(g)as(f) e(f)gís(fg)set,(f) (,4) di(f)strí(f)bu(f)it(ef) di(g)scum(fe)bén(d)ti(d)bus.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

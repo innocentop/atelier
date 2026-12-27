@@ -1,10 +1,13 @@
 name:Cantabant sancti;
 office-part:Antiphona;
-mode:7;
+occasion:Sanctorum innocentum;
+commentary:Ap 14:3 [... sedem Dei];
+manuscript:Rome, SS XIV L1, fol. 279r; London, BL Add. 23935, fol. 319r; Salamanca, SAL.-CL.01, fol. 48v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 661;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:7;
 %%
-(c2) Can(c)tá(e)bant(f) San(g)cti(g) (::) 
+(c2) Can(c)tá(e)bant(f) San(g)cti(g) *() 
 cán(f)ti(e)cum(f) no(gh)vum(g) (;) an(g)te(g) se(h)dem(i) De(jij)i(g) (,3) et(i) A(hiHF)gni:(hg) (:) 
 et(g) re(g)so(e)ná(gh)bat(g) ter(fe)ra(c) (,1) in(d) vo(fd)ces(e) e(d)ó(c)rum.(c) (::)
 <eu>E(g) u(g) o(h) u(g) a(f) e.(ed)</eu> (::)

@@ -1,9 +1,12 @@
 name:De Sion exibit lex;
 office-part:Antiphona;
-mode:2;
+occasion:Feria quarta hebdomade prime adventus;
+commentary:Is 2:3;
+manuscript:Rome, SS XIV L1, fol. 231v; London, BL Add. 23935, fol. 252v; Salamanca, SAL.-CL.01, fol. 2v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 296;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
-(f3) De(f) Si(i)on(h) (::) 
+(f3) De(f) Si(i)on(h) *() 
 ex(g)í(e)bit(f) lex,(f) (;) et(f) ver(h)bum(g) Dó(e)mi(e)ni(e) (,1) de(ge) Ie(fh)rú(g)sa(h)lem.(f) (::)
 <eu>E(h) u(h) o(h) u(g) a(e) e.(f)</eu> (::)

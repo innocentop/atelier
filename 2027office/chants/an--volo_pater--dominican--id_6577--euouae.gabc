@@ -1,9 +1,12 @@
 name:Volo Pater;
 office-part:Antiphona;
-mode:1;
+occasion:In communi unius martyris extra tempus paschale;
+commentary:Io 12:26;
+manuscript:Rome, SS XIV L1, fol. 313r; London, BL Add. 23935, fol. 363v; Salamanca, SAL.-CL.01, fol. 81r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 52*;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Vo(f)lo,(e) Pa(d)ter,(d) (::) 
+(c4) Vo(f)lo,(e) Pa(d)ter,(d) *(,1) 
 ut(f) u(f)bi(e) e(g)go(g) sum,(h) (;) il(f)lic(e) sit(c) et(e) mi(f)ní(g)ster(fe) me(d)us.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(g) e.(h)</eu> (::)

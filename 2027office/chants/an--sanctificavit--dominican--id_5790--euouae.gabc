@@ -1,11 +1,14 @@
 name:Sanctificavit;
 office-part:Antiphona;
-mode:1;
+occasion:In dedicatione ecclesie et in anniversario eiusdem;
+commentary:1 Reg 8:29 [erit nomen... ];
+manuscript:Rome, SS XIV L1, fol. 272r; London, BL Add. 23935, fol. 310r; Salamanca, SAL.-CL.01, fol. 42r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 16*;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) San(f)cti(c)fi(d)cá(ixdh!iv)vit(h) (::) 
+(c4) San(f)cti(c)fi(d)cá(iXdh!iv)vit(h) *() 
 Dó(h)mi(g)nus(h) (,3) ta(h)ber(g)ná(ef)cu(g)lum(fe) su(d)um:(d) (:) 
-hæc(d) est(dc) do(f)mus(g) Dó(f)mi(gh)ni,(h) (;) in(h) qua(gh) in(j)vo(i)cé(g)tur(gh) no(j)men(i) e(h)ius,(h) (;) de(hg) quo(ef) scrip(g)tum(fe) est:(d) (:) 
+hæc(d) est(dc) do(f)mus(g) Dó(f)mi(gh)ni,(h) (;) in(h) qua(gh) in(j)vo(iYi)cé(g)tur(gh) no(j)men(i) e(h)ius,(h) (;) de(hg) quo(ef) scrip(g)tum(fe) est:(d) (:) 
 E(d)rit(de) no(c)men(e) me(g)um(g) i(f)bi,(ef) (,4) di(g)cit(fe) Dó(d)mi(d)nus.(d) (::) <i>T.P.</i> Dó(d)mi(c)nus,(ef) al(g)le(fe)lú(d)ia.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

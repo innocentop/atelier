@@ -1,12 +1,14 @@
-% https://gregobase.net/chant/9984
-name: Jerusalem respice;
-office-part: Antiphona;
-mode: 7;
-mode-differentia: a;
-annotation: Ant.;
-annotation: 7 a.;
-book: Antiphonarium O.P. (Gillet), 1933, p. 295;
-transcriber: Andrew Hinkley;
+name:Jerusalem respice;
+office-part:Antiphona;
+occasion:Feria secunda hebdomade prime adventus;
+commentary:Bar 4:36;
+manuscript:Rome, SS XIV L1, fol. 231v; London, BL Add. 23935, fol. 252r; Salamanca, SAL.-CL.01, fol. 2v;
+book:Antiphonarium O.P. (Gillet), 1933, p. 295;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:7;
+mode-differentia:a;
+annotation:Ant.;
+annotation:7 a.;
 %%
-(c3) () Je(ef)rú(hg)sa(hi)lem(i) (::) ré(hg)spi(hi)ce(i) ad(j) o(l)ri(i)én(j)tem,(i) (;) et(i) vi(i)de,(ef) al(g)le(f)lú(e)ia.(e) (::)
+(c3) () Ie(ef)rú(hg)sa(hi)lem(i) *() ré(hg)spi(hi)ce(i) ad(j) o(l)ri(i)én(j)tem,(i) (;) et(i) vi(i)de,(ef) al(g)le(f)lú(e)ia.(e) (::)
 <eu>E(i) u(i) o(j) u(i) a(h) e.(gf)</eu> (::)

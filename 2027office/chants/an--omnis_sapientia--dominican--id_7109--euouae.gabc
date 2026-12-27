@@ -1,9 +1,12 @@
 name:Omnis sapientia;
 office-part:Antiphona;
-mode:8;
+occasion:Dominica prima augusti. Hystoria In principio;
+commentary:Sir 1:1;
+manuscript:Rome, SS XIV L1, fol. 266v; London, BL Add. 23935, fol. 303r; Salamanca, SAL.-CL.01, fol. 37r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 572;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) O(f!gh)mnis(g) (::) 
-sa(g)pi(g)én(gh)ti(g)a(g) (;) a(ge) Dó(f!gh)mi(fe)no(d) (,4) De(f)o(gh) est,(ixhg/hiHG) (;) et(f) cum(h) il(iyji)lo(g) fu(h)it(g) sem(ge/fg)per,(gvFED) (;) et(d) est(ef) an(gh)te(h) æ(g)vum.(g) (::)
+(c4) O(f!gh)mnis(g) *() 
+sa(g)pi(g)én(gh)ti(g)a(g) (;) a(ge) Dó(f!gh)mi(fe)no(d) (,4) De(f)o(gh) est,(iXhg/iXhiHG) (;) et(f) cum(h) il(iYji)lo(g) fu(h)it(g) sem(ge/fg)per,(gvFED) (;) et(d) est(ef) an(gh)te(h) æ(g)vum.(g) (::)
 <eu>E(j) u(j) o(i) u(j) a(h) e.(g)</eu> (::)

@@ -1,10 +1,13 @@
 name:Iterum;
 office-part:Antiphona;
-mode:8;
+occasion:Dominica secunda post octavas pasche;
+commentary:Io 16:22;
+manuscript:Rome, SS XIV L1, fol. 261r; London, BL Add. 23935, fol. 295v; Salamanca, SAL.-CL.01, fol. 31r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 496;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) I(f!gh)te(g)rum(g) (::) 
-au(gh)tem(g) (,4) vi(g)dé(gh)bo(g) vos,(ixhg!hih) (;) et(f) gau(hj)dé(j)bit(iyji) cor(hg) ve(h)strum,(ghg) al(fe~)le(fg)lú(g)ia:(g) (:) 
+(c4) I(f!gh)te(g)rum(g) *() 
+au(gh)tem(g) (,4) vi(g)dé(gh)bo(g) vos,(iXhg!hih) (;) et(f) gau(hj)dé(j)bit(iYji) cor(hg) ve(h)strum,(ghg) al(fe~)le(fg)lú(g)ia:(g) (:) 
 et(jg) gáu(h)di(j)um(i) ve(j)strum(h) (,3) ne(g)mo(i) tol(g)let(h) a(g) vo(fe)bis,(d) (,1) al(fe~)le(fg)lú(g)ia.(g) (::)
 <eu>E(j) u(j) o(i) u(j) a(h) e.(g)</eu> (::)

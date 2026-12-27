@@ -1,9 +1,12 @@
 name:Cor mundum;
 office-part:Antiphona;
-mode:1;
+occasion:Dominica prima in quadragesima;
+commentary:Ps 50:12;
+manuscript:Rome, SS XIV L1, fol. 247r; London, BL Add. 23935, fol. 276r; Salamanca, SAL.-CL.01, fol. 17v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 415;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Cor(cd) mun(ixdh!iv)dum(h) (::) 
+(c4) Cor(cd) mun(iXdh!iv)dum(h) *() 
 cre(hg)a(hf) in(gh) me(f) De(e)us:(d) (;) et(d) spí(f)ri(e)tum(d) re(fg)ctum(g) (,4) ín(f)no(e)va(c) in(e) vi(f)scé(g)ri(e)bus(fe) me(d)is.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(gvFED)</eu> (::)

@@ -1,10 +1,12 @@
-% https://gregobase.net/chant/9950
-name: Miserere mihi;
-office-part: Antiphona;
-mode: 8;
-annotation: Ant.;
-annotation: 8.;
-book: Antiphonarium O.P. (Gillet), 1933, p. 87;
-transcriber: Andrew Hinkley;
+name:Miserere mihi;
+office-part:Antiphona;
+occasion:Dominica prima post octavas epyphanie;
+commentary:Ps 4:2;
+manuscript:Rome, SS XIV L1, fol. 240r; London, BL Add. 23935, fol. 266r; Salamanca, SAL.-CL.01, fol. 11r;
+book:Antiphonarium O.P. (Gillet), 1933, p. 87;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
+annotation:Ant.;
+annotation:8.;
 %%
-(c3) () <i>Ant.</i>() Mi(e)se(e)ré(f)re(ed) (::) mi(ef)hi,(f) Dó(e)mi(de)ne,(e) (;) et(f) ex(h)áu(gh)di(f) o(f)ra(fe)ti(d)ó(ef)nem(f) me(e)am.(e) (::)
+(c3) () Mi(e)se(e)ré(f)re(ed) *() mi(ef)hi,(f) Dó(e)mi(de)ne,(e) (;) et(f) ex(h)áu(gh)di(f) o(f)ra(fe)ti(d)ó(ef)nem(f) me(e)am.(e) (::)

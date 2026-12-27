@@ -1,10 +1,13 @@
 name:Tria sunt munera;
 office-part:Antiphona;
-mode:4;
+occasion:In epiphania domini;
+commentary:cf. Mt 2:11;
+manuscript:Rome, SS XIV L1, fol. 239v; London, BL Add. 23935, fol. 265r; Salamanca, SAL.-CL.01, fol. 10r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 370;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:4;
 %%
-(c4) Tri(fd)a(e) sunt(f) (::) 
+(c4) Tri(fd)a(e) sunt(f) *() 
 mú(g)ne(f)ra(e!fg) (;) quæ(d) ob(e)tu(f)lé(g)runt(g) Ma(g)gi(f) Dó(gh)mi(hg)no:(g) (:) 
 au(g)rum,(d) thus(e) et(f) myr(g)rham,(e) (;) Fí(f)li(gh)o(h) De(g)i,(f) (,4) Re(g)gi(f) ma(f)gno,(fvED) (;) al(ef)le(g)lú(gV>)ia.(e) (::)
 <eu>E(h) u(g) o(h) u(ih) a(gf) e.(e)</eu> (::)

@@ -1,10 +1,13 @@
 name:Non vos relinquam;
 office-part:Antiphona;
-mode:1;
+occasion:In die pentecostes;
+commentary:Io 14:18, 28;
+manuscript:Rome, SS XIV L1, fol. 263r; London, BL Add. 23935, fol. 298r; Salamanca, SAL.-CL.01, fol. 33r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 517;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(f3) Non(ef) vos(f) (::) 
+(f3) Non(ef) vos(f) *() 
 re(f)lín(fh)quam(f) ór(fe~)pha(eh)nos,(hg) (,4) al(f)le(ef)lú(fg)ia:(fe) (;) va(hj)do:(ij) (,6) et(hi) vé(j)ni(i)o(hg) ad(ef) vos,(fh) (;) al(gf~)le(ef)lú(fg)ia:(fe) (:) 
 et(e) gau(ef)dé(fg)bit(fe) (,1) cor(ef) ve(h)strum,(gh) al(i)le(hg)lú(f)ia.(f) (::)
 <eu>E(j) u(j) o(i) u(h) a(ij) e.(ivHGF)</eu> (::)

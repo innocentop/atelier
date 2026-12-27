@@ -1,8 +1,11 @@
 name:De fructu;
 office-part:Antiphona;
-mode:8;
+occasion:In natali domini;
+commentary:Ps 131:11;
+manuscript:Rome, SS XIV L1, fol. 237r; London, BL Add. 23935, fol. 261v; Salamanca, SAL.-CL.01, fol. 8r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 346;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c3) <i>Ant.</i>() De(e) fru(h)ctu(ge) (::) 
+(c3) De(e) fru(h)ctu(ge) *() 
 ven(gh)tris(fe) tu(fe)i(df) (;) po(h)nam(ge) su(g)per(h) se(fg)dem(f) tu(e)am.(e) (::)

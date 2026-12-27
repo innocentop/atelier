@@ -1,12 +1,14 @@
-% https://gregobase.net/chant/10001
-name: Dum esset Rex;
-office-part: Antiphona;
-mode: 3;
-mode-differentia: b;
-annotation: Ant.;
-annotation: 3 b.;
-book: Antiphonarium O.P. (Gillet), 1933, p. 931;
-transcriber: Andrew Hinkley;
+name:Dum esset Rex;
+office-part:Antiphona;
+occasion:In communi unius virginis;
+commentary:Cant 1:11;
+manuscript:Rome, SS XIV L1, fol. 316r; London, BL Add. 23935, fol. 368r; Salamanca, SAL.-CL.01, fol. 84r, later replacement;
+book:Antiphonarium O.P. (Gillet), 1933, p. 931;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:3;
+mode-differentia:b;
+annotation:Ant.;
+annotation:3 b.;
 %%
-(c3) () Dum(e) es(h)set(fe!f!gh) Rex(h) (::) in(g) ac(h)cú(i)bi(h)to(g) su(f)o,(e) (;) nar(e)dus(f) me(h)a(g) de(e!fgFE)dit(f) (;1) o(e)dó(cd)rem(e) su(d)a(ef)vi(ed)tá(c)tis.(c) (::)
+(c3) () Dum(e) es(h)set(fe!f!gh) Rex(h) *() in(g) ac(h)cú(i)bi(h)to(g) su(f)o,(e) (;) nar(e)dus(f) me(h)a(g) de(e!fgFE)dit(f) (,1) o(e)dó(cd)rem(e) su(d)a(ef)vi(ed)tá(c)tis.(c) (::)
 <eu>E(h) u(h) o(h) u(f) a(h) e.(gf)</eu> (::)

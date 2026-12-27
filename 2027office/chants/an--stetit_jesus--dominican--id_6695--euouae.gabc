@@ -1,9 +1,12 @@
 name:Stetit Iesus;
 office-part:Antiphona;
-mode:8;
+occasion:Feria tertia post pascha;
+commentary:Lc 24:36;
+manuscript:Rome, SS XIV L1, fol. 259r; London, BL Add. 23935, fol. 293r; Salamanca, SAL.-CL.01, fol. 29r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 487;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) Ste(g)tit(h) Ie(gf)sus(g) (::) 
+(c4) Ste(g)tit(h) Ie(gf)sus(g) *() 
 in(h) mé(j)di(j)o(i) di(g)sci(i)pu(j)ló(h)rum(h) su(g)ó(hg)rum,(f) (;) et(g) di(g)xit(f) e(g)is:(h) (,6) Pax(j) vo(j)bis,(i) (;) al(g)le(ij)lú(h)ia,(gf) al(gh)le(h)lú(g)ia.(g) (::)
 <eu>E(j) u(j) o(i) u(j) a(h) e.(g)</eu> (::)

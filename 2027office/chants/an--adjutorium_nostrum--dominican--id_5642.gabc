@@ -1,8 +1,11 @@
 name:Adjutorium nostrum;
 office-part:Antiphona;
-mode:1;
+occasion:Feria tertia per annum;
+commentary:Ps 123:8;
+manuscript:Rome, SS XIV L1, fol. 241v; London, BL Add. 23935, fol. 268v; Salamanca, SAL.-CL.01, fol. 12v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 188;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) <i>Ant.</i>() Ad(f)iu(g)tó(h)ri(g)um(f) (::) 
+(c4) Ad(f)iu(g)tó(h)ri(g)um(f) *() 
 no(g)strum(f) (,4) in(f) nó(ef)mi(g)ne(fe) Dó(d)mi(d)ni.(d) (::)

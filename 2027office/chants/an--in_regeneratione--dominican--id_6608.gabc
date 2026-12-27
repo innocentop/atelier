@@ -1,9 +1,12 @@
 name:In regeneratione;
 office-part:Antiphona;
-mode:1;
+occasion:In communi unius vel plurimorum apostolorum extra tempus paschale;
+commentary:Mt 19:28;
+manuscript:Rome, SS XIV L1, fol. 311v; London, BL Add. 23935, fol. 362r; Salamanca, SAL.-CL.01, fol. 79v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 42*;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) In(d) re(d)ge(c)ne(d)ra(f)ti(e)ó(de)ne,(dc) (::) 
+(c4) In(d) re(d)ge(c)ne(d)ra(f)ti(e)ó(de)ne,(dc) *(,1) 
 cum(f) sé(h)de(fg)rit(g) (,3) Fí(gh)li(f)us(fe) hó(d)mi(fe)nis(dc) (;) in(cd) se(ffg)de(fe) ma(g)ie(ghg)stá(fe)tis(cd) su(d)æ,(d) (:) 
-se(ixdh!iv)dé(h)bi(gf)tis(g) et(hj) vos,(h) (;) iu(h)di(g)cán(ef)tes(g) du(fe)o(d)de(fe)cim(dc) (,1) tri(ef)bus(gf) Is(d)ra(c)el,(ef) di(g)cit(fe) Dó(d)mi(d)nus.(d) (::)
+se(iXdh!iv)dé(h)bi(gf)tis(g) et(hj) vos,(h) (;) iu(h)di(g)cán(ef)tes(g) du(fe)o(d)de(fe)cim(dc) (,1) tri(ef)bus(gf) Is(d)ra(c)el,(ef) di(g)cit(fe) Dó(d)mi(d)nus.(d) (::)

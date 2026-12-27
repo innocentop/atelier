@@ -1,9 +1,11 @@
 name:Prophetae praedicaverunt;
 office-part:Antiphona;
-mode:1;
+occasion:Feria quarta ante nativitatem domini, in laudibus;
+manuscript:Rome, SS XIV L1, fol. 235r; London, BL Add. 23935, fol. 258r; Salamanca, SAL.-CL.01, fol. 6r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 315;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Pro(d)phé(d)tæ(c) (::) 
+(c4) Pro(d)phé(d)tæ(c) *() 
 præ(d)di(f)ca(e)vé(d)runt(dc) (,1) na(f)sci(g) Sal(h)va(g)tó(fg)rem(f) (,4) de(f) Vír(f)gi(g)ne(e) Ma(fe)rí(d)a.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

@@ -1,9 +1,12 @@
 name:Non haberes;
 office-part:Antiphona;
-mode:4;
+occasion:Feria secunda post dominicam in ramis palmarum;
+commentary:Io 19:11;
+manuscript:Rome, SS XIV L1, fol. 254r; London, BL Add. 23935, fol. 286r; Salamanca, SAL.-CL.01, fol. 24v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 465;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:4;
 %%
-(c3) Non(e) ha(f)bé(hi)res(i) (::) 
-in(h) me(i) po(j)te(h)stá(i)tem,(i) (;) ni(gi)si(hg) dé(f)su(e)per(fe) (,1) da(d)tum(e) ti(f)bi(h) fu(gxhg)ís(f)set.(f) (::)
+(c3) Non(e) ha(f)bé(hi)res(i) *() 
+in(h) me(i) po(j)te(h)stá(i)tem,(i) (;) ni(gi)si(hg) dé(f)su(e)per(fe) (,1) da(d)tum(e) ti(f)bi(h) fu(gXhg)ís(f)set.(f) (::)
 <eu>E(i) u(h) o(i) u(j) a(h) e.(f)</eu> (::)

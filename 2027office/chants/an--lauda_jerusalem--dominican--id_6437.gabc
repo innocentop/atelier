@@ -1,8 +1,11 @@
 name:Lauda Ierusalem;
 office-part:Antiphona;
-mode:1;
+occasion:Dominica prima post octavas epyphanie;
+commentary:Ps 147:1;
+manuscript:Rome, SS XIV L1, fol. 240r; London, BL Add. 23935, fol. 266r; Salamanca, SAL.-CL.01, fol. 10v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 242;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Lau(hg~)da(h) (::) 
-Ie(g)rú(f)sa(g)lem(ixi) Dó(g)mi(i)num.(h) (::)
+(c4) Lau(hg~)da(h) *() 
+Ie(g)rú(f)sa(g)lem(iXi) Dó(g)mi(iXi)num.(h) (::)

@@ -1,8 +1,11 @@
 name:Domine refugium;
 office-part:Antiphona;
-mode:6;
+occasion:Feria quinta per annum;
+commentary:Ps 89:1;
+manuscript:Rome, SS XIV L1, fol. 242v; London, BL Add. 23935, fol. 269v; Salamanca, SAL.-CL.01, fol. 13r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 216;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:6;
 %%
-(c4) Dó(f)mi(g)ne,(h) (::) 
+(c4) Dó(f)mi(g)ne,(h) *(,3) 
 re(f)fú(g)gi(f)um(f) fa(d)ctus(f) es(g) no(g)bis.(f) (::)

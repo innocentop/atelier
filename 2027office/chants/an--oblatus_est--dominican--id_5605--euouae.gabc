@@ -1,9 +1,12 @@
 name:Oblatus est;
 office-part:Antiphona;
-mode:2;
+occasion:Feria quinta in cena domini;
+commentary:Is 53:7, 11;
+manuscript:Rome, SS XIV L1, fol. 255v; London, BL Add. 23935, fol. 288r; Salamanca, SAL.-CL.01, fols. 25v–26r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 471;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
-(f3) Ob(h)lá(h)tus(hg) est,(f) (::) 
+(f3) Ob(h)lá(h)tus(hg) est,(f) *(,4) 
 qui(f)a(e) i(f)pse(h) vó(h)lu(hih)it:(h) (;) et(hjij) pec(i)cá(hi)ta(h) no(hi)stra(h) (,3) i(hg)pse(e) por(gh>)tá(f)vit.(f) (::)
 <eu>E(h) u(h) o(h) u(g) a(e) e.(f)</eu> (::)

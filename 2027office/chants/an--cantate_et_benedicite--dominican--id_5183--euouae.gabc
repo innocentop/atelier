@@ -1,9 +1,12 @@
 name:Cantate... et benedicite;
 office-part:Antiphona;
-mode:2;
+occasion:Feria sexta per annum;
+commentary:Ps 95:2;
+manuscript:Rome, SS XIV L1, fol. 242v; London, BL Add. 23935, fol. 270r; Salamanca, SAL.-CL.01, fol. 13v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 171;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
-(f3) Can(f)tá(h)te(g) (::) 
+(f3) Can(f)tá(h)te(g) *() 
 Dó(h)mi(g)no,(f) (,4) et(f) be(h)ne(g)dí(h)ci(g)te(f) nó(fe)mi(f)ni(gh) e(f)ius.(f) (::)
 <eu>E(h) u(h) o(h) u(g) a(e) e.(f)</eu> (::)

@@ -1,9 +1,12 @@
 name:Benedictus es;
 office-part:Antiphona;
-mode:1;
+occasion:Dominica in septuagesima;
+commentary:Dan 3:56;
+manuscript:Rome, SS XIV L1, fol. 244r; London, BL Add. 23935, fol. 272r; Salamanca, SAL.-CL.01, fol. 14v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 396;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Be(f)ne(e)dí(f)ctus(e) es(d) (::) 
-in(dc~) fir(f)ma(g)mén(ixhi)to(g) cæ(hiHG)li,(h) (;) et(h) lau(g)dá(fg)bi(f)lis(f) in(f) sǽ(fg)cu(fe)la,(dc) De(d)us(efe) no(d)ster.(d) (::)
+(c4) Be(f)ne(e)dí(f)ctus(e) es(d) *() 
+in(dc~) fir(f)ma(g)mén(iXhi)to(g) cæ(iXhiHG)li,(h) (;) et(h) lau(g)dá(fg)bi(f)lis(f) in(f) sǽ(fg)cu(fe)la,(dc) De(d)us(efe) no(d)ster.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(g) e.(h)</eu> (::)

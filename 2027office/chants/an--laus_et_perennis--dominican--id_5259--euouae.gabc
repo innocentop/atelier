@@ -1,9 +1,11 @@
 name:Laus et perennis;
 office-part:Antiphona;
-mode:2;
+occasion:In festo sancte trinitatis;
+manuscript:Rome, SS XIV L1, fol. 265v; London, BL Add. 23935, fol. 301v; Salamanca, SAL.-CL.01, fol. 35v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 533;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
-(f3) Laus(ff) (::) 
+(f3) Laus(ff) *() 
 et(e) pe(f)rén(hg~)nis(hiHG) gló(f)ri(ef)a(f) (;) De(fg)o(f) Pa(fe)tri,(f) et(hg~) Fí(fg)li(fe)o,(e) (;) san(c)cto(ef) si(fe)mul(f) Pa(h)rá(hi)cli(h)to,(h) (;) in(h) sǽ(h)cu(gf)la(gh) sǽ(i)cu(hg)lo(f)rum.(f) (::)
 <eu>E(h) u(h) o(h) u(g) a(e) e.(f)</eu> (::)

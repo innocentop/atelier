@@ -1,9 +1,12 @@
 name:Amen... dico... si quis;
 office-part:Antiphona;
-mode:1;
+occasion:Dominica in passione;
+commentary:Io 8:51;
+manuscript:Rome, SS XIV L1, fol. 252v; London, BL Add. 23935, fol. 284r; Salamanca, SAL.-CL.01, fol. 23r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 453;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) A(d)men,(d) a(f)men,(dc) (::) 
-di(f)co(g) vo(f!gh)bis:(h) (;) si(f) quis(h) ser(j)mó(h)nem(g) me(h)um(g) ser(gf~)vá(ixg!hih)ve(gf)rit,(f) (;) mor(g)tem(g) non(h) gu(g)stá(fe)bit(dc) in(d) æ(efe)tér(d)num.(d) (::)
+(c4) A(d)men,(d) a(f)men,(dc) *(,1) 
+di(f)co(g) vo(f!gh)bis:(h) (;) si(f) quis(h) ser(j)mó(h)nem(g) me(h)um(g) ser(gf~)vá(iXg!hih)ve(gf)rit,(f) (;) mor(g)tem(g) non(h) gu(g)stá(fe)bit(dc) in(d) æ(efe)tér(d)num.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

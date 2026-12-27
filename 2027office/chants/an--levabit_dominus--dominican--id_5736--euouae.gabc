@@ -1,9 +1,12 @@
 name:Levabit Dominus;
 office-part:Antiphona;
-mode:1;
+occasion:Sabbato hebdomade secunde adventus;
+commentary:Is 11:12;
+manuscript:Rome, SS XIV L1, fol. 232v; London, BL Add. 23935, fol. 254r; Salamanca, SAL.-CL.01, fol. 3v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 305;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Le(dd)vá(c)bit(d) (::) 
+(c4) Le(dd)vá(c)bit(d) *() 
 Dó(ef)mi(g)nus(fe) si(d)gnum(dc) (,1) in(fg) na(h)ti(g)ó(h)ni(g)bus,(f) (;) et(f) con(e)gre(g)gá(hg)bit(f) (,1) di(fg)spér(e)sos(f) Is(d)ra(d)el.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

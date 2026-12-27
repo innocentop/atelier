@@ -1,9 +1,12 @@
 name:Qui mihi ministrat;
 office-part:Antiphona;
-mode:1;
+occasion:In communi unius martyris extra tempus paschale;
+commentary:Io 12:26;
+manuscript:Rome, SS XIV L1, fol. 313r; London, BL Add. 23935, fol. 363v; Salamanca, SAL.-CL.01, fol. 81r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 51*;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Qui(d) mi(dc)hi(f) (::) 
-mi(g)ní(f!gh)strat,(h) (,3) me(ixih) se(g)quá(fh)tur;(g) (;) et(g) u(g)bi(e) sum(g) e(hg)go,(f) (;) il(fg)lic(fe) e(df)rit(fc) (,1) et(e) mi(f)ní(g)ster(fe) me(d)us.(d) (::)
+(c4) Qui(d) mi(dc)hi(f) *() 
+mi(g)ní(f!gh)strat,(h) (,3) me(iXih) se(g)quá(fh)tur;(g) (;) et(g) u(g)bi(e) sum(g) e(hg)go,(f) (;) il(fg)lic(fe) e(df)rit(fc) (,1) et(e) mi(f)ní(g)ster(fe) me(d)us.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(g)</eu> (::)

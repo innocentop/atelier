@@ -1,8 +1,11 @@
 name:In loco pascuae;
 office-part:Antiphona;
-mode:7;
+occasion:In officio defunctorum;
+commentary:Ps 22:2;
+manuscript:Rome, SS XIV L1, fol. 306v; London, BL Add. 23935, fol. 355v; Salamanca, SAL.-CL.01, fol. 75r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 224;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:7;
 %%
-(c3) <i>Ant.</i>() In(e) lo(g)co(h) (::) 
+(c3) In(e) lo(g)co(h) *() 
 pá(i)scu(j)æ,(i) (;) i(ij)bi(hg) Dó(f)mi(e)nus(f) me(hvGF) col(g)lo(f)cá(e)vit.(e) (::)

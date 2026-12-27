@@ -1,9 +1,12 @@
 name:A bimatu et infra;
 office-part:Antiphona;
-mode:2;
+occasion:Sanctorum innocentum;
+commentary:Mt 2:16;
+manuscript:Rome, SS XIV L1, fol. 279r; London, BL Add. 23935, fol. 319r; Salamanca, SAL.-CL.01, fol. 48v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 661;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
-(f3) A(f) bi(gh)má(i)tu(i) (::) 
+(f3) A(f) bi(gh)má(i)tu(i) *() 
 et(g) in(hV>)fra(f) (;) oc(f)cí(h)dit(g) mul(h)tos(i) pú(f)e(h)ros(g) He(h)ró(f)des(e) (,1) prop(ef)ter(hg) Dó(e)mi(g)num.(f) (::)
 <eu>E(h) u(h) o(h) u(g) a(e) e.(f)</eu> (::)

@@ -1,9 +1,11 @@
 name:Animae impiorum;
 office-part:Antiphona;
-mode:8;
+occasion:Feria secunda de passione;
+manuscript:Rome, SS XIV L1, fol. 253r; London, BL Add. 23935, fol. 284v; Salamanca, SAL.-CL.01, fol. 23r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 147;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) A(f)ni(g)mæ(h) (::) 
+(c4) A(f)ni(g)mæ(h) *() 
 im(j)pi(g)ó(h)rum(ghGF) (;) fre(h)mé(j)bant(k) ad(h)vér(hk)sum(ji) me,(g) (:) 
 et(h) gra(gf)vá(gh)tum(fe) est(df) (;) cor(cd) me(e)um(f) su(hg)per(fg) e(g)os.(g) (::)

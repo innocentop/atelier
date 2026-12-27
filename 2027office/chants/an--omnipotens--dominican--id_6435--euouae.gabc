@@ -1,9 +1,12 @@
 name:Omnipotens;
 office-part:Antiphona;
-mode:2;
+occasion:Dominica quarta in adventu domini;
+commentary:Sap 18:15;
+manuscript:Rome, SS XIV L1, fol. 234v; London, BL Add. 23935, fol. 257v; Salamanca, SAL.-CL.01, fol. 5v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 327;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:2;
 %%
-(f3) O(h)mní(h)po(gh)tens(f) (::) 
+(f3) O(h)mní(h)po(gh)tens(f) *() 
 ser(f)mo(e) tu(f)us,(h) Dó(h)mi(g)ne,(e) (;) a(g) re(h)gá(i)li(hg)bus(f) sé(h)di(g)bus(h) ve(ih)nit,(ge) (,1) al(f)le(ghg)lú(f)ia.(f) (::)
 <eu>E(h) u(h) o(h) u(g) a(e) e.(f)</eu> (::)

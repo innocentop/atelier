@@ -1,9 +1,12 @@
 name:Ascendit Iesus;
 office-part:Antiphona;
-mode:1;
+occasion:Dominica quinta post festum trinitatis;
+commentary:Lc 5:3;
+manuscript:Rome, SS XIV L1, fol. 270v; London, BL Add. 23935, fol. 308r; Salamanca, SAL.-CL.01, fol. 40v;
 book:Antiphonarium O.P. (Gillet), 1933, p. 585;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) A(c)scén(cd)dit(d) (::) 
-Ie(df)sus(d) in(dc) na(df)vim,(fc) (;) et(dc) se(f!gh)dens(ixhg/hiHG) (,4) do(fg)cé(h)bat(gf) tur(g)bas,(df) al(g)le(fe)lú(d)ia.(d) (::)
+(c4) A(c)scén(cd)dit(d) *() 
+Ie(df)sus(d) in(dc) na(df)vim,(fc) (;) et(dc) se(f!gh)dens(iXhg/iXhiHG) (,4) do(fg)cé(h)bat(gf) tur(g)bas,(df) al(g)le(fe)lú(d)ia.(d) (::)
 <eu>E(h) u(h) o(g) u(f) a(gh) e.(gvFED)</eu> (::)

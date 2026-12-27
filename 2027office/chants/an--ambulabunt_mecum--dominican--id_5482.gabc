@@ -1,9 +1,12 @@
 name:Ambulabunt mecum;
 office-part:Antiphona;
-mode:1;
+occasion:Sanctorum innocentum;
+commentary:Ap 3:4, 5;
+manuscript:Rome, SS XIV L1, fol. 278r; London, BL Add. 23935, fol. 318r; Salamanca, SAL.-CL.01, fol. 48r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 660;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:1;
 %%
-(c4) Am(d)bu(ef)lá(g)bunt(g) (::) 
+(c4) Am(d)bu(ef)lá(g)bunt(g) *() 
 me(g)cum(g) in(e) al(fe)bis,(d) (;) quó(f)ni(e)am(f) di(gh)gni(h) sunt:(g) (:) 
 et(g) non(i) de(j)lé(h)bo(g) nó(h)mi(g)na(g) e(g)ó(fe)rum(f) (,1) de(d) li(e)bro(fg) vi(e)tæ.(e) (::)

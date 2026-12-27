@@ -1,8 +1,11 @@
 name:Conversus est;
 office-part:Antiphona;
-mode:8;
+occasion:Feria secunda per annum;
+commentary:Is 12:1;
+manuscript:Rome, SS XIV L1, fol. 241r; London, BL Add. 23935, fol. 268r; Salamanca, SAL.-CL.01, fol. 12r;
 book:Antiphonarium O.P. (Gillet), 1933, p. 142;
-transcriber:Andrew Hinkley;
+transcriber:Andrew Hinkley (ed. Innocent Smith, op);
+mode:8;
 %%
-(c4) <i>Ant.</i>() Con(h)vér(f)sus(fg) est(g) (::) 
+(c4) Con(h)vér(f)sus(fg) est(g) *() 
 fu(h)ror(j) tu(i)us,(j) Dó(h)mi(j)ne,(i) (;) et(j) con(h)so(gf)lá(gh)tus(i) es(h) me.(g) (::)

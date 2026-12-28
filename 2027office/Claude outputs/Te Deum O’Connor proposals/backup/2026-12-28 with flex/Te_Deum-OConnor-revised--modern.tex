@@ -1,0 +1,85 @@
+\documentclass[12pt]{article}
+\usepackage[letterpaper,left=0.5in,right=0.5in,top=0.55in,bottom=0.45in]{geometry}
+\pagestyle{empty}
+\usepackage{fontspec}
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It,BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+\newfontfamily\musicfont{emmentaler-20.otf}
+\usepackage{tikz}
+\frenchspacing\setlength{\parindent}{0pt}\raggedbottom
+
+% ---- notation: positions count from the bottom line (E = 0, F = 1, G = 2 …; D = -1, C = -2)
+\newcommand{\sq}{5.1}% staff space, pt
+\newcommand{\glyph}[2]{{\fontsize{#1}{#1}\musicfont\directlua{local s=luaotfload.aux.slot_of_name(font.current(),"#2") tex.sprint("\string\\char"..s.."\string\\relax")}}}
+\newcommand{\note}[4][20.4]{\node[inner sep=0,outer sep=0,anchor=base] at (#3,{#4*\sq/2}) {\glyph{#1}{#2}};%
+  \ifnum#4<-1 \draw[line width=.65pt] (#3-6,{-\sq}) -- (#3+6,{-\sq});\fi}
+\newcommand{\blk}[2]{\note{noteheads.s2}{#1}{#2}}   % black note
+\newcommand{\hlf}[2]{\note{noteheads.s1}{#1}{#2}}   % last note
+\newcommand{\rec}[2]{\note{noteheads.sM1}{#1}{#2}}  % reciting note
+\newcommand{\underslur}[4][]{\draw[line width=.75pt,#1] (#2,{#4*\sq/2}) .. controls +(5,-6) and +(-5,-6) .. (#3,{#4*\sq/2});}
+\newcommand{\overslur}[4][]{\draw[line width=.75pt,#1] (#2,{#4*\sq/2}) .. controls +(5,6) and +(-5,6) .. (#3,{#4*\sq/2});}
+\newcommand{\tone}[1]{\par\noindent\begin{tikzpicture}[x=1pt,y=1pt]
+  \path[use as bounding box] (0,-13) rectangle (540,27);
+  \foreach \i in {0,...,4} \draw[line width=.5pt] (0,{\i*\sq}) -- (540,{\i*\sq});
+  \node[inner sep=0,anchor=base west] at (4,\sq) {\glyph{20.4}{clefs.G}};
+  \draw[line width=.7pt] (534,0) -- (534,4*\sq); \fill (537.5,-.25) rectangle (540,4*\sq+.25);
+  #1\end{tikzpicture}\par}
+% Michael O’Connor’s tone
+\newcommand{\toneone}{\tone{\blk{29}{0}\blk{52}{2}\blk{74}{3}\underslur{53}{75}{0.9}
+  \rec{99}{3}\node[inner sep=0] at (140,\sq) {\fontsize{13}{13}\selectfont(\hskip9pt)};\note[14]{noteheads.s2}{140}{2}
+  \blk{177}{2}\blk{199}{3}\blk{221}{4}\blk{243}{5}\blk{266}{3}\overslur[dash pattern=on 3.5pt off 2.5pt]{243}{267}{6.6}\hlf{288}{3}
+  \draw[line width=.6pt] (321,0) -- (321,4*\sq);
+  \rec{333}{3}\blk{390}{2}\blk{412}{3}\blk{434}{4}\blk{457}{2}\blk{479}{0}\underslur[dash pattern=on 3.5pt off 2.5pt]{457}{479}{-1.3}\hlf{502}{0}}}
+% the tone for “You, O Christ”
+\newcommand{\tonetwo}{\tone{\blk{29}{-2}\blk{52}{-1}\blk{74}{1}\underslur{53}{76}{-2.3}
+  \rec{99}{1}
+  \blk{155}{-1}\blk{177}{1}\blk{199}{0}\blk{221}{-1}\underslur{199}{222}{-2.3}\blk{245}{-2}\node[inner sep=0] at (245,{-\sq}) {\fontsize{15}{15}\selectfont(\hskip12pt)};\hlf{270}{-2}
+  \draw[line width=.6pt] (299,0) -- (299,4*\sq);
+  \blk{313}{0}\blk{335}{1}\rec{360}{2}\blk{412}{3}\blk{434}{1}\blk{457}{2}\blk{479}{1}\overslur{457}{479}{4}\blk{495}{0}\hlf{516}{0}}}
+% ---- text: italics = two notes on the syllable; underline = leave the reciting note
+\newcommand{\s}[1]{\textit{#1}}
+\newcommand{\p}[1]{\leavevmode\setbox0\hbox{#1}\rlap{\vrule width\wd0 height-1.7pt depth2.3pt}#1}
+\newcommand{\br}{ ’}% short pause
+\newcommand{\va}[1]{\hspace*{112pt}#1\par}
+\newcommand{\vb}[1]{\hspace*{126pt}#1\par}
+\newcommand{\stanza}{\vspace{10pt}}
+\begin{document}
+{\centering\fontsize{25}{28}\selectfont TE DEUM\par\vspace{1pt}\fontsize{12}{14}\selectfont\itshape Chant Tone\par
+\fontsize{10}{13}\selectfont\normalfont\fontsize{10}{13}\selectfont Based on the setting by Michael O’Connor, O.P.\par}
+\vspace{16pt}
+\fontsize{13}{16.6}\selectfont
+\toneone
+\vspace{7pt}
+\va{O \s{God}, we praise \p{you};\br{} O \p{\s{Lord}}, we ac\s{claim} you.}
+\vb{Eternal Father,\br{} all \p{the} earth re\s{veres} you.}
+\va{All the \s{an}gels,\br{} the heavens and \p{the} Pow’rs of \s{hea}ven,}
+\vb{Cherubim and Seraphim cry out \p{to} you in endless praise:}
+\va{Holy, \s{Ho}ly,\br{} \p{Ho}ly Lord God of hosts,}
+\vb{heaven and earth are filled with the maje\p{sty} of your \s{glo}ry.}
+\stanza
+\va{The \s{glo}rious choir of \p{A}postles sings to you,}
+\vb{the noble company \p{of} prophets praises you,}
+\va{the \s{white}-robed army of mar\p{tyrs} glori\s{fies} you,}
+\vb{Holy Church throughout \p{the} earth pro\s{claims} you,}
+\va{Fa\s{ther} of boundless ma\p{jes}ty,\br}
+\vb{with your true and only Son, worthy \p{of} ado\s{ra}tion,}
+\vb{and the Ho\p{ly} Spirit, Paraclete.}
+\stanza
+\vspace{5pt}\tonetwo
+\vspace{7pt}
+\va{You, O \s{Christ}, are the \p{King} of \s{glo}ry,}
+\vb{you are the Father’s \p{ev}er\s{last}ing Son;}
+\va{when \s{you} resolved to \p{save} the \s{hu}man race,}
+\vb{you did not \p{spurn} the \s{Vir}gin’s womb;}
+\va{you \s{o}vercame the sting of death\br}
+\vb{and opened wide the King\p{dom} of \s{Heav}en}
+\vb{to those who \p{put} their \s{faith} in you.}
+\stanza
+\vspace{5pt}\toneone
+\vspace{7pt}
+\va{You are \s{seated} \p{at} the right hand of God}
+\vb{in the glo\p{ry} of the \s{Fa}ther.}
+\va{We be\s{lieve} you are \p{the} Judge who is to come.}
+\vb{And so we beg \p{you}, help your \s{ser}vants,}
+\va{re\s{deemed} \p{by} your most precious blood.}
+\vb{Number them among your saints in \p{e}ternal \s{glo}ry.}
+\end{document}

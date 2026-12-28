@@ -2,6 +2,7 @@
 % Choral tones (Michael O'Connor, O.P.): modern notation drawn with the Emmentaler music font (TeX Live package lilyglyphs)
 % \choralmelody{tone 1-8, 9 = Te Deum}{width}{staff space}      one staff, treble clef
 % \choralttbb{tone 1-8}{width}{staff space}                     two staves, bass clef, TTBB
+% whole=true: whole notes for the first (small) chord of the TTBB, as O’Connor writes it in Mode VIII; everywhere else double whole notes
 % \choralaccent{..}: accented syllable (second and third notes); \choralflex{..}: the flex
 \newfontfamily\choralmusicfont{emmentaler-20.otf}
 \newfontfamily\choralbracefont{emmentaler-brace.otf}
@@ -21,7 +22,7 @@ CT.tones={
   {key="ss",mel={{1},{0},{1},{3},{2},{1},{0},{1}},up={{6,11},{7,9},{6,11},{8,10},{7,9},{6,8},{5,7},{6,8}},lo={{4,6},{2,5},{4,6},{-1,5},{0,4},{-1,4},{0,2},{4}}},
   {key="b",mel={{3},{2},{3},{2},{1},{2},{3},{1}},up={{8,10},{7,10},{8,10},{7,10},{6,8},{7,9},{8,10},{6,8}},lo={{6},{3,5},{6},{3,5},{4},{2,4},{3,5},{-1,3}}},
   {key="s",mel={{3},{2},{3},{5},{4},{3},{2},{3}},up={{8,11},{7,9},{8,11},{7,10},{7,9},{8,10},{7,9},{8,11}},lo={{4,6},{2,5},{4,6},{3,5},{0,4},{1,5},{2,5},{4,6}}},
-  {key="bb",mel={{1},{-1},{1},{2},{4},{4},{2},{1}},up={{6},{4},{6},{6,7},{7,9},{7,9},{9,11},{8,10}},lo={{2,4},{0,2},{2,4},{1,3},{0,4},{3,5},{5,7},{-1,6}}},
+  {key="bb",whole=true,mel={{1},{-1},{1},{2},{4},{4},{2},{1}},up={{6},{4},{6},{6,7},{7,9},{7,9},{9,11},{8,10}},lo={{2,4},{0,2},{2,4},{1,3},{0,4},{3,5},{5,7},{-1,6}}},
   {key="",mel={{0},{-1},{0},{2},{3},{3},{2},{0}}},
 }
 local out={}
@@ -31,7 +32,7 @@ local function hr(x,y,w,t) put(x,y-t/2,string.format("\string\\vrule width \@per
 local function vr(x,y,h,t) put(x,y,string.format("\string\\vrule width \@percentchar.3fpt height \@percentchar.3fpt depth 0pt",t,h)) end
 local function gl(x,y,size,name) put(x,y,string.format("\string\\choralglyph{\@percentchar.3f}{\@percentchar s}",size,name)) end
 local FR={0,0.088,0.20,0.36,0.47,0.615,0.77,0.88}
-local function staff(key,ev,clef,W,sp,y0)
+local function staff(key,ev,clef,W,sp,y0,whole)
   for i=0,4 do hr(0,y0+i*sp,W,0.09*sp) end
   local pos
   if clef=="G" then gl(0.5*sp,y0+sp,4*sp,"clefs.G") pos={b={4,7},s={8,5}} else gl(0.5*sp,y0+3*sp,4*sp,"clefs.F") pos={b={2,5},s={6,3}} end
@@ -46,7 +47,7 @@ local function staff(key,ev,clef,W,sp,y0)
     local top,bot=-99,99
     for j,p in ipairs(ch) do
       local dx=0 if ch[j+1]==p+1 then dx=-1.3*sp*sc end
-      gl(lx+dx+(br and 0.2*sp*sc or 0),y0+p*sp/2,4*sp*sc,br and "noteheads.sM1" or "noteheads.s1")
+      gl(lx+dx+(br and 0.2*sp*sc or 0),y0+p*sp/2,4*sp*sc,br and ((whole and i==1) and "noteheads.s0" or "noteheads.sM1") or "noteheads.s1")
       if p>top then top=p end if p<bot then bot=p end
     end
     for l=10,top,2 do hr(x-0.35*sp*sc,y0+l*sp/2,nw+0.7*sp*sc,0.13*sp) end
@@ -62,7 +63,7 @@ end
 local function dag(a,R,sp,y) put(a+0.088*R+0.45*sp,y,"\string\\hbox to 0pt{\string\\hss\string\\fontsize{"..(2.6*sp).."}{12}\string\\selectfont †\string\\hss}") end
 function CT.mel(n,W,sp) local t=CT.tones[n] local a,R=staff(t.key,t.mel,"G",W,sp,0) bars(a,R,W,sp,0,4*sp) dag(a,R,sp,5.0*sp) end
 function CT.ttbb(n,W,sp,gap) local t=CT.tones[n] local y=4*sp+gap
-  local a,R=staff(t.key,t.up,"F",W,sp,y) staff(t.key,t.lo,"F",W,sp,0) bars(a,R,W,sp,0,8*sp+gap) vr(0,0,8*sp+gap,0.13*sp)
+  local a,R=staff(t.key,t.up,"F",W,sp,y,t.whole) staff(t.key,t.lo,"F",W,sp,0,t.whole) bars(a,R,W,sp,0,8*sp+gap) vr(0,0,8*sp+gap,0.13*sp)
   put(-1.7*sp,0,"\string\\choralbrace{"..(8*sp+gap).."}")
   dag(a,R,sp,y+6.3*sp) end
 }

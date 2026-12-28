@@ -1,0 +1,67 @@
+\documentclass[11pt]{article}
+
+\usepackage[inner=0.5in, outer=0.5in, top=0.45in, bottom=0.4in, papersize={5.5in,8.5in}]{geometry}
+\pagestyle{empty}
+
+\usepackage{fontspec}
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It,BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+\usepackage[normalem]{ulem}
+\usepackage{lettrine}
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\gresetgregoriofont[op]{greciliae}
+\gresetinitiallines{0}
+\grechangedim{spaceabovelines}{0.05cm}{scalable}
+\grechangedim{maxbaroffsettextleft}{0cm}{scalable}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+
+% / = leave the reciting note; underlined syllable = both notes under the brace
+\newcommand{\versefont}{\fontsize{11}{12.9}\selectfont}
+\newcommand{\va}[1]{{\versefont #1\par}}                % first half
+\newcommand{\vb}[1]{{\versefont\hspace*{1.2em}#1\par}}  % second half
+\newcommand{\slur}[1]{\uline{#1}}                       % two notes on one syllable
+\newcommand{\tone}[1]{\vspace{7pt}\gregorioscore{#1}\vspace{-9pt}}
+
+\begin{document}
+
+\begin{center}{\LARGE\textsc{Te Deum}}\end{center}
+\vspace{-8pt}
+
+\tone{chants/english--te_deum--haller_tone_1}
+{\versefont\lettrine[lines=2,findent=3pt,nindent=0pt]{O}{}/ God, we praise you; *\\
+/ O \slur{Lord}, we ac-claim you.\par}
+\va{E- / ter-nal Father, *}
+\vb{all / the earth re-\slur{veres} you.}
+\va{All the angels, the heavens and the / Pow’rs of heaven, *}
+\vb{Cherubim and Seraphim cry out / to you in end-less praise:}
+\va{Holy, ’ Holy, ’ Holy Lord / God of hosts, *}
+\vb{heaven and earth are filled with the / maj-es-ty of your glory.}
+\va{The glorious choir of Apostles sings to you, †}
+\vb{the noble company of / proph-ets praises you, *}
+\vb{the white-robed army / of mar-tyrs glo-ri-fies you,}
+\va{Holy Church throughout the / earth pro-claims you, *}
+\vb{Father / of bound-less maj-es-ty,}
+\va{with your true and only Son, worthy of / ad-o-ration, *}
+\vb{and the Ho- / ly Spir-it, Par-a-clete.}
+
+\tone{chants/english--te_deum--haller_tone_2}
+\va{You, O Christ, are the / King of glory, *}
+\vb{you are the Father’s / ev-er-last-ing Son;}
+\va{when you resolved to save the / hu-man race, *}
+\vb{you did not / spurn the Vir-gin’s womb;}
+\va{you overcame the / sting of death *}
+\vb{and opened wide the Kingdom of Heaven ’}
+\vb{to those who / put their faith in you.}
+
+\tone{chants/english--te_deum--haller_tone_1}
+\va{You are seated at the right / hand of God *}
+\vb{in / the glo-ry of the Father.}
+\va{We believe you are the Judge who / is to come. *}
+\vb{And so / we beg you, help your servants,}
+\va{redeemed by your most / pre-cious blood. *}
+\vb{Number them among your / saints in e-ter-nal glory.}
+
+\end{document}

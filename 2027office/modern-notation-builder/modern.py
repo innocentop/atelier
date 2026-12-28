@@ -435,6 +435,7 @@ if __name__=='__main__':
         for l in [y for l in ln if l for y in fit(l)]:
             q,ht,dp,_=engrave(l,['1'],Key(mel)); lo=float(re.match(r'\\Y\{[^}]*\}\{([^}]*)\}',q)[1])-13+1.5
             q=re.sub(r'\\V\{[^}]*\}\{[^}]*\}\{[^}]*\}','',q); q=re.sub(r'^(\\Y\{[^}]*\})\{[^}]*\}',lambda m:m[1]+'{%s}'%r1(max(lo,2)),q); o+=('\\G{7}' if o else '')+q
+        k=o.rindex('\\Y{'); o=o[:k]+re.sub(r'^(\\Y\{[^}]*\})\{([^}]*)\}',lambda z:z[1]+'{%s}'%r1(max(float(z[2]),10)),o[k:])      # the same space under every melody
         cat+='\\expandafter\\def\\csname melody@%s\\endcsname{%s}\n'%(nm,o)
     W=W0
     j=t.index('\\begin{document}'); t=t[:j]+MAC+t[j:]
@@ -443,7 +444,7 @@ if __name__=='__main__':
     def rep(a,b):
         global t
         assert t.count(a)==1,(a,t.count(a)); t=t.replace(a,b)
-    rep('{\\hymnalsource}{\\jobname.tex}','{\\hymnalsource}{Hymnal-Divine-Office-2027.tex}')
+    rep('{\\hymnalsource}{\\jobname.tex}','{\\hymnalsource}{Hymnal-Divine-Office-2027--Chant-Notation.tex}')
     rep('pdftitle={Hymnal for the Divine Office}','pdftitle={Hymnal for the Divine Office: Modern Notation}')
     rep('\\textsc{Dominican Tradition}\n','\\textsc{Dominican Tradition}\\\\ \\vspace{12pt} \\large \\textsc{in Modern Notation}\n')
     rep('\\vspace*{70pt}','\\vspace*{38pt}')

@@ -1,5 +1,5 @@
 import re,os
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; M=open(R+'Hymnal-Divine-Office-2027.tex',encoding='utf-8').read().split('\n'); T=open('mn.tex',encoding='utf-8').read()
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; M=open(R+'Hymnal-Divine-Office-2027--Chant-Notation.tex',encoding='utf-8').read().split('\n'); T=open('mn.tex',encoding='utf-8').read()
 F=[re.search(r'gregorioscore\{chants/([^}]*)\}',l)[1] for l in M if 'gregorioscore{' in l]; MEL=[re.search(r'\\textsc\{([^}]*)\}',l)[1] for l in M if 'gregorioscore{' in l]
 B=[l for l in T.split('\n') if re.search(r'\\H[NU]\{\d',l) and 'newcommand' not in l]; assert len(B)==len(F)
 DEG=[0,2,4,5,7,9,11]

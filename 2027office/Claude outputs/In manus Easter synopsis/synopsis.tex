@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\usepackage[papersize={11in,8.5in},left=0.6in,right=0.6in,top=0.35in,bottom=0.3in]{geometry}
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+\usepackage[latin,english]{babel}
+\usepackage{fontspec}
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+\gresetcustosalteration{invisible}
+\frenchspacing
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\anc}[2]{\latelua{local h=pdf.getpos() texio.write_nl('log','ANC #1 #2 '..h) texio.write_nl('log','')}}
+\newlength{\lab}\setlength{\lab}{1.6in}
+\newcommand{\staff}[4]{\par\noindent\begin{minipage}[c]{\lab}\raggedright {\large\scshape #1}\\[1pt]{\fontsize{9.5}{11}\selectfont\itshape #2\strut}\end{minipage}%
+\begin{minipage}[c]{\dimexpr\linewidth-\lab}\gresetlyriccentering{#3}\gregorioscore{#4}\end{minipage}\par}
+\newcommand{\head}[1]{\vspace{2pt}\hrule\vspace{3pt}{\centering\large\scshape #1\par}\vspace{1pt}}
+\begin{document}
+\gresetinitiallines{0}
+\grechangestaffsize{18}
+\gresetlastline{ragged}
+\grechangedim{spaceabovelines}{0.05cm}{scalable}
+{\centering{\Large\scshape Into your hands / In manus tuas}\\[2pt]{\normalsize\itshape Short Responsory of Compline, Easter Season, Mode VI}\par}
+\head{Responsory}
+\staff{Latin}{}{vowel}{LA1}
+\staff{English A}{Current setting:\\“hands” on f–g}{syllable}{ENA1}
+\staff{English B}{Alternative:\\“hands” on g alone}{syllable}{ENB1}
+\head{Verse}
+\staff{Latin}{}{vowel}{LA2}
+\staff{English A}{Current setting:\\“redeemed” ends on f–g}{syllable}{ENA2}
+\staff{English B}{Alternative:\\“redeemed” ends on g alone}{syllable}{ENB2}
+\head{Glory be}
+\staff{Latin}{}{vowel}{LA3}
+\staff{English A}{Current setting}{syllable}{ENA3}
+\staff{English B}{Alternative: “to” on\\one note, “Son” on three}{syllable}{ENB3}
+\end{document}

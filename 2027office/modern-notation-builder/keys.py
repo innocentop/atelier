@@ -1,6 +1,6 @@
 """Choose one written key per melody. Notes are read as sounding an octave lower (men)."""
 import re,os,collections
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; SRC=R+'Hymnal-Divine-Office-2027.tex'
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; SRC=R+'Hymnal-Divine-Office-2027--Chant-Notation.tex'
 DEG=[0,2,4,5,7,9,11]
 TK=re.compile(r'((?:<[^>]*>|[^()])*)\(([^)]*)\)')
 def clef(b):

@@ -1,0 +1,581 @@
+an--adest_dies_laetitiae--dominican--id_4593--euouae.gabc  [hard signs to soft]
+    A              (ixdh!iv) -> (iXdh!iv)
+    tus            (ivHG) -> (iYivHG)
+an--adsit_nobis_propitius--dominican--15236.gabc  [hard signs to soft]
+    pi             (ix//f!g!h!iv) -> (iXf!g!h!iv)
+    ves            (ix//h!j!kvJH!i) -> (iXh!j!kvJH!i)
+    cen            (hiv) -> (iYhiv)
+an--adsunt_dominici--dominican.gabc  [hard signs to soft]
+    læ             (ixhiHG) -> (iXhiHG)
+    de             (ivHGh) -> (iYivHGh)
+an--agonizans_pro_christi--dominican.gabc  [hard signs to soft]
+    Chri           (gxhg) -> (gXhg)
+    nó             (g) -> (gXg)
+    per            (gxhg~) -> (gXhg~)
+    de             (de!fg) -> (gXde!fg)
+    sub            (f!gh) -> (gYf!gh)
+an--alias_oves_habeo--dominican--id_6496.gabc  [flat corrected]
+    di             (eYef) -> (eXef)
+an--alleluia_ascendens--dominican.gabc  [hard signs to soft]
+    le             (gxegFE/f) -> (gXegFE/f)
+an--alleluia_haurietis--dominican.gabc  [hard signs to soft]
+    le             (gxegFE/f) -> (gXegFE/f)
+an--alleluia_omnes_de_saba--dominican.gabc  [hard signs to soft]
+    le             (gxegFE/f) -> (gXegFE/f)
+an--alleluia_panis--dominican.gabc  [hard signs to soft]
+    le             (gxegFE/f) -> (gXegFE/f)
+an--alleluia_resurexit--dominican.gabc  [hard signs to soft]
+    le             (gxegFE/f) -> (gXegFE/f)
+an--alleluia_spiritus--dominican.gabc  [hard signs to soft]
+    le             (gxegFE/f) -> (gXegFE/f)
+an--alleluia_verbum--dominican.gabc  [hard signs to soft]
+    le             (gxegFE/f) -> (gXegFE/f)
+an--alma_redemptoris--dominican--id_4971--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--amen_dico_vobis_quia_nemo--dominican.gabc  [hard signs to soft]
+    ne             (ixi) -> (iXi)
+an--appropinquabat_autem--dominican--id_5826.gabc  [hard signs to soft; flat corrected]
+    quá            (ixdh!iv) -> (iXdh!iv)
+    ré             (giHG) -> (iXgiHG)
+    ce             (ixgig) -> (iXgig)
+    rent:          (hih) -> (iXhih)
+                   (hr ixi g h) -> (hr iXi g h)
+an--ave_regina--simple.gabc  [natural sign added]
+    per            (i) -> (iYi)
+an--beati_eritis--dominican--id_6750--euouae.gabc  [hard signs to soft]
+    cum            (kxhi/jk) -> (kXhi/kXjk)
+an--benedicite_deum--dominican--id_6884--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--benedictus_deus--dominican--id_6811--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--benedictus_redemptor--dominican--euouae.gabc  [hard signs to soft]
+    dí             (gx/gvFE/e) -> (gXgvFE/e)
+    ni             (gh) -> (gXgh)
+    mun            (gx/h/hg~) -> (gX/h/gXhg~)
+    san            (hiHG) -> (gYhiHG)
+an--celsi_meriti--dominican--id_5923--euouae.gabc  [natural sign added]
+    u              (kj) -> (kYkj)
+an--clarifica_me--dominican--euouae.gabc  [hard signs to soft]
+    a              (ixih) -> (iXih)
+an--coelestis_exercitus--dominican--15248.gabc  [hard signs to soft]
+    Ve             (ix//c!d) -> (iX//c!d)
+    ni             (dh!iv) -> (iXdh!iv)
+an--consilium_fecerunt--solesmes-op.gabc  [hard signs to soft]
+    um             (ixhih) -> (iXhih)
+    cé             (ig) -> (iXig)
+                   (hr ixi g h) -> (hr iXi g h)
+an--constanti_pectore--dominican--id_5820--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--contrium_est--dominican--id_5695--euouae.gabc  [natural sign added]
+    o              (i) -> (iYi)
+an--convocatis--dominican--id_7097--euouae.gabc  [natural sign added]
+    u              (ih) -> (iYih)
+an--cum_ortus_fuerit--dominican--id_6896--euouae.gabc  [natural sign added]
+    o              (i) -> (iYi)
+an--de_quinque_panibus--dominican--id_5747--euouae.gabc  [hard signs to soft]
+    et             (ixi) -> (iXi)
+an--deum_qui_suos--dominican--19434.gabc  [hard signs to soft; clef (f4) to (c4)]
+                   (f4) -> (c4)
+    æ              (ix//f) -> (iX//f)
+    ter            (f!g!h!iv) -> (iXf!g!h!iv)
+    ra             (ix//g!h!ivHg) -> (iXg!h!ivHg)
+    * Ve           (ix//hvGF) -> (iX//hvGF)
+    ni             (h!i!jv) -> (iXh!i!jv)
+    ni             (iv) -> (iYiv)
+an--dixit_iesus_ad_legisperitos--dominican--id_6338--euouae.gabc  [hard signs to soft]
+    li             (ixdh!iv) -> (iXdh!iv)
+    cu             (iyji) -> (iYji)
+an--domine_si_vis--dominican--id_5446--euouae.gabc  [hard signs to soft]
+    sus:           (kxhji/jkj) -> (kXhji/kXjkj)
+an--dominum_deum_tuum--solesmes--euouae.gabc  [hard signs to soft]
+    sér            (ixhi>) -> (iXhi>)
+    o              (i) -> (iYi)
+an--dum_autem_irent--solesmes-op--euouae.gabc  [hard signs to soft]
+    ce             (ixhih) -> (iXhih)
+    ve             (g!hwiHG) -> (iXg!hwiHG)
+an--dum_transfiguraretur--solesmes--euouae.gabc  [hard signs to soft]
+    lí             (ixh/iih) -> (iXh/iXiih)
+                   (hr ixi g h) -> (hr iXi g h)
+an--ecce_iam_venit--dominican_jandel--11357.gabc  [hard signs to soft]
+    na             (ix/dh!i) -> (iXdh!i)
+an--ecce_in_nubibus--dominican--id_7021.gabc  [hard signs to soft]
+                   (hr ixi g h) -> (hr iXi g h)
+an--ecce_jam_venit--dominican--id_6457--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--ecce_nomen_domini--dominican.gabc  [hard signs to soft]
+    nit            (ixhih) -> (iXhih)
+    gín            (g!hihhV>) -> (iYg!hihhV>)
+an--ecce_venio_cito--solesmes.gabc  [hard signs to soft]
+    me             (ixfh/ivHG) -> (iXfh/iXivHG)
+    me[is with me,] (i) -> (iXi)
+an--ecce_venit_rex--dominican_jandel--11353.gabc  [hard signs to soft]
+    ra             (ixf!h!ivHG) -> (iXf!h!ivHG)
+an--ego_si_exaltatus--solesmes-op--euouae.gabc  [hard signs to soft]
+    óm             (ixdhiv) -> (iXdhiv)
+    u              (ih) -> (iYih)
+an--ego_sum_panis-manducaverit-alleluia--dominican--id_7114--euouae.gabc  [hard signs to soft]
+    si             (ixdh!iv) -> (iXdh!iv)
+an--egressi_duodecim--dominican--id_5609--euouae.gabc  [hard signs to soft]
+    grés           (ixdh!iv) -> (iXdh!iv)
+an--erant_joseph--dominican--id_5842--euouae.gabc  [natural sign added]
+    o              (i) -> (iYi)
+an--et_audientes--dominican--id_6494--euouae.gabc  [hard signs to soft; flat corrected]
+    et             (ixdh!iv) -> (iXdh!iv)
+    et             (dh!iv) -> (iXdh!iv)
+    u              (ih) -> (iYih)
+an--evigila--dominican--compline.gabc  [hard signs to soft]
+    ne             (ixdh!iv) -> (iXdh!iv)
+an--evigila--dominican--id_5306--euouae.gabc  [hard signs to soft]
+    ne             (ixdh!iv) -> (iXdh!iv)
+    u              (ih) -> (iYih)
+an--ex_aegypto_--solesmes--tonus-peregrinus.gabc  [hard signs to soft]
+    du             (ixi) -> (iXi)
+                   (hr ixi g f) -> (hr iXi g f)
+an--exortum_est__alleluia--solesmes-op.gabc  [hard signs to soft]
+                   (hr ixi g h) -> (hr iXi g h)
+an--exultabunt_domino--dominican.gabc  [hard signs to soft]
+                   (hr ixi g h) -> (hr iXi g h)
+an--exultavit_in_domino--dominican--id_6967--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--fac_domine_ut_sim--dominican--id_5569--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--fulget_in_choro--dominican--euouae.gabc  [hard signs to soft]
+    ctor           (gxg) -> (gXg)
+    mi             (gxgh) -> (gXgh)
+    ge             (f!gh) -> (gYf!gh)
+an--gloriosi_principes--dominican--id_6756--euouae.gabc  [hard signs to soft; flat corrected]
+    ó              (ixfg/hi) -> (iXfg/iXhi)
+    si             (i) -> (iXi)
+    prín           (i) -> (iXi)
+    ci             (ih) -> (iXih)
+    ta             (gi) -> (iYgi)
+    su             (hi) -> (iXhi)
+    a              (i) -> (iXi)
+    di             (ixi) -> (iXi)
+    le             (i) -> (iXi)
+    xé             (ih) -> (iXih)
+    et             (ih) -> (iYih)
+an--gratiae_largitorem--dominican--15294.gabc  [hard signs to soft]
+    tis            (ix/ivHG) -> (iXivHG)
+    ni             (ix/d@h!iv) -> (iXd@h!iv)
+an--haec_est_regna--dominican--id_4598.gabc  [hard signs to soft]
+    per            (kx/hi/jk) -> (kX/hi/kXjk)
+    in             (kx/hi/jk) -> (kX/hi/kXjk)
+an--haurietis_aquas_i--dominican--id_5952--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--hodie_christus--dominican--id_5282--euouae.gabc  [hard signs to soft]
+    Chri           (ixhgi) -> (iXhgi)
+    ca             (ixi) -> (iXi)
+    tur            (i) -> (iYi)
+    e              (ixjkJIH) -> (iXjkJIH)
+    súl            (hgi) -> (iYhgi)
+an--homo_erat_in_ierusalem--solesmes-op--euouae.gabc  [hard signs to soft]
+    i              (ixhi) -> (iXhi)
+                   (hr g i h) -> (hr g iYi h)
+an--hortus_conclusus--dominican--15292.gabc  [hard signs to soft; clef (c3) to (c4)]
+                   (c3) -> (c4)
+    tu             (ix/i) -> (iXi)
+an--ioannes_autem--dominican--id_6743--euouae.gabc  [hard signs to soft]
+    a              (ixih) -> (iXih)
+an--iucundus_homo--solesmes-op.gabc  [hard signs to soft]
+    cún            (ixdh!i>) -> (iXdh!i>)
+    mo             (hg/hiHG) -> (hg/iXhiHG)
+                   (hr ixi g h) -> (hr iXi g h)
+an--joannes_vocabitur--dominican--id_4835--euouae.gabc  [flat corrected]
+    no             (iYih) -> (iXih)
+an--laudem_dicite--dominican--11321.gabc  [hard signs to soft]
+    dí             (gxh) -> (gXh)
+    ci             (g) -> (gXg)
+    o              (hg) -> (gYhg)
+    sul            (gx/g) -> (gXg)
+    ri             (ge) -> (gYge)
+an--libera_nos--op.gabc  [hard signs to soft]
+    sal            (ixfg/hg/ih) -> (iXfg/hg/iXih)
+    fi             (ih) -> (iYih)
+    Trí            (ixgiHGh) -> (iXgiHGh)
+                   (hr i g h) -> (hr iYi g h)
+an--magnus_praeco--dominican--id_6769--euouae.gabc  [natural sign added]
+    u              (kj) -> (kYkj)
+an--malos_male_perdet--dominican--id_4954--euouae.gabc  [hard signs to soft]
+    Ma             (ixfg/hi) -> (iXfg/iXhi)
+    los            (i) -> (iXi)
+    ma             (ih) -> (iXih)
+    a              (ixih) -> (iXih)
+    dant           (i) -> (iYi)
+an--mane_surgens--dominican--id_6301--euouae.gabc  [natural sign added]
+    u              (ih) -> (iYih)
+an--media_nocte--dominican--id_6511.gabc  [clef (c4) to (c3)]
+                   (c4) -> (c3)
+an--mirabantur_omnes--solesmes--euouae.gabc  [hard signs to soft]
+    hoc?           (ixhiih) -> (iXhiih)
+an--montes_et_omnes_colles--dominican--id_5463--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--mulieres_sedentes--dominican--euouae.gabc  [hard signs to soft]
+    e              (ixdh!iv) -> (iXdh!iv)
+    tum,           (hg/hiHG) -> (hg/iXhiHG)
+an--nam_et_ego--solesmes-op--euouae.gabc  [hard signs to soft]
+    e              (ixdh/iv) -> (iXdh/iXiv)
+    sum            (hg/hiHGgo) -> (hg/iXhiHGgo)
+    et             (hi) -> (iYhi)
+an--nonne_cor_nostrum--solesmes-op--euouae.gabc  [hard signs to soft]
+    rat            (ixi) -> (iXi)
+an--nos_qui_vivimus_dominican_peregrinus.gabc  [hard signs to soft]
+    ne             (iyi) -> (iYi)
+                   (hr ixi g f) -> (hr iXi g f)
+an--o_admirabile--dominican--id_6672.gabc  [hard signs to soft]
+    má             (ixfh/ihh) -> (iXfh/iXihh)
+    cor            (i) -> (iXi)
+    gná            (ixfh/ivHG) -> (iXfh/iXivHG)
+                   (hr ixi g h) -> (hr iXi g h)
+an--o_adonai--dominican--id_4221--euouae.gabc  [hard signs to soft]
+    sti,           (iji/kxjkj) -> (iji/kXjkj)
+an--o_clavis--dominican--id_4223--euouae.gabc  [hard signs to soft]
+    dit,           (iji/kxjkj) -> (iji/kXjkj)
+an--o_emmanuel--dominican--id_4226--euouae.gabc  [hard signs to soft]
+    um,            (iji/kxjkj) -> (iji/kXjkj)
+an--o_oriens--dominican--id_4224--euouae.gabc  [hard signs to soft]
+    æ:             (iji/kxjkj) -> (iji/kXjkj)
+an--o_radix--dominican--id_4222--euouae.gabc  [hard signs to soft]
+    um,            (iji/kxjkj) -> (iji/kXjkj)
+an--o_rex_gentium--dominican--id_4225--euouae.gabc  [hard signs to soft]
+    ris,           (iji/kxjkj) -> (iji/kXjkj)
+an--o_sacrum_convivium--dominican--id_7187--euouae.gabc  [hard signs to soft; flat corrected]
+    in             (gxhg~) -> (gXhg~)
+    Chri           (gh) -> (gXgh)
+    stus           (gvFEf) -> (gXgvFEf)
+    mó             (gxhiHGF) -> (gXhiHGF)
+    ri             (gh) -> (gXgh)
+    im             (g!hiz) -> (gXg!hiz)
+    plé            (gxhvGF) -> (gXhvGF)
+    grá            (hg) -> (gXhg)
+    et             (gf) -> (gYgf)
+    le             (kvJIH/gxivHGF) -> (kvJIH/gXivHGF)
+    lú             (gh~) -> (gXgh~)
+    le             (fgef,1d!ef//) -> (gYfgef,1d!ef//)
+    lú             (gvFE/ed~) -> (gXgvFE/ed~)
+    u              (g) -> (gYg)
+an--o_vera--solesmes-op--euouae.gabc  [hard signs to soft]
+    Pa             (ixdh/iv) -> (iXdh/iXiv)
+                   (hr g i h) -> (hr g iYi h)
+an--obtulerunt_discipuli--solesmes--op--euouae.gabc  [hard signs to soft]
+    lé             (ixdh!iv) -> (iXdh!iv)
+    mi             (hg!hihi) -> (iXhg!hihi)
+    no             (ih) -> (iXih)
+    as             (ixghgh/iv) -> (iXghgh/iXiv)
+an--pater_manifestavi--dominican--7855.gabc  [hard signs to soft]
+    vi             (ixih) -> (iXih)
+    ro             (ji) -> (iYji)
+    a              (hgixhi/HG) -> (iXhghi/HG)
+an--pauper_in_peculio--dominican--euouae.gabc  [hard signs to soft]
+    di             (kxhi/jk) -> (kXhi/kXjk)
+an--peccata_mea--dominican--euouae.gabc  [hard signs to soft]
+    si             (kxhi!jk) -> (kXhi!jk)
+an--pernox_cum_christo--dominican.gabc  [hard signs to soft]
+    pró            (exe) -> (eXe)
+    lé             (exe) -> (eXe)
+    mi             (deDC) -> (eYdeDC)
+    scu            (exef) -> (eXef)
+an--posuerunt--dominican--euouae.gabc  [natural sign added]
+    ius            (hg/hiHG) -> (hg/iYhiHG)
+an--praeceptor--dominican--id_7176--euouae.gabc  [hard signs to soft]
+    cép            (ixdh!iv) -> (iXdh!iv)
+    tes            (hg/hiHG) -> (hg/iYhiHG)
+an--praeco_novus--dominican.gabc  [hard signs to soft]
+    mis            (ixhihh) -> (iXhihh)
+    s{'ae}         (iyjvIH) -> (iYjvIH)
+an--praedicatorum_ordinis--dominican--15249.gabc  [hard signs to soft]
+    in             (kx/kv) -> (kXkv)
+an--puer_iesus_proficiebat.gabc  [hard signs to soft]
+    é              (ixhi) -> (iXhi)
+                   (hr ixi g h) -> (hr iXi g h)
+an--purgationem_peccatorum--solesmes-op.gabc  [hard signs to soft]
+    ens,           (ixhiih) -> (iXhiih)
+                   (hr ixi g h) -> (hr iXi g h)
+an--putatis_quia--solesmes-op--euouae.gabc  [hard signs to soft]
+    vo             (ixhi) -> (iXhi)
+    u              (ih) -> (iYih)
+an--quae_mulier--dominican--id_6554--euouae.gabc  [hard signs to soft]
+    dí             (ixfh!ivHG) -> (iXfh!ivHG)
+    drach          (ixi) -> (iXi)
+    cér            (fh/ihhV>) -> (fh/iYihhV>)
+an--quaerite_primum--dominican--id_5115--euouae.gabc  [hard signs to soft]
+    pri            (ixdh!iv) -> (iXdh!iv)
+    i,             (hg/hiHG) -> (hg/iYhiHG)
+an--qui_enim_voluerit--solesmes-op.gabc  [hard signs to soft]
+    vo             (ixih) -> (iXih)
+    mam            (i) -> (iYi)
+    per            (ixg!hwig) -> (iXg!hwig)
+    á              (i) -> (iYi)
+an--qui_me_confessus--dominican--id_5500--euouae.gabc  [hard signs to soft]
+    co             (ixih) -> (iXih)
+an--qui_perdiderit--solesmes-op--euouae.gabc  [hard signs to soft]
+    a              (ixi) -> (iXi)
+an--quid_faciam--dominican--id_6044--euouae.gabc  [hard signs to soft]
+    Fó             (ixdh!iv) -> (iXdh!iv)
+    Sci            (ixdh!iv) -> (iXdh!iv)
+    u              (ih) -> (iYih)
+an--quid_vobis_videtur--dominican--id_5845--euouae.gabc  [natural sign added]
+    u              (ih) -> (iYih)
+an--reddite_ergo--dominican--euouae.gabc  [hard signs to soft]
+    er             (ixdh!iv) -> (iXdh!iv)
+an--regali_ex_progenie--dominican--7990--euouae.gabc  [hard signs to soft]
+    ór             (ixfh!ih) -> (iXfh!ih)
+    re             (i) -> (iXi)
+    nos            (ixfh!ivHG) -> (iXfh!ivHG)
+an--rex_noster_adveniet--dominican_jandel--11355.gabc  [hard signs to soft]
+    ven            (gVf/ix/g!h!i!ghg) -> (gVf/iXg!h!i!ghg)
+an--sacerdos_in_aeternum--dominican--id_7099.gabc  [hard signs to soft]
+    cún            (ixhj!kvJHi) -> (iXhj!kvJHi)
+                   (hr ixi g h) -> (hr iXi g h)
+an--saule_frater--dominican--id_6797--euouae.gabc  [natural sign added]
+    u              (ih) -> (iYih)
+an--senex_puerum--dominican--id_6080--euouae.gabc  [hard signs to soft]
+    au             (ixhi) -> (iXhi)
+    psum           (ixf!ghg/hih) -> (iXf!ghg/iXhih)
+an--sicut_exaltatus_est--solesmes-op.gabc  [hard signs to soft]
+    ser            (ixih) -> (iXih)
+                   (hr ixi g h) -> (hr iXi g h)
+an--sint_lumbi--dominican--id_6034--euouae.gabc  [hard signs to soft]
+    dén            (ixhih) -> (iXhih)
+    et             (ixdh!iv) -> (iXdh!iv)
+    ni             (hih) -> (iXhih)
+an--stans_autem_iesus--dominican--id_6715--euouae.gabc  [hard signs to soft]
+    cæ             (ixhi) -> (iXhi)
+    ci             (ih) -> (iXih)
+an--super_solium_david--dominican--id_6202--euouae.gabc  [hard signs to soft]
+    vid,[/]        (ixghg/hih) -> (iXghg/iXhih)
+    o              (i) -> (iYi)
+an--surgite_vigilemus--dominican_jandel--11356.gabc  [hard signs to soft]
+    a              (i!j/kx) -> (i!j/kX)
+    ne             (j!k!i!jv) -> (kXj!k!i!jv)
+an--te_deum_patrem--dominican--id_6122--euouae.gabc  [natural sign added]
+    u              (ih) -> (iYih)
+an--tecum_principium--dominican--id_6492.gabc  [hard signs to soft]
+    cí             (ixdh!iv) -> (iXdh!iv)
+    e              (hg/hiHG) -> (hg/iYhiHG)
+                   (hr ixi g h) -> (hr iXi g h)
+an--ubi_duo--dominican--id_4575--euouae.gabc  [hard signs to soft]
+    e-             (gx g) -> (gX gXg)
+    sum,           (hg) -> (gXhg)
+    cit            (hg) -> (gXhg)
+an--ut_autem_saturati--solesmes-op.gabc  [hard signs to soft]
+    au             (ixdh/iv) -> (iXdh/iXiv)
+    sunt,          (hg/hiHGg) -> (hg/iXhiHGg)
+    runt           (ji) -> (iYji)
+an--veni_electa_mea--dominican--18467.gabc  [hard signs to soft]
+    po             (ixi) -> (iXi)
+    nam            (ih) -> (iXih)
+an--veniente_sponso--dominican--id_5594--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--videns_iesus_multam_turbam--solesmes-op.gabc  [hard signs to soft]
+    sér            (ixi) -> (iXi)
+an--vidua_illa_pauper--solesmes-op.gabc  [hard signs to soft]
+    óm             (ixdh!iv) -> (iXdh!iv)
+    u              (ih) -> (iYih)
+an--vinctos--dominican--id_5558--euouae.gabc  [natural sign added]
+    u              (g) -> (gYg)
+an--vulneratus_est--solesmes-op.gabc  [hard signs to soft]
+    rá             (gxe!fg) -> (gXe!fg)
+    e              (gxfg) -> (gXfg)
+    ná             (f!gwhf) -> (gYf!gwhf)
+drafts/an--adhuc_loquente_petro_cecidit_spiritus--dominican--humbert_1789--DRAFT.gabc  [natural sign added]
+    tes            (ji) -> (iYji)
+hy--caelestis_aulae--dominican--id_7032.gabc  [flat corrected]
+    rén            (iYgi) -> (iXgi)
+    tem            (ivHG) -> (iXivHG)
+    Chri           (iYgi) -> (iXgi)
+    rén            (iYgi) -> (iXgi)
+    tem            (ivHG) -> (iXivHG)
+    quán           (iYgi) -> (iXgi)
+    tur            (ivHG) -> (iXivHG)
+hy--jam_morte--dominican--id_5069.gabc  [flat corrected]
+    fe             (iYi) -> (iXi)
+    re             (i) -> (iYi)
+    clú            (iYgi) -> (iXgi)
+    dit            (ivHG) -> (iXivHG)
+hy--jam_noctis--dominican--id_5328.gabc  [flat corrected]
+    di             (iYi) -> (iXi)
+    ve             (i) -> (iYi)
+    et             (iYgi) -> (iXgi)
+    pro            (ivHG) -> (iXivHG)
+hy--solemne_laudis--dominican--id_6018.gabc  [flat corrected]
+    mus            (iYi) -> (iXi)
+    gi             (i) -> (iYi)
+    tér            (iYgi) -> (iXgi)
+    nas            (ivHG) -> (iXivHG)
+    sis            (iYi) -> (iXi)
+    tu             (i) -> (iYi)
+    ple            (iYgi) -> (iXgi)
+    nam            (ivHG) -> (iXivHG)
+    pu             (iYi) -> (iXi)
+    vo             (i) -> (iYi)
+    ló             (iYgi) -> (iXgi)
+    res            (ivHG) -> (iXivHG)
+    nu             (iYi) -> (iXi)
+    ma             (i) -> (iYi)
+    am             (iYgi) -> (iXgi)
+    com            (ivHG) -> (iXivHG)
+    sti            (iYi) -> (iXi)
+    ci             (i) -> (iYi)
+    ní             (iYgi) -> (iXgi)
+    gnas           (ivHG) -> (iXivHG)
+    Pa             (iYi) -> (iXi)
+    ni             (i) -> (iYi)
+    ló             (iYgi) -> (iXgi)
+    rum            (ivHG) -> (iXivHG)
+hy--te_gestientem_gaudiis--dominican--id_5296.gabc  [flat corrected]
+    ci             (iYi) -> (iXi)
+    ri             (i) -> (iYi)
+    Ma             (iYgi) -> (iXgi)
+    ter,           (ivHG) -> (iXivHG)
+    á              (iYgi) -> (iXgi)
+    ta,            (ivHG) -> (iXivHG)
+    de             (iYi) -> (iXi)
+    a              (i) -> (iXi)
+    be             (i) -> (iYi)
+rb--adoramus_te_christe_simplex--solesmes-op.gabc  [hard signs to soft]
+    V/. Qui        (ixeh/iv) -> (iXeh/iXiv)
+    V/. Gló        (ixeh/iv) -> (iXeh/iXiv)
+rb--annuntiate_inter_gentes--solesmes_2007-op.gabc  [hard signs to soft]
+    óm             (ixhi) -> (iXhi)
+    Pá             (ixhi) -> (iXhi)
+rb--beati_qui_audiunt.gabc  [hard signs to soft]
+    V/. Fru        (ixhi) -> (iXhi)
+    Gló            (ixhi) -> (iXhi)
+rb--benedicentur_in_ipso--solesmes.gabc  [hard signs to soft]
+    pso[/]         (ixf!gw!hih) -> (iXf!gw!hih)
+    nes            (ih) -> (iYih)
+    pso[/]         (ixf!gw!hih) -> (iXf!gw!hih)
+    nes            (ih) -> (iYih)
+    um.[/]         (ixf!gw!hih) -> (iXf!gw!hih)
+    nes            (ih) -> (iYih)
+    rí             (ixg!hwi) -> (iXg!hwi)
+    tu             (ih) -> (iXih)
+    pso[/]         (ixf!gw!hih) -> (iXf!gw!hih)
+    nes            (ih) -> (iYih)
+rb--benedictus_es_domine--solesmes.gabc  [hard signs to soft]
+    dá             (ixhi) -> (iXhi)
+    Pa             (ixhi) -> (iXhi)
+rb--christus_dilexit_nos--op.gabc  [hard signs to soft]
+    fe             (ixhi) -> (iXhi)
+    V/. Gló        (ixhi) -> (iXhi)
+rb--debuit_per_omnia--solesmes-op.gabc  [hard signs to soft]
+    vi             (ixhi) -> (iXhi)
+    Pa             (ixhi) -> (iXhi)
+rb--fortitudo_mea--solesmes.gabc  [hard signs to soft]
+    fac            (ixhi) -> (iXhi)
+    Pa             (ixhi) -> (iXhi)
+rb--hic_est_qui_venit--solesmes-op.gabc  [hard signs to soft]
+    Chri           (ixhi) -> (iXhi)
+    Pa             (ixhi) -> (iXhi)
+rb--in_manus_alleluia.gabc  [hard signs to soft]
+    Fí             (ixhi) -> (iXhi)
+rb--magnus_dominus_noster--solesmes.gabc  [hard signs to soft]
+    én             (ixhi) -> (iXhi)
+    Pa             (ixhi) -> (iXhi)
+rb--notum_fecit_dominus_salutare--solesmes-op.gabc  [hard signs to soft]
+    rá             (ixhi) -> (iXhi)
+    Pa             (ixhi) -> (iXhi)
+rb--o_crux_gloriosa--solesmes-op.gabc  [hard signs to soft]
+    su             (ixhi) -> (iXhi)
+    Pa             (ixhi) -> (iXhi)
+rb--panem_caeli_dedit_eis--dominican--id_5555.gabc  [hard signs to soft]
+    Fí             (ixhi) -> (iXhi)
+rb--parate_vias_domini--solesmes-op.gabc  [hard signs to soft]
+    ni,            (ixf!gw!h!i!h) -> (iXf!gw!h!i!h)
+    ctas           (i) -> (iYi)
+    ni,            (ixf!gw!h!i!h) -> (iXf!gw!h!i!h)
+    ctas           (i) -> (iYi)
+    tas            (ixfg!hwiHGF) -> (iXfg!hwiHGF)
+    est.           (f!gw!h!i!h) -> (iYf!gw!h!i!h)
+    ctas           (ixi) -> (iXi)
+    ci             (i) -> (iXi)
+    te             (ih) -> (iXih)
+    tas            (fg!hwiHGF) -> (iXfg!hwiHGF)
+    rí             (ixg!hwi) -> (iXg!hwi)
+    tu             (ih) -> (iXih)
+    ni,            (f!gw!h!i!h) -> (iYf!gw!h!i!h)
+    ci             (ixi) -> (iXi)
+    te             (ih) -> (iXih)
+    tas            (fg!hwiHGF) -> (iXfg!hwiHGF)
+rb--sana_animam--dominican--id_7078.gabc  [hard signs to soft]
+    V/. E          (ixhi) -> (iXhi)
+    V/. Gló        (ixhi) -> (iXhi)
+rb--sedes_tua_deus--solesmes.gabc  [hard signs to soft]
+    us,[/]         (ixf!gw!h!i!h) -> (iXf!gw!h!i!h)
+    lum            (fg!hwiHGF) -> (iYfg!hwiHGF)
+    us,[/]         (ixf!gw!h!i!h) -> (iXf!gw!h!i!h)
+    lum            (fg!hwiHGF) -> (iYfg!hwiHGF)
+    i.[/]          (ixf!gw!h!i!h) -> (iXf!gw!h!i!h)
+    lum            (ixfg!hwiHGF) -> (iXfg!hwiHGF)
+    rí             (ixg!hwi) -> (iXg!hwi)
+    tu             (ih) -> (iXih)
+    us,[/]         (f!gw!h!i!h) -> (iYf!gw!h!i!h)
+    lum            (ixfg!hwiHGF) -> (iXfg!hwiHGF)
+rb--spiritus_domini--dominican--id_6638.gabc  [hard signs to soft]
+    V/. Gló        (ixhi) -> (iXhi)
+rb--tua_est_magnificentia--solesmes-op.gabc  [hard signs to soft]
+    a,             (ixf!gw!hih) -> (iXf!gw!hih)
+    Tu             (i) -> (iYi)
+    ne,            (ixfg!hwiHGF) -> (iXfg!hwiHGF)
+    a,             (ixf!gw!hih) -> (iXf!gw!hih)
+    Tu             (i) -> (iYi)
+    um.            (ixf!gw!hih) -> (iXf!gw!hih)
+    R/. Tu         (i) -> (iYi)
+    rí             (ixg!hwi) -> (iXg!hwi)
+    tu             (ih) -> (iXih)
+    a,             (ixf!gw!hih) -> (iXf!gw!hih)
+    Tu             (i) -> (iYi)
+rb--verbum_caro_factum_est--dominican--id_5728.gabc  [hard signs to soft]
+    Fí             (ixhi) -> (iXhi)
+re--ecce_dominus--dominican--id_6188.gabc  [flat corrected]
+    per.           (gYeg) -> (gXeg)
+re--o_spem_miram----id_4570.gabc  [hard signs to soft]
+    mir            (ix hvGF ghg hi ) -> (iX hvGF ghg iXhi )
+    de             (giy jvIG hvGFE) -> (giY jvIG hvGFE)
+    tú             (ixivHGgf) -> (iXivHGgf)
+    di             (ivHG) -> (iYivHG)
+    iu             (ixfg) -> (iXfg)
+    vans           (hih ;) -> (iXhih ;)
+    le             (jkh/jvIGFghhd/,1/fvEDCd) -> (jkh/iYjvIGFghhd/,1/fvEDCd)
+    ís             (ixhi) -> (iXhi)
+    rum            (iy ji) -> (iY ji)
+    ri             (ixhih) -> (iXhih)
+    Chris          (ix hi) -> (iX iXhi)
+    Pa             (ixfg/hi) -> (iXfg/iXhi)
+    Fí             (iyhji) -> (iYhji)
+    o,             (ixhih ;) -> (iXhih ;)
+    le             (jkh/jvIGFghhd/,1/fvEDCd) -> (jkh/iYjvIGFghhd/,1/fvEDCd)
+re--qui_venturus_est--dominican--id_6030.gabc  [flat corrected]
+    tú             (fg!hi) -> (iXfg!hi)
+    rus            (i) -> (iXi)
+    est,           (i) -> (iXi)
+    vé             (i) -> (iYi)
+    am.            (gi) -> (iXgi)
+re--regnum_mundi--dominican--id_6544.gabc  [flat corrected]
+    vi             (gYhhg) -> (gXhhg)
+    quem           (gf~) -> (gYgf~)
+rp--angelus_domini_apparuit--dominican.gabc  [hard signs to soft]
+    di             (ixhg/hi) -> (iXhg/iXhi)
+    Io             (ixhi) -> (iXhi)
+    Da             (high) -> (iYhigh)
+    cí             (ixhi) -> (iXhi)
+    gem            (h//ivGF/ghg) -> (h//iYivGF/ghg)
+    ius            (ixhiGFghg) -> (iXhiGFghg)
+    Ie             (ixhi) -> (iXhi)
+    án             (ixdg/hi) -> (iXdg/iXhi)
+rp--o_spem_miram--non_tp.gabc  [hard signs to soft]
+    mi             (hvGF/ghg/ixhi) -> (hvGF/ghg/iXhi)
+    de             (iyjvIG//hvGFE) -> (iYjvIG//hvGFE)
+    tú             (ixivHG/gf) -> (iXivHG/gf)
+    di             (ivHG) -> (iYivHG)
+    iu             (ixfg!hi) -> (iXfg!hi)
+    í              (ixhi) -> (iXhi)
+    rum            (iyji) -> (iYji)
+    ri             (ixhih) -> (iXhih)
+    Chris          (ixhi) -> (iXhi)
+    di             (ivHG) -> (iYivHG)
+    iu             (ixfg!hi) -> (iXfg!hi)
+    Pa             (ixfg!hi) -> (iXfg!hi)
+    Fí             (iyhji) -> (iYhji)
+    o,             (ixhih) -> (iXhih)

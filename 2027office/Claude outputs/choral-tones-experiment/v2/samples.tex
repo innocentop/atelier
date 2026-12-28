@@ -1,0 +1,30 @@
+\input{pre}
+\input{choral2t}
+\hypersetup{pdfpagelayout=TwoPageRight,pdftitle={Choral Tones (Common Tones for the Divine Office, excerpt)}}
+\begin{document}
+% first page, as on the North Guilford booklets: a right-hand page, so that each mode opens on a left-hand page
+\setcounter{page}{141}
+\thispagestyle{empty}\vspace*{190pt}{\centering\normalfont\fontsize{24}{33}\selectfont\scshape Choral Tones\par\vspace{6pt}\fontsize{14}{20}\selectfont Benedictus, Magnificat, and Te Deum\par}\vfill{\centering\textit{Excerpt from}\par\vspace{4pt}\textsc{Common Tones for the Divine Office}\par\vspace{4pt}\textit{Provisional version (December 28, 2026)}\par}\clearpage
+\setcounter{page}{142}
+\newcommand{\modespread}[3]{\clearpage\section{Mode #1}\subsubsection{Antiphon}\rubric{For shorter antiphons, the antiphon is sung to the first and last part of the tone.}\choralantiphon{#2}\choralcanticle\choralnotation{#2}\choralopentext\input{t-#3}\choralnormaltext\choralharmony{#2}}
+\markboth{Benedictus (Choral Tone)}{}
+\modespread{I}{1}{benedictus}
+\modespread{II}{2}{benedictus}
+\modespread{III}{3}{benedictus}
+\modespread{IV}{4}{benedictus}
+\modespread{V}{5}{benedictus}
+\modespread{VI}{6}{benedictus}
+\modespread{VII}{7}{benedictus}
+\modespread{VIII}{8}{benedictus}
+\clearpage\markboth{Magnificat (Choral Tone)}{}
+\modespread{I}{1}{magnificat}
+\modespread{II}{2}{magnificat}
+\modespread{III}{3}{magnificat}
+\modespread{IV}{4}{magnificat}
+\modespread{V}{5}{magnificat}
+\modespread{VI}{6}{magnificat}
+\modespread{VII}{7}{magnificat}
+\modespread{VIII}{8}{magnificat}
+\clearpage\markboth{Te Deum (Choral Tone)}{}
+\section*{Te Deum (Choral Tone)}\oconnorname\choralnotation{9}\input{choral_text--te_deum}
+\end{document}

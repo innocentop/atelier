@@ -75,7 +75,7 @@ end
 -- chapters in which the sections are only days of a cycle, and are listed under the chapter
 local CYCLES = {['Dominican Daily Hymns'] = true, ['Four-Week Psalter during Ordinary Time'] = true, ['Daytime Prayer during Ordinary Time'] = true}
 
-local H
+local H, short
 local function hymns()
   if H then return H end
   H = {}
@@ -109,16 +109,58 @@ local function hymns()
   return H
 end
 
-local function ranges(t)               -- 430, 431, 432 -> 430–432
+local function ranges(t, plain)        -- 430, 431, 432 -> 430–432
   local o, i = {}, 1
   while i <= #t do
     local j = i
     while t[j + 1] == t[j] + 1 do j = j + 1 end
-    if j - i >= 2 then o[#o + 1] = '\\hymnno{' .. t[i] .. '–' .. t[j] .. '}'
-    else for k = i, j do o[#o + 1] = '\\hymnno{' .. t[k] .. '}' end end
+    local r = t[i] .. (j > i and '–' .. t[j] or ''); o[#o + 1] = plain and r or '\\hymnno{' .. r .. '}'
     i = j + 1
   end
   return table.concat(o, ', ')
+end
+
+-- short names for the Melody Catalog; whatever is not listed keeps its name, without an opening “The”
+local SHORT = {
+  ['Advent through December 16'] = 'Advent', ['Advent from December 17'] = 'Advent',
+  ['Christmas Time before Epiphany'] = 'Christmas Time', ['Epiphany to Baptism of the Lord'] = 'Christmas Time',
+  ['The Holy Family of Jesus, Mary and Joseph'] = 'Holy Family',
+  ['Solemnity of Mary, the Holy Mother of God'] = 'Mother of God',
+  ['Lent until Saturday of Week V'] = 'Lent',
+  ['Easter Time before Ascension'] = 'Easter Time', ['Ascension through Pentecost'] = 'Ascension to Pentecost',
+  ['The Most Holy Trinity'] = 'Trinity', ['The Most Holy Body and Blood of Christ (Corpus Christi)'] = 'Corpus Christi',
+  ['The Most Sacred Heart of Jesus'] = 'Sacred Heart', ['Our Lord Jesus Christ, King of the Universe'] = 'Christ the King',
+  ['Thirty-Fourth Week in Ordinary Time'] = 'Week 34, Ordinary Time',
+  ['Four-Week Psalter during Ordinary Time'] = 'Psalter', ['Dominican Daily Hymns'] = 'Daily Hymns', ['Daytime Prayer during Ordinary Time'] = 'Daytime Prayer',
+  ['Compline during Ordinary Time'] = 'Compline',
+  ['The Conversion of St.~Paul the Apostle'] = 'Conversion of St.~Paul', ['The Chair of St.~Peter the Apostle'] = 'Chair of St.~Peter',
+  ['The Visitation of the Blessed Virgin Mary'] = 'Visitation', ['The Blessed Virgin Mary, Mother of the Church'] = 'Mother of the Church',
+  ['The Annunciation of the Lord'] = 'Annunciation', ['The Transfiguration of the Lord'] = 'Transfiguration',
+  ['The Assumption of the Blessed Virgin Mary'] = 'Assumption', ['The Queenship of the Blessed Virgin Mary'] = 'Queenship of Mary',
+  ['The Nativity of the Blessed Virgin Mary'] = 'Nativity of Mary', ['The Presentation of the Blessed Virgin Mary'] = 'Presentation of Mary',
+  ['The Immaculate Conception of the Blessed Virgin Mary'] = 'Immaculate Conception',
+  ['Sts.~Michael, Gabriel, and Raphael, Archangels'] = 'Archangels', ['The Holy Guardian Angels'] = 'Guardian Angels',
+  ['The Dedication of the Basilicas of Sts.~Peter and Paul'] = 'Basilicas of Peter and Paul',
+  ['Common of the Dedication of a Church'] = 'Dedication of a Church', ['Common of the Blessed Virgin Mary'] = 'Common of the B.V.M.',
+  ['The Exaltation of the Holy Cross'] = 'Holy Cross', ['Sts.~Martha, Mary, and Lazarus'] = 'Sts.~Martha, Mary, Lazarus',
+  ['The Nativity of St.~John the Baptist'] = 'Birth of John the Baptist', ['The Passion of St.~John the Baptist'] = 'Passion of John the Baptist',
+  ['Blessed Virgin Mary on Saturday'] = 'Our Lady on Saturday',
+  ['Our Lord Jesus Christ, the Eternal High Priest'] = 'Christ, the High Priest',
+}
+local RANK = {['Solemnities and Feasts in Easter Time'] = 'Easter Time', ['Memorials in Easter Time'] = 'Easter Time'}
+function short(h, all)
+  local rank = h.hour:match('%((.*)%)$')
+  if h.occ:find('^Common of') and rank then   -- the Commons go together by rank
+    if rank == 'Easter Time' then rank = 'Solemnities and Feasts in Easter Time' end
+    return 'Commons (' .. (RANK[rank] or rank) .. ')'
+  end
+  local k = SHORT[h.occ] or h.occ:gsub('^The ', '')
+  if h.occ == 'Four-Week Psalter during Ordinary Time' then   -- name the hour if the melody serves only one
+    local one = h.hour:gsub(' %(.*', '')
+    for _, x in ipairs(all) do if x.occ == h.occ and x.hour:gsub(' %(.*', '') ~= one then one = nil; break end end
+    if one then k = k .. ', ' .. one:gsub('^Office of ', '') end
+  end
+  return k
 end
 
 function C.catalog()
@@ -139,35 +181,26 @@ function C.catalog()
     local date, book, src = f('date'), f('book'), {}
     if date ~= '' then src[1] = date end
     if not book:find('^Hymnarium') and book ~= '' then src[#src + 1] = book:gsub('DOH ', '\\textsc{doh}~') end
-    -- occasions in the order of the book, with the hours and hymn numbers under each
-    local occ, oo = {}, {}
+    -- short names of the occasions, in the order of the book, each with its hymn numbers
+    local at, names = {}, {}
     for _, h in ipairs(use[m]) do
-      local o = occ[h.occ]
-      if not o then o = {}; occ[h.occ] = o; oo[#oo + 1] = h.occ end
-      local d = o[h.day]
-      if not d then d = {at = {}, day = h.day}; o[h.day] = d; o[#o + 1] = d end
-      if not d.at[h.hour] then d.at[h.hour] = {}; d[#d + 1] = h.hour end
-      table.insert(d.at[h.hour], h.n)
+      local k = short(h, use[m])
+      if not at[k] then at[k] = {}; names[#names + 1] = k end
+      table.insert(at[k], h.n)
     end
-    local parts = {}
-    for _, k in ipairs(oo) do
-      local days, all = {}, nil         -- a qualification shared by all the hours goes with the occasion
-      for _, d in ipairs(occ[k]) do for _, hr in ipairs(d) do
-        local q = hr:match(' (%(.*%))$') or ''
-        if all == nil then all = q elseif all ~= q then all = '' end
-      end end
-      for _, d in ipairs(occ[k]) do
-        local t, last = {}, nil
-        for _, hr in ipairs(d) do      -- “Lauds (Solemnities) 1, (Feasts) 2”: an hour is named once
-          local name, paren = hr:match('^(.-) (%(.*%))$'); name = name or hr
-          local show = all ~= '' and name or (paren and name == last) and paren or hr; last = name
-          t[#t + 1] = (show ~= '' and show .. '~' or '') .. ranges(d.at[hr])
-        end
-        days[#days + 1] = (d.day ~= '' and d.day .. ', ' or '') .. table.concat(t, ', ')
-      end
-      parts[#parts + 1] = '\\textit{' .. k .. (all ~= '' and ' ' .. all or '') .. ':} ' .. table.concat(days, '; ') .. '.'
+    -- number, then occasion, in two columns; a long scatter of numbers is given as “363 ff.”
+    local parts, wide = {}, {}         -- a name too long for a column has a line of its own beneath
+    for _, k in ipairs(names) do
+      local r = ranges(at[k], true)
+      if r:find(',') and ulen(r) > 9 then r = at[k][1] .. '~\\textit{ff.}' end
+      local t = ulen(k) > 28 and wide or parts
+      t[#t + 1] = '\\catalogitem{' .. r .. '}{' .. k .. '}'
     end
-    tex.print('\\melodyentry{' .. m .. '}{' .. f('meter') .. ', Mode~' .. (ROMAN[tonumber(f('mode')) or 0] or '') .. '}{' .. table.concat(src, ', ') .. '}{' .. table.concat(parts, ' ') .. '}')
+    if #parts > 2 then
+      local half = math.ceil(#parts / 2)
+      parts = {'\\catalogcolumns{' .. table.concat(parts, '', 1, half) .. '}{' .. table.concat(parts, '', half + 1) .. '}'}
+    end
+    tex.print('\\melodyentry{' .. m .. '}{' .. f('meter') .. ', Mode~' .. (ROMAN[tonumber(f('mode')) or 0] or '') .. '}{' .. table.concat(src, ', ') .. '}{' .. table.concat(parts) .. (#parts == 1 and #wide > 0 and parts[1]:find('columns') and '\\vskip1.6pt ' or '') .. table.concat(wide) .. '}')
   end
 end
 

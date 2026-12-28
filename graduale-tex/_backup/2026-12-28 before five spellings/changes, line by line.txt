@@ -1,0 +1,15 @@
+=== co--laetabimur--dominican--id_6160.gabc
+-in(hf~) sa(hih)lu(iji)tá(kXjkj)ti(i) tu(hg//hihi)o:(fh) (:) 
++in(hf~) sa(hih)lu(iji)tá(kXjkj)ri(i) tu(hg//hihi)o:(fh) (:) 
+=== in--effusum_est--dominican--id_5983.gabc
+-pau(ig)dá(hi)te(i) no(i!jkj)men(i) Dó(h)mi(hg)ni.(fe) (::) 
++lau(ig)dá(hi)te(i) no(i!jkj)men(i) Dó(h)mi(hg)ni.(fe) (::) 
+=== in--emisi_vos--dominican--id_6370.gabc
+-re(j)dú(j)cet(h) au(j)tem(jjv) vos(gh) (,3) mi(h)hi(hfh) Dó(iXhiHG)mi(ghg)nus(g) (;) cum(iYg!hji) gáu(jjv)di(gh)o(iXhiHF) (,3) et(f) iu(g)cun(hg~)ti(f)tá(iXgih)te(h) (;) in(gf~) sem(f!hj)pi(iYjjvIH//ijIH)tér(g!hiHGh)num.(hg) (::) 
++re(j)dú(j)cet(h) au(j)tem(jjv) vos(gh) (,3) mi(h)hi(hfh) Dó(iXhiHG)mi(ghg)nus(g) (;) cum(iYg!hji) gáu(jjv)di(gh)o(iXhiHF) (,3) et(f) iu(g)cun(hg~)di(f)tá(iXgih)te(h) (;) in(gf~) sem(f!hj)pi(iYjjvIH//ijIH)tér(g!hiHGh)num.(hg) (::) 
+=== in--redemisti_nos--dominican--id_7096.gabc
+-Dó(hkjji)mi(ji)ne,(j) (;) in(jjh~) sán(gfh)qui(hjg)ne(fhg) tu(e!fgFEf)o(fe) (:) 
++Dó(hkjji)mi(ji)ne,(j) (;) in(jjh~) sán(gfh)gui(hjg)ne(fhg) tu(e!fgFEf)o(fe) (:) 
+=== of--laudate_dominum--dominican--id_5285.gabc
+-psá(f/hih)li(h)te(f) no(fhhv)mi(f)ni(eh) e(ghggV>)ius,(gf) (;) quó(f!ghGF)ni(fe)am(f) su(h)á(hihh)vis(fe) est:(e!fgffe) (:) 
++psál(f/hih)li(h)te(f) no(fhhv)mi(f)ni(eh) e(ghggV>)ius,(gf) (;) quó(f!ghGF)ni(fe)am(f) su(h)á(hihh)vis(fe) est:(e!fgffe) (:) 

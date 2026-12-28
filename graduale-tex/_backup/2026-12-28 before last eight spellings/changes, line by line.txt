@@ -1,0 +1,24 @@
+=== of--oravi_deum--dominican--id_6545.gabc
+-et(g) pro(h)pí(j)tu(kj)us(j) in(hV>)tén(iXfg/iXhigh>)de(f) (;) pó(ef!gh)pu(g)lum(hghf) i(d)stum,(fd/ffg) (:) 
++et(g) pro(h)pí(j)ti(kj)us(j) in(hV>)tén(iXfg/iXhigh>)de(f) (;) pó(ef!gh)pu(g)lum(hghf) i(d)stum,(fd/ffg) (:) 
+=== of--sperent_in_te--dominican--id_6410.gabc
+-psá(hj/kj)li(jjv)te(h) (,6) Dó(jv_//h!ij)mi(ghGFEf)no(fe) (;) qui(g) há(gh/jh//ijIHG)bi(g)tat(gh/jh//ijIHG) (,3) in(g!hjIH) Si(fgf)on,(f) (:) 
++psál(hj/kj)li(jjv)te(h) (,6) Dó(jv_//h!ij)mi(ghGFEf)no(fe) (;) qui(g) há(gh/jh//ijIHG)bi(g)tat(gh/jh//ijIHG) (,3) in(g!hjIH) Si(fgf)on,(f) (:) 
+=== se--stabat_mater--dominican--id_5877.gabc
+-Fac(j) me(i) pla(h)gis(g) vul(h)ne(i)rá(j)ri,(h) (;) fac(j) me(i) cru(g)ce(h) i(h)ne(g)bri(f)á(e)ri,(d) (;) et(e) cru(f)có(g)re(g) Fí(f)li(g)i.(h) (::) 
++Fac(j) me(i) pla(h)gis(g) vul(h)ne(i)rá(j)ri,(h) (;) fac(j) me(i) cru(g)ce(h) i(h)ne(g)bri(f)á(e)ri,(d) (;) et(e) cru(f)ó(g)re(g) Fí(f)li(g)i.(h) (::) 
+=== tr--annuntiate--dominican--id_6415.gabc
+-<sp>V/</sp>. Quó(g)ni(g)am(gd~) man(g)gnus(h!ij) Dó(j)mi(jjj)nus,(jh//jj/lvKJ/jvIHG/hg) (;) et(gh) lau(fg~)dá(gh/jij)bi(j)lis(gh) ni(h)mis:(hf/ghg/hg/hg/hg/jjh/jggf) (:) 
++<sp>V/</sp>. Quó(g)ni(g)am(gd~) ma(g)gnus(h!ij) Dó(j)mi(jjj)nus,(jh//jj/lvKJ/jvIHG/hg) (;) et(gh) lau(fg~)dá(gh/jij)bi(j)lis(gh) ni(h)mis:(hf/ghg/hg/hg/hg/jjh/jggf) (:) 
+=== tr--misericors--dominican--id_5680.gabc
+-lon(e)gá(gh)mi(f)nis(f) et(f) mul(fe/f!gh!iv)tum(hiHG/hvGFE/fe) (;) mi(h)sé(hv_//gh/ihi)ri(f)cors.(f/ggf) (::) 
++lon(e)gá(gh)ni(f)mis(f) et(f) mul(fe/f!gh!iv)tum(hiHG/hvGFE/fe) (;) mi(h)sé(hv_//gh/ihi)ri(f)cors.(f/ggf) (::) 
+=== tr--qui_habitat--dominican--id_5592.gabc
+-in(f) ad(e)iu(f)tó(hi)ri(hvGF)o(f) (,3) Al(g!hi)tí(hg)si(fe)mi,(e!fgf/ggf/g!hiffe) (:) 
++in(f) ad(e)iu(f)tó(hi)ri(hvGF)o(f) (,3) Al(g!hi)tís(hg)si(fe)mi,(e!fgf/ggf/g!hiffe) (:) 
+=== tr--vere_languores--dominican--id_5630.gabc
+-<sp>V/</sp>. Et(h!iji) nos(ijIH/ih) (,3) (hhvGE/fe//f!ghGF/gf) (;) pu(f)tá(fe)vi(h)mis(h!ij) e(jvIHG//hvGFg)um(gf) (;) qua(f)si(hg) le(hi)pró(hg)sum,(fe//ggf//g!hiffe) (:) 
++<sp>V/</sp>. Et(h!iji) nos(ijIH/ih) (,3) (hhvGE/fe//f!ghGF/gf) (;) pu(f)tá(fe)vi(h)mus(h!ij) e(jvIHG//hvGFg)um(gf) (;) qua(f)si(hg) le(hi)pró(hg)sum,(fe//ggf//g!hiffe) (:) 
+=== va--te_deum--dominican--id_4875.gabc
+-non(e) ho(g)ru(h)í(h)sti(h) Vír(hg~)gi(h)nis(hi) ú(g)te(e)rum.(e) 19.(::) Tu(e) de(g)ví(h)cto(h) mor(h)tis(g) a(hi)cú(i)le(hg)o,(h) (:) 
++non(e) hor(g)ru(h)í(h)sti(h) Vír(hg~)gi(h)nis(hi) ú(g)te(e)rum.(e) 19.(::) Tu(e) de(g)ví(h)cto(h) mor(h)tis(g) a(hi)cú(i)le(hg)o,(h) (:) 

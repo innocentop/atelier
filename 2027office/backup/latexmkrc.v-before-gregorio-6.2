@@ -1,0 +1,1 @@
+$clean_ext = "gaux synctex.gz out";

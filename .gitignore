@@ -6,3 +6,7 @@
 *.gtex
 *.glog
 *.DS_Store
+# organ accompaniment PDFs stay on this computer
+2027office/**/Hymnal--Organ-Accompaniments*.pdf
+2027office/**/Organ accompaniments/*.pdf
+2027office/**/organ PDFs*/*.pdf

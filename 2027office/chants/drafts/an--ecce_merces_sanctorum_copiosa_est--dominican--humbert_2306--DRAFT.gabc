@@ -6,7 +6,7 @@ manuscript-reference:Cantus 002524;
 language:Latin;
 transcriber:DRAFT by Claude;
 mode:4;
-user-notes:DRAFT, not checked. Read by machine from the three manuscripts, the words placed by eye. Syllables read alike in three manuscripts: 32%, in two: 50%, uncertain: 18%. Notes confirmed by at least two: 96%. Uncertain: Ecce (Ec), Ecce (ce), apud (pud), vero (ve), vero (ro), ætérnum (æ). Cantus usually gives mode 4, this draft ends on D. Check the clef and the end. Flats, liquescents and bars not entered. Wording of the manuscripts: “vivunt” (OCO “vivent”).;
+user-notes:DRAFT. Compared by eye with London and Salamanca, 29 December 2026. Uncertain: whole chant: the final really is D in London and Salamanca, although Cantus gives mode 4 / sanctórum: division of the notes between -tó- and -rum follows the spacing [rum has h g h i h g]. Wording of the manuscripts: “vivunt” (OCO “vivent”). Mode 4 in Cantus, ends on D.;
 annotation:DRAFT;
 %%
-(c4) Ec(dhi)ce(hj) mer(hj)ces(h) sanc(h)tó(h)rum(hi/h/g) co(f)pi(g)ó(h)sa(g) est(ef) a(g)pud(ef) De(d)um,(d) i(c)psi(d) ve(dhi)ro(i) mór(h)tu(g)i(f) sunt(gh) pro(ji) Chri(hi)sto,(h) et(hg) vi(hg)vunt(f/e/d/c) in(d) æ(ef)tér(d_)num.(d) (::)
+(c4) Ec(iXdhi)ce(h) *() mer(hj)ces(h) sanc(h)tó(h)rum(iXhghiHG) (,) co(f)pi(g)ó(h)sa(g) est(ef) a(g)pud(fe) De(d)um,(d) (;) i(c)psi(d) ve(iXdhi)ro(h) (,) mór(h)tu(g)i(f) sunt(gh) pro(iYji) Chri(hi)sto,(h) (;) et(hg) vi(hg)vunt(fEDC) (,) in(d) æ(efe)tér(d_)num.(d) (::)

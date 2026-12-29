@@ -1,0 +1,369 @@
+\documentclass[11pt,twoside]{book}
+
+%%Page Size (rev. 08/19/2016)
+%\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={6in,9in}, head=12pt, headheight=30pt, headsep=5pt]{geometry}
+\usepackage[inner=0.5in, outer=0.5in, top=0.5in, bottom=0.5in, papersize={5.5in,8.5in}, head=12pt, headheight=30pt, headsep=5pt, footskip=20pt]{geometry}
+%% width of textblock = 324 pt / 4.5in
+%% A5 = 5.8 x 8.3 inches -- if papersize is A5, then margins should be [inner=0.75in, outer=0.55in, top=0.4in, bottom=0.4in]
+
+
+%%Header (rev. 4/11/2011)
+\usepackage{fancyhdr}
+ \pagestyle{fancy}
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+ \fancyhf{}
+\fancyhead[LE,RO]{\thepage}
+\fancyhead[CE]{\leftmark}
+\fancyhead[CO]{\rightmark}
+
+ \fancypagestyle{centernumber}{ %
+\fancyhf{} % remove everything
+\cfoot{\thepage}
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+\fancypagestyle{plain}{%
+\fancyhf{}    %pagestyle definition
+\renewcommand{\headrulewidth}{0pt} % remove lines as well
+\renewcommand{\footrulewidth}{0pt}
+}
+
+%%Blank page before new chapter
+\makeatletter
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else
+\hbox{}
+\vspace*{\fill}
+\begin{center}
+\phantom{I gave you all the clues.}
+\end{center}
+\vspace{\fill}
+\thispagestyle{empty}
+\newpage
+\if@twocolumn\hbox{}\newpage\fi\fi\fi}
+\makeatother
+
+\usepackage[autocompile,allowdeprecated=false]{gregoriotex}
+\usepackage{gregoriosyms}
+\gresetgregoriofont[op]{greciliae}
+
+
+
+
+%%Titles (rev. 9/4/2011) -- TOCLESS --- lets you have sections that don't appear in the table of contents
+
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{1}
+
+%%Variation 1.9.18 3:45 pm
+\usepackage[compact,nobottomtitles*]{titlesec}
+\titlespacing*{\chapter}{0pt}{-30pt}{0pt}
+\titlespacing*{\section}{0pt}{*0}{*1}
+\titlespacing*{\subsubsection}{0pt}{*0}{*0}
+\titlespacing*{\subsubsubsection}{0pt}{10pt}{*0}
+\titleformat{\part}{\normalfont\Huge\sc\center}{\thepart}{1em}{}
+\titleformat{\chapter}{\normalfont\LARGE\sc\center}{\thechapter}{1em}{}
+\titleformat{\section}{\normalfont\Large\sc\center}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\fontsize{13}{15.6}\sc\center}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\large\sc\center}{\thesubsubsection}{1em}{}
+\titleformat{\paragraph}{\normalfont\normalsize\sc\center}{\thesubsubsection}{1em}{}
+
+\newcommand{\nocontentsline}[3]{}
+\newcommand{\tocless}[2]{\bgroup\let\addcontentsline=\nocontentsline#1{#2}\egroup} %% lets you have sections that don't appear in the table of contents
+
+
+%%%
+
+%%Index (rev. December 11, 2013)
+\usepackage[nonewpage]{imakeidx}
+
+\makeindex[name=Antiphons,title=Antiphons,columns=1]
+\makeindex[name=Canticles,title=Canticles,columns=1]
+\makeindex[name=Hymns,title=Hymns,columns=1]
+\makeindex[name=Prayers,title=Prayers,columns=1]
+\makeindex[name=Psalms,title=Psalms,columns=1]
+\makeindex[name=Responsories,title=Responsories,columns=1]
+\makeindex[name=Varia,title=Varia,columns=1]
+
+\indexsetup{level=\section*,toclevel=section,noclearpage}
+
+%\usepackage[indentunit=8pt,rule=.5pt,columns=2]{idxlayout}
+
+
+%%Table of Contents (rev. May 16, 2011)
+
+%\usepackage{multicol}
+%\usepackage{ifthen}
+%\usepackage[toc]{multitoc}
+
+%% General settings (rev. January 19, 2015)
+
+\usepackage{ulem}
+
+\usepackage[latin,english]{babel}
+\usepackage{lettrine}
+
+\usepackage{paracol}
+
+\usepackage{fontspec}
+
+\setmainfont[Ligatures=TeX,BoldFont=MinionPro-Bold,ItalicFont=MinionPro-It, BoldItalicFont=MinionPro-BoldIt]{MinionPro-Regular-Modified.otf}
+
+
+%% Style for translation line
+\grechangestyle{translation}{\fontsize{10}{10}\it\selectfont}
+\grechangestyle{annotation}{\fontsize{10}{10}\selectfont}
+\grechangestyle{commentary}{\textnormal\selectfont}
+\gresetcustosalteration{invisible}
+
+%\grechangedim{annotationseparation}{0.1cm}{scalable}
+
+%\GreLoadSpaceConf{smith-four}
+
+\frenchspacing
+
+\usepackage{indentfirst} %%%indents first line after a section
+
+\usepackage{graphicx}
+%\usepackage{tocloft}
+
+%%Hyperref (rev. August 20, 2011)
+%\usepackage[colorlinks=false,hyperindex=true,bookmarks=true]{hyperref}
+\usepackage{hyperref}
+
+\hypersetup{pdfauthor={Order of Preachers}}
+\hypersetup{pdfsubject={Liturgy}}
+\hypersetup{pdfkeywords={Dominican, Liturgy, Order of Preachers, Dominican Rite, Liturgia Horarum, Divine Office}}
+
+\newlength{\drop}
+
+
+
+\begin{document}
+\pagestyle{fancy}\gresetlyriccentering{vowel}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{maxbaroffsettextleft}{0 cm}{scalable}\grechangedim{spaceabovelines}{0.35cm}{scalable}\raggedbottom
+
+\titlespacing*{\subsubsection}{0pt}{8pt plus 2pt}{2pt}\titlespacing*{\paragraph}{0pt}{5pt}{1pt}\titlespacing*{\section}{0pt}{10pt plus 3pt}{3pt}\renewcommand{\bottomtitlespace}{0.17\textheight}
+
+\selectlanguage{latin}\newcommand{\need}[1]{\par\ifdim\pagetotal>0pt\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\relax\newpage\fi\fi}
+
+\begin{center}{\Huge\sc Tempus Quadragesimæ}\end{center}\markboth{Tempus Quadragesimæ}{Hebdomada I Quadragesimæ}\begin{center}{\LARGE\sc Hebdomada I Quadragesimæ}\end{center}
+
+\need{150pt}\section*{Dominica}\markboth{Hebdomada I Quadragesimæ}{Dominica}
+
+\need{125pt}\subsubsection*{Ad I Vesperas}
+
+\greannotation{Ant. 1}\greannotation{II~\textsc{d}}\grecommentary[0pt]{cf. Dan 3:39, 40}\gregorioscore{an--in_spiritu--dominican--id_6906--euouae}\par\vspace{5pt}
+
+\vspace{3pt}{\noindent\textit{Ant. 2}\enspace VII\enspace\hfill\textit{Is 58:9}\par\nopagebreak\vspace{1pt}\noindent Tunc invocábis, et Dóminus exáudiet; clamábis, et dicet: Ecce adsum.\par}\vspace{7pt}
+
+\vspace{3pt}{\noindent\textit{Ant. 3}\enspace VIII\enspace\hfill\textit{1 Petr 3:18}\par\nopagebreak\vspace{1pt}\noindent Christus semel pro peccátis nostris mórtuus est, iustus pro iniústis, ut nos offérret Deo, mortificátus quidem carne, vivificátus autem Spíritu.\par}\vspace{7pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{V~a}\grecommentary[0pt]{Mt 4:4}\gregorioscore{an--non_in_solo_pane--dominican--id_5362--euouae}\par\vspace{5pt}
+
+\need{125pt}\subsubsection*{Ad Laudes matutinas}
+
+\greannotation{Ant. 1}\greannotation{VII~a}\grecommentary[0pt]{Ps 62:5}\gregorioscore{an--sic_benedicam_te--dominican--id_5143--euouae}\par\vspace{5pt}
+
+\greannotation{Ant. 2}\greannotation{IV~\textsc{e}}\grecommentary[0pt]{cf. Dan 3:57}\gregorioscore{an--hymnum_dicite--dominican--id_6705--euouae}\par\vspace{5pt}
+
+\greannotation{Ant. 3}\greannotation{V~a}\grecommentary[0pt]{Ps 149:4}\gregorioscore{an--beneplacitum--dominican--id_7110--euouae}\par\vspace{5pt}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\greannotation{Ant.}\greannotation{I~\textsc{d}}\grecommentary[0pt]{Mt 4:1–2}\gregorioscore{an--ductus_est--dominican--id_5466--euouae}\par\vspace{5pt}
+
+\need{125pt}\subsubsection*{Ad Tertiam}
+
+\greannotation{Ant.}\greannotation{II~\textsc{d}}\grecommentary[0pt]{Mt 4:5–6}\gregorioscore{an--tunc_assumpsit--dominican--id_6099--euouae}\par\vspace{5pt}
+
+\need{125pt}\subsubsection*{Ad Sextam}
+
+\greannotation{Ant.}\greannotation{I~a}\grecommentary[0pt]{Mt 4:10, 7}\gregorioscore{an--vade_satana--dominican--id_5887--euouae}\par\vspace{5pt}
+
+\need{125pt}\subsubsection*{Ad Nonam}
+
+\greannotation{Ant.}\greannotation{III~a}\grecommentary[0pt]{Mt 4:11}\gregorioscore{an--reliquit_eum--dominican--id_4915--euouae}\par\vspace{5pt}
+
+\need{125pt}\subsubsection*{Ad II Vesperas}
+
+\vspace{3pt}{\noindent\textit{Ant. 1}\enspace VIII\enspace\hfill\textit{Mt 4:10}\par\nopagebreak\vspace{1pt}\noindent Dóminum Deum tuum adorábis et illi soli sérvies.\par}\vspace{7pt}
+
+\greannotation{Ant. 2}\greannotation{VIII~\textsc{g}}\grecommentary[0pt]{2 Cor 6:2, 4, 5, 6}\gregorioscore{an--ecce_nunc_tempus_acceptabile--dominican--id_6148--euouae}\par\vspace{5pt}
+
+\greannotation{Ant. 3}\greannotation{VII~a}\grecommentary[0pt]{Mt 20:18, 19}\gregorioscore{an--ecce_ascendimus_ierosolymam_et_filius--dominican--id_5808}\par\vspace{5pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{IV}\grecommentary[0pt]{}\gregorioscore{an--evigila--dominican--compline}\par\vspace{5pt}
+
+\need{150pt}\section*{Feria II}\markboth{Hebdomada I Quadragesimæ}{Feria II}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\greannotation{Ant.}\greannotation{VII~a}\grecommentary[0pt]{cf. Mt 25:34}\gregorioscore{an--venite_benedicti--dominican--id_6085--euouae}\par\vspace{5pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{I~g}\grecommentary[0pt]{cf. Mt 25:40}\gregorioscore{an--quod_uni--dominican--id_6972--euouae}\par\vspace{5pt}
+
+\need{150pt}\section*{Feria III}\markboth{Hebdomada I Quadragesimæ}{Feria III}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace I\enspace\hfill\textit{Mt 6:12}\par\nopagebreak\vspace{1pt}\noindent Dimítte nobis, Dómine, débita nostra, sicut et nos dimíttimus debitóribus nostris.\par}\vspace{7pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{I~g}\grecommentary[0pt]{Mt 6:6}\gregorioscore{an--tu_autem_cum_oraveris--dominican--id_7150--euouae}\par\vspace{5pt}
+
+\need{150pt}\section*{Feria IV}\markboth{Hebdomada I Quadragesimæ}{Feria IV}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\greannotation{Ant.}\greannotation{VIII~\textsc{g}}\grecommentary[0pt]{Mt 12:39}\gregorioscore{an--generatio_haec--dominican--id_4857--euouae}\par\vspace{5pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{IV~\textsc{a}}\grecommentary[0pt]{Mt 12:40}\gregorioscore{an--sicut_fuit_jonas--dominican--id_6625--euouae}\par\vspace{5pt}
+
+\need{150pt}\section*{Feria V}\markboth{Hebdomada I Quadragesimæ}{Feria V}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace VIII\enspace\hfill\textit{Lc 11:13}\par\nopagebreak\vspace{1pt}\noindent Si ergo vos, cum sitis mali, nostis bona data dare fíliis vestris, quanto magis Pater vester de cælo dabit bona peténtibus se, dicit Dóminus.\par}\vspace{7pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{I~\textsc{d}}\grecommentary[0pt]{Mt 7:7}\gregorioscore{an--petite_et_dabitur--dominican--id_5988--euouae}\par\vspace{5pt}
+
+\need{150pt}\section*{Feria VI}\markboth{Hebdomada I Quadragesimæ}{Feria VI}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace VIII\enspace\hfill\textit{Mt 5:20}\par\nopagebreak\vspace{1pt}\noindent Amen dico vobis: Nisi abundáverit iustítia vestra plus quam scribárum et pharisæórum, non intrábitis in regnum cælórum, dicit Dóminus.\par}\vspace{7pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{I~\textsc{d}}\grecommentary[0pt]{Mt 5:23–24}\gregorioscore{an--si_offers--dominican--id_6761--euouae}\par\vspace{5pt}
+
+\need{150pt}\section*{Sabbato}\markboth{Hebdomada I Quadragesimæ}{Sabbato}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace VII\enspace\hfill\textit{Mt 5:44–45}\par\nopagebreak\vspace{1pt}\noindent Oráte pro persequéntibus et calumniántibus vos, ut sitis fílii Patris vestri qui in cælis est, dicit Dóminus.\par}\vspace{7pt}
+
+\clearpage\markboth{Tempus Quadragesimæ}{Hebdomada II Quadragesimæ}\begin{center}{\LARGE\sc Hebdomada II Quadragesimæ}\end{center}
+
+\need{150pt}\section*{Dominica}\markboth{Hebdomada II Quadragesimæ}{Dominica}
+
+\need{125pt}\subsubsection*{Ad I Vesperas}
+
+\greannotation{Ant. 1}\greannotation{VII~a}\grecommentary[0pt]{Mt 17:1–2}\gregorioscore{an--assumpsit_iesum_petrum--dominican--id_4759}\par\vspace{5pt}
+
+\greannotation{Ant. 2}\greannotation{VIII~\textsc{g}}\grecommentary[0pt]{Mt 17:2}\gregorioscore{an--resplenduit--dominican--id_5095--euouae}\par\vspace{5pt}
+
+\vspace{3pt}{\noindent\textit{Ant. 3}\enspace I\enspace\hfill\textit{}\par\nopagebreak\vspace{1pt}\noindent Dum transfigurarétur Iesus, Móyses et Elías, cum Dómino loquéntes, discípulis apparuérunt.\par}\vspace{7pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace VIII\enspace\hfill\textit{Mt 17:5}\par\nopagebreak\vspace{1pt}\noindent Nubes lúcida obumbrávit eos; et ecce vox de nube dicens: Hic est Fílius meus diléctus, in quo mihi bene complácui.\par}\vspace{7pt}
+
+\need{125pt}\subsubsection*{Ad Laudes matutinas}
+
+\greannotation{Ant. 1}\greannotation{VIII~c}\grecommentary[0pt]{Ps 117:16}\gregorioscore{an--dextera_domini--dominican--id_5563--euouae}\par\vspace{5pt}
+
+\greannotation{Ant. 2}\greannotation{VIII~\textsc{g}}\grecommentary[0pt]{cf. Dan 3:51}\gregorioscore{an--trium_puerorum--dominican--id_7224--euouae}\par\vspace{5pt}
+
+\vspace{3pt}{\noindent\textit{Ant. 3}\enspace VII\enspace\hfill\textit{Ps 150:1}\par\nopagebreak\vspace{1pt}\noindent In firmaménto virtútis eius laudáte Deum.\par}\vspace{7pt}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\greannotation{Ant.}\greannotation{I~g}\grecommentary[0pt]{cf. Mt 17:1, 2}\gregorioscore{an--assumpsit_jesus--dominican--id_5341--euouae}\par\vspace{5pt}
+
+\need{125pt}\subsubsection*{Ad Tertiam}
+
+\greannotation{Ant.}\greannotation{I~a}\grecommentary[0pt]{Mt 17:4}\gregorioscore{an--domine_bonum_est--dominican--id_6684--euouae}\par\vspace{5pt}
+
+\need{125pt}\subsubsection*{Ad Sextam}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace I\enspace\hfill\textit{Mt 17:6}\par\nopagebreak\vspace{1pt}\noindent Audiéntes discípuli Patris vocem, cecidérunt in fácies suas et timuérunt valde.\par}\vspace{7pt}
+
+\need{125pt}\subsubsection*{Ad Nonam}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace I\enspace\hfill\textit{Mt 17:9}\par\nopagebreak\vspace{1pt}\noindent Descendéntibus illis de monte præcépit Iesus dicens: Némini dixéritis visiónem.\par}\vspace{7pt}
+
+\need{125pt}\subsubsection*{Ad II Vesperas}
+
+\vspace{3pt}{\noindent\textit{Ant. 1}\enspace VIII\enspace\hfill\textit{Ps 109:2, 3}\par\nopagebreak\vspace{1pt}\noindent Virgam virtútis tuæ emíttet Dóminus in splendóribus sanctórum.\par}\vspace{7pt}
+
+\vspace{3pt}{\noindent\textit{Ant. 2}\enspace VIII\enspace\hfill\textit{}\par\nopagebreak\vspace{1pt}\noindent Deus unus est, quem cólimus, qui totum mundum fecit ex níhilo, cælum et terram et ómnia quæ in eis sunt.\par}\vspace{7pt}
+
+\greannotation{Ant. 3}\greannotation{VII~d}\grecommentary[0pt]{Rom 8:32}\gregorioscore{an--proprio_filio_suo--dominican--id_5481}\par\vspace{5pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{I~g}\grecommentary[0pt]{Mt 17:9}\gregorioscore{an--visionem--dominican--id_7001--euouae}\par\vspace{5pt}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace I\enspace\hfill\textit{Mt 17:9}\par\nopagebreak\vspace{1pt}\noindent Némini dixéritis visiónem, donec Fílius hóminis a mórtuis resúrgat.\par}\vspace{7pt}
+
+\need{150pt}\section*{Feria II}\markboth{Hebdomada II Quadragesimæ}{Feria II}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\greannotation{Ant.}\greannotation{I~\textsc{d}}\grecommentary[0pt]{Lc 6:36}\gregorioscore{estote}\par\vspace{5pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{VIII~\textsc{g}}\grecommentary[0pt]{Mt 7:1–2}\gregorioscore{an--nolite_iudicare--dominican--euouae}\par\vspace{5pt}
+
+\need{150pt}\section*{Feria III}\markboth{Hebdomada II Quadragesimæ}{Feria III}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\greannotation{Ant.}\greannotation{II~\textsc{d}}\grecommentary[0pt]{cf. Mt 23:8, 9}\gregorioscore{an--unus_est_enim--dominican--id_5150--euouae}\par\vspace{5pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace IV\enspace\hfill\textit{Mt 23:8–10}\par\nopagebreak\vspace{1pt}\noindent Omnes autem vos fratres estis; et patrem nolíte vocáre vobis super terram: unus est enim Pater vester, qui in cælis est; nec vocémini magístri, quia magíster vester unus est Christus.\par}\vspace{7pt}
+
+\need{150pt}\section*{Feria IV}\markboth{Hebdomada II Quadragesimæ}{Feria IV}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace VIII\enspace\hfill\textit{Mt 20:26, 27}\par\nopagebreak\vspace{1pt}\noindent Quicúmque volúerit inter vos maior fíeri, sit vester miníster; et qui volúerit inter vos primus esse, erit vester servus.\par}\vspace{7pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{I~g}\grecommentary[0pt]{Mt 20:19}\gregorioscore{an--tradetur_enim_gentibus--dominican--id_5318--euouae}\par\vspace{5pt}
+
+\need{150pt}\section*{Feria V}\markboth{Hebdomada II Quadragesimæ}{Feria V}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\greannotation{Ant.}\greannotation{VIII~\textsc{g}}\grecommentary[0pt]{Lc 16:24}\gregorioscore{an--pater_abraham--dominican--id_6398--euouae}\par\vspace{5pt}
+
+\vspace{3pt}{\noindent\textit{Ant.}\enspace VII\enspace\hfill\textit{cf. S. Gregorius, Hom. in Evang. XL}\par\nopagebreak\vspace{1pt}\noindent Dives ille guttam aquæ pétiit, qui micas panis Lázaro negávit.\par}\vspace{7pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{VIII~\textsc{g}}\grecommentary[0pt]{Lc 16:25}\gregorioscore{an--fili_recordare--dominican--id_5399--euouae}\par\vspace{5pt}
+
+\need{150pt}\section*{Feria VI}\markboth{Hebdomada II Quadragesimæ}{Feria VI}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\greannotation{Ant.}\greannotation{VI~\textsc{f}}\grecommentary[0pt]{Mt 21:41}\gregorioscore{an--malos_male_perdet--dominican--id_4954--euouae}\par\vspace{5pt}
+
+\need{100pt}\paragraph*{Ad Magnificat}
+
+\greannotation{Ant.}\greannotation{III~a}\grecommentary[0pt]{Mt 21:46}\gregorioscore{an--quaerentes_eum_tenere--dominican--id_5754--euouae}\par\vspace{5pt}
+
+\need{150pt}\section*{Sabbato}\markboth{Hebdomada II Quadragesimæ}{Sabbato}
+
+\need{100pt}\paragraph*{Ad Benedictus}
+
+\greannotation{Ant.}\greannotation{I}\grecommentary[0pt]{Lc 15:18, 19}\gregorioscore{an--vadam_ad_patrem--dominican--id_5049}\par\vspace{5pt}
+\end{document}

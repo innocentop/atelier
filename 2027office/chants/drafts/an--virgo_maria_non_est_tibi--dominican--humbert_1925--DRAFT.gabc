@@ -1,4 +1,4 @@
-name:Virgo Maria non est tibi (DRAFT);
+name:Virgo Maria (DRAFT);
 office-part:Antiphona;
 occasion:In assumptione beate marie;
 manuscript:Rome, SS XIV L1, fol. 298v; London, BL Add. 23935, fol. 344v; Salamanca, SAL.-CL.01, fol. 67v;
@@ -7,10 +7,10 @@ book:Antiphonarium O.P. (Gillet), 1933, p. 121;
 language:Latin;
 transcriber:DRAFT by Claude;
 mode:7;
-user-notes:DRAFT, not checked. Read from the printed book. Share of its notes also found in the manuscripts: Rome 75%, London 97%, Salamanca 98%. The printed book and the manuscripts have “inter mulieres, florens”, “fragrans” and “sancta Dei Genitrix”, the OCO has “in mulieribus, flores”, “oles” and “ad tuum Filium”.;
+user-notes:DRAFT, to be checked. Text of the Proprium O.P. 1982, p. 679, which agrees with the 1933 Antiphonarium and the three manuscripts. The notes were compared by eye with the 1933 Antiphonarium, Rome, London and Salamanca, which agree; bars and T.P. alleluia follow 1933. The OCO has “in mulieribus, flores”, “oles” and “ad tuum Filium”.;
 annotation:DRAFT;
 %%
 (c3) Vir(e)go(g) Ma(h)rí(ij)a,(i) *()
 non(j) est(k) ti(j)bi(i) sí(j)mi(i)lis(g) na(h)ta(ij) in(j) mun(i)do(i) (;) in(i)ter(ivHGF) mu(g)lí(f)e(e)res,(e) (:)
-flo(h)rens(g) ut(h) ro(ij)sa,(i) (;) frá(j)grans(k) si(j)cut(i) lí(j)li(ih)um;(g) (;) o(h)ra(ij) pro(j) no(i)bis,(i) (,6) san(i)cta(ivHGF) De(g)i(f) Gé(e)ne(de)trix.(e) (::)
-<eu>E(i) u(i) o(j) u(i) a(h) e.(gf)</eu> (::)
+flo(h)rens(g) ut(h) ro(ij)sa,(i) (,6) fra(j)grans(k) si(j)cut(i) lí(j)li(ih)um:(g) (;) o(h)ra(ij) pro(j) no(i)bis,(i) (,6) san(i)cta(ivHGF) De(g)i(f) Gé(e)ne(de)trix.(e) (::) <i>T.P.</i> Al(fg)le(f)lú(e_)ia.(e) (::)
+<eu>E(i) u(i) o(j) u(i) a(h) e.(gf) </eu>(::)

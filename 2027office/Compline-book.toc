@@ -79,25 +79,25 @@
 \contentsline {subsubsection}{Blessing}{54}{subsubsection*.79}%
 \contentsline {section}{Wednesday}{55}{section*.80}%
 \contentsline {subsubsection}{Examination of Conscience}{55}{subsubsection*.81}%
-\contentsline {subsubsection}{Hymn}{55}{subsubsection*.82}%
-\contentsline {subsubsection}{Seasonal Hymns}{55}{subsubsection*.83}%
-\contentsline {subsubsection}{Hymnus}{56}{subsubsection*.84}%
-\contentsline {subsubsection}{Seasonal Hymns}{56}{subsubsection*.85}%
-\contentsline {subsubsection}{Antiphon}{57}{subsubsection*.86}%
-\contentsline {subsubsection}{Psalm 31:2–6}{57}{subsubsection*.87}%
-\contentsline {paragraph}{Confident prayer of the distressed}{57}{paragraph*.88}%
-\contentsline {subsubsection}{Antiphon}{58}{subsubsection*.89}%
-\contentsline {subsubsection}{Psalm 130}{58}{subsubsection*.90}%
-\contentsline {paragraph}{Out of the depths have I cried}{58}{paragraph*.91}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Eph 4:26–27}}}}{59}{subsubsection*.92}%
-\contentsline {subsubsection}{Seasonal and Festal Responsories}{59}{subsubsection*.93}%
-\contentsline {subsubsection}{Seasonal and Festal Canticles}{59}{subsubsection*.94}%
-\contentsline {subsubsection}{Short Responsory}{60}{subsubsection*.95}%
-\contentsline {subsubsection}{Responsorium breve}{60}{subsubsection*.96}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Gospel Canticle}\makebox [0pt][r]{\normalsize {\textnormal {Lk 2:29–32}}}}{61}{subsubsection*.97}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Canticum Evangelicum}\makebox [0pt][r]{\normalsize {\textnormal {Lc 2:29–32}}}}{62}{subsubsection*.98}%
-\contentsline {subsubsection}{Prayer}{63}{subsubsection*.99}%
-\contentsline {subsubsection}{Blessing}{63}{subsubsection*.100}%
+\contentsline {subsubsection}{Hymn}{56}{subsubsection*.82}%
+\contentsline {subsubsection}{Seasonal Hymns}{56}{subsubsection*.83}%
+\contentsline {subsubsection}{Hymnus}{57}{subsubsection*.84}%
+\contentsline {subsubsection}{Seasonal Hymns}{57}{subsubsection*.85}%
+\contentsline {subsubsection}{Antiphon}{58}{subsubsection*.86}%
+\contentsline {subsubsection}{Psalm 31:2–6}{58}{subsubsection*.87}%
+\contentsline {paragraph}{Confident prayer of the distressed}{58}{paragraph*.88}%
+\contentsline {subsubsection}{Antiphon}{59}{subsubsection*.89}%
+\contentsline {subsubsection}{Psalm 130}{59}{subsubsection*.90}%
+\contentsline {paragraph}{Out of the depths have I cried}{59}{paragraph*.91}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {Eph 4:26–27}}}}{60}{subsubsection*.92}%
+\contentsline {subsubsection}{Seasonal and Festal Responsories}{60}{subsubsection*.93}%
+\contentsline {subsubsection}{Seasonal and Festal Canticles}{60}{subsubsection*.94}%
+\contentsline {subsubsection}{Short Responsory}{61}{subsubsection*.95}%
+\contentsline {subsubsection}{Responsorium breve}{61}{subsubsection*.96}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Gospel Canticle}\makebox [0pt][r]{\normalsize {\textnormal {Lk 2:29–32}}}}{62}{subsubsection*.97}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Canticum Evangelicum}\makebox [0pt][r]{\normalsize {\textnormal {Lc 2:29–32}}}}{63}{subsubsection*.98}%
+\contentsline {subsubsection}{Prayer}{64}{subsubsection*.99}%
+\contentsline {subsubsection}{Blessing}{64}{subsubsection*.100}%
 \contentsline {section}{Thursday}{65}{section*.101}%
 \contentsline {subsubsection}{Examination of Conscience}{65}{subsubsection*.102}%
 \contentsline {subsubsection}{Hymn}{66}{subsubsection*.103}%
@@ -107,15 +107,15 @@
 \contentsline {subsubsection}{Antiphon}{68}{subsubsection*.107}%
 \contentsline {subsubsection}{Psalm 16}{68}{subsubsection*.108}%
 \contentsline {paragraph}{The Lord, my portion}{68}{paragraph*.109}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {1 Thes 5:23}}}}{69}{subsubsection*.110}%
-\contentsline {subsubsection}{Seasonal and Festal Responsories}{69}{subsubsection*.111}%
-\contentsline {subsubsection}{Seasonal and Festal Canticles}{69}{subsubsection*.112}%
-\contentsline {subsubsection}{Short Responsory}{70}{subsubsection*.113}%
-\contentsline {subsubsection}{Responsorium breve}{70}{subsubsection*.114}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Gospel Canticle}\makebox [0pt][r]{\normalsize {\textnormal {Lk 2:29–32}}}}{71}{subsubsection*.115}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Canticum Evangelicum}\makebox [0pt][r]{\normalsize {\textnormal {Lc 2:29–32}}}}{72}{subsubsection*.116}%
-\contentsline {subsubsection}{Prayer}{73}{subsubsection*.117}%
-\contentsline {subsubsection}{Blessing}{73}{subsubsection*.118}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Reading}\makebox [0pt][r]{\normalsize {\textnormal {1 Thes 5:23}}}}{70}{subsubsection*.110}%
+\contentsline {subsubsection}{Seasonal and Festal Responsories}{70}{subsubsection*.111}%
+\contentsline {subsubsection}{Seasonal and Festal Canticles}{70}{subsubsection*.112}%
+\contentsline {subsubsection}{Short Responsory}{71}{subsubsection*.113}%
+\contentsline {subsubsection}{Responsorium breve}{71}{subsubsection*.114}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Gospel Canticle}\makebox [0pt][r]{\normalsize {\textnormal {Lk 2:29–32}}}}{72}{subsubsection*.115}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Canticum Evangelicum}\makebox [0pt][r]{\normalsize {\textnormal {Lc 2:29–32}}}}{73}{subsubsection*.116}%
+\contentsline {subsubsection}{Prayer}{74}{subsubsection*.117}%
+\contentsline {subsubsection}{Blessing}{74}{subsubsection*.118}%
 \contentsline {section}{Friday}{75}{section*.119}%
 \contentsline {subsubsection}{Examination of Conscience}{75}{subsubsection*.120}%
 \contentsline {subsubsection}{Hymn}{76}{subsubsection*.121}%
@@ -140,226 +140,226 @@
 \contentsline {subsubsection}{Sundays in Advent}{87}{subsubsection*.141}%
 \contentsline {section}{Christmas to Epiphany}{88}{section*.142}%
 \contentsline {subsubsection}{Daily from Christmas to Epiphany}{88}{subsubsection*.143}%
-\contentsline {subsubsection}{Daily from Christmas to Epiphany}{89}{subsubsection*.145}%
-\contentsline {section}{Lent}{90}{section*.146}%
-\contentsline {subsubsection}{Sundays and Weekdays in Lent}{90}{subsubsection*.147}%
-\contentsline {subsubsection}{Sundays and Weekdays in Lent}{91}{subsubsection*.149}%
-\contentsline {section}{Easter Season}{92}{section*.150}%
-\contentsline {subsubsection}{Throughout the Easter Season}{92}{subsubsection*.151}%
-\contentsline {subsubsection}{Throughout the Easter Season}{93}{subsubsection*.153}%
-\contentsline {section}{The Solemnities of the Lord during Ordinary Time}{94}{section*.154}%
-\contentsline {subsubsection}{The Most Holy Trinity}{94}{subsubsection*.155}%
-\contentsline {subsubsection}{The Most Holy Body and Blood of Christ (Corpus Christi)}{95}{subsubsection*.156}%
-\contentsline {subsubsection}{The Most Sacred Heart of Jesus}{96}{subsubsection*.157}%
-\contentsline {subsubsection}{Our Lord Jesus Christ, King of the Universe}{97}{subsubsection*.158}%
-\contentsline {section}{Common of the Blessed Virgin Mary}{98}{section*.159}%
-\contentsline {subsubsection}{Throughout the year (Outside of the Easter Season)}{98}{subsubsection*.160}%
-\contentsline {subsubsection}{Easter Season}{99}{subsubsection*.161}%
-\contentsline {section}{Common of Saints}{100}{section*.162}%
-\contentsline {subsubsection}{Solemnities}{100}{subsubsection*.163}%
-\contentsline {subsubsection}{Feasts}{101}{subsubsection*.164}%
-\contentsline {subsubsection}{Obligatory Memorials}{102}{subsubsection*.165}%
-\contentsline {subsubsection}{Optional Memorials}{103}{subsubsection*.166}%
-\contentsline {section}{Proper of Saints}{104}{section*.167}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape January 28}\\St. Thomas Aquinas, O.P.,\\Priest and Doctor of the Church}{104}{subsubsection*.168}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape June 4}\\St. Peter of Verona, O.P., Priest and Martyr}{104}{subsubsection*.169}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape July 22}\\St. Mary Magdalene}{104}{subsubsection*.170}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 6}\\Transfiguration of the Lord}{104}{subsubsection*.171}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 8}\\Our Holy Father Dominic, O.P., Priest}{104}{subsubsection*.172}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 17}\\St. Hyacinth of Poland, O.P., Priest}{104}{subsubsection*.173}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 28}\\Our Holy Father Augustine,\\Bishop and Doctor of the Church}{104}{subsubsection*.174}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape September 15}\\Our Lady of Sorrows}{104}{subsubsection*.175}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape October 2}\\Guardian Angels}{104}{subsubsection*.176}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape November 1}\\All Saints}{105}{subsubsection*.177}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape November 15}\\St. Albert the Great, O.P.,\\Bishop and Doctor of the Church}{105}{subsubsection*.178}%
-\contentsline {subsubsection}{Hymn}{106}{subsubsection*.180}%
-\contentsline {chapter}{Seasonal and Festal Antiphons and Responsories}{107}{chapter*.181}%
-\contentsline {section}{Christmas}{108}{section*.182}%
-\contentsline {subsection}{After First Vespers}{108}{subsection*.183}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{108}{subsubsection*.184}%
-\contentsline {subsubsection}{Canticum Evangelicum}{108}{subsubsection*.185}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{108}{paragraph*.186}%
-\contentsline {subsection}{After Second Vespers and until Epiphany}{109}{subsection*.188}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{109}{subsubsection*.189}%
-\contentsline {subsubsection}{Canticum Evangelicum}{109}{subsubsection*.190}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{109}{paragraph*.191}%
-\contentsline {section}{Epiphany}{110}{section*.192}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{110}{subsubsection*.193}%
-\contentsline {subsubsection}{Canticum Evangelicum}{110}{subsubsection*.194}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{110}{paragraph*.195}%
-\contentsline {section}{Lent}{111}{section*.196}%
-\contentsline {subsubsection}{Responsorium prolixum}{111}{subsubsection*.197}%
-\contentsline {subsubsection}{Responsorium prolixum}{111}{subsubsection*.198}%
-\contentsline {subsubsection}{Responsory}{112}{subsubsection*.199}%
-\contentsline {subsubsection}{Responsorium}{113}{subsubsection*.200}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{114}{subsubsection*.201}%
-\contentsline {subsubsection}{Canticum Evangelicum}{114}{subsubsection*.202}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{114}{paragraph*.203}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{115}{subsubsection*.204}%
-\contentsline {subsubsection}{Canticum Evangelicum}{115}{subsubsection*.205}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{115}{paragraph*.206}%
-\contentsline {section}{Easter}{116}{section*.207}%
-\contentsline {subsection}{Easter Sunday and throughout the Octave of Easter}{116}{subsection*.208}%
-\contentsline {subsubsection}{Responsory}{116}{subsubsection*.209}%
-\contentsline {subsubsection}{Responsorium prolixum}{117}{subsubsection*.210}%
-\contentsline {subsection}{Throughout the Easter Season}{118}{subsection*.211}%
-\contentsline {subsubsection}{Short Responsory}{118}{subsubsection*.212}%
-\contentsline {subsubsection}{Responsorium breve}{119}{subsubsection*.213}%
-\contentsline {subsection}{Easter until the Ascension}{120}{subsection*.214}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{120}{subsubsection*.215}%
-\contentsline {subsubsection}{Canticum Evangelicum}{120}{subsubsection*.216}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{120}{paragraph*.217}%
-\contentsline {subsection}{The Ascension until Pentecost}{120}{subsection*.218}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{120}{subsubsection*.219}%
-\contentsline {subsubsection}{Canticum Evangelicum}{120}{subsubsection*.220}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{120}{paragraph*.221}%
-\contentsline {subsection}{Pentecost}{120}{subsection*.222}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{120}{subsubsection*.223}%
-\contentsline {subsubsection}{Canticum Evangelicum}{120}{subsubsection*.224}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{120}{paragraph*.225}%
-\contentsline {section}{The Solemnities of the Lord during Ordinary Time}{120}{section*.226}%
-\contentsline {subsection}{The Most Holy Body and Blood of Christ}{120}{subsection*.227}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{120}{subsubsection*.228}%
-\contentsline {subsubsection}{Canticum Evangelicum}{121}{subsubsection*.229}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{121}{paragraph*.230}%
-\contentsline {subsection}{The Most Sacred Heart of Jesus}{121}{subsection*.231}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{121}{subsubsection*.232}%
-\contentsline {subsubsection}{Canticum Evangelicum}{121}{subsubsection*.233}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{121}{paragraph*.234}%
-\contentsline {section}{Solemnities and Feasts}{121}{section*.235}%
-\contentsline {subsection}{The Presentation of the Lord}{121}{subsection*.236}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{121}{subsubsection*.237}%
-\contentsline {subsubsection}{Canticum Evangelicum}{121}{subsubsection*.238}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{121}{paragraph*.239}%
-\contentsline {subsection}{The Annunciation of the Lord}{121}{subsection*.240}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{121}{subsubsection*.241}%
-\contentsline {subsubsection}{Canticum Evangelicum}{122}{subsubsection*.242}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{122}{paragraph*.243}%
-\contentsline {subsection}{Solemnities and Feasts\\of the Blessed Virgin Mary}{122}{subsection*.244}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{122}{subsubsection*.245}%
-\contentsline {subsubsection}{Canticum Evangelicum}{122}{subsubsection*.246}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{122}{paragraph*.247}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{123}{subsubsection*.248}%
-\contentsline {subsubsection}{Canticum Evangelicum}{123}{subsubsection*.249}%
-\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{123}{paragraph*.250}%
-\contentsline {chapter}{Final Antiphons}{125}{chapter*.251}%
-\contentsline {subsubsection}{Antiphona}{126}{subsubsection*.252}%
-\contentsline {subsubsection}{Oratio}{127}{subsubsection*.253}%
-\contentsline {subsubsection}{Antiphona}{128}{subsubsection*.254}%
-\contentsline {subsubsection}{Oratio}{128}{subsubsection*.255}%
-\contentsline {section}{Litany of the Blessed Virgin Mary}{129}{section*.256}%
-\contentsline {section}{Seasonal Marian Antiphons}{131}{section*.257}%
-\contentsline {subsection}{Ordinary Time}{131}{subsection*.258}%
-\contentsline {subsubsection}{Prosa}{131}{subsubsection*.259}%
-\contentsline {subsection}{Ordinary Time}{131}{subsection*.260}%
-\contentsline {subsubsection}{Antiphona}{131}{subsubsection*.261}%
-\contentsline {subsection}{Advent and Christmas}{132}{subsection*.262}%
-\contentsline {subsubsection}{Antiphona Solemnis}{132}{subsubsection*.263}%
-\contentsline {subsection}{Advent and Christmas}{133}{subsection*.264}%
-\contentsline {subsubsection}{Antiphona Simplex}{133}{subsubsection*.265}%
-\contentsline {subsection}{Lent}{134}{subsection*.266}%
-\contentsline {subsubsection}{Antiphona Solemnis}{134}{subsubsection*.267}%
-\contentsline {subsection}{Lent}{135}{subsection*.268}%
-\contentsline {subsubsection}{Antiphona Simplex}{135}{subsubsection*.269}%
-\contentsline {subsection}{Easter}{136}{subsection*.270}%
-\contentsline {subsubsection}{Antiphona Solemnis}{136}{subsubsection*.271}%
-\contentsline {subsection}{Easter}{137}{subsection*.272}%
-\contentsline {subsubsection}{Antiphona Simplex}{137}{subsubsection*.273}%
-\contentsline {subsection}{Ad libitum Marian Antiphon}{137}{subsection*.274}%
-\contentsline {subsubsection}{Antiphona}{137}{subsubsection*.275}%
-\contentsline {section}{Chants in Honor of St. Dominic}{138}{section*.276}%
-\contentsline {subsubsection}{Responsorium prolixum}{138}{subsubsection*.277}%
-\contentsline {subsubsection}{Antiphona}{138}{subsubsection*.278}%
-\contentsline {subsubsection}{Antiphona}{138}{subsubsection*.279}%
-\contentsline {chapter}{Appendix: Ad Completorium}{139}{chapter*.280}%
-\contentsline {section}{Post I Vesperas Dominicæ et sollemnitatum}{141}{section*.281}%
-\contentsline {subsubsection}{Actus pænitentialis}{141}{subsubsection*.282}%
-\contentsline {subsubsection}{Hymnus}{142}{subsubsection*.283}%
-\contentsline {subsubsection}{Hymni per annum liturgicum}{142}{subsubsection*.284}%
-\contentsline {subsubsection}{Antiphona}{143}{subsubsection*.285}%
-\contentsline {subsubsection}{Psalmus 4}{143}{subsubsection*.286}%
-\contentsline {paragraph}{Gratiarum actio}{143}{paragraph*.287}%
-\contentsline {subsubsection}{Psalmus 133 (134)}{144}{subsubsection*.288}%
-\contentsline {subsubsection}{Antiphona}{145}{subsubsection*.289}%
-\contentsline {subsubsection}{Psalmus 133 (134)}{145}{subsubsection*.290}%
-\contentsline {paragraph}{Vespertina oratio in templo}{145}{paragraph*.291}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {Dt 6:4–7}}}}{146}{subsubsection*.292}%
-\contentsline {subsubsection}{Responsorium breve}{147}{subsubsection*.293}%
-\contentsline {subsubsection}{Responsoria per annum liturgicum}{147}{subsubsection*.294}%
-\contentsline {subsubsection}{Cantica per annum liturgicum}{147}{subsubsection*.295}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Canticum Evangelicum}\makebox [0pt][r]{\normalsize {\textnormal {Lc 2:29–32}}}}{148}{subsubsection*.296}%
-\contentsline {subsubsection}{Oratio}{149}{subsubsection*.297}%
-\contentsline {subsubsection}{Oratio}{150}{subsubsection*.298}%
-\contentsline {subsubsection}{Benedictio}{150}{subsubsection*.299}%
-\contentsline {section}{Post II Vesperas Dominicæ et sollemnitatum}{151}{section*.300}%
-\contentsline {subsubsection}{Hymnus}{151}{subsubsection*.301}%
-\contentsline {subsubsection}{Hymni per annum liturgicum}{151}{subsubsection*.302}%
-\contentsline {subsubsection}{Antiphona}{152}{subsubsection*.303}%
-\contentsline {subsubsection}{Psalmus 90 (91)}{152}{subsubsection*.304}%
-\contentsline {paragraph}{In protectione Altissimi}{152}{paragraph*.305}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {Apc 22:4–5}}}}{154}{subsubsection*.306}%
-\contentsline {subsubsection}{Responsorium breve}{154}{subsubsection*.307}%
-\contentsline {subsubsection}{Canticum Evangelicum}{155}{subsubsection*.308}%
-\contentsline {subsubsection}{Oratio}{155}{subsubsection*.309}%
-\contentsline {subsubsection}{Oratio}{156}{subsubsection*.310}%
-\contentsline {subsubsection}{Benedictio}{156}{subsubsection*.311}%
-\contentsline {section}{Feria secunda}{157}{section*.312}%
-\contentsline {subsubsection}{Hymnus}{157}{subsubsection*.313}%
-\contentsline {subsubsection}{Hymni per annum liturgicum}{157}{subsubsection*.314}%
-\contentsline {subsubsection}{Antiphona}{158}{subsubsection*.315}%
-\contentsline {subsubsection}{Psalmus 85 (86)}{158}{subsubsection*.316}%
-\contentsline {paragraph}{Pauperis in rebus adversis oratio}{158}{paragraph*.317}%
-\contentsline {subsubsection}{Antiphona}{160}{subsubsection*.318}%
-\contentsline {subsubsection}{Psalmus 85 (86)}{160}{subsubsection*.319}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {1 Thess 5:9–10}}}}{162}{subsubsection*.320}%
-\contentsline {subsubsection}{Responsorium breve}{162}{subsubsection*.321}%
-\contentsline {subsubsection}{Canticum Evangelicum}{162}{subsubsection*.322}%
-\contentsline {subsubsection}{Oratio}{163}{subsubsection*.323}%
-\contentsline {subsubsection}{Benedictio}{163}{subsubsection*.324}%
-\contentsline {section}{Feria tertia}{164}{section*.325}%
-\contentsline {subsubsection}{Antiphona}{164}{subsubsection*.326}%
-\contentsline {subsubsection}{Psalmus 142 (143):1–11}{164}{subsubsection*.327}%
-\contentsline {paragraph}{In angustiis oratio}{164}{paragraph*.328}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {1 Pe 5:8–9a}}}}{166}{subsubsection*.329}%
-\contentsline {subsubsection}{Responsorium breve}{166}{subsubsection*.330}%
-\contentsline {subsubsection}{Canticum Evangelicum}{166}{subsubsection*.331}%
-\contentsline {subsubsection}{Oratio}{167}{subsubsection*.332}%
-\contentsline {subsubsection}{Benedictio}{167}{subsubsection*.333}%
-\contentsline {section}{Feria quarta}{168}{section*.334}%
-\contentsline {subsubsection}{Antiphona}{168}{subsubsection*.335}%
-\contentsline {subsubsection}{Psalmus 30 (31):2–6}{168}{subsubsection*.336}%
-\contentsline {paragraph}{Afflicti supplicatio cum fiducia}{168}{paragraph*.337}%
-\contentsline {subsubsection}{Antiphona}{169}{subsubsection*.338}%
-\contentsline {subsubsection}{Psalmus 129 (130)}{169}{subsubsection*.339}%
-\contentsline {paragraph}{De profundis clamavi}{169}{paragraph*.340}%
-\contentsline {subsubsection}{Antiphona}{170}{subsubsection*.341}%
-\contentsline {subsubsection}{Psalmus 30 (31):2–6}{170}{subsubsection*.342}%
-\contentsline {subsubsection}{Psalmus 129 (130)}{171}{subsubsection*.343}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {Eph 4:26–27}}}}{172}{subsubsection*.344}%
-\contentsline {subsubsection}{Responsorium breve}{172}{subsubsection*.345}%
-\contentsline {subsubsection}{Canticum Evangelicum}{172}{subsubsection*.346}%
-\contentsline {subsubsection}{Oratio}{173}{subsubsection*.347}%
-\contentsline {subsubsection}{Benedictio}{173}{subsubsection*.348}%
-\contentsline {section}{Feria quinta}{174}{section*.349}%
-\contentsline {subsubsection}{Antiphona}{174}{subsubsection*.350}%
-\contentsline {subsubsection}{Psalmus 15 (16)}{174}{subsubsection*.351}%
-\contentsline {paragraph}{Dominus pars hereditatis meæ}{174}{paragraph*.352}%
-\contentsline {subsubsection}{Antiphona}{176}{subsubsection*.353}%
-\contentsline {subsubsection}{Psalmus 15 (16)}{176}{subsubsection*.354}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {1 Thess 5:23}}}}{177}{subsubsection*.355}%
-\contentsline {subsubsection}{Responsorium breve}{177}{subsubsection*.356}%
-\contentsline {subsubsection}{Canticum Evangelicum}{177}{subsubsection*.357}%
-\contentsline {subsubsection}{Oratio}{178}{subsubsection*.358}%
-\contentsline {subsubsection}{Benedictio}{178}{subsubsection*.359}%
-\contentsline {section}{Feria sexta}{179}{section*.360}%
-\contentsline {subsubsection}{Antiphona}{179}{subsubsection*.361}%
-\contentsline {subsubsection}{Psalmus 87 (88)}{179}{subsubsection*.362}%
-\contentsline {paragraph}{Hominis graviter ægrotantis oratio}{179}{paragraph*.363}%
-\contentsline {subsubsection}{Antiphona}{181}{subsubsection*.364}%
-\contentsline {subsubsection}{Psalmus 87 (88)}{181}{subsubsection*.365}%
-\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {Cf. Ier 14:9}}}}{183}{subsubsection*.366}%
-\contentsline {subsubsection}{Responsorium breve}{183}{subsubsection*.367}%
-\contentsline {subsubsection}{Canticum Evangelicum}{183}{subsubsection*.368}%
-\contentsline {subsubsection}{Oratio}{184}{subsubsection*.369}%
-\contentsline {subsubsection}{Benedictio}{184}{subsubsection*.370}%
-\contentsline {chapter}{Indices}{185}{chapter*.371}%
+\contentsline {subsubsection}{Daily from Christmas to Epiphany}{90}{subsubsection*.145}%
+\contentsline {section}{Lent}{92}{section*.146}%
+\contentsline {subsubsection}{Sundays and Weekdays in Lent}{92}{subsubsection*.147}%
+\contentsline {subsubsection}{Sundays and Weekdays in Lent}{94}{subsubsection*.149}%
+\contentsline {section}{Easter Season}{96}{section*.150}%
+\contentsline {subsubsection}{Throughout the Easter Season}{96}{subsubsection*.151}%
+\contentsline {subsubsection}{Throughout the Easter Season}{99}{subsubsection*.153}%
+\contentsline {section}{The Solemnities of the Lord during Ordinary Time}{102}{section*.154}%
+\contentsline {subsubsection}{The Most Holy Trinity}{102}{subsubsection*.155}%
+\contentsline {subsubsection}{The Most Holy Body and Blood of Christ (Corpus Christi)}{103}{subsubsection*.156}%
+\contentsline {subsubsection}{The Most Sacred Heart of Jesus}{104}{subsubsection*.157}%
+\contentsline {subsubsection}{Our Lord Jesus Christ, King of the Universe}{105}{subsubsection*.158}%
+\contentsline {section}{Common of the Blessed Virgin Mary}{106}{section*.159}%
+\contentsline {subsubsection}{Throughout the year (Outside of the Easter Season)}{106}{subsubsection*.160}%
+\contentsline {subsubsection}{Easter Season}{107}{subsubsection*.161}%
+\contentsline {section}{Common of Saints}{108}{section*.162}%
+\contentsline {subsubsection}{Solemnities}{108}{subsubsection*.163}%
+\contentsline {subsubsection}{Feasts}{109}{subsubsection*.164}%
+\contentsline {subsubsection}{Obligatory Memorials}{110}{subsubsection*.165}%
+\contentsline {subsubsection}{Optional Memorials}{111}{subsubsection*.166}%
+\contentsline {section}{Proper of Saints}{112}{section*.167}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape January 28}\\St. Thomas Aquinas, O.P.,\\Priest and Doctor of the Church}{112}{subsubsection*.168}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape June 4}\\St. Peter of Verona, O.P., Priest and Martyr}{112}{subsubsection*.169}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape July 22}\\St. Mary Magdalene}{113}{subsubsection*.170}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 6}\\Transfiguration of the Lord}{114}{subsubsection*.171}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 8}\\Our Holy Father Dominic, O.P., Priest}{115}{subsubsection*.172}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 17}\\St. Hyacinth of Poland, O.P., Priest}{116}{subsubsection*.173}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 28}\\Our Holy Father Augustine,\\Bishop and Doctor of the Church}{117}{subsubsection*.174}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape September 15}\\Our Lady of Sorrows}{117}{subsubsection*.175}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape October 2}\\Guardian Angels}{118}{subsubsection*.176}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape November 1}\\All Saints}{119}{subsubsection*.177}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape November 15}\\St. Albert the Great, O.P.,\\Bishop and Doctor of the Church}{120}{subsubsection*.178}%
+\contentsline {subsubsection}{Hymn}{121}{subsubsection*.180}%
+\contentsline {chapter}{Seasonal and Festal Antiphons and Responsories}{123}{chapter*.181}%
+\contentsline {section}{Christmas}{124}{section*.182}%
+\contentsline {subsection}{After First Vespers}{124}{subsection*.183}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{124}{subsubsection*.184}%
+\contentsline {subsubsection}{Canticum Evangelicum}{124}{subsubsection*.185}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{124}{paragraph*.186}%
+\contentsline {subsection}{After Second Vespers and until Epiphany}{126}{subsection*.188}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{126}{subsubsection*.189}%
+\contentsline {subsubsection}{Canticum Evangelicum}{126}{subsubsection*.190}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{126}{paragraph*.191}%
+\contentsline {section}{Epiphany}{128}{section*.192}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{128}{subsubsection*.193}%
+\contentsline {subsubsection}{Canticum Evangelicum}{128}{subsubsection*.194}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{128}{paragraph*.195}%
+\contentsline {section}{Lent}{130}{section*.196}%
+\contentsline {subsubsection}{Responsorium prolixum}{130}{subsubsection*.197}%
+\contentsline {subsubsection}{Responsorium prolixum}{131}{subsubsection*.198}%
+\contentsline {subsubsection}{Responsory}{132}{subsubsection*.199}%
+\contentsline {subsubsection}{Responsorium}{133}{subsubsection*.200}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{134}{subsubsection*.201}%
+\contentsline {subsubsection}{Canticum Evangelicum}{134}{subsubsection*.202}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{134}{paragraph*.203}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{136}{subsubsection*.204}%
+\contentsline {subsubsection}{Canticum Evangelicum}{136}{subsubsection*.205}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{136}{paragraph*.206}%
+\contentsline {section}{Easter}{138}{section*.207}%
+\contentsline {subsection}{Easter Sunday and throughout the Octave of Easter}{138}{subsection*.208}%
+\contentsline {subsubsection}{Responsory}{138}{subsubsection*.209}%
+\contentsline {subsubsection}{Responsorium prolixum}{139}{subsubsection*.210}%
+\contentsline {subsection}{Throughout the Easter Season}{140}{subsection*.211}%
+\contentsline {subsubsection}{Short Responsory}{140}{subsubsection*.212}%
+\contentsline {subsubsection}{Responsorium breve}{141}{subsubsection*.213}%
+\contentsline {subsection}{Easter until the Ascension}{142}{subsection*.214}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{142}{subsubsection*.215}%
+\contentsline {subsubsection}{Canticum Evangelicum}{142}{subsubsection*.216}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{142}{paragraph*.217}%
+\contentsline {subsection}{The Ascension until Pentecost}{143}{subsection*.218}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{143}{subsubsection*.219}%
+\contentsline {subsubsection}{Canticum Evangelicum}{143}{subsubsection*.220}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{143}{paragraph*.221}%
+\contentsline {subsection}{Pentecost}{144}{subsection*.222}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{144}{subsubsection*.223}%
+\contentsline {subsubsection}{Canticum Evangelicum}{145}{subsubsection*.224}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{145}{paragraph*.225}%
+\contentsline {section}{The Solemnities of the Lord during Ordinary Time}{146}{section*.226}%
+\contentsline {subsection}{The Most Holy Body and Blood of Christ}{146}{subsection*.227}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{146}{subsubsection*.228}%
+\contentsline {subsubsection}{Canticum Evangelicum}{146}{subsubsection*.229}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{146}{paragraph*.230}%
+\contentsline {subsection}{The Most Sacred Heart of Jesus}{147}{subsection*.231}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{147}{subsubsection*.232}%
+\contentsline {subsubsection}{Canticum Evangelicum}{147}{subsubsection*.233}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{147}{paragraph*.234}%
+\contentsline {section}{Solemnities and Feasts}{148}{section*.235}%
+\contentsline {subsection}{The Presentation of the Lord}{148}{subsection*.236}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{148}{subsubsection*.237}%
+\contentsline {subsubsection}{Canticum Evangelicum}{149}{subsubsection*.238}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{149}{paragraph*.239}%
+\contentsline {subsection}{The Annunciation of the Lord}{150}{subsection*.240}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{150}{subsubsection*.241}%
+\contentsline {subsubsection}{Canticum Evangelicum}{150}{subsubsection*.242}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{150}{paragraph*.243}%
+\contentsline {subsection}{Solemnities and Feasts\\of the Blessed Virgin Mary}{151}{subsection*.244}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{151}{subsubsection*.245}%
+\contentsline {subsubsection}{Canticum Evangelicum}{152}{subsubsection*.246}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{152}{paragraph*.247}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{153}{subsubsection*.248}%
+\contentsline {subsubsection}{Canticum Evangelicum}{153}{subsubsection*.249}%
+\contentsline {paragraph}{Christus lumen gentium et gloria Israel}{153}{paragraph*.250}%
+\contentsline {chapter}{Final Antiphons}{155}{chapter*.251}%
+\contentsline {subsubsection}{Antiphona}{156}{subsubsection*.252}%
+\contentsline {subsubsection}{Oratio}{157}{subsubsection*.253}%
+\contentsline {subsubsection}{Antiphona}{158}{subsubsection*.254}%
+\contentsline {subsubsection}{Oratio}{158}{subsubsection*.255}%
+\contentsline {section}{Litany of the Blessed Virgin Mary}{160}{section*.256}%
+\contentsline {section}{Seasonal Marian Antiphons}{162}{section*.257}%
+\contentsline {subsection}{Ordinary Time}{162}{subsection*.258}%
+\contentsline {subsubsection}{Prosa}{162}{subsubsection*.259}%
+\contentsline {subsection}{Ordinary Time}{163}{subsection*.260}%
+\contentsline {subsubsection}{Antiphona}{163}{subsubsection*.261}%
+\contentsline {subsection}{Advent and Christmas}{164}{subsection*.262}%
+\contentsline {subsubsection}{Antiphona Solemnis}{164}{subsubsection*.263}%
+\contentsline {subsection}{Advent and Christmas}{165}{subsection*.264}%
+\contentsline {subsubsection}{Antiphona Simplex}{165}{subsubsection*.265}%
+\contentsline {subsection}{Lent}{166}{subsection*.266}%
+\contentsline {subsubsection}{Antiphona Solemnis}{166}{subsubsection*.267}%
+\contentsline {subsection}{Lent}{167}{subsection*.268}%
+\contentsline {subsubsection}{Antiphona Simplex}{167}{subsubsection*.269}%
+\contentsline {subsection}{Easter}{168}{subsection*.270}%
+\contentsline {subsubsection}{Antiphona Solemnis}{168}{subsubsection*.271}%
+\contentsline {subsection}{Easter}{169}{subsection*.272}%
+\contentsline {subsubsection}{Antiphona Simplex}{169}{subsubsection*.273}%
+\contentsline {subsection}{Ad libitum Marian Antiphon}{170}{subsection*.274}%
+\contentsline {subsubsection}{Antiphona}{170}{subsubsection*.275}%
+\contentsline {section}{Chants in Honor of St. Dominic}{171}{section*.276}%
+\contentsline {subsubsection}{Responsorium prolixum}{171}{subsubsection*.277}%
+\contentsline {subsubsection}{Antiphona}{172}{subsubsection*.278}%
+\contentsline {subsubsection}{Antiphona}{173}{subsubsection*.279}%
+\contentsline {chapter}{Appendix: Ad Completorium}{175}{chapter*.280}%
+\contentsline {section}{Post I Vesperas Dominicæ et sollemnitatum}{177}{section*.281}%
+\contentsline {subsubsection}{Actus pænitentialis}{177}{subsubsection*.282}%
+\contentsline {subsubsection}{Hymnus}{178}{subsubsection*.283}%
+\contentsline {subsubsection}{Hymni per annum liturgicum}{178}{subsubsection*.284}%
+\contentsline {subsubsection}{Antiphona}{179}{subsubsection*.285}%
+\contentsline {subsubsection}{Psalmus 4}{179}{subsubsection*.286}%
+\contentsline {paragraph}{Gratiarum actio}{179}{paragraph*.287}%
+\contentsline {subsubsection}{Psalmus 133 (134)}{180}{subsubsection*.288}%
+\contentsline {subsubsection}{Antiphona}{181}{subsubsection*.289}%
+\contentsline {subsubsection}{Psalmus 133 (134)}{181}{subsubsection*.290}%
+\contentsline {paragraph}{Vespertina oratio in templo}{181}{paragraph*.291}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {Dt 6:4–7}}}}{182}{subsubsection*.292}%
+\contentsline {subsubsection}{Responsorium breve}{183}{subsubsection*.293}%
+\contentsline {subsubsection}{Responsoria per annum liturgicum}{183}{subsubsection*.294}%
+\contentsline {subsubsection}{Cantica per annum liturgicum}{183}{subsubsection*.295}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Canticum Evangelicum}\makebox [0pt][r]{\normalsize {\textnormal {Lc 2:29–32}}}}{184}{subsubsection*.296}%
+\contentsline {subsubsection}{Oratio}{185}{subsubsection*.297}%
+\contentsline {subsubsection}{Oratio}{186}{subsubsection*.298}%
+\contentsline {subsubsection}{Benedictio}{186}{subsubsection*.299}%
+\contentsline {section}{Post II Vesperas Dominicæ et sollemnitatum}{187}{section*.300}%
+\contentsline {subsubsection}{Hymnus}{187}{subsubsection*.301}%
+\contentsline {subsubsection}{Hymni per annum liturgicum}{187}{subsubsection*.302}%
+\contentsline {subsubsection}{Antiphona}{188}{subsubsection*.303}%
+\contentsline {subsubsection}{Psalmus 90 (91)}{188}{subsubsection*.304}%
+\contentsline {paragraph}{In protectione Altissimi}{188}{paragraph*.305}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {Apc 22:4–5}}}}{190}{subsubsection*.306}%
+\contentsline {subsubsection}{Responsorium breve}{190}{subsubsection*.307}%
+\contentsline {subsubsection}{Canticum Evangelicum}{191}{subsubsection*.308}%
+\contentsline {subsubsection}{Oratio}{191}{subsubsection*.309}%
+\contentsline {subsubsection}{Oratio}{192}{subsubsection*.310}%
+\contentsline {subsubsection}{Benedictio}{192}{subsubsection*.311}%
+\contentsline {section}{Feria secunda}{193}{section*.312}%
+\contentsline {subsubsection}{Hymnus}{193}{subsubsection*.313}%
+\contentsline {subsubsection}{Hymni per annum liturgicum}{193}{subsubsection*.314}%
+\contentsline {subsubsection}{Antiphona}{194}{subsubsection*.315}%
+\contentsline {subsubsection}{Psalmus 85 (86)}{194}{subsubsection*.316}%
+\contentsline {paragraph}{Pauperis in rebus adversis oratio}{194}{paragraph*.317}%
+\contentsline {subsubsection}{Antiphona}{196}{subsubsection*.318}%
+\contentsline {subsubsection}{Psalmus 85 (86)}{196}{subsubsection*.319}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {1 Thess 5:9–10}}}}{198}{subsubsection*.320}%
+\contentsline {subsubsection}{Responsorium breve}{198}{subsubsection*.321}%
+\contentsline {subsubsection}{Canticum Evangelicum}{198}{subsubsection*.322}%
+\contentsline {subsubsection}{Oratio}{199}{subsubsection*.323}%
+\contentsline {subsubsection}{Benedictio}{199}{subsubsection*.324}%
+\contentsline {section}{Feria tertia}{200}{section*.325}%
+\contentsline {subsubsection}{Antiphona}{200}{subsubsection*.326}%
+\contentsline {subsubsection}{Psalmus 142 (143):1–11}{200}{subsubsection*.327}%
+\contentsline {paragraph}{In angustiis oratio}{200}{paragraph*.328}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {1 Pe 5:8–9a}}}}{202}{subsubsection*.329}%
+\contentsline {subsubsection}{Responsorium breve}{202}{subsubsection*.330}%
+\contentsline {subsubsection}{Canticum Evangelicum}{202}{subsubsection*.331}%
+\contentsline {subsubsection}{Oratio}{203}{subsubsection*.332}%
+\contentsline {subsubsection}{Benedictio}{203}{subsubsection*.333}%
+\contentsline {section}{Feria quarta}{204}{section*.334}%
+\contentsline {subsubsection}{Antiphona}{204}{subsubsection*.335}%
+\contentsline {subsubsection}{Psalmus 30 (31):2–6}{204}{subsubsection*.336}%
+\contentsline {paragraph}{Afflicti supplicatio cum fiducia}{204}{paragraph*.337}%
+\contentsline {subsubsection}{Antiphona}{205}{subsubsection*.338}%
+\contentsline {subsubsection}{Psalmus 129 (130)}{205}{subsubsection*.339}%
+\contentsline {paragraph}{De profundis clamavi}{205}{paragraph*.340}%
+\contentsline {subsubsection}{Antiphona}{206}{subsubsection*.341}%
+\contentsline {subsubsection}{Psalmus 30 (31):2–6}{206}{subsubsection*.342}%
+\contentsline {subsubsection}{Psalmus 129 (130)}{207}{subsubsection*.343}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {Eph 4:26–27}}}}{208}{subsubsection*.344}%
+\contentsline {subsubsection}{Responsorium breve}{208}{subsubsection*.345}%
+\contentsline {subsubsection}{Canticum Evangelicum}{208}{subsubsection*.346}%
+\contentsline {subsubsection}{Oratio}{209}{subsubsection*.347}%
+\contentsline {subsubsection}{Benedictio}{209}{subsubsection*.348}%
+\contentsline {section}{Feria quinta}{210}{section*.349}%
+\contentsline {subsubsection}{Antiphona}{210}{subsubsection*.350}%
+\contentsline {subsubsection}{Psalmus 15 (16)}{210}{subsubsection*.351}%
+\contentsline {paragraph}{Dominus pars hereditatis meæ}{210}{paragraph*.352}%
+\contentsline {subsubsection}{Antiphona}{212}{subsubsection*.353}%
+\contentsline {subsubsection}{Psalmus 15 (16)}{212}{subsubsection*.354}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {1 Thess 5:23}}}}{214}{subsubsection*.355}%
+\contentsline {subsubsection}{Responsorium breve}{214}{subsubsection*.356}%
+\contentsline {subsubsection}{Canticum Evangelicum}{214}{subsubsection*.357}%
+\contentsline {subsubsection}{Oratio}{215}{subsubsection*.358}%
+\contentsline {subsubsection}{Benedictio}{215}{subsubsection*.359}%
+\contentsline {section}{Feria sexta}{216}{section*.360}%
+\contentsline {subsubsection}{Antiphona}{216}{subsubsection*.361}%
+\contentsline {subsubsection}{Psalmus 87 (88)}{216}{subsubsection*.362}%
+\contentsline {paragraph}{Hominis graviter ægrotantis oratio}{216}{paragraph*.363}%
+\contentsline {subsubsection}{Antiphona}{218}{subsubsection*.364}%
+\contentsline {subsubsection}{Psalmus 87 (88)}{218}{subsubsection*.365}%
+\contentsline {subsubsection}{\makebox [0pt][l]{}\makebox [\textwidth ][c]{Lectio brevis}\makebox [0pt][r]{\normalsize {\textnormal {Cf. Ier 14:9}}}}{220}{subsubsection*.366}%
+\contentsline {subsubsection}{Responsorium breve}{220}{subsubsection*.367}%
+\contentsline {subsubsection}{Canticum Evangelicum}{220}{subsubsection*.368}%
+\contentsline {subsubsection}{Oratio}{221}{subsubsection*.369}%
+\contentsline {subsubsection}{Benedictio}{221}{subsubsection*.370}%
+\contentsline {chapter}{Indices}{223}{chapter*.371}%

@@ -1,8 +1,8 @@
 \makeatletter
-% Choral tones (Michael O'Connor, O.P.): modern notation drawn with the Emmentaler music font (TeX Live package lilyglyphs)
+% Choral tones: modern notation drawn with the Emmentaler music font (TeX Live package lilyglyphs)
 % \choralmelody{tone 1-8, 9 = Te Deum}{width}{staff space}      one staff, treble clef
 % \choralttbb{tone 1-8}{width}{staff space}                     two staves, bass clef, TTBB
-% whole=true: whole notes for the first (small) chord of the TTBB, as O’Connor writes it in Mode VIII; everywhere else double whole notes
+% whole=true: whole notes for the first (small) chord of the TTBB, as in the original of Mode VIII; everywhere else double whole notes
 % \choralaccent{..}: accented syllable (second and third notes); \choralflex{..}: the flex
 \newfontfamily\choralmusicfont{emmentaler-20.otf}
 \newfontfamily\choralbracefont{emmentaler-brace.otf}
@@ -74,9 +74,8 @@ function CT.ttbb(n,W,sp,gap) local t=CT.tones[n] local y=4*sp+gap
 \newcommand{\cll}[1]{\par\noindent\hskip15pt\hangindent=30pt #1}
 \newcommand{\choralstanza}{\par\vspace{\choralstanzaskip}}
 \newlength{\choralstanzaskip}\setlength{\choralstanzaskip}{5pt}
-% in the book: heading of a mode with the composer's name at the right; the name alone, on its own line
-\newcommand{\choralsection}[1]{\section[#1]{\makebox[0pt][c]{#1}\makebox[0pt][l]{\hspace*{0.5\textwidth}\llap{\normalfont\footnotesize Michael O’Connor, O.P.}}}}
-\newcommand{\oconnorname}{{\raggedleft\footnotesize Michael O’Connor, O.P.\par}}
+% in the book: heading of a mode
+\newcommand{\choralsection}[1]{\section{#1}}
 % \choralnotation{1-8}: melody and TTBB of a mode; \choralnotation{9}: melody of the Te Deum
 \newcommand{\choralnotation}[1]{\ifnum#1=9 \vspace{2pt}\noindent\choralmelody{9}{\textwidth}{4.2pt}\par\vspace{8pt}\else\vspace{-2pt}\noindent\choralmelody{#1}{\textwidth}{4pt}\par\nointerlineskip\vspace{2pt}\noindent\choralttbb{#1}{\textwidth}{4pt}{14pt}\par\vspace{6pt}\fi}
 % slightly smaller text, so that the Benedictus fits on one page; \choralnormaltext returns to the size of the book

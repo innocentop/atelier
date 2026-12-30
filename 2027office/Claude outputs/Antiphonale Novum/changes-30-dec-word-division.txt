@@ -1,0 +1,580 @@
+Word division in the Latin chants, 30 December 2026: ct, pt, mn divide; st, sc, sp, gn stay with the next syllable (Liturgia Horarum 2010)
+
+an--a_planta_pedis--dominican--id_6046--euouae.gabc    us-que
+an--absterget_deus--dominican--id_7072--euouae.gabc    sanc-tó; luc-tus,
+an--accepi_disciplinam--dominican--id_6192--euouae.gabc    doc-trí
+an--accingimini_filii--dominican--id_4719--euouae.gabc    sanc-tó
+an--accinxit_fortitudine--dominican--18468.gabc    noc-te
+an--accipite_spiritum--dominican--id_4863--euouae.gabc    sanc-tum:
+an--adsit_nobis_propitius--dominican--15236.gabc    ve-spe; chri-stum; ma-gnif
+an--ait_latro--dominican--id_5404.gabc    fac-tis
+an--alleluia--dominican--id_5281.gabc    om-nes
+an--alma_redemptoris--dominican--id_4971--euouae.gabc    sanc-tum
+an--ambulans_iesus--dominican--id_5782-f3--euouae.gabc    líc-tis
+an--angelus_nuntiavit--dominican--9983--euouae.gabc    sanc-to,
+an--ante_me--dominican--id_5410--euouae.gabc    om-nis
+an--apertum_est--dominican--id_6690--euouae.gabc    díc-tus
+an--ascendente_jesu--dominican--id_6374.gabc    fac-tus
+an--ascendit_christus--dominican--id_6228.gabc    sanc-tó
+an--aspice--dominican--id_7149--euouae.gabc    fac-ta
+an--audistis--dominican--id_6373--euouae.gabc    dic-tum
+an--austeritate_vitae--dominican--id_6251--euouae.gabc    doc-trí
+an--ave_maria--dominican--id_5224--euouae.gabc    díc-ta
+an--ave_stella--dominican--id_6537--euouae.gabc    léc-ta,; e-sto; rec-ta
+an--beata_agnes--dominican--id_6305--euouae.gabc    sanc-tum
+an--beata_es_maria--dominican--id_6685--euouae.gabc    dic-ta
+an--beata_mater_i--dominican--id_4845--euouae.gabc    tác-ta; om-nes
+an--beata_mater_iii--dominican--id_6581--euouae.gabc    tác-ta
+an--beati_estis--dominican--id_4907--euouae.gabc    sanc-ti; om-nes,
+an--beati_omnes--dominican--id_4849--euouae.gabc    om-nes
+an--beatus_antoninus--dominican--id_5785--euouae.gabc    doc-trí
+an--beatus_venter--solesmes.gabc    lac-ta
+an--benedicite_dominum--dominican--id_7059--euouae.gabc    léc-ti
+an--benedicta_es_tu_ii--dominican--9992--euouae.gabc    díc-ta; óm-ni
+an--benedicta_filia--dominican--id_5488.gabc    díc-ta; fruc-tum
+an--benedicta_sit--dominican--id_6349.gabc    díc-ta; sanc-ta
+an--benedicta_tu--dominican--id_7134--euouae.gabc    díc-ta; díc-tus; fruc-tus
+an--benedictio_et_claritas--solesmes-op--euouae.gabc    no-stro
+an--benedictum_nomen--dominican--id_4738--euouae.gabc    díc-tum
+an--benedictus_deus--dominican--id_6811--euouae.gabc    díc-tus
+an--benedictus_es--dominican--id_5052--euouae.gabc    díc-tus
+an--benedictus_israel--dominican--id_5708--euouae.gabc    díc-tus
+an--benedictus_redemptor--dominican--euouae.gabc    díc-tus; démp-tor; sanc-tum
+an--candens_virgo--dominican--id_6218--euouae.gabc    cunc-tis
+an--cantabant_sancti--dominican--id_6876--euouae.gabc    sanc-ti
+an--cenantibus--dominican--id_4817--euouae.gabc    dít-que
+an--christo_datus_est--solesmes-op--euouae.gabc    chri-sto
+an--christus_factus_est--dominican--id_6883--euouae.gabc    fac-tus; us-que
+an--christus_passus--solesmes-op--euouae.gabc    ve-stí
+an--christus_peccata--solesmes-op--euouae.gabc    chri-stus; no-stra
+an--coeperunt--dominican--id_4800.gabc    díc-tus
+an--cognoverunt--dominican--id_5876--euouae.gabc    om-nes; us-que
+an--collaudetur--dominican--id_5611--euouae.gabc    doc-trí
+an--constanti_pectore--dominican--id_5820--euouae.gabc    péc-to
+an--continuo_iesus--solesmes-op--euouae.gabc    tá-sti?
+an--cor_mundum--dominican--id_6254--euouae.gabc    rec-tum
+an--corpora_sanctorum--dominican--id_5030--euouae.gabc    sanc-tó
+an--crucem_sanctam--dominican--9948--euouae.gabc    sanc-tam; cínc-tus
+an--crucem_tuam--dominican--5371.gabc    sanc-tam; rec-ti
+an--crux_benedicta--dominican--id_5629--euouae.gabc    díc-ta
+an--cum_esset_desponsata--dominican--id_5631--euouae.gabc    sanc-to
+an--cum_jucunditate--dominican--10011--euouae.gabc    lem-ni; sanc-tæ
+an--cum_palma--dominican--id_5978--euouae.gabc    sanc-ti:
+an--cum_vocatus_fueris--dominican--id_6045--euouae.gabc    núp-ti
+an--data_est_mihi--dominican--id_6017--euouae.gabc    om-nis
+an--date_ei--dominican--id_6900--euouae.gabc    fruc-tu
+an--de_fructu--dominican--id_5109.gabc    fruc-tu
+an--de_sion_dominus--dominican--id_5662--euouae.gabc    om-ní
+an--descendit_spiritus--dominican--id_4838--euouae.gabc    fac-ta; léc-tus,
+an--deus_deus_meus--dominican--id_6257--euouae.gabc    fac-tus
+an--deus_scientiarum--dominican--id_5765--euouae.gabc    doc-tó
+an--dies_domini--dominican--id_6975--euouae.gabc    noc-te
+an--diffusa_est_gratia--dominican--16726.gabc    dif-fú; prop-té
+an--dixit_dominus_mulieri--euouae.gabc    tí-sti.
+an--doce_me--dominican--id_5100--euouae.gabc    frúc-ti
+an--doctrinae_suae--dominican--id_7193--euouae.gabc    doc-trí; vinc-tos
+an--doctus_doctrice--dominican--id_6954--euouae.gabc    doc-tus; doc-trí; doc-tus; fec-ti; fac-tis
+an--domine_deus_salutis_(mode_3b)--verona.gabc    noc-te
+an--domine_deus_salutis_(mode_4_e)--verona.gabc    noc-te
+an--domine_non_sum_dignus--dominican--id_6729--euouae.gabc    tec-tum
+an--domine_refugium--dominican--id_5789.gabc    fac-tus
+an--dominus_custodit_te--dominican--euouae.gabc    om-ni
+an--dominus_custodit_te--dominican.gabc    om-ni
+an--dominus_erexit--dominican--id_6849--euouae.gabc    sanc-ti
+an--dominus_tamquam_ovis--dominican--id_5691--euouae.gabc    víc-ti; duc-tus
+an--domum_tuam--dominican--id_6563.gabc    sanc-ti
+an--domum_tuam_qua_in_terris--dominican--id_5135--euouae.gabc    sanc-ti
+an--ductus_est--dominican--id_5466--euouae.gabc    duc-tus; nóc-ti
+an--dum_medium--dominican--id_7071--euouae.gabc    om-ní
+an--ecce_apparebit--dominican--id_5902--euouae.gabc    spéc-ta
+an--ecce_apparebit--dominican--id_5902.gabc    spéc-ta
+an--ecce_nunc_tempus_acceptabile--dominican--id_6148--euouae.gabc    fic-ta.
+an--ecce_puer--dominican--id_5136--euouae.gabc    léc-tus,
+an--ecce_quod_concupivi--dominican--id_6226--euouae.gabc    iunc-ta
+an--ecce_veniet_desideratus--dominican--id_5423--euouae.gabc    cunc-tis
+an--ego_autem--dominican--id_5750--euouae.gabc    spec-tá
+an--ego_in_altissimis--dominican--id_6643--euouae.gabc    lúm-na
+an--ego_sum_resurrectio--dominican--euouae.gabc    réc-ti; om-nis,
+an--ego_sum_resurrectio--dominican.gabc    réc-ti; om-nis,
+an--egredietur_dominus--dominican--id_5020--euouae.gabc    sanc-to
+an--egredietur_virga--dominican--id_5040--euouae.gabc    om-nis; om-nis
+an--erat_autem--dominican--id_5840--euouae.gabc    spéc-tus
+an--erunt_prava--dominican--id_6322--euouae.gabc    réc-ta,[/]
+an--esto_mihi--dominican.gabc    e-sto
+an--estote_ergo_vos--solesmes--euouae.gabc    e-stó; ve-ster; le-stis
+an--et_ecce_terrae_motus--dominican--id_7237--euouae.gabc    fac-tus
+an--et_ecce_vox--dominican--id_6663--euouae.gabc    léc-tus,
+an--et_omnes_angeli--dominican--id_7046--euouae.gabc    spéc-tu
+an--et_posuerunt--dominican--6078--euouae.gabc    om-nes; sanc-to:; díc-tus
+an--et_valde_mane--dominican--id_5161--euouae.gabc    val-de
+an--ex_quo_facta--dominican--id_6303--euouae.gabc    fac-ta
+an--exaltate_dominum--dominican--id_4834--euouae.gabc    sanc-to
+an--exaltate_regum--dominican--id_6964--euouae.gabc    hym-num
+an--exaudi_domine--dominican--id_5751--euouae.gabc    om-nis
+an--exortum_est--dominican--id_5290--euouae.gabc    rec-tis
+an--exortum_est--dominican--id_5290.gabc    rec-tis
+an--exspectabo--dominican--id_6397--euouae.gabc    spec-tá
+an--exspectetur--dominican--id_6163--euouae.gabc    spec-té
+an--exsurgens_ioseph--dominican--euouae.gabc    som-no
+an--exultabunt_sancti--dominican--id_4981--euouae.gabc    sanc-ti
+an--facta_est_cum_angelo--dominican--id_6383--euouae.gabc    fac-ta
+an--factum_est_silentium--dominican--id_4931--euouae.gabc    fac-tum; vic-tó
+an--factus_ergo_presbyter--dominican--id_5666--euouae.gabc    fac-tus; sanc-tis
+an--factus_est_adjutor--dominican--id_5132--euouae.gabc    fac-tus
+an--fontes_aquarum--dominican--id_5017--euouae.gabc    sanc-ti; sanc-ti
+an--fontes_et_omnia--dominican--id_7004--euouae.gabc    hym-num
+an--fortitudo_mea_i--dominican--id_6353.gabc    fac-tus
+an--fortitudo_mea_ii--dominican--id_4920--euouae.gabc    fac-tus
+an--fulget_in_choro--dominican--euouae.gabc    doc-tor
+an--gabriel_archangelus--dominican--id_5358--euouae.gabc    díc-ta
+an--gaudeamus--dominican--id_6855--euouae.gabc    om-nes
+an--gaudent_in_caelis--dominican--id_5590.gabc    sanc-tó
+an--gloria_laudis--dominican--id_5622--euouae.gabc    sanc-to
+an--gratias_tibi_deus--dominican--id_6056--euouae.gabc    sanc-ta
+an--haec_est_dies--dominican--id_5180--euouae.gabc    flic-ti; fac-tus
+an--hodie_beata_virgo--dominican--id_5416--euouae.gabc    sanc-to
+an--hodie_caelesti--dominican--id_6947--euouae.gabc    iunc-ta; fac-to
+an--hodie_completi_sunt--dominican--id_7113--euouae.gabc    sanc-tus
+an--homo_descendebat--dominican--id_7220--euouae.gabc    líc-to.
+an--homo_erat_in_ierusalem--solesmes-op--euouae.gabc    spec-tá; demp-ti; sanc-tus
+an--hortus_conclusus--dominican--15292.gabc    si-gna
+an--hymnum_dicite--dominican--id_6705--euouae.gabc    hym-num
+an--hymnus_omnibus--dominican--id_5238--euouae.gabc    hym-nus; sanc-tis; sanc-tis
+an--ibant_parentes_jesu--dominican--id_5679--euouae.gabc    om-nes
+an--in_caelestibus_regnis--dominican--id_7039--euouae.gabc    sanc-tó
+an--in_civitate--dominican--id_5321--euouae.gabc    sanc-tó; hym-num
+an--in_craticula--dominican--id_4960--euouae.gabc    noc-te:
+an--in_hoc_cognoscent--dominican.gabc    lec-ti
+an--in_sanctitate_serviamus--dominican--id_6525--euouae.gabc    sanc-ti
+an--in_velamento_clamabunt--dominican--id_5650--euouae.gabc    sanc-ti
+an--induit_me_dominus--solesmes.gabc    ve-sti; iu-stí
+an--intravit_autem_rex--solesmes_2009-op--euouae.gabc    ve-stí; ve-ste; trá-sti,; ve-stem
+an--intret_oratio--dominican--9974.gabc    spéc-tu
+an--ioannes_autem--dominican--id_6743--euouae.gabc    pec-tá
+an--ista_est_columba--dominican--id_4713--euouae.gabc    féc-ta
+an--iste_est_joannes--dominican--id_7031--euouae.gabc    pec-tus
+an--iste_est_qui_pro_lege--dominican--id_5809--euouae.gabc    féc-tus
+an--isti_sunt--dominican--id_4732--euouae.gabc    sanc-ti,; sanc-ti; sanc-tó
+an--isti_sunt_duae_olivae--dominican--id_6320--euouae.gabc    fac-tæ
+an--iuste_et_pie--dominican--id_5355.gabc    spec-tán
+an--jesus_jejunasset--dominican--id_6462--euouae.gabc    nóc-ti
+an--joseph_fili_david--dominican--id_6402--euouae.gabc    sanc-to
+an--jubilate_omnis--dominican--id_6430--euouae.gabc    om-nis
+an--laetabitur_ii--dominican--id_5263.gabc    rec-ti
+an--laetatus_sum--dominican--id_6711--euouae.gabc    dic-ta
+an--laudem_dicite--dominican--11321.gabc    no-stro; sanc-ti; re-gná; no-ster
+an--laudemus_dominum--dominican--id_6758--euouae.gabc    sanc-tus,; sanc-tus,; sanc-tus
+an--laus_et_perennis--dominican--id_5259--euouae.gabc    sanc-to
+an--lazarus--dominican--id_6406--euouae.gabc    som-no
+an--lex_per_moysen--dominican--id_5141--euouae.gabc    fac-ta
+an--libera_nos--op.gabc    iu-stí
+an--lumen_ad_revelationem--dominican--id_4722.gabc    sanc-to.
+an--lux_perpetua--dominican--id_5700--euouae.gabc    sanc-tis
+an--magne_pater--dominican--id_6989--euouae.gabc    sanc-te
+an--magnum_haereditatis--dominican--id_5421--euouae.gabc    fac-tus
+an--malos_male_perdet--dominican--id_4954--euouae.gabc    fruc-tum
+an--mane_surgens--dominican--id_6301--euouae.gabc    sanc-tus
+an--maria_et_flumina--dominican--id_5652--euouae.gabc    hym-num
+an--maria_virgo--dominican--18456.gabc    chri-stum
+an--martinus_abrahae_sinu--dominican--id_6962--euouae.gabc    hym-nis
+an--media_nocte--dominican--id_6511.gabc    noc-te; fac-tus
+an--memor--dominican--15263.gabc    no-stri; cáu-stum; no-strum
+an--mens_fuit_angelica--dominican--15250.gabc    fruc-tu
+an--mirabile--dominican--id_4861--euouae.gabc    fac-tus
+an--montes_et_omnes_colles--dominican--id_5463--euouae.gabc    om-nes; réc-ta,
+an--montes_gelboe--dominican--id_5365--euouae.gabc    iéc-tus; unc-tus; féc-tus
+an--nam_et_ego--solesmes-op--euouae.gabc    e-stá
+an--nativitas_est_hodie--dominican--id_6184--euouae.gabc    dic-ti; dic-ti
+an--ne_reminiscaris--dominican--id_6939--euouae.gabc    líc-ta; díc-tam
+an--nemo_te_condemnavit--dominican--id_6132--euouae.gabc    dem-ná
+an--nesciens--dominican--id_6933--euouae.gabc    lac-tá
+an--non_est_ei_specie--dominican--id_5231--euouae.gabc    spéc-tus.
+an--non_invenientes--dominican--id_5949--euouae.gabc    doc-tó
+an--non_omnis--dominican--id_5856--euouae.gabc    om-nis,
+an--non_vos_me_elegistis--solesmes--op--euouae.gabc    fruc-tum; fruc-tus
+an--nonne_cor_nostrum--solesmes-op--euouae.gabc    no-strum
+an--nubes_lucida--solesmes--euouae.gabc    léc-tus,
+an--nuptiae_factae--dominican--id_6992--euouae.gabc    fac-tæ
+an--o_beatum_virum--dominican--id_5576--euouae.gabc    sanc-tó
+an--o_clavis--dominican--id_4223--euouae.gabc    vinc-tum
+an--o_crux_benedicta_quae--dominican--id_6594--euouae.gabc    díc-ta,
+an--o_crux_splendidior--dominican--id_6513--euouae.gabc    cunc-tis; sánc-ti
+an--o_emmanuel--dominican--id_4226--euouae.gabc    spec-tá
+an--o_lumen--dominican--id_5575--euouae.gabc    doc-tor
+an--o_mundi_lampas--dominican--id_4887--euouae.gabc    rec-ti
+an--o_quam_gloriosum--dominican--id_6206--euouae.gabc    sanc-ti!; míc-ti
+an--o_quam_suavis--dominican--id_5027.gabc    sós-que
+an--o_rex_gloriae--dominican--id_5946--euouae.gabc    om-nes
+an--o_sapientia--dominican--id_6055--euouae.gabc    i-sti,; tér-que
+an--o_virum_ineffabilem--dominican--id_4712.gabc    vic-tum,
+an--o_vos_omnes--dominican--id_4766--euouae.gabc    om-nes,
+an--oculis_ac_manibus--dominican--id_6509--euouae.gabc    víc-tum
+an--omnes_inimici_mei--dominican--id_6162.gabc    om-nes
+an--omnes_qui_habebant--dominican--id_5894--euouae.gabc    om-nes,
+an--omnes_sitientes--dominican--9980--euouae.gabc    om-nes
+an--omnes_sunt--dominican--id_5148--euouae.gabc    om-nes
+an--omnipotens--dominican--id_6435--euouae.gabc    om-ní
+an--omnis_qui_invocaverit--dominican--id_5319--euouae.gabc    om-nis,
+an--omnis_qui_petit--dominican--id_6247--euouae.gabc    om-nis,
+an--omnis_sapientia--dominican--id_7109--euouae.gabc    om-nis
+an--omnis_spiritus--dominican--euouae.gabc    om-nis
+an--omnis_spiritus--dominican.gabc    om-nis
+an--pater_manifestavi--dominican--7855--euouae.gabc    ma-gni
+an--pater_manifestavi--dominican--7855.gabc    ma-gni
+an--pernox_cum_christo--dominican.gabc    léc-tu
+an--petrus_apostolus--dominican--id_5483--euouae.gabc    doc-tor
+an--post_dies_octo--dominican--id_7210--euouae.gabc    oc-to,
+an--post_mortem--dominican--id_6372--euouae.gabc    dóc-tos.
+an--post_triduum--dominican--id_4852--euouae.gabc    doc-tó
+an--posuerunt--dominican--euouae.gabc    scrip-tam:
+an--posuisti--dominican--18461.gabc    i-sti; i-sti
+an--praeceptor--dominican--id_7176--euouae.gabc    noc-tem
+an--praecursor--dominican--id_7229--euouae.gabc    fac-ta; fac-ta; sanc-tí
+an--praedicatorum_ordinis--dominican--15249.gabc    junc-tus; le-stis
+an--purgationem_peccatorum--solesmes-op--euouae.gabc    ie-stá
+an--purgationem_peccatorum--solesmes-op.gabc    ie-stá
+an--quae_est_ista--dominican--id_7058--euouae.gabc    léc-ta
+an--quam_bonus--dominican--id_6070.gabc    rec-to
+an--qui_maior--dominican--id_5521--euouae.gabc    om-nis
+an--qui_manet--solesmes--op--euouae.gabc    fruc-tum
+an--qui_odit--solesmes_lhg.gabc    cu-stó
+an--qui_post_me_venit--dominican--id_5223--euouae.gabc    fac-tus
+an--qui_verbum_dei--dominican--id_7232--euouae.gabc    féc-to; fruc-tum
+an--quid_vobis_videtur--dominican--id_5845--euouae.gabc    om-nes:
+an--quomodo_fiet_istud--dominican--id_5297--euouae.gabc    sanc-tus
+an--recordare--dominican--id_6819.gabc    spéc-tu
+an--redemptionem_misit__alleluia--solesmes-op--euouae.gabc    demp-ti
+an--regina_caeli--dominican--4579.gabc    í-sti
+an--regnum_eius--dominican_2000s--20341.gabc    om-nes
+an--repleti_sunt--dominican--id_5332--euouae.gabc    sanc-to,
+an--respexit_dominus_ii--dominican--id_5187--euouae.gabc    om-nes
+an--resplenduit--dominican--id_5095--euouae.gabc    fac-ta
+an--responsum_accepit--dominican--id_7146--mode_7--euouae.gabc    sanc-to,
+an--responsum_accepit--dominican--id_7146--mode_7.gabc    sanc-to,
+an--rex_noster_adveniet--dominican_jandel--11355.gabc    a-gnum
+an--sacerdotes_sancti--dominican--id_7234.gabc    sanc-ti
+an--salvator_mundi--dominican--id_6707--euouae.gabc    om-nes:; sanc-ta; sanc-tó; sanc-tá
+an--salvatorem_mundi--dominican--15238.gabc    sanc-to
+an--salve.regina.simplex.gabc    su-spi; díc-tum; fruc-tum
+an--sancta_dei--dominican--id_6066--euouae.gabc    sanc-ta
+an--sancte_paule--dominican--id_4734--euouae.gabc    sanc-te; doc-tor
+an--sancti_et_justi--dominican--id_6014--euouae.gabc    sanc-ti
+an--sancti_spiritus--dominican--id_6723--euouae.gabc    sanc-ti; hym-num
+an--sancti_tui--dominican--id_5805--euouae.gabc    sanc-ti
+an--sanctificavit--dominican--id_5790--euouae.gabc    sanc-ti
+an--sanctus_franciscus--dominican--id_6272--euouae.gabc    sanc-tus; strúc-tus,; duc-tus.
+an--sapientia_excidit--dominican--id_5692--euouae.gabc    lúm-nas
+an--saule_frater--dominican--id_6797--euouae.gabc    sanc-to.
+an--scitote_quia_prope_est_regnum--dominican--humbert_199.gabc    re-gnum
+an--scriptum_est--dominican--id_6862--euouae.gabc    cunc-tis
+an--scriptum_est_enim_percutiam--solesmes-op--euouae.gabc    pa-stó
+an--semen_aliud--dominican--id_6559--euouae.gabc    fruc-tum,
+an--semen_est--dominican--id_5828--euouae.gabc    om-nis
+an--semen_in_patientia--dominican--9985--euouae.gabc    fruc-tum
+an--serve_bone_et_fidelis--solesmes-op--euouae.gabc    í-sti
+an--serve_nequam--dominican--id_5557--euouae.gabc    om-ne
+an--si_in_digito_dei--dominican--id_6478.gabc    féc-to
+an--si_vis_perfectus_esse--solesmes-op.gabc    féc-tus
+an--sic_deus_dilexit--dominican--id_5074--euouae.gabc    om-nis,
+an--sicut_fuit_jonas--dominican--id_6625--euouae.gabc    nóc-ti
+an--simeon_justus--dominican--id_6573--euouae.gabc    spec-tá; sanc-tus
+an--sint_lumbi--dominican--id_6034--euouae.gabc    spec-tán
+an--sit_nomen--dominican--9932.gabc    díc-tum
+an--solemnitas_est_hodie--dominican--10010--euouae.gabc    lém-ni; sanc-tæ; cunc-tas
+an--speciosa_facta_es_i--dominican--id_6916--euouae.gabc    fac-ta; sanc-ta
+an--speciosa_facta_es_ii--dominican--id_6784--euouae.gabc    fac-ta; sanc-ta
+an--spiritus_hymnum--dominican--id_5740--euouae.gabc    hym-num
+an--spiritus_sanctus_in_te_i--dominican--id_6543--euouae.gabc    sanc-tus
+an--stans_a_longe--dominican--id_5832--euouae.gabc    pec-tus
+an--stant_in_conspectu--dominican--id_5608--euouae.gabc    spéc-tu
+an--sub_throno_dei--dominican--id_5834--euouae.gabc    sanc-ti
+an--summa_pollens--dominican--id_5444--euouae.gabc    doc-trí; vic-tó
+an--super_omnia--dominican.gabc    óm-ni
+an--te_deum_patrem--dominican--id_6122--euouae.gabc    sanc-tum; sanc-tam
+an--te_gloriosus--dominican--id_7012--euouae.gabc    léc-ti
+an--te_virginum--dominican--id_6211--euouae.gabc    doc-tó; sanc-ti
+an--tecum_principium--dominican--id_6492.gabc    sanc-tó
+an--transit_pauper--dominican--id_4604--euouae.gabc    scep-trum,; vic-tor; luc-tus
+an--tres_pueri--dominican--id_5874.gabc    díc-tus
+an--tribus_miraculis--solesmes2009--euouae.gabc    sanc-tum; fác-tum; núp-ti; bap-ti
+an--trium_puerorum--dominican--id_7224--euouae.gabc    hym-num:
+an--tu_es_qui_venturus_es--dominican--id_5434--euouae.gabc    spec-tá
+an--tua_est_potentia--dominican--id_5560--euouae.gabc    om-nes
+an--tulit_ergo--dominican--id_6113--euouae.gabc    lec-tum; om-nis
+an--tunc_assumpsit--dominican--id_6099--euouae.gabc    sanc-tam
+an--turba_multa--dominican--id_7036--euouae.gabc    díc-tus
+an--usque_modo--dominican--id_4917--euouae.gabc    us-que
+an--veni_electa_mea--dominican--18467.gabc    léc-ta
+an--veni_sancte_spiritus--dominican--id_6859--euouae.gabc    sanc-te
+an--veni_visitare_nos--dominican--id_5905--euouae.gabc    féc-to.
+an--venite_benedicti--dominican--id_6085--euouae.gabc    díc-ti
+an--vespere--dominican--id_6612--euouae.gabc    fac-to,
+an--veterem--dominican--id_5693--euouae.gabc    míc-tans
+an--vide_afflictionem--dominican--id_6845.gabc    flic-ti; réc-tus
+an--vidi_dominum--dominican--id_5702--euouae.gabc    om-nis
+an--vidua_illa_pauper--solesmes-op.gabc    vic-tum
+an--vinctos--dominican--id_5558--euouae.gabc    vinc-tos
+an--virgam_virtutis__in_splendoribus--solesmes--euouae.gabc    sanc-tó
+an--virgo_gloriosa--dominican--id_5737.gabc    péc-to; nóc-ti
+an--virgo_mara--dominican--id_4582.gabc    sanc-ta
+an--virgo_maria_non_est_tibi--dominican--humbert_1925.gabc    sanc-ta
+an--virgo_prudentissima--dominican--9999--euouae.gabc    léc-ta
+an--vox_clamantis--dominican--id_6215--euouae.gabc    rec-tas
+an--vulneratus_est--solesmes-op.gabc    no-stras,; no-stra;
+an--zachaee--dominican--id_5807--euouae.gabc    fac-ta
+drafts/an--adesto_deus_unus_omnipotens_pater--dominican--humbert_1104--DRAFT.gabc    sanc-tus.
+drafts/an--adhuc_loquente_petro_cecidit_spiritus--dominican--humbert_1789--DRAFT.gabc    sanc-tus
+drafts/an--afferte_domino_filii_dei_adorate--dominican--humbert_276--DRAFT.gabc    sanc-ta
+drafts/an--crux_alma_fulget_per_quam--dominican--humbert_2035--DRAFT.gabc    re-gnat,
+drafts/an--dabo_sanctis_meis_locum_nominatum--dominican--humbert_2298--DRAFT.gabc    re-gno
+drafts/an--dominus_in_templo_sancto_suo--dominican--humbert_1023--DRAFT.gabc    sanc-to
+drafts/an--exaltata_es_sancta_dei_genetrix--dominican--humbert_1928--DRAFT.gabc    re-gna.
+drafts/an--in_aeternum_dominus_regnabit_et--dominican--humbert_447--DRAFT.gabc    re-gná
+drafts/an--loquente_iesu_ad_turbas_ecce--dominican--humbert_1276--DRAFT.gabc    fúnc-ta
+drafts/an--mens_fuit_angelica--dominican--humbert_1661--DRAFT.gabc    fruc-tu
+drafts/an--o_beatum_pontificem_qui_totis--dominican--humbert_2141--DRAFT.gabc    sanc-tís
+drafts/an--praedicatorum_ordinis_militans--dominican--humbert_1660--DRAFT.gabc    iúnc-tus
+drafts/an--regnavit_dominus_praecinctus_fortitudine_cum--dominican--humbert_349--DRAFT.gabc    re-gná
+drafts/rb--redime_me_domine_et_miserere--dominican--humbert_383--pes_enim--DRAFT.gabc    rec-ta:
+drafts/re--abscondite_eleemosynam_in_sinu_pauperis--dominican--humbert_587--DRAFT.gabc    i-gnem,
+drafts/re--haec_est_vera_fraternitas_quae--dominican--humbert_1763--DRAFT.gabc    re-gna
+drafts/re--spiritus_sanctus_procedens_a_throno--dominican--humbert_1068--DRAFT.gabc    i-gnis
+hy--ad_preces_nostras_deitatis--latin--melody_12.gabc    re-gnat.
+hy--aeterna_imago_altissimi--latin--melody_21.gabc    re-gna
+hy--aeterne_lucis_conditor--latin--melody_70.gabc    re-gnans
+hy--aeterne_rex_altissime--latin--melody_23.gabc    re-gnat
+hy--aeterne_rex_altissime--latin--melody_24.gabc    re-gnat
+hy--aeterne_sol_qui_lumine--latin--melody_21.gabc    re-gnans
+hy--aeterne_sol_qui_lumine--latin--melody_23.gabc    re-gnans
+hy--aeterne_sol_qui_lumine--latin--melody_59.gabc    re-gnans
+hy--aeterne_sol_qui_lumine--latin--melody_60.gabc    re-gnans
+hy--aeterne_sol_qui_lumine--latin--melody_61.gabc    re-gnans
+hy--aeterne_sol_qui_lumine--latin--melody_62.gabc    re-gnans
+hy--agnes_beatae_virginis--latin--melody_44.gabc    i-gnis
+hy--amoris_sensus_erige--latin--melody_66.gabc    re-gnans
+hy--aurora_caelum--dominican--id_5656.gabc    sís-que
+hy--aurora_surgit_lucida--latin--melody_44.gabc    í-gni
+hy--beata_nobis_gaudia--latin--melody_25.gabc    i-gnis
+hy--caelestis_aulae--dominican--id_7032.gabc    doc-tis
+hy--caeli_deus_sanctissime--latin--melody_14.gabc    í-gne; re-gnans
+hy--certum_tenentes_ordinem--latin--melody_13.gabc    re-gni
+hy--certum_tenentes_ordinem--latin--melody_2.gabc    re-gni
+hy--certum_tenentes_ordinem--latin--melody_3.gabc    re-gni
+hy--certum_tenentes_ordinem--latin--melody_9.gabc    re-gni
+hy--christe_caelorum_domine--latin--melody_17.gabc    re-gnum
+hy--christe_cunctorum_sator_et--latin--melody_50.gabc    re-gni
+hy--christe_cunctorum_sator_et--latin--melody_64.gabc    re-gni
+hy--christe_cunctorum_sator_et--latin--melody_8.gabc    re-gni
+hy--christe_lux_vera_bonitas--latin--melody_12.gabc    re-gnat.
+hy--christus_est_vita_veniens--latin--melody_8.gabc    re-gnat
+hy--claro_paschali_gaudio--latin--melody_21.gabc    re-gno
+hy--custodes_hominum_psallimus_angelos--latin--melody_63.gabc    re-gnat
+hy--deus_qui_claro_lumine--latin--melody_14.gabc    re-gnans
+hy--dies_aetasque_ceteris--latin--melody_69.gabc    re-gnum,
+hy--dulce_fit_nobis_memorare--latin--melody_33.gabc    re-gnas.
+hy--dum_ludovici--dominican--id_5168.gabc    sanc-tó; lac-tén; us-que; mís-que; vic-tó; sanc-to
+hy--ecce_iam_noctis_tenuatur--latin--melody_8.gabc    re-gna
+hy--eia_festivis--dominican--id_6810.gabc    hym-nis; sanc-tus; doc-tor; a-spe; doc-trí
+hy--excelsam_pauli_gloriam--latin--melody_60.gabc    re-gnet
+hy--festum_celebre_martyris--latin--melody_3.gabc    re-gnans
+hy--fulgentis_auctor_aetheris--latin--melody_70.gabc    re-gnans
+hy--gaude_mater_ecclesia--op.gabc    ma-gná
+hy--hac_margarita--dominican--id_5054.gabc    trís-que; cús-que; sanc-to
+hy--hostis_herodes_impie--latin--melody_3.gabc    re-gna
+hy--hymnum_canentes_martyrum--latin--melody_3.gabc    re-gni
+hy--iam_caeca_vis_mortalium--latin--melody_56.gabc    hom-ném
+hy--iam_christus_astra_ascenderat--latin--melody_25.gabc    i-gnis
+hy--iesu_auctor_clementiae--latin--melody_21.gabc    re-gnum
+hy--iesu_rex_admirabilis--latin--melody_21.gabc    re-gnum
+hy--igne_divini_radians_amoris--latin--melody_64.gabc    i-gne
+hy--immensae_rex_potentiae--latin--melody_15.gabc    re-gna; re-gna; re-gna
+hy--immense_caeli_conditor--latin--melody_14.gabc    re-gnans
+hy--in_hoc_hyacinthi--dominican--id_5363.gabc    cunc-tí; tís-que; fac-tus
+hy--inclitus_rector_pater_atque--latin--melody_50.gabc    re-gnat; re-gna
+hy--inclitus_rector_pater_atque--latin--melody_64.gabc    re-gnat; re-gna
+hy--inclitus_rector_pater_atque--latin--melody_8.gabc    re-gnat; re-gna
+hy--ipsum_nunc_nobis_tempus--latin--melody_66.gabc    re-gni; re-gni; re-gni
+hy--iste_quem_laeti_colimus--latin--melody_33.gabc    re-gnán; re-gnas
+hy--jam_morte--dominican--id_5069.gabc    vic-tor; frac-tís
+hy--jam_noctis--dominican--id_5328.gabc    noc-tis
+hy--jesu_corona_caelitum--dominican--id_6458.gabc    iunc-ta; hym-no
+hy--jesu_decus--dominican--id_7169.gabc    nec-tar
+hy--jesu_dulcis--dominican--id_6485.gabc    cunc-ta
+hy--laeti_colentes_famulum--latin--melody_21.gabc    í-gni
+hy--laeti_colentes_famulum--latin--melody_23.gabc    í-gni
+hy--laeti_colentes_famulum--latin--melody_59.gabc    í-gni
+hy--laeti_colentes_famulum--latin--melody_60.gabc    í-gni
+hy--laeti_colentes_famulum--latin--melody_61.gabc    í-gni
+hy--laeti_colentes_famulum--latin--melody_62.gabc    í-gni
+hy--lucis_creator_optime--latin--melody_11.gabc    re-gnans
+hy--magi_videntes_parvulum--latin--melody_3.gabc    re-gni; re-gnum
+hy--magnae_deus_potentiae--latin--melody_14.gabc    re-gnans
+hy--magnae_dies_nobis--dominican--id_5373.gabc    sanc-ti; auc-tor
+hy--magne_pater_augustine--dominican--id_6223.gabc    néc-ta; sanc-tam; sanc-to; duc-tu
+hy--magnis_prophetae_vocibus--latin--melody_2.gabc    re-gna
+hy--martyris_christi_colimus_triumphum--latin--melody_8.gabc    i-gne; í-gni; re-gnat
+hy--martyrum_virtus--dominican--id_5824.gabc    vic-tó; lúm-nas,; víc-tum; sanc-to
+hy--mediae_noctis_tempus_est--latin--melody_69.gabc    re-gni
+hy--mente_jucunda--dominican--id_5968.gabc    hym-nos; rác-tis,; tac-tus; ús-que; cunc-tis; sanc-ta; léc-tos; sanc-to
+hy--mole_gravati_criminum--latin--melody_58.gabc    re-gná
+hy--nocte_jam_pulsa--dominican--id_6313.gabc    noc-te
+hy--noctis_tenebras--dominican--id_5975.gabc    noc-tis
+hy--novus_athleta_domini.gabc    pu-gnat
+hy--nox_et_tenebrae_et--latin--melody_70.gabc    re-gnán
+hy--nunc_sancte_nobis_spiritus--latin--melody_13.gabc    i-gne
+hy--nunc_sancte_nobis_spiritus--latin--melody_2.gabc    i-gne
+hy--nunc_sancte_nobis_spiritus--latin--melody_3.gabc    i-gne
+hy--nunc_sancte_nobis_spiritus--latin--melody_9.gabc    i-gne
+hy--o_lux_beata_trinitas--latin--melody_11.gabc    í-gne
+hy--o_quam_glorifica_luce--latin--melody_DOH_45.gabc    re-gnans
+hy--o_sacrosancta_trinitas--latin--melody_66.gabc    re-gnans
+hy--o_sator_rerum_reparator--latin--melody_12.gabc    i-gne
+hy--o_virgo_mater_filia--latin--melody_58.gabc    í-gne
+hy--plasmator_hominis_deus--latin--melody_14.gabc    re-gnans
+hy--quas_tibi_laudes_ferimusque--latin--melody_64.gabc    re-gnum.
+hy--qui_vivis_ante_saecula--latin--melody_15.gabc    re-gno; re-gno; re-gno; re-gnum
+hy--quicumque_christum_quaeritis--latin--melody_3.gabc    re-gná
+hy--rector_potens_verax_deus--latin--melody_10.gabc    í-gni; re-gnans
+hy--rector_potens_verax_deus--latin--melody_13.gabc    í-gni; re-gnans
+hy--rector_potens_verax_deus--latin--melody_2.gabc    í-gni; re-gnans
+hy--rector_potens_verax_deus--latin--melody_3.gabc    í-gni; re-gnans
+hy--regis_superni_nuntia--latin--melody_44.gabc    i-gne
+hy--rerum_deus_fons_omnium--latin--melody_7.gabc    re-gnans
+hy--rerum_deus_tenax_vigor--latin--melody_10.gabc    re-gnans
+hy--rerum_deus_tenax_vigor--latin--melody_13.gabc    re-gnans
+hy--rerum_deus_tenax_vigor--latin--melody_2.gabc    re-gnans
+hy--rerum_deus_tenax_vigor--latin--melody_3.gabc    re-gnans
+hy--rex_gloriose_martyrum--latin--melody_21.gabc    re-gnans
+hy--rex_gloriose_martyrum--latin--melody_23.gabc    re-gnans
+hy--rex_gloriose_martyrum--latin--melody_59.gabc    re-gnans
+hy--rex_gloriose_martyrum--latin--melody_60.gabc    re-gnans
+hy--rex_gloriose_martyrum--latin--melody_61.gabc    re-gnans
+hy--rex_gloriose_martyrum--latin--melody_62.gabc    re-gnans
+hy--sator_princepsque_temporum--latin--melody_14.gabc    re-gnans
+hy--scientiarum_domino--latin--melody_66.gabc    re-gnán
+hy--sol_ecce_surgit_igneus--latin--melody_70.gabc    í-gne
+hy--solemne_laudis--dominican--id_6018.gabc    lém-ne; doc-ta; sís-que; pléc-ti
+hy--somno_refectis_artubus--latin--melody_66.gabc    re-gnans
+hy--summae_deus_clementiae--latin--melody_66.gabc    í-gni; re-gnans
+hy--te_catharina_maximis--latin--melody_44.gabc    i-gní; re-gna
+hy--te_gestientem_gaudiis--dominican--id_5296.gabc    míc-tam; néc-ti
+hy--te_gestientem_gaudiis--latin--melody_56.gabc    í-gni
+hy--te_lucis--01.18--st_margaret.gabc    re-gnat
+hy--te_lucis--02.04--st_catherine_de_ricci.gabc    re-gnat
+hy--te_lucis--04.20--st_agnes_of_montepulciano.gabc    re-gnat
+hy--te_lucis--04.30--st_pius_v.gabc    re-gnat
+hy--te_lucis--05.10--st_antoninus.gabc    re-gnat
+hy--te_lucis--10.04--st_francis.gabc    re-gnat
+hy--te_lucis--10.15--st_teresa_of_avila.gabc    re-gnat
+hy--te_lucis_ante_terminum--latin--melody_1.gabc    re-gnat
+hy--te_lucis_ante_terminum--latin--melody_11.gabc    re-gnat
+hy--te_lucis_ante_terminum--latin--melody_16.gabc    re-gnat
+hy--te_lucis_ante_terminum--latin--melody_3.gabc    re-gnat
+hy--te_patrem_summum_genitumque--latin--melody_8.gabc    í-gni
+hy--te_saeculorum_principem--latin--melody_21.gabc    i-gne
+hy--telluris_ingens_conditor--latin--melody_14.gabc    re-gnans
+hy--telluris_omnes_incolae--dominican--id_4943.gabc    om-nes; bós-que; cús-que
+hy--trinitas_summo_solio_coruscans--latin--melody_8.gabc    i-gnis,
+hy--tristes_erant_apostoli--latin--melody_21.gabc    re-gno
+hy--tu_trinitatis_unitas--latin--melody_66.gabc    re-gnans
+hy--veni_creator_spiritus--latin--melody_26.gabc    i-gnis,
+hy--veni_creator_spiritus--latin.gabc    i-gnis,
+hy--veni_redemptor_gentium--latin--melody_2.gabc    thál-mo; gém-næ
+hy--verbum_supernum_prodiens--latin--melody_2.gabc    re-gnum
+hy--verbum_supernum_prodiens--latin--melody_23.gabc    re-gnans
+hy--verbum_supernum_prodiens--latin--melody_24.gabc    re-gnans
+hy--virginis_virgo_venerande_custos--latin--melody_8.gabc    re-gnat
+hy--vita_sanctorum_via_spes--latin--melody_12.gabc    i-gne
+misc.christus_factus.gabc    chri-stus
+nunc_dimittis3a--with--salva_nos.gabc    cu-stó; chri-sto
+ordinary--pater_noster--solesmes-op.gabc    no-ster,; sanc-ti
+rb--adorabunt_eum--dominican--id_4797.gabc    om-nes
+rb--adoramus_te_christe_simplex--solesmes-op.gabc    chri-ste,; chri-ste,; mí-sti; chri-ste,
+rb--amavit_eum--dominican--id_7075.gabc    sanc-to.
+rb--anima_exsultabit--dominican--id_5853.gabc    lec-tá; sanc-to.
+rb--ascendit_fumus--dominican--id_6935.gabc    spéc-tu; sanc-to.
+rb--beati_qui_audiunt.gabc    fruc-tum; sanc-to.
+rb--beati_qui_habitant--dominican--id_5954.gabc    sanc-to.
+rb--benedicam_dominum--dominican--id_6141.gabc    sanc-to.
+rb--benedicentur_in_ipso--solesmes.gabc    sanc-to.[/]
+rb--benedictus_es_domine--solesmes.gabc    díc-tus; díc-tus; sanc-to.[/]; díc-tus
+rb--christus_dilexit_nos--op.gabc    chri-stus; chri-stus; sanc-to.; chri-stus
+rb--constitues_eos--dominican--id_6848.gabc    sanc-to.
+rb--crastina_delebitur--dominican--id_4702.gabc    sanc-to.
+rb--data_est_mihi--dominican--id_6108.gabc    om-nis
+rb--debuit_per_omnia--solesmes-op.gabc    sanc-to.
+rb--deus_omnipotens--dominican--id_6942.gabc    om-ní
+rb--domum_tuam--dominican--id_5895.gabc    sanc-ti; sanc-to.
+rb--domum_tuam_allel--dominican--id_5654.gabc    sanc-ti
+rb--elegit_eam_deus--dominican--id_6864.gabc    sanc-to.
+rb--exaltabo_te--dominican--id_4819.gabc    lec-tá
+rb--exsultent_justi--dominican--id_6062.gabc    spéc-tu; lec-tén; sanc-to.
+rb--exsultent_justi_allel--dominican--id_5278.gabc    spéc-tu; lec-tén
+rb--gloria_et_honore--dominican--id_4808.gabc    sanc-to.
+rb--gloriosus_apparuisti--dominican--id_6910.gabc    spéc-tu
+rb--hic_est_qui_venit--solesmes-op.gabc    sanc-to.
+rb--in_conspectu_angelorum--dominican--id_6181.gabc    spéc-tu; sanc-tum; sanc-to.
+rb--in_manus.gabc    mí-sti; sanc-to.
+rb--inclina_cor_meum--dominican--id_7105.gabc    sanc-to.
+rb--iusti_autem--dominican--id_4794.gabc    sanc-to.
+rb--iustum_deduxit--dominican--id_6873.gabc    rec-tas.; sanc-to.
+rb--laetamini_in_domino--dominican--id_5293.gabc    rec-ti; sanc-to.
+rb--laetamini_in_domino_allel--dominican--id_7095.gabc    rec-ti
+rb--magnus_dominus_noster--solesmes.gabc    sanc-to.[/]
+rb--notum_fecit_dominus_salutare--solesmes-op.gabc    sanc-to.
+rb--o_crux_gloriosa--solesmes-op.gabc    no-stra
+rb--omnis_terra--dominican--id_5689.gabc    om-nis; om-nis.
+rb--ostende_nobis--dominican.gabc    sanc-to.[/]
+rb--parate_vias_domini--solesmes-op.gabc    rec-tas; rec-tas; fac-tus; rec-tas; sanc-to.; rec-tas
+rb--propter_nos_egenus--dominican--id_6497.gabc    fac-tus
+rb--redemisti_nos_lent.gabc    sanc-to.
+rb--redime_me--dominican--id_5690.gabc    rec-ta:; sanc-to.
+rb--repleti_sunt--dominican--id_5333.gabc    sanc-to:
+rb--sana_animam--dominican--id_7078.gabc    sanc-to.
+rb--sancta_maria--dominican--id_6311.gabc    sanc-ta; sanc-to.; sanc-ta.
+rb--sancta_maria_allel--dominican--id_5250.gabc    sanc-ta; sanc-ta.
+rb--sancta_semper--dominican--id_5177.gabc    sanc-ta; sanc-to.; sanc-ta.
+rb--sancta_semper_allel--dominican--id_5720.gabc    sanc-ta; sanc-ta.
+rb--sedes_tua_deus--solesmes.gabc    sanc-to.[/]
+rb--spiritus_domini--dominican--id_6638.gabc    sanc-to.
+rb--stetit_angelus--dominican--id_5377.gabc    sanc-to.
+rb--tua_est_magnificentia--solesmes-op.gabc    sanc-to.
+rb--verbum_caro_factum_est--dominican--id_5728.gabc    fac-tum; fac-tum; sanc-to.[/]; fac-tum
+re--audita_est_quasi_vox--dominican--id_6028.gabc    sanc-to.
+re--beata_es_virgo_maria--dominican--id_5455.gabc    féc-ta; dic-ta; díc-ta; tac-tu
+re--benedicens_ergo_deus--dominican--id_7222.gabc    fac-tus; sanc-to.
+re--concede_nobis_domine--dominican--id_5086.gabc    lic-tó; sanc-tis,; ác-ti; sanc-to.
+re--cornelius_centurio--dominican--id_5744.gabc    sanc-to.
+re--deus_qui_sedes--dominican--id_6851.gabc    líc-tus
+re--dum_oraret_jesus--dominican--id_5356.gabc    fac-ta
+re--ecce_dominus--dominican--id_6188.gabc    sanc-ti; om-nes
+re--elegit_maria--dominican--id_6781.gabc    sanc-to:; tec-ti
+re--felix_namque--dominican--id_6590.gabc    om-nes
+re--flavit_auster--dominican--id_6355.gabc    sanc-ti; sanc-to.
+re--gaude_maria_virgo--dominican--id_7218.gabc    cunc-tas; dic-tis; sanc-to; sanc-to.
+re--gyrum_caeli--dominican--id_5088.gabc    flúc-ti; lúm-na
+re--homo_quidam--dominican--id_6314.gabc    sanc-to.
+re--igitur_perfecti_sunt--dominican--id_7064.gabc    féc-ti; om-nis; cunc-ta; om-ni.
+re--in_colombae_specie--dominican--id_7219.gabc    sanc-tus; léc-tus,
+re--magnus_sanctus_paulus--dominican--id_6701.gabc    sanc-tus; lec-ti; féc-tus; lec-ti
+re--mihi_absit_gloriari_nisi_in_cruce--dominican--id_5696.gabc    sanc-to.
+re--o_spem_miram----id_4570.gabc    xí-sti,; si-gnis; í-sti; chri-sti,; sanc-to.
+re--omnis_pulchritudo--dominican--id_5476.gabc    om-nis; us-que
+re--per_tuam_crucem--dominican--id_5813.gabc    sanc-to.
+re--qui_venturus_est--dominican--id_6030.gabc    om-nes
+re--quomodo_fiet_istud--dominican--id_5258.gabc    sanc-tus; sanc-tum; sanc-to.
+re--regnum_mundi--dominican--id_6544.gabc    ruc-tá; sanc-to.
+re--repleti_sunt_omnes--dominican--id_7131.gabc    om-nes; sanc-to,; sanc-tus
+re--te_sanctum_dominum--dominican--id_6442.gabc    sanc-tum; om-nes; sanc-tus; om-nis; sanc-to.
+re--terribilis_est--dominican--id_6289.gabc    som-no,; sanc-to.
+re--verbum_caro_factum_est--dominican--id_5413.gabc    fac-tum; sanc-to.
+re--virginem_castam--dominican--id_7186.gabc    sanc-to.
+re--volebat_enim--dominican--id_6748.gabc    féc-to,; sanc-to.
+re--vos_estis_lux_mundi--dominican--id_6716.gabc    sanc-to.
+rp--agnus_dei_christus--dominican.gabc    chri-stus; plá-sti; lu-stra
+rp--angelus_domini_apparuit--dominican.gabc    sanc-to; sanc-to.; sanc-to.
+rp--barabbas--dominican.gabc    chri-stus; o-scu; chri-stum.; o-scu; chri-stum.
+rp--hi_qui_amicti_sunt--dominican.gabc    míc-ti; noc-te; sanc-to.
+rp--missus_est--dominican.gabc    ní-sti
+rp--o_spem_miram--non_tp.gabc    chri-sti,; sanc-to.
+rp--tua_est_potentia--dominican.gabc    om-nes; óm-ni; sanc-to.

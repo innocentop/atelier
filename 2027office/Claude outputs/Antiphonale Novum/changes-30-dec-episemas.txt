@@ -1,0 +1,463 @@
+Episemas added on 30 December 2026 (accented penultimate syllable, where the last syllable repeats its note)
+
+Half bars: 301 places in 263 files
+an--accepit_autem--dominican--id_5661--euouae.gabc    nobis:
+an--accessistis--dominican--id_5048--euouae.gabc    aspersiónem
+an--ad_te_domine_levavi--dominican--id_7084--euouae.gabc    meam:
+an--adaperiat_dominus_cor_vestrum--dominican--id_6360--euouae.gabc    sua,
+an--adhuc_multa--dominican--id_6447--euouae.gabc    veritátis,
+an--aliis_civitatibus--solesmes--euouae.gabc    Dei,
+an--amen_dico_qui_non--dominican--id_6392--euouae.gabc    vobis:
+an--amen_dico_quia--dominican--id_6505--euouae.gabc    vobis,
+an--angeli_archangeli--dominican--id_6082--euouae.gabc    Dominatiónes,
+an--anxiatus_est_in_me--dominican--id_5814--euouae.gabc    meus:
+an--appenderunt--dominican--id_7214--euouae.gabc    meam
+an--appropinquabat_autem--dominican--id_5826--euouae.gabc    sacerdótum
+an--ascendente_jesu--dominican--id_6374.gabc    eum
+an--ascendit_christus--dominican--id_6228.gabc    Matri
+an--ascendit_deus--dominican--id_5815--euouae.gabc    iubilatióne,
+an--ascendo--dominican--id_5862--euouae.gabc    vestrum:
+an--assumpsit_jesus--dominican--id_5341--euouae.gabc    suos,
+an--audistis--dominican--id_6373--euouae.gabc    antíquis:
+an--audistis_quia_dixi--solesmes-op--euouae.gabc    vobis:; vado,
+an--beata_agnes--dominican--id_6305--euouae.gabc    colénde,
+an--beata_mater_i--dominican--id_4845--euouae.gabc    Virgo,
+an--beatam_me_dicent--dominican--id_6745--euouae.gabc    generatiónes:
+an--beatus_antoninus--dominican--id_5785--euouae.gabc    raptus,
+an--beatus_laurentius_orabat--dominican--id_6567--euouae.gabc    dicens:
+an--beneplacitum--dominican--id_7110--euouae.gabc    suo:
+an--bonum_est_tibi--solesmes-op--euouae.gabc    vitam
+an--caro_mea_vere--solesmes-op--euouae.gabc    cibus
+an--christus_passus--solesmes-op--euouae.gabc    exémplum,
+an--cognovit_ergo_pater--dominican--id_6396--euouae.gabc    pater,
+an--comperta_autem--dominican--id_6351--euouae.gabc    fama,; fecit:
+an--confundantur_qui_me--dominican--id_5619--euouae.gabc    persequúntur,
+an--considerabam--dominican--id_7185--euouae.gabc    vidébam,
+an--consilium_fecerunt--solesmes-op.gabc    dicéntes:
+an--continuo_iesus--solesmes-op--euouae.gabc    dixit:
+an--convocatis--dominican--id_7097--euouae.gabc    Dei,
+an--crastina_delebitur--dominican--id_5960--euouae.gabc    terræ:
+an--crucem_tuam--dominican--5371.gabc    Crucem
+an--cum_esset_sero--dominican--id_5636--euouae.gabc    sabbatórum,
+an--cum_facis--dominican--id_5520--euouae.gabc    tua
+an--cum_ingrederetur--dominican--id_4871--euouae.gabc    longe,
+an--cum_jucunditate--dominican--10011--euouae.gabc    celebrémus,
+an--cum_ortus_fuerit--dominican--id_6896--euouae.gabc    Patre,
+an--cum_pervenisset--dominican--id_4776--euouae.gabc    erat,
+an--custodi_me--dominican--id_4731--euouae.gabc    mihi:
+an--de_sub_cujus_pede--dominican--id_5943--euouae.gabc    emánat:
+an--de_torrente--solesmes-op--euouae.gabc    bibet,
+an--descendit_iesus_ii--dominican--id_4798--euouae.gabc    eis,
+an--desiderio--dominican--id_7006--euouae.gabc    Pascha
+an--deus_deus_meus--dominican--id_6257--euouae.gabc    meus,
+an--deus_meus_es_tu--dominican--id_5484--euouae.gabc    tibi:
+an--dicite_invitatis--dominican--id_5234--euouae.gabc    invitátis:
+an--diffusa_est_gratia--dominican--16726.gabc    tuis
+an--dixerunt_impii--dominican--id_6569--euouae.gabc    iustum,
+an--dixit_autem_dominus--dominican--id_5266--euouae.gabc    servo:; dicens:
+an--dixit_dominus_mulieri--euouae.gabc    Chananǽæ:; tua:
+an--dixit_iesus_discipulis_suis_afferte--solesmes--op--euouae.gabc    suis:
+an--dixit_paterfamilias--dominican--id_4701--euouae.gabc    suis:; dixérunt:; meam,
+an--dixit_quidam--solesmes-op--euouae.gabc    ait:; dixit:
+an--domine_rex_omipotens_--solesmes-op.gabc    tuum
+an--dominus_auxiliator--dominican--id_5327--euouae.gabc    meus:
+an--dominus_plebem--dominican--id_6222--euouae.gabc    suam,
+an--dominus_possedit_me_in_initio--dominican--id_7065--euouae.gabc    suárum,
+an--ecce_ascendimus_jerosolymam_et_consummabuntur--dominican--id_4720--euouae.gabc    eum,
+an--ecce_dominus--dominican.gabc    eo,
+an--ecce_ego_mitto--dominican--id_6752--euouae.gabc    meum,
+an--ecce_princeps--dominican--id_5298--euouae.gabc    terræ:
+an--ecce_rex_dominus--dominican--id_5932--euouae.gabc    terræ,
+an--ecce_veniet_propheta--dominican--9979--euouae.gabc    magnus,
+an--ecce_video_caelos--dominican--id_5198--euouae.gabc    apértos,
+an--ego_enim_jam_delibor--dominican--id_5383--euouae.gabc    certávi,
+an--ego_si_exaltatus--solesmes-op--euouae.gabc    terra,
+an--ego_sum_panis-manducaverit-alleluia--dominican--id_7114--euouae.gabc    pane,
+an--ego_sum_pastor_ovium--dominican--id_7215--euouae.gabc    bonus:
+an--egredietur_dominus--dominican--id_5020--euouae.gabc    suo:
+an--elevare--dominican--id_5110--euouae.gabc    eleváre,
+an--emitte_agnum--dominican--id_5213--euouae.gabc    terræ,
+an--erexit_nobis--dominican--id_5597--euouae.gabc    salútis
+an--et_audientes--dominican--id_6494--euouae.gabc    suam,
+an--et_dicebant--dominican--id_5819--euouae.gabc    virtútes?
+an--et_ecce_terrae_motus--dominican--id_7237--euouae.gabc    magnus:
+an--et_valde_mane--dominican--id_5161--euouae.gabc    sabbatórum,; monuméntum,
+an--ex_aegypto--dominican--id_7182--euouae.gabc    meum:
+an--ex_quo_facta--dominican--id_6303--euouae.gabc    tuæ
+an--exaltare--dominican--9963.gabc    terram:
+an--exibant_daemonia--dominican--id_5002--euouae.gabc    multis
+an--exortum_est--dominican--id_5290--euouae.gabc    corde:[/]
+an--exspectabo--dominican--id_6397--euouae.gabc    meum,
+an--extollens_quaedam--dominican--id_7017--euouae.gabc    portávit,; Dei,
+an--exultavit_in_domino--dominican--id_6967--euouae.gabc    meo,
+an--fac_domine_ut_sim--dominican--id_5569--euouae.gabc    templum,
+an--facta_est_cum_angelo--dominican--id_6383--euouae.gabc    Deo,
+an--fecit_nos--dominican--10003--euouae.gabc    regnum,; mortuórum,
+an--fontes_et_omnia--dominican--id_7004--euouae.gabc    aquis,
+an--gaudeamus--dominican--id_6855--euouae.gabc    fidéles,
+an--gaudent_in_caelis--dominican--id_5590.gabc    fudérunt,
+an--generatio_haec--dominican--id_4857--euouae.gabc    ei
+an--gratia_dei--dominican--id_5462--euouae.gabc    fuit:
+an--habet_in_vestimento--dominican--id_6255--euouae.gabc    scriptum:
+an--haec_est_dies--dominican--id_5180--euouae.gabc    respéxit,; permánsit,
+an--haec_locutus_sum--dominican--id_7221--euouae.gabc    vobis:; eórum,
+an--hic_est_meus--dominican--id_6203--euouae.gabc    manére,
+an--hodie_beata_virgo--dominican--id_5416--euouae.gabc    María; Sancto; suas,
+an--homo_descendebat--dominican--id_7220--euouae.gabc    eum,
+an--homo_erat_in_ierusalem--solesmes-op--euouae.gabc    timorátus,
+an--in_die_magno--dominican--id_6347--euouae.gabc    festivitátis
+an--in_humilitate--dominican--id_6459--euouae.gabc    magnus,
+an--induit_me_dominus--solesmes.gabc    salútis,
+an--ingressus_paulus--dominican--id_4951--euouae.gabc    synagógas,
+an--innuebant--dominican--id_4769--euouae.gabc    eum:
+an--intuemini--dominican--id_7111.gabc    iste,[/]
+an--ioannes_autem--dominican--id_6743--euouae.gabc    Christi,
+an--ioannes_est_nomen_eius--dominican--id_6287--euouae.gabc    bibet:
+an--ipse_jesus--dominican--id_5732--euouae.gabc    trigínta,
+an--ite_et_vos--dominican--id_5175--euouae.gabc    meam,
+an--ite_nuntiate--solesmes-op.gabc    alleluia,; alleluia,
+an--iuste_et_pie--dominican--id_5355.gabc    vivámus,[/]
+an--judicasti--dominican--id_6878--euouae.gabc    meæ,
+an--laudem_dicite--dominican--11321.gabc    e-jus:
+an--libera_me--dominican--id_5986--euouae.gabc    meus:
+an--magister_quod_est--dominican--id_5151--euouae.gabc    tuum
+an--manum_suam--dominican--id_7283.gabc    eius:
+an--maria_stabat--dominican--id_6010--euouae.gabc    plorans:
+an--mirabantur_omnes--solesmes--euouae.gabc    dicéntes:
+an--miserunt_iudaei--solesmes--euouae.gabc    Ioánnem,; negávit;
+an--mittite_in_dexteram--dominican--id_5354--euouae.gabc    rete,
+an--montes_et_colles--dominican--id_6084--euouae.gabc    laudem,
+an--multa_bona_opera--dominican--id_5085--euouae.gabc    vobis:
+an--multi_venient--solesmes-op.gabc    occidénte,
+an--nativitas_est_hodie--dominican--id_6184--euouae.gabc    Virgo
+an--ne_reminiscaris--dominican--id_6939--euouae.gabc    mea,
+an--nesciens--dominican--id_6933--euouae.gabc    virum,
+an--non_enim_misit_deus--dominican--id_5129--euouae.gabc    mundum,
+an--non_est_ei_specie--dominican--id_5231--euouae.gabc    decor,
+an--non_haberes--dominican--id_6925--euouae.gabc    potestátem,
+an--nonne_decem--dominican--id_6328--euouae.gabc    Deo,; tua
+an--nubes_lucida--solesmes--euouae.gabc    eos;
+an--numquid_redditur--dominican--id_5308.gabc    malum,
+an--o_admirabile--dominican--id_6672.gabc    humáni,[/]
+an--o_magnum_pietatis--dominican--id_5658--euouae.gabc    opus!
+an--o_mors--dominican--id_6626--euouae.gabc    tua:
+an--o_mundi_lampas--dominican--id_4887--euouae.gabc    nuntiándo,; Magdaléna,
+an--o_quam_gloriosum--dominican--id_6206--euouae.gabc    regnum,
+an--optimam_partem--solesmes-op.gabc    María,
+an--oratione_et_devotione--dominican--id_5573--euouae.gabc    devotióne
+an--parvulus_filius--dominican--id_5878--euouae.gabc    nobis:
+an--pastor_bonus--dominican--id_5265--euouae.gabc    ponit
+an--pater_manifestavi--dominican--7855--euouae.gabc    tuum
+an--per_viscera_deus--dominican--id_7045--euouae.gabc    Deus,
+an--per_viscera_oriens--dominican--id_6208--euouae.gabc    nostri,
+an--petite_et_dabitur--dominican--id_5988--euouae.gabc    vobis;
+an--petre_amas_me--dominican--id_6523--euouae.gabc    meas.
+an--petrus_et_ioannes--dominican--id_6909--euouae.gabc    templum
+an--popule_meus--dominican--id_5035.gabc    tibi,
+an--post_dies_octo--dominican--id_7210--euouae.gabc    eis:
+an--post_triduum--dominican--id_4852--euouae.gabc    illos
+an--praeclara--dominican--id_6164--euouae.gabc    auróra,
+an--praecursor--dominican--id_7229--euouae.gabc    aquas,
+an--praevaluit_david--dominican--id_5060--euouae.gabc    Philisthǽum
+an--proprio_filio_suo--dominican--id_5481--euouae.gabc    Deus:
+an--propter_sion--dominican--id_6013--euouae.gabc    tacébo,
+an--prudentes_virgines--dominican--id_5340--euouae.gabc    vestras:
+an--quaerite_dominum--dominican--id_6703--euouae.gabc    potest:
+an--quanto_eis_praecipiebat--solesmes-op.gabc    præcipiébat,; prædicábant;
+an--quem_dicunt--dominican--id_4976--euouae.gabc    dixit:; Petrus,
+an--qui_maior--dominican--id_5521--euouae.gabc    vestrum
+an--quid_faciam--dominican--id_6044--euouae.gabc    villicatióne,
+an--redemisti_nos--dominican--id_7140--euouae.gabc    tuo,
+an--respexit_dominus_i--dominican--id_6963.gabc    meam,
+an--respexit_dominus_ii--dominican--id_5187--euouae.gabc    sui,; dicent
+an--rorate_caeli_desuper--dominican--id_6823--euouae.gabc    iustum:
+an--rubum_quem_viderat--dominican--id_6282--euouae.gabc    incombústum,[/]
+an--salus_nostra_--solesmes-op--euouae.gabc    tua,
+an--salve_crux--dominican--id_6746--euouae.gabc    eius,
+an--sancti_spiritus--dominican--id_6723--euouae.gabc    iustórum,
+an--sanctificavit--dominican--id_5790--euouae.gabc    eius,
+an--sapientia_excidit--dominican--id_5692--euouae.gabc    domum,
+an--saule_frater--dominican--id_6797--euouae.gabc    tibi
+an--saulus_et_paulus--dominican--id_6692--euouae.gabc    convalescébat,
+an--scriptum_est_enim_percutiam--solesmes-op--euouae.gabc    pastórem,; gregis;
+an--sedere_autem_mecum--dominican--id_5907--euouae.gabc    vobis,
+an--serve_bone_et_fidelis--solesmes-op--euouae.gabc    fidélis,
+an--serve_nequam--dominican--id_5557--euouae.gabc    tibi,; tui,
+an--si_diligeretis_me--dominican--id_5276--euouae.gabc    Patrem:
+an--si_quis_mihi--dominican--id_5116--euouae.gabc    meus,
+an--si_quis_sitit--dominican--id_6682--euouae.gabc    bibat:
+an--sic_deus_dilexit--dominican--id_5074--euouae.gabc    mundum,
+an--sicut_fuit_jonas--dominican--id_6625--euouae.gabc    ceti
+an--simile_est_regnum_caelorum_grano--dominican--id_5698--euouae.gabc    sinápis:
+an--simile_est_sagenae--solesmes-op--euouae.gabc    cælórum; mare; educéntes
+an--speciosa_facta_es_i--dominican--id_6916--euouae.gabc    suávis
+an--spiritus_hymnum--dominican--id_5740--euouae.gabc    iustórum,; nostro,
+an--stans_a_longe--dominican--id_5832--euouae.gabc    publicánus,
+an--stans_autem_iesus--dominican--id_6715--euouae.gabc    vidit,
+an--sub_tuum--dominican.gabc    deprecatiónes
+an--surrexerunt_omnes--solesmes--euouae.gabc    ædificáta,
+an--te_gloriosus--dominican--id_7012--euouae.gabc    chorus,
+an--thesaurizate_vobis--dominican--id_6460--euouae.gabc    cælo:
+an--tibi_soli--dominican--id_5730--euouae.gabc    peccávi,
+an--trahe_me_oleum--dominican--id_5726--euouae.gabc    tuórum:
+an--trahe_nos_virgo--dominican--id_6923--euouae.gabc    immaculáta:
+an--tu_es_pastor--dominican--id_4730--euouae.gabc    Apostolórum:
+an--tu_es_petrus--dominican--id_5534--euouae.gabc    petram
+an--tu_es_qui_venturus_es--dominican--id_5434--euouae.gabc    exspectámus,
+an--tulerunt_dominum--dominican--id_5769--euouae.gabc    allelúia:
+an--tulit_ergo--dominican--id_6113--euouae.gabc    iacébat,
+an--tunc_assumpsit--dominican--id_6099--euouae.gabc    civitátem,; ei:
+an--urbs_fortitudinis_nostrae_sion--dominican--id_6368--euouae.gabc    murus
+an--ut_autem_saturati--solesmes-op.gabc    suis:
+an--ut_cognoscamus--dominican--id_5772--euouae.gabc    tuam,
+an--veni_domine--dominican--id_7063--euouae.gabc    tardáre;
+an--veni_electa_mea--dominican--18467.gabc    mea,
+an--veni_visitare_nos--dominican--id_5905--euouae.gabc    pace,
+an--veniet_dominus_et_non--dominican--id_6610.gabc    tardábit,; tenebrárum,
+an--vespere_autem--dominican--id_7174.gabc    María,
+an--veterem--dominican--id_5693--euouae.gabc    erat,
+an--vide_afflictionem--dominican--id_6845.gabc    meam:
+an--vidi_supra_montem--dominican--id_6875--alleluia--euouae.gabc    stantem,
+an--vinctos--dominican--id_5558--euouae.gabc    inimicórum,; iniquitátis,
+an--virgam_virtutis__in_splendoribus--solesmes--euouae.gabc    tuæ
+an--virgo_maria_non_est_tibi--dominican--humbert_1925.gabc    mundo
+an--vocabis--dominican--id_6755--euouae.gabc    suum
+an--vos_qui_secuti--dominican--id_7053--euouae.gabc    sedes,
+an--vox_in_rama--dominican--id_7008--euouae.gabc    ululátus:
+drafts/an--adhuc_loquente_petro_cecidit_spiritus--dominican--humbert_1789--DRAFT.gabc    Sanctus; verbum,; linguis; baptizári
+drafts/an--aperuit_augustinus_codicem_apostolicum_et--dominican--humbert_1958--DRAFT.gabc    Christum,
+drafts/an--beatissimae_virginis_mariae_nativitatem_devotissime--dominican--humbert_1996--DRAFT.gabc    celebrémus,
+drafts/an--beatus_laurentius_dixit_mea_nox--dominican--humbert_1904--DRAFT.gabc    dixit,
+drafts/an--caritas_pater_est_gratia_christus--dominican--humbert_1116--DRAFT.gabc    Christus,
+drafts/an--cum_autem_descendisset_iesus_de--dominican--humbert_494--DRAFT.gabc    monte,; dicens:
+drafts/an--dabo_sanctis_meis_locum_nominatum--dominican--humbert_2298--DRAFT.gabc    mei,
+drafts/an--dignare_me_laudare_te_virgo--dominican--humbert_2409--DRAFT.gabc    sacráta,
+drafts/an--diviserunt_sibi_vestimenta_mea_et--dominican--humbert_845--DRAFT.gabc    mea,
+drafts/an--ecce_merces_sanctorum_copiosa_est--dominican--humbert_2306--DRAFT.gabc    Deum,
+drafts/an--ego_enim_ex_deo_processi--dominican--humbert_616--DRAFT.gabc    veni,; veni,
+drafts/an--ego_veritatem_dico_vobis_expedit--dominican--humbert_1004--DRAFT.gabc    vobis:
+drafts/an--elevata_est_magnificentia_tua_super--dominican--humbert_1022--DRAFT.gabc    tua
+drafts/an--erat_quidam_regulus_cuius_filius--dominican--humbert_1270--DRAFT.gabc    Galilǽam,
+drafts/an--hic_haec_accipiet_benedictionem_a--dominican--humbert_2339--DRAFT.gabc    suo,
+drafts/an--homo_quidam_erat_dives_et--dominican--humbert_1230--DRAFT.gabc    plenus; dabat,
+drafts/an--in_omnem_terram_exivit_sonus--dominican--humbert_2222--DRAFT.gabc    eórum
+drafts/an--inclina_domine_aurem_tuam_mihi--dominican--humbert_338--DRAFT.gabc    mihi,
+drafts/an--liberavit_dominus_pauperem_a_potente--dominican--humbert_816--DRAFT.gabc    poténte,
+drafts/an--maria_virgo_semper_laetare--dominican--humbert_2017--DRAFT.gabc    conditórem,
+drafts/an--mihi_vivere_christus_est_et--dominican--humbert_1803--DRAFT.gabc    lucrum,
+drafts/an--misit_dominus_manum_suam_et--dominican--humbert_1739--DRAFT.gabc    suam
+drafts/an--ne_magnitudo_revelationum_extollat_me--dominican--humbert_1815--DRAFT.gabc    colaphízet,
+drafts/an--nec_satiabatur_illis_diebus--dominican--humbert_1966--DRAFT.gabc    divíni
+drafts/an--o_beatum_pontificem_qui_totis--dominican--humbert_2141--DRAFT.gabc    regem
+drafts/an--omnis_terra_adoret_te_et--dominican--humbert_282--DRAFT.gabc    tibi,
+drafts/an--post_partum_virgo_inviolata_permansisti--dominican--humbert_1549--DRAFT.gabc    permansísti,
+drafts/an--posuit_os_meum_dominus_quasi--dominican--humbert_1745--DRAFT.gabc    acútum,
+drafts/an--potestatem_habeo_ponendi_animam_meam--dominican--humbert_794--DRAFT.gabc    meam
+drafts/an--rabbi_quid_peccavit_homo_iste--dominican--humbert_716--DRAFT.gabc    dixit,
+drafts/an--regnavit_dominus_praecinctus_fortitudine_cum--dominican--humbert_349--DRAFT.gabc    virtútis,
+drafts/an--rex_autem_david_cooperto_capite--dominican--humbert_1164--DRAFT.gabc    dicens,
+drafts/an--salva_nos_christe_salvator_per--dominican--humbert_2027--DRAFT.gabc    crucis,
+drafts/an--si_quis_sitit_veniat_et--dominican--humbert_756--DRAFT.gabc    bibat,
+drafts/an--si_vos_manseritis_in_sermone--dominican--humbert_615--DRAFT.gabc    veritátem,
+drafts/an--sicut_pluvia_in_vellus_descendisti--dominican--humbert_265--DRAFT.gabc    scriptúræ,; humánum,
+drafts/an--supra_pectus_domini_iesu_recumbens--dominican--humbert_1410--DRAFT.gabc    recúmbens
+drafts/an--suscepit_deus_israel_puerum_suum--dominican--humbert_477--DRAFT.gabc    suum; eius
+drafts/an--vade_anania_et_quaere_saulum--dominican--humbert_1531--DRAFT.gabc    orat,; mihi,
+drafts/an--vitam_petiit_a_te_et--dominican--humbert_2338--DRAFT.gabc    eum,
+
+Full bars, in chants of the Sheet from row 5000 on that were missed on 29 December: 48 places in 41 files
+an--absterget_deus--dominican--id_7072--euouae.gabc    dolor:
+an--accessistis--dominican--id_5048--euouae.gabc    vivéntis,; Iesum,
+an--accinxit_fortitudine--dominican--18468.gabc    suum:
+an--beata_mater_i--dominican--id_4845--euouae.gabc    mundi,
+an--cum_pervenisset--dominican--id_4776--euouae.gabc    dixit:; præparáta!
+an--doctus_doctrice--dominican--id_6954--euouae.gabc    perfectiónis:
+an--dominus_erexit--dominican--id_6849--euouae.gabc    sui:
+an--dominus_plebem--dominican--id_6222--euouae.gabc    Indiárum,
+an--et_audientes--dominican--id_6494--euouae.gabc    eis:
+an--et_ecce_vox--dominican--id_6663--euouae.gabc    dicens:
+an--et_posuerunt--dominican--6078--euouae.gabc    erit?; Sancto:
+an--exi_cito--dominican--id_7102--euouae.gabc    civitátis:; intráre,
+an--factum_est_silentium--dominican--id_4931--euouae.gabc    bellum:
+an--fulgebunt_justi--dominican--id_5029--euouae.gabc    discúrrent:
+an--hodie_gloriosa--dominican--id_6489--euouae.gabc    exsúltant.
+an--in_civitate--dominican--id_5321--euouae.gabc    Sanctórum:
+an--in_regeneratione--dominican--id_6608.gabc    suæ,
+an--in_tua_patientia--dominican--id_6209--euouae.gabc    Christi:
+an--ista_est_virgo--dominican--id_6853--euouae.gabc    invénit,
+an--isti_sunt--dominican--id_4732--euouae.gabc    contempsérunt:
+an--isti_sunt_qui_contempserunt--dominican--id_5164.gabc    mundi,
+an--laetare_virgo--dominican--id_5999--euouae.gabc    allelúia:
+an--laudans_laudare--dominican--id_6491--euouae.gabc    Salvatóris:
+an--magnus_praeco--dominican--id_6769--euouae.gabc    multos:
+an--nativitas_est_hodie--dominican--id_6184--euouae.gabc    mundo:; noster:; benedictiónem,
+an--o_crux_splendidior--dominican--id_6513--euouae.gabc    univérsis,; mundi:
+an--o_quam_gloriosum--dominican--id_6206--euouae.gabc    Sancti!
+an--o_quam_metuendus--dominican--id_6157--euouae.gabc    iste!
+an--quae_est_ista--dominican--id_7058--euouae.gabc    consúrgens,
+an--respexit_dominus_ii--dominican--id_5187--euouae.gabc    bonis:
+an--salvator_mundi--dominican--id_6707--euouae.gabc    nobis:
+an--sancti_tui--dominican--id_5805--euouae.gabc    allelúia:
+an--sanctificavit--dominican--id_5790--euouae.gabc    suum:
+an--sanctus_franciscus--dominican--id_6272--euouae.gabc    instrúctus,
+an--stephanus_vidit_caelos--dominican--id_7027--euouae.gabc    introívit:
+an--tuam_crucem--dominican--6093.gabc    passiónem:
+an--tulerunt_dominum--dominican--id_5769--euouae.gabc    eum:
+an--virgo_gloriosa--dominican--id_5737.gabc    suo:
+drafts/an--accinxit_fortitudine_lumbos_suos_et--dominican--humbert_2385--DRAFT.gabc    suum;
+drafts/an--cum_autem_descendisset_iesus_de--dominican--humbert_494--DRAFT.gabc    mundáre.
+drafts/an--dum_aurora_finem_daret_caecilia--dominican--humbert_2193--DRAFT.gabc    dicens:
+
+Final bars, in the same missed chants: 168 places in 150 files
+an--absterget_deus--dominican--id_7072--euouae.gabc    transiérunt.; allelúia.
+an--accessistis--dominican--id_5048--euouae.gabc    Abel.
+an--accinxit_fortitudine--dominican--18468.gabc    e-jus.
+an--adhaesit_anima--dominican--9987--euouae.gabc    meus.
+an--adhaesit_caro--dominican--9989--euouae.gabc    meus.
+an--adhaesit_caro--dominican--id_5428--euouae.gabc    meus.
+an--albertus_dei_praeco--dominican--id_5979--euouae.gabc    firmávit.
+an--ambulabunt_mecum--dominican--id_5482.gabc    vitæ.
+an--angeli_archangeli--dominican--id_6082--euouae.gabc    allelúia.
+an--angeli_domini--dominican--id_5169--euouae.gabc    ætérnum.; allelúia.
+an--angelis_suis--dominican--id_6498.gabc    tuis.
+an--arguebat_herodem--dominican--id_6787--euouae.gabc    uxórem.
+an--assumpta_est--dominican--id_5339--euouae.gabc    allelúia.
+an--beata_mater_i--dominican--id_4845--euouae.gabc    solemnitátem.
+an--beatam_me_dicent--dominican--id_6745--euouae.gabc    allelúia.
+an--beati_estis--dominican--id_4907--euouae.gabc    nostrum.
+an--bene_fundata--dominican--id_5582--euouae.gabc    petram.; allelúia.
+an--benedicite_dominum--dominican--id_7059--euouae.gabc    illi.
+an--benedicta_es_tu_ii--dominican--9992--euouae.gabc    terram.
+an--benedictus_deus--dominican--id_6811--euouae.gabc    eum.
+an--cantabant_sancti--dominican--id_6876--euouae.gabc    eórum.
+an--celsi_meriti--dominican--id_5923--euouae.gabc    cælis.
+an--christus_jesus--dominican--id_4968--euouae.gabc    allelúia.
+an--comperta_autem--dominican--id_6351--euouae.gabc    ordinávit.
+an--corpora_sanctorum--dominican--id_5030--euouae.gabc    ætérnum.
+an--crux_benedicta--dominican--id_5629--euouae.gabc    lavit.
+an--date_ei--dominican--id_6900--euouae.gabc    eius.
+an--deus_scientiarum--dominican--id_5765--euouae.gabc    doctórem.
+an--doce_me--dominican--id_5100--euouae.gabc    cognóscar.
+an--doctus_doctrice--dominican--id_6954--euouae.gabc    sermónis.
+an--domine_mi_rex--dominican--id_5776--euouae.gabc    Baptístæ.
+an--domine_si_adhuc--dominican--id_6265--euouae.gabc    tua.
+an--dominus_erexit--dominican--id_6849--euouae.gabc    nostris.
+an--dominus_plebem--dominican--id_6222--euouae.gabc    eius.
+an--domum_tuam--dominican--id_6563.gabc    diérum.; Allelúia.
+an--domum_tuam_qua_in_terris--dominican--id_5135--euouae.gabc    multitúdo.
+an--dum_esset_rex--dominican--10001--euouae.gabc    suavitátis.
+an--dum_praeliaretur--dominican--id_7133--euouae.gabc    allelúia.
+an--ecce_crucem--dominican--id_5600--euouae.gabc    allelúia.
+an--ecce_video_caelos--dominican--id_5198--euouae.gabc    Dei.
+an--et_audientes--dominican--id_6494--euouae.gabc    allelúia.
+an--et_ecce_vox--dominican--id_6663--euouae.gabc    allelúia.
+an--et_omnes_angeli--dominican--id_7046--euouae.gabc    Deum.
+an--et_posuerunt--dominican--6078--euouae.gabc    suæ.
+an--exaltata_est--dominican--id_5963.gabc    allelúia.
+an--exaltate_dominum--dominican--id_4834--euouae.gabc    eius.
+an--exi_cito--dominican--id_7102--euouae.gabc    allelúia.
+an--exultavit_in_domino--dominican--id_6967--euouae.gabc    tuo.
+an--factum_est_silentium--dominican--id_4931--euouae.gabc    lelúia.
+an--factus_ergo_presbyter--dominican--id_5666--euouae.gabc    constitútam.
+an--fulgebunt_justi--dominican--id_5029--euouae.gabc    ætérnum.
+an--gloriosi_principes--dominican--id_6756--euouae.gabc    separáti.
+an--haec_est_domus--dominican--id_4765--euouae.gabc    petram.; allelúia.
+an--hi_sunt_qui_venerunt_i--dominican--id_5243--euouae.gabc    Agni.
+an--hi_sunt_qui_venerunt_ii--dominican--id_5748.gabc    Agni.; allelúia.
+an--hodie_egressa_est--dominican--id_5350--euouae.gabc    allelúia.
+an--hodie_gloriosa--dominican--id_6489--euouae.gabc    Allelúia.
+an--hodie_maria--dominican--euouae.gabc    ætérnum.
+an--hortus_conclusus--dominican--15292.gabc    veni.
+an--hymnus_omnibus--dominican--id_5238--euouae.gabc    eius.
+an--immittet_angelus--dominican--id_6087.gabc    eos.
+an--in_civitate--dominican--id_5321--euouae.gabc    allelúia.
+an--in_laetitia--dominican--id_6250--euouae.gabc    eius.
+an--in_odorem--dominican--id_5018--euouae.gabc    nimis.
+an--in_patientia_vestra--dominican--id_6225--euouae.gabc    vestras.
+an--in_velamento_clamabunt--dominican--id_5650--euouae.gabc    allelúia.
+an--ingresso_zacharia--dominican--id_6210--euouae.gabc    incénsi.; allelúia.
+an--innuebant--dominican--id_4769--euouae.gabc    eius.
+an--inter_natos--dominican--id_5961--euouae.gabc    Baptísta.
+an--ioannes_est_nomen_eius--dominican--id_6287--euouae.gabc    gaudébunt.
+an--ista_est_columba--dominican--id_4713--euouae.gabc    mea.
+an--ista_est_virgo--dominican--id_6853--euouae.gabc    allelúia.
+an--isti_sunt--dominican--id_4732--euouae.gabc    separáti.
+an--isti_sunt_duae_olivae--dominican--id_6320--euouae.gabc    allelúia.
+an--isti_sunt_qui_contempserunt--dominican--id_5164.gabc    regna.
+an--ite_et_vos--dominican--id_5175--euouae.gabc    vobis.
+an--joannes_vocabitur--dominican--id_4835--euouae.gabc    gaudébunt.
+an--laetabitur_ii--dominican--id_5263.gabc    corde.; allelúia.
+an--lapidaverunt_stephanum--dominican--id_7020--euouae.gabc    peccátum.
+an--lapides_pretiosi--dominican--id_4743--euouae.gabc    ædificabúntur.; allelúia.
+an--laudans_laudare--dominican--id_6491--euouae.gabc    Conditóris.
+an--laurentius_ingressus--dominican--id_4882.gabc    Christi.
+an--liber_carnis_vinculo--dominican.gabc    sitívit.
+an--manum_suam--dominican--id_7283.gabc    allelúia.
+an--martinus_abrahae_sinu--dominican--id_6962--euouae.gabc    honorátur.
+an--martyres_domini--dominican--id_6731--euouae.gabc    ætérnum.
+an--martyrum_chorus--dominican--id_6553--euouae.gabc    excélsis.
+an--migrans_pater_filiis--dominican.gabc    testaméntum.
+an--mirabilis--dominican--id_5734--euouae.gabc    virtúte.
+an--misit_dominus--dominican--id_6770--euouae.gabc    æstuátus.
+an--misso_herodes--dominican--id_5108--euouae.gabc    monuménto.
+an--nativitas_est_hodie--dominican--id_6184--euouae.gabc    sempitérnam.
+an--ne_timeas--dominican--9994--euouae.gabc    allelúia.
+an--nigra_sum--dominican--id_4788--euouae.gabc    suum.
+an--nos_autem_gloriari--dominican--id_7037--euouae.gabc    Christi.
+an--o_beatum_virum--dominican--id_5576--euouae.gabc    ætérnum.
+an--o_crux_admirabilis--dominican--id_6754--euouae.gabc    sanitátis.; allelúia.
+an--o_crux_splendidior--dominican--id_6513--euouae.gabc    congregátam.; allelúia.
+an--o_magnum_pietatis--dominican--id_5658--euouae.gabc    fuit.
+an--o_mundi_lampas--dominican--id_4887--euouae.gabc    elégit.
+an--o_quam_metuendus--dominican--id_6157--euouae.gabc    cæli.; allelúia.
+an--o_virum_ineffabilem--dominican--id_4712.gabc    recusávit!
+an--oculis_ac_manibus--dominican--id_6509--euouae.gabc    allelúia.
+an--omnes_sunt--dominican--id_5148--euouae.gabc    salútis.
+an--oppressit_me_dolor--dominican--id_4993--euouae.gabc    caligavérunt.
+an--oratione_et_devotione--dominican--id_5573--euouae.gabc    comparátur.
+an--paradisi_portae--dominican--15291.gabc    triúmphas.
+an--pauper_in_peculio--dominican--euouae.gabc    jura.
+an--petrus_et_ioannes--dominican--id_6909--euouae.gabc    nonam.
+an--post_mortem--dominican--id_6372--euouae.gabc    indóctos.
+an--praedicavit--dominican--id_6681--euouae.gabc    eórum.
+an--pro_denario--dominican--id_6979--euouae.gabc    conduxísti.
+an--prudentes_virgines--dominican--id_5340--euouae.gabc    ei.; allelúia.
+an--pulchra_es--dominican--id_7052--euouae.gabc    ordináta.
+an--quae_est_ista--dominican--id_7058--euouae.gabc    ordináta?
+an--quasi_tuba--dominican--id_5997--euouae.gabc    Deus.
+an--recordare--dominican--id_6819.gabc    bona.; Allelúia.
+an--redemisti_nos--dominican--id_7140--euouae.gabc    regnum.
+an--requiem--dominican--id_6097--euouae.gabc    eis.
+an--respexit_dominus_ii--dominican--id_5187--euouae.gabc    generatiónes.
+an--salvator_mundi--dominican--id_6707--euouae.gabc    mereámur.
+an--salve_crux--dominican--id_6746--euouae.gabc    Christus.
+an--sancti_spiritus--dominican--id_6723--euouae.gabc    ætérnum.
+an--sancti_tui--dominican--id_5805--euouae.gabc    allelúia.
+an--sanctificavit--dominican--id_5790--euouae.gabc    allelúia.
+an--sanctus_franciscus--dominican--id_6272--euouae.gabc    ductus.
+an--scala_caelo--dominican--id_6273--euouae.gabc    ferebátur.; Allelúia.
+an--sicut_sol--dominican--15290.gabc    suæ.; alleluia.
+an--simile_est_decem--dominican--id_7199--euouae.gabc    sponsæ.; allelúia.
+an--sitivit_in_te_anima--dominican--id_6652--euouae.gabc    vitas.
+an--spiritus_hymnum--dominican--id_5740--euouae.gabc    allelúia.
+an--stephanus_vidit_caelos--dominican--id_7027--euouae.gabc    patébant.
+an--sub_throno_dei--dominican--id_5834--euouae.gabc    noster.
+an--super_omnia--dominican.gabc    allelúia.
+an--te_gloriosus--dominican--id_7012--euouae.gabc    Deus.
+an--trahe_me_oleum--dominican--id_5726--euouae.gabc    tuum.
+an--trahe_nos_virgo--dominican--id_6923--euouae.gabc    tuórum.
+an--tu_gloria_jerusalem_i--dominican--id_6281--euouae.gabc    nostri.
+an--tu_puer--dominican--id_5559--euouae.gabc    eius.
+an--tuam_crucem--dominican--6093.gabc    nobis.
+an--tulerunt_dominum--dominican--id_5769--euouae.gabc    allelúia.
+an--tunc_surrexerunt--dominican--id_5201--euouae.gabc    sua.; allelúia.
+an--undecim_discipuli--dominican--id_5504--euouae.gabc    allelúia.
+an--unus_ex_duobus--dominican--id_4752.gabc    allelúia.
+an--veniente_sponso--dominican--id_5594--euouae.gabc    allelúia.
+an--venite_ascendamus--dominican--id_7172--euouae.gabc    meus.
+an--vidi_turbam--dominican--id_6949--euouae.gabc    thronum.
+an--volo_pater--dominican--id_6577--euouae.gabc    meus.
+an--vox_de_caelis_sonuit--solesmes-op.gabc    audíte.
+an--vox_in_rama--dominican--id_7008--euouae.gabc    suos.
+
+an--evigila--dominican--compline.gabc    brought into line with the Antiphonale file (two half bars); an--evigila--dominican--id_5306--euouae: fac-tus

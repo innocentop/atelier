@@ -447,7 +447,7 @@ if __name__=='__main__':
     rep('{\\hymnalsource}{\\jobname.tex}','{\\hymnalsource}{Hymnal-Divine-Office-2027--Chant-Notation.tex}')
     rep('pdftitle={Hymnal for the Divine Office}','pdftitle={Hymnal for the Divine Office: Modern Notation}')
     rep('\\textsc{Dominican Tradition}\n','\\textsc{Dominican Tradition}\\\\ \\vspace{12pt} \\large \\textsc{in Modern Notation}\n')
-    rep('\\vspace*{70pt}','\\vspace*{38pt}')
+    rep('\\vspace*{44pt}','\\vspace*{12pt}')
     t=t.replace('hymns-index','hymns-index-modern').replace('hymns-index-modern.ist','hymns-index.ist')
     rep('\n\\chapter{Proper of Time}','\n\\chapter{Proper of Time}\\makeatletter\\@openrightfalse\\makeatother % later chapters may begin on either side')
     open('mn.tex','w',encoding='utf-8').write(t); print('hymns',n,'blocks',stat,'size',len(t),'page refs left',set(re.findall(r'\\pageref\*?\{([^}]*)\}',t)))

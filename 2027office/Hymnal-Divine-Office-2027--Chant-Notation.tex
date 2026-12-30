@@ -15,7 +15,7 @@
  \fancyhf{}
 \fancyhead[LE,RO]{\thepage}
 \fancyhead[CE]{\leftmark}
-\fancyhead[CO]{\rightmark}
+\fancyhead[CO]{\sbox0{\rightmark}\ifdim\wd0=0pt \leftmark\else\rightmark\fi} % a chapter without sections repeats its own title
  \fancypagestyle{plain}{ %
 \fancyhf{} % remove everything
 \renewcommand{\headrulewidth}{0pt} % remove lines as well
@@ -102,6 +102,14 @@ item_1 "\n    \\par\\nobreak\\subitem "
 \grechangestyle{commentary}{\textnormal\selectfont}
 \gresetcustosalteration{invisible}
 
+%% never a single line of a score alone at the foot or the head of a page
+\grechangecount{clubpenalty}{10000}
+\makeatletter\@clubpenalty=10000 \clubpenalty=10000
+%% as much space before a word that begins with a flat or natural as before any other word
+\grechangedim{interwordspacenotes@alteration}{0.27 cm plus 0.07 cm minus 0.03 cm}{scalable}
+\makeatother
+\grechangecount{widowpenalty}{10000}
+
 %\grechangedim{annotationseparation}{0.1cm}{scalable}
 
 %\GreLoadSpaceConf{smith-four}
@@ -127,20 +135,23 @@ item_1 "\n    \\par\\nobreak\\subitem "
 \makeatother
 
 %% hymn numbers: counted automatically, and printed at the left margin level with the hour heading
-%% (just below the heading when it is too wide to leave room). \greannotation adds the number;
+%% (a heading too wide to leave room is set on two lines, with its parenthesis on the second). \greannotation adds the number;
 %% \hymnnumber goes by hand right after the heading only where a rubric stands between heading and score.
 %% A \label placed after the heading gives the hymn number with \ref*.
 \newcounter{hymn}
 \newdimen\hourheadingwidth
 \newif\ifhymnnumbered
 \newsavebox{\hourheadingbox}
-\newcommand{\hourheading}[1]{\sbox{\hourheadingbox}{\normalfont\large\sc #1}\global\hourheadingwidth=\wd\hourheadingbox\global\hymnnumberedfalse #1}
+\newif\ifhourtwolines
 \makeatletter
+\def\splithour#1 (#2\splithourend{#1\\(#2}
+\newcommand{\hourheading}[1]{\sbox{\hourheadingbox}{\normalfont\large\sc #1}\global\hourheadingwidth=\wd\hourheadingbox\global\hymnnumberedfalse\global\hourtwolinesfalse
+  \ifdim\dimexpr\textwidth-\hourheadingwidth\relax>72pt #1\else\in@{ (}{#1}\ifin@\global\hourtwolinestrue\splithour#1\splithourend\else#1\fi\fi}
 \newcommand{\hymnnumberbox}{\hbox{\refstepcounter{hymn}\normalfont\fontsize{13}{13}\selectfont\textbf{\thehymn}}}
 \newcommand{\hymnnumber}{\par\global\hymnnumberedtrue
-  \ifdim\dimexpr\textwidth-\hourheadingwidth\relax>72pt
+  \ifdim\ifhourtwolines 73pt\else\dimexpr\textwidth-\hourheadingwidth\relax\fi>72pt
     \dimen0=\prevdepth\dimen2=\lastskip\ifdim\dimen0<0pt \dimen4=0pt \else\dimen4=\dimen0 \fi\nobreak\nointerlineskip
-    \vbox to 0pt{\vss\hymnnumberbox\kern\dimexpr\dimen2+\dimen4+4.7pt\relax}\nobreak\prevdepth=\dimen0
+    \vbox to 0pt{\vss\hymnnumberbox\kern\dimexpr\dimen2+\dimen4+4.7pt\ifhourtwolines+14pt\fi\relax}\nobreak\prevdepth=\dimen0
   \else
     \noindent\hymnnumberbox\par\nobreak\vskip-6pt\nobreak
   \fi
@@ -168,7 +179,9 @@ item_1 "\n    \\par\\nobreak\\subitem "
 \renewcommand*{\l@section}{\@dottedtocline{1}{1.5em}{76pt}}
 \makeatother
 \pdfstringdefDisableCommands{\def\tocdate#1{\ifx\relax#1\relax\else#1: \fi}\def\toctime#1{ (#1)}}
-\newcommand{\commonref}[1]{{\small\raggedright\interlinepenalty=10000\hyphenpenalty=10000\exhyphenpenalty=10000\noindent #1\par}\nopagebreak}
+\makeatletter
+\newcommand{\commonref}[1]{{\small\raggedright\def\\{\@centercr*}\interlinepenalty=10000\hyphenpenalty=10000\exhyphenpenalty=10000\noindent #1\par}\nopagebreak}
+\makeatother
 
 %% Melody Catalog and Index of Authors: worked out from this file at every compilation by hymnal-catalog.lua
 \newcommand{\hymnalsource}{\jobname.tex}
@@ -317,13 +330,15 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \section{Epiphany to Baptism of the Lord}
 
+\commonref{\textit{First Vespers of Epiphany:} \mbox{All You Who Long to See the Christ}, \textit{no.~\ref*{hymn:all-you-who-long}.}}
+
 \subsection{Vespers}\greannotation{III}\index[hymns-index]{why wicked herod should you fear@Why, wicked Herod, should you fear}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Why_wicked_Herod_should_you_fear}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Hostis Herodes}, Sedulius, c.~5th c. \mbox{\textsc{Melody 3} (8.8.8.8).}}
 
 \subsection{Compline}{\small\raggedright\noindent\textit{The hymn} \mbox{O Christ, Resplendent as the Day} \textit{(no.~\ref*{hymn:o-christ-resplendent}) is sung, to the melody of} \mbox{To You before the Close of Light} \textit{for Christmas Time (no.~\ref*{hymn:te-lucis-christmas}).}\par}
 
 \subsection{Office of Readings}\greannotation{III}\index[hymns-index]{the magi when they see the child@The Magi, when they see the child}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_Magi_when_they_see_the_child}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Magi videntes}, Prudentius, c.~348–405. \mbox{\textsc{Melody 3} (8.8.8.8).}}
 
-\subsection{Lauds}\greannotation{III}\index[hymns-index]{all you who long to see the christ@All you who long to see the Christ}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--All_you_who_long_to_see_the_Christ}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Quicumque Christum}, Prudentius, c.~348–405. \mbox{\textsc{Melody 3} (8.8.8.8).}}
+\subsection{Lauds}\greannotation{III}\label{hymn:all-you-who-long}\nopagebreak\index[hymns-index]{all you who long to see the christ@All you who long to see the Christ}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--All_you_who_long_to_see_the_Christ}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Quicumque Christum}, Prudentius, c.~348–405. \mbox{\textsc{Melody 3} (8.8.8.8).}}
 
 \subsection{Terce}\greannotation{III}\index[hymns-index]{we keep the order of the day@We keep the order of the day!02@\textit{Christmas Time}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--We_keep_the_order_of_the_day--christmas}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Certum tenentes}, before 6th c. \mbox{\textsc{Melody 3} (8.8.8.8).}}
 
@@ -357,17 +372,17 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \subsection{Lauds (Optional Use on Weekdays)}\greannotation{VIII}\index[hymns-index]{o sun of justice christ our lord@O Sun of Justice, Christ our Lord}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Sun_of_Justice_Christ_our_Lord}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Iam Christe sol}, 6th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
 
-\subsection{Terce (Sundays)}\greannotation{VIII}\index[hymns-index]{with faith in god by which we live@With faith in God by which we live!01@\textit{Sunday}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_faith_in_God_by_which_we_live--sunday}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Dei fide}, 8th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
+\subsection{Terce (Sundays)}\greannotation{VIII}\label{hymn:lent-terce-sundays}\nopagebreak\index[hymns-index]{with faith in god by which we live@With faith in God by which we live!01@\textit{Sunday}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_faith_in_God_by_which_we_live--sunday}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Dei fide}, 8th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
 
-\subsection{Terce (Weekdays)}\greannotation{VIII}\index[hymns-index]{with faith in god by which we live@With faith in God by which we live!02@\textit{Weekdays}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_faith_in_God_by_which_we_live--weekdays}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Dei fide}, 8th c. \mbox{\textsc{Melody 13} (8.8.8.8).}}
+\subsection{Terce (Weekdays)}\greannotation{VIII}\label{hymn:lent-terce-weekdays}\nopagebreak\index[hymns-index]{with faith in god by which we live@With faith in God by which we live!02@\textit{Weekdays}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_faith_in_God_by_which_we_live--weekdays}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Dei fide}, 8th c. \mbox{\textsc{Melody 13} (8.8.8.8).}}
 
-\subsection{Sext (Sundays)}\greannotation{VIII}\index[hymns-index]{may christ as he ascends the cross@May Christ, as he ascends the Cross!01@\textit{Sunday}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--May_Christ_as_he_ascends_the_Cross--sunday}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Qua Christus hora}, 8th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
+\subsection{Sext (Sundays)}\greannotation{VIII}\label{hymn:lent-sext-sundays}\nopagebreak\index[hymns-index]{may christ as he ascends the cross@May Christ, as he ascends the Cross!01@\textit{Sunday}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--May_Christ_as_he_ascends_the_Cross--sunday}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Qua Christus hora}, 8th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
 
-\subsection{Sext (Weekdays)}\greannotation{VIII}\index[hymns-index]{may christ as he ascends the cross@May Christ, as he ascends the Cross!02@\textit{Weekdays}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--May_Christ_as_he_ascends_the_Cross--weekdays}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Qua Christus hora}, 8th c. \mbox{\textsc{Melody 13} (8.8.8.8).}}
+\subsection{Sext (Weekdays)}\greannotation{VIII}\label{hymn:lent-sext-weekdays}\nopagebreak\index[hymns-index]{may christ as he ascends the cross@May Christ, as he ascends the Cross!02@\textit{Weekdays}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--May_Christ_as_he_ascends_the_Cross--weekdays}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Qua Christus hora}, 8th c. \mbox{\textsc{Melody 13} (8.8.8.8).}}
 
-\subsection{None (Sundays)}\greannotation{VIII}\index[hymns-index]{three times three hours a sacred sum@Three times three hours, a sacred sum!01@\textit{Sunday}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Three_times_three_hours_a_sacred_sum--sunday}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Ternis ter horis}, 8th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
+\subsection{None (Sundays)}\greannotation{VIII}\label{hymn:lent-none-sundays}\nopagebreak\index[hymns-index]{three times three hours a sacred sum@Three times three hours, a sacred sum!01@\textit{Sunday}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Three_times_three_hours_a_sacred_sum--sunday}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Ternis ter horis}, 8th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
 
-\subsection{None (Weekdays)}\greannotation{VIII}\index[hymns-index]{three times three hours a sacred sum@Three times three hours, a sacred sum!02@\textit{Weekdays}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Three_times_three_hours_a_sacred_sum--weekdays}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Ternis ter horis}, 8th c. \mbox{\textsc{Melody 13} (8.8.8.8).}}
+\subsection{None (Weekdays)}\greannotation{VIII}\label{hymn:lent-none-weekdays}\nopagebreak\index[hymns-index]{three times three hours a sacred sum@Three times three hours, a sacred sum!02@\textit{Weekdays}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Three_times_three_hours_a_sacred_sum--weekdays}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Ternis ter horis}, 8th c. \mbox{\textsc{Melody 13} (8.8.8.8).}}
 
 \section{Holy Week}
 
@@ -377,7 +392,9 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \subsection{Lauds}\greannotation{III}\index[hymns-index]{no disgrace was too abhorrent@No disgrace was too abhorrent}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--No_disgrace_was_too_abhorrent}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{En acetum}, Venantius Fortunatus, c.~530–600. \mbox{\textsc{Melody 20} (8.7.8.7.8.7).}}
 
-\subsection{Daytime Prayer}\greannotation{VIII}\index[hymns-index]{o let the faithful world cry out@O let the faithful world cry out}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_let_the_faithful_world_cry_out}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Celsæ salutis}, 10th c. \mbox{\textsc{Melody 13} (8.8.8.8).}}
+\subsection{Daytime Prayer (Palm Sunday)}\greannotation{VIII}\index[hymns-index]{o let the faithful world cry out@O let the faithful world cry out}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_let_the_faithful_world_cry_out}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Celsæ salutis}, 10th c. \mbox{\textsc{Melody 13} (8.8.8.8).}}
+
+\subsection{Terce, Sext, and None}{\small\raggedright\noindent\textit{See} \mbox{Lent:} \textit{Terce,~no.~\ref*{hymn:lent-terce-sundays} (Weekdays,~no.~\ref*{hymn:lent-terce-weekdays}); Sext,~no.~\ref*{hymn:lent-sext-sundays} (Weekdays,~no.~\ref*{hymn:lent-sext-weekdays}); None,~no.~\ref*{hymn:lent-none-sundays} (Weekdays,~no.~\ref*{hymn:lent-none-weekdays}).}\par}
 
 \section{Holy Thursday}
 
@@ -395,27 +412,27 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \commonref{\mbox{Good Friday:} \textit{Terce,~no.~\ref*{hymn:gf-terce}; Sext,~no.~\ref*{hymn:gf-sext}; None,~no.~\ref*{hymn:gf-none}.}}
 
-\subsection{Office of Readings}\greannotation{II}\index[hymns-index]{o christ the lord of heaven on high@O Christ, the Lord of heaven on high}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Christ_the_Lord_of_heaven_on_high}\vspace{5pt} \attribution{\textit{Christe cælorum Domine}, 5–6th c. \mbox{\textsc{Melody 17} (8.8.8.8).}}
+\subsection{Office of Readings}\greannotation{II}\index[hymns-index]{o christ the lord of heaven on high@O Christ, the Lord of heaven on high}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Christ_the_Lord_of_heaven_on_high}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Christe cælorum Domine}, 5–6th c. \mbox{\textsc{Melody 17} (8.8.8.8).}}
 
-\subsection{Lauds}\greannotation{VIII}\index[hymns-index]{to you redeemer of us all@To you, Redeemer of us all}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--To_you_Redeemer_of_us_all}\vspace{5pt} \attribution{\textit{Tibi Redemptor}, 5–6th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
+\subsection{Lauds}\greannotation{VIII}\index[hymns-index]{to you redeemer of us all@To you, Redeemer of us all}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--To_you_Redeemer_of_us_all}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Tibi Redemptor}, 5–6th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
 
-\subsection{Vespers}\greannotation{VIII}\index[hymns-index]{sole author of redeeming grace@Sole Author of redeeming grace}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Sole_Author_of_redeeming_grace}\vspace{5pt} \attribution{\textit{Auctor salutis}, c. 10th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
+\subsection{Vespers}\greannotation{VIII}\index[hymns-index]{sole author of redeeming grace@Sole Author of redeeming grace}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Sole_Author_of_redeeming_grace}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Auctor salutis}, c. 10th c. \mbox{\textsc{Melody 18} (8.8.8.8).}}
 
 \section{Easter Time before Ascension}
 
-\subsection{Vespers}\greannotation{I}\index[hymns-index]{as we await the lambs high feast@As we await the Lamb’s high feast}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--As_we_await_the_Lambs_high_feast}\vspace{5pt} \attribution{\textit{Ad cenam Agni}, attributed to St.~Nicetas of Remesiana, c.~335–414. \mbox{\textsc{Melody 21} (8.8.8.8).}}
+\subsection{Vespers}\greannotation{I}\index[hymns-index]{as we await the lambs high feast@As we await the Lamb’s high feast}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--As_we_await_the_Lambs_high_feast}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Ad cenam Agni}, attributed to St.~Nicetas of Remesiana, c.~335–414. \mbox{\textsc{Melody 21} (8.8.8.8).}}
 
-\subsection{Vespers (Optional Use on Weekdays after the Octave of Easter)}\greannotation{I}\index[hymns-index]{o lord eternal king and son@O Lord, eternal King and Son}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Lord_eternal_King_and_Son}\vspace{5pt} \attribution{\textit{O rex æterne}, 5–6th c. \mbox{\textsc{Melody 21} (8.8.8.8).}}
+\subsection{Vespers (Optional Use on Weekdays after the Octave of Easter)}\greannotation{I}\index[hymns-index]{o lord eternal king and son@O Lord, eternal King and Son}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--O_Lord_eternal_King_and_Son}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{O rex æterne}, 5–6th c. \mbox{\textsc{Melody 21} (8.8.8.8).}}
 
 \subsection{Compline}\greannotation{II}\index[hymns-index]{jesus redeemer of the world@Jesus, Redeemer of the world}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Jesus_Redeemer_of_the_world}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Iesu redemptor sæculi}, c. 10th c. \mbox{\textsc{Melody 16} (8.8.8.8).}}
 
-\subsection{Office of Readings}\greannotation{I}\index[hymns-index]{this is the day true day of god@This is the day, true day of God}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--This_is_the_day_true_day_of_God}\vspace{5pt} \attribution{\textit{Hic est dies}, St.~Ambrose, 340–397. \mbox{\textsc{Melody 21} (8.8.8.8).}}
+\subsection{Office of Readings}\greannotation{I}\index[hymns-index]{this is the day true day of god@This is the day, true day of God}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--This_is_the_day_true_day_of_God}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Hic est dies}, St.~Ambrose, 340–397. \mbox{\textsc{Melody 21} (8.8.8.8).}}
 
-\subsection{Office of Readings (Optional Use on Weekdays after the Octave of Easter)}\greannotation{I}\index[hymns-index]{rejoice o heaven from on high@Rejoice, O heaven, from on high}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Rejoice_O_heaven_from_on_high}\vspace{5pt} \attribution{\textit{Lætare cælum}, 10th c. \mbox{\textsc{Melody 21} (8.8.8.8).}}
+\subsection{Office of Readings (Optional Use on Weekdays after the Octave of Easter)}\greannotation{I}\index[hymns-index]{rejoice o heaven from on high@Rejoice, O heaven, from on high}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Rejoice_O_heaven_from_on_high}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Lætare cælum}, 10th c. \mbox{\textsc{Melody 21} (8.8.8.8).}}
 
-\subsection{Lauds}\greannotation{I}\index[hymns-index]{the morning light dawns crimson gold@The morning light dawns crimson gold}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_morning_light_dawns_crimson_gold}\vspace{5pt} \attribution{\textit{Aurora lucis}, 5th c. \mbox{\textsc{Melody 21} (8.8.8.8).}}
+\subsection{Lauds}\greannotation{I}\index[hymns-index]{the morning light dawns crimson gold@The morning light dawns crimson gold}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--The_morning_light_dawns_crimson_gold}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Aurora lucis}, 5th c. \mbox{\textsc{Melody 21} (8.8.8.8).}}
 
-\subsection{Lauds (Optional Use on Weekdays after the Octave of Easter)}\greannotation{I}\index[hymns-index]{now let the new jerusalem@Now let the new Jerusalem}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Now_let_the_new_Jerusalem}\vspace{5pt} \attribution{\textit{Chorus novæ}, St.~Fulbert of Chartres, c.~960–1029. \mbox{\textsc{Melody 21} (8.8.8.8).}}
+\subsection{Lauds (Optional Use on Weekdays after the Octave of Easter)}\greannotation{I}\index[hymns-index]{now let the new jerusalem@Now let the new Jerusalem}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Now_let_the_new_Jerusalem}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Chorus novæ}, St.~Fulbert of Chartres, c.~960–1029. \mbox{\textsc{Melody 21} (8.8.8.8).}}
 
 \subsection{Terce (Sundays)}\greannotation{I}\index[hymns-index]{behold the third hour rises now@Behold, the third hour rises now!01@\textit{Sunday}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Behold_the_third_hour_rises_now--sunday}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Iam surgit}, St.~Ambrose, 340–397. \mbox{\textsc{Melody 21} (8.8.8.8).}}
 
@@ -463,7 +480,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \subsection{Lauds}\greannotation{I}\index[hymns-index]{throned in high heaven trinity in splendor@Throned in high heaven, Trinity in splendor}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Throned_in_high_heaven_Trinity_in_splendor}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Trinitas summo}, Anselmo Lentini, O.S.B., 1901–1989. \mbox{\textsc{Melody 8} (11.11.11.5).}}
 
-\section{The Most Holy Body and Blood of Christ (Corpus Christi)}
+\section[The Most Holy Body and Blood of Christ (Corpus Christi)]{The Most Holy Body and Blood of Christ\\ (Corpus Christi)}
 
 \subsection{Vespers}\greannotation{III}\index[hymns-index]{sing my tongue the hidden mystery@Sing, my tongue, the hidden mystery}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Sing_my_tongue_the_hidden_mystery}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Pange lingua}, attributed to St.~Thomas Aquinas, O.P., 1225–1274. \mbox{\textsc{Melody 20} (8.7.8.7.8.7).}}
 
@@ -490,6 +507,8 @@ item_1 "\n    \\par\\nobreak\\subitem "
 \subsection{Lauds}\greannotation{I}\index[hymns-index]{eternal god from god most high@Eternal God from God most high}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Eternal_God_from_God_most_high}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Æterna imago}, Vittorio Genovesi, S.J., d.~1967. \mbox{\textsc{Melody 21} (8.8.8.8).}}
 
 \section{Thirty-Fourth Week in Ordinary Time}
+
+\commonref{\textit{For optional use during this week.}}
 
 \subsection{Office of Readings}\greannotation{I}\index[hymns-index]{day of wrath that day shall render@Day of wrath, that day shall render}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.6cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Day_of_wrath_that_day_shall_render}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Dies iræ}, attributed to Thomas of Celano, O.F.M., c.~1185–1260. \mbox{\textsc{Melody 72} (\textsc{doh}~24; 8.8.8).}}
 
@@ -794,7 +813,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Marianne Cope]}{{\normalfont\normalsize\itshape January 23}\\ St.~Marianne Cope, Virgin\\ {\normalfont\small Optional Memorial (U.S.A.)}}
 
-\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
+\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}\\ \textit{or} \mbox{Common of Holy Women: One Saint:} \textit{Office of Readings,~no.~\ref*{common:hw-r-optional-memorials}; Lauds,~no.~\ref*{common:hw-l-memorials}; Vespers,~no.~\ref*{common:hw-v-optional-memorials}.}}
 
 \tocless{\section[St. Francis de Sales]}{{\normalfont\normalsize\itshape January 24}\\ St.~Francis de Sales, Bishop~and~Doctor~of~the~Church\\ {\normalfont\small Memorial}}
 
@@ -804,7 +823,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \subsection{Office of Readings}\greannotation{IV}\index[hymns-index]{hard pressed beneath a weight of ills@Hard pressed beneath a weight of ills}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Hard_pressed_beneath_a_weight_of_ills}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Pressi malorum}, c. 1795. \mbox{\textsc{Melody 60} (8.8.8.8).}}
 
-\subsection{Lauds}\greannotation{I}\index[hymns-index]{illustrious teacher paul@Illustrious Teacher, Paul}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Illustrious_Teacher_Paul}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Doctor egregie}, verses 2 and 3, 8–9th c. \mbox{\textsc{Melody 34} (12.12.12.12).}}
+\subsection{Lauds}\greannotation{I}\index[hymns-index]{illustrious teacher paul@Illustrious Teacher, Paul}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Illustrious_Teacher_Paul}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Iam bone pastor}, verses 2 and 3, 8–9th c. \mbox{\textsc{Melody 34} (12.12.12.12).}}
 
 \subsection{Vespers}\greannotation{IV}\index[hymns-index]{together let the church extol@Together let the Church extol}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Together_let_the_Church_extol}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Excelsam Pauli}, St.~Peter Damian, O.S.B. Camald., c.~1007–1072. \mbox{\textsc{Melody 60} (8.8.8.8).}}
 
@@ -814,7 +833,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Angela Merici]}{{\normalfont\normalsize\itshape January 27}\\ St.~Angela Merici, Virgin\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}}
+\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Holy Women: One Saint:} \textit{Office of Readings,~no.~\ref*{common:hw-r-optional-memorials}; Lauds,~no.~\ref*{common:hw-l-memorials}; Vespers,~no.~\ref*{common:hw-v-optional-memorials}.}}
 
 \tocless{\section[St. Thomas Aquinas]}{{\normalfont\normalsize\itshape January 28}\\ St.~Thomas Aquinas, Priest~and~Doctor~of~the~Church\\ {\normalfont\small Feast}}
 
@@ -846,7 +865,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Agatha]}{{\normalfont\normalsize\itshape February 5}\\ St.~Agatha, Virgin~and~Martyr\\ {\normalfont\small Memorial}}
 
-\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-obligatory-memorials}; Lauds,~no.~\ref*{common:vm-l-obligatory-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}}
+\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-obligatory-memorials}; Lauds,~no.~\ref*{common:vm-l-obligatory-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}\\ \textit{or} \mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-obligatory-memorials}; Lauds,~no.~\ref*{common:ov-l-obligatory-memorials}; Vespers,~no.~\ref*{common:ov-v-obligatory-memorials}.}}
 
 \tocless{\section[St. Paul Miki and Companions]}{{\normalfont\normalsize\itshape February 6}\\ St.~Paul Miki and Companions,~Martyrs\\ {\normalfont\small Memorial}}
 
@@ -922,7 +941,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. John of God]}{{\normalfont\normalsize\itshape March 8}\\ St.~John of God, Religious\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
+\commonref{\mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}\\ \textit{or} \mbox{Common of Holy Men: One Saint:} \textit{Office of Readings and Vespers,~no.~\ref*{common:hm-rv-optional-memorials}; Lauds,~no.~\ref*{common:hm-l-optional-memorials}.}}
 
 \tocless{\section[St. Frances of Rome]}{{\normalfont\normalsize\itshape March 9}\\ St.~Frances of Rome, Religious\\ {\normalfont\small Optional Memorial}}
 
@@ -1010,7 +1029,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Louis Grignion de Montfort]}{{\normalfont\normalsize\itshape April 28}\\ St.~Louis Grignion de Montfort, Priest\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-memorials-in-easter-time}.}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-memorials-in-easter-time}.}\\ \textit{or} \mbox{Common of Holy Men: One Saint:} \textit{Office of Readings and Vespers,~no.~\ref*{common:hm-rv-memorials-in-easter-time}; Lauds,~no.~\ref*{common:hm-l-memorials-in-easter-time}.}}
 
 \section[\tocdate{April 29}St. Catherine of Siena]{{\normalfont\normalsize\itshape April 29}\\ St.~Catherine of Siena, Virgin~and~Doctor~of~the~Church\\ {\normalfont\small Feast}}
 
@@ -1070,11 +1089,11 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \section[\tocdate{May 14}St. Matthias]{{\normalfont\normalsize\itshape May 14}\\ St.~Matthias, Apostle\\ {\normalfont\small Feast}}
 
-\commonref{\mbox{Common of Apostles:} \textit{Vespers,~no.~\ref*{common:ap-v-feasts} (Easter~Time,~no.~\ref*{common:ap-v-easter-time}).}}
+\commonref{\mbox{Common of Apostles:} \textit{Lauds in Easter~Time,~no.~\ref*{common:ap-l-easter-time}; Vespers,~no.~\ref*{common:ap-v-feasts} (Easter~Time,~no.~\ref*{common:ap-v-easter-time}).}}
 
 \subsection{Office of Readings (Easter Time)}\greannotation{I}\index[hymns-index]{matthias by gods holy will@Matthias, by God’s holy will!01@\textit{Easter Time}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Matthias_by_Gods_holy_will--easter_time}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Matthia sacratissimo}, Anselmo Lentini, O.S.B., 1901–1989. \mbox{\textsc{Melody 21} (8.8.8.8).}}
 
-\subsection{Lauds (Ordinary Time)}\greannotation{IV}\index[hymns-index]{matthias by gods holy will@Matthias, by God’s holy will!02@\textit{Ordinary Time}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Matthias_by_Gods_holy_will--ordinary_time}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Matthia sacratissimo}, Anselmo Lentini, O.S.B., 1901–1989. \mbox{\textsc{Melody 60} (8.8.8.8).}}
+\subsection{Office of Readings and Lauds (Ordinary Time)}\greannotation{IV}\index[hymns-index]{matthias by gods holy will@Matthias, by God’s holy will!02@\textit{Ordinary Time}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Matthias_by_Gods_holy_will--ordinary_time}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Matthia sacratissimo}, Anselmo Lentini, O.S.B., 1901–1989. \mbox{\textsc{Melody 60} (8.8.8.8).}}
 
 \tocless{\section[St. Isidore]}{{\normalfont\normalsize\itshape May 15}\\ St.~Isidore\\ {\normalfont\small Optional Memorial (U.S.A.)}}
 
@@ -1090,7 +1109,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Bernardine of Siena]}{{\normalfont\normalsize\itshape May 20}\\ St.~Bernardine of Siena, Priest\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials} (Easter~Time,~no.~\ref*{common:op-v-memorials-in-easter-time}).}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials} (Easter~Time,~no.~\ref*{common:op-v-memorials-in-easter-time}).}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials} (Easter~Time,~no.~\ref*{common:rel-rv-memorials-in-easter-time}); Lauds,~no.~\ref*{common:rel-l-memorials}.}}
 
 \tocless{\section[St. Christopher Magallanes and Companions]}{{\normalfont\normalsize\itshape May 21}\\ St.~Christopher Magallanes, Priest, and Companions,~Martyrs\\ {\normalfont\small Optional Memorial}}
 
@@ -1174,7 +1193,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[Bls. Diana and Cecilia]}{{\normalfont\normalsize\itshape June 8}\\ Bls.~Diana and Cecilia, Virgins\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of Virgins:} \textit{Office of Readings,~no.~\ref*{common:sv-r-optional-memorials} (Easter~Time,~no.~\ref*{common:sv-r-memorials-in-easter-time}); Lauds,~no.~\ref*{common:ov-l-optional-memorials} (Easter~Time,~no.~\ref*{common:ov-l-memorials-in-easter-time}); Vespers,~no.~\ref*{common:ov-v-optional-memorials} (Easter~Time,~no.~\ref*{common:ov-v-memorials-in-easter-time}).}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials} (Easter~Time,~no.~\ref*{common:rel-rv-memorials-in-easter-time}); Lauds,~no.~\ref*{common:rel-l-memorials}.}}
+\commonref{\mbox{Common of Several Virgins:} \textit{Office of Readings,~no.~\ref*{common:sv-r-optional-memorials} (Easter~Time,~no.~\ref*{common:sv-r-memorials-in-easter-time}); Lauds and Vespers,~no.~\ref*{common:ov-v-optional-memorials} (Easter~Time,~no.~\ref*{common:ov-v-memorials-in-easter-time}).}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials} (Easter~Time,~no.~\ref*{common:rel-rv-memorials-in-easter-time}); Lauds,~no.~\ref*{common:rel-l-memorials}.}}
 
 \tocless{\section[St. Ephrem]}{{\normalfont\normalsize\itshape June 9}\\ St.~Ephrem, Deacon~and~Doctor~of~the~Church\\ {\normalfont\small Optional Memorial}}
 
@@ -1188,7 +1207,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Anthony of Padua]}{{\normalfont\normalsize\itshape June 13}\\ St.~Anthony of Padua, Priest~and~Doctor~of~the~Church\\ {\normalfont\small Memorial}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-obligatory-memorials}.}\\ \textit{or} \mbox{Common of Doctors of the Church:} \textit{Office of Readings and Vespers,~no.~\ref*{common:doc-rv-obligatory-memorials}; Lauds,~no.~\ref*{common:doc-l-memorials}.}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-obligatory-memorials}.}\\ \textit{or} \mbox{Common of Doctors of the Church:} \textit{Office of Readings and Vespers,~no.~\ref*{common:doc-rv-obligatory-memorials}; Lauds,~no.~\ref*{common:doc-l-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-obligatory-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
 
 \tocless{\section[St. Romuald]}{{\normalfont\normalsize\itshape June 19}\\ St.~Romuald, Abbot\\ {\normalfont\small Optional Memorial}}
 
@@ -1252,7 +1271,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Anthony Zaccaria]}{{\normalfont\normalsize\itshape July 5}\\ St.~Anthony Zaccaria, Priest\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}\\ \textit{or} \mbox{Common of Holy Men: One Saint:} \textit{Office of Readings and Vespers,~no.~\ref*{common:hm-rv-optional-memorials}; Lauds,~no.~\ref*{common:hm-l-optional-memorials}.}}
 
 \tocless{\section[St. Elizabeth of Portugal]}{{\normalfont\normalsize\itshape July 5}\\ St.~Elizabeth of Portugal\\ {\normalfont\small Optional Memorial (July 4 outside the U.S.A.)}}
 
@@ -1260,7 +1279,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Maria Goretti]}{{\normalfont\normalsize\itshape July 6}\\ St.~Maria Goretti, Virgin~and~Martyr\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-optional-memorials}; Lauds,~no.~\ref*{common:vm-l-optional-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}}
+\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-optional-memorials}; Lauds,~no.~\ref*{common:vm-l-optional-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}\\ \textit{or} \mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}}
 
 \tocless{\section[St. John of Cologne and Companions]}{{\normalfont\normalsize\itshape July 9}\\ St.~John of Cologne, Priest, and Companions,~Martyrs\\ {\normalfont\small Optional Memorial}}
 
@@ -1316,7 +1335,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Sharbel Makhlūf]}{{\normalfont\normalsize\itshape July 24}\\ St.~Sharbel Makhlūf, Priest\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
 
 \section[\tocdate{July 25}St. James]{{\normalfont\normalsize\itshape July 25}\\ St.~James, Apostle\\ {\normalfont\small Feast}}
 
@@ -1396,7 +1415,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Teresa Benedicta of the Cross]}{{\normalfont\normalsize\itshape August 9}\\ St.~Teresa Benedicta of the Cross, Virgin~and~Martyr\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-optional-memorials}; Lauds,~no.~\ref*{common:vm-l-optional-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}}
+\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-optional-memorials}; Lauds,~no.~\ref*{common:vm-l-optional-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}\\ \textit{or} \mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}}
 
 \section[\tocdate{August 10}St. Lawrence]{{\normalfont\normalsize\itshape August 10}\\ St.~Lawrence, Deacon~and~Martyr\\ {\normalfont\small Feast}}
 
@@ -1442,7 +1461,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. John Eudes]}{{\normalfont\normalsize\itshape August 19}\\ St.~John Eudes, Priest\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
 
 \section[\tocdate{August 20}St. Bernard]{{\normalfont\normalsize\itshape August 20}\\ St.~Bernard, Abbot~and~Doctor~of~the~Church\\ {\normalfont\small Memorial}}
 
@@ -1464,7 +1483,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Rose of Lima]}{{\normalfont\normalsize\itshape August 23}\\ St.~Rose of Lima, Virgin\\ {\normalfont\small Memorial}}
 
-\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-obligatory-memorials}; Lauds,~no.~\ref*{common:ov-l-obligatory-memorials}; Vespers,~no.~\ref*{common:ov-v-obligatory-memorials}.}}
+\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-obligatory-memorials}; Lauds,~no.~\ref*{common:ov-l-obligatory-memorials}; Vespers,~no.~\ref*{common:ov-v-obligatory-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-obligatory-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
 
 \section[\tocdate{August 24}St. Bartholomew]{{\normalfont\normalsize\itshape August 24}\\ St.~Bartholomew, Apostle\\ {\normalfont\small Feast}}
 
@@ -1478,7 +1497,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Joseph Calasanz]}{{\normalfont\normalsize\itshape August 25}\\ St.~Joseph Calasanz, Priest\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}}
+\commonref{\mbox{Common of Holy Men: One Saint:} \textit{Office of Readings and Vespers,~no.~\ref*{common:hm-rv-optional-memorials}; Lauds,~no.~\ref*{common:hm-l-optional-memorials}.}\\ \textit{or} \mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}}
 
 \tocless{\section[St. Monica]}{{\normalfont\normalsize\itshape August 27}\\ St.~Monica\\ {\normalfont\small Memorial}}
 
@@ -1518,7 +1537,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Peter Claver]}{{\normalfont\normalsize\itshape September 9}\\ St.~Peter Claver, Priest\\ {\normalfont\small Optional Memorial (Memorial in the U.S.A.)}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-obligatory-memorials}.}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-obligatory-memorials}.}\\ \textit{or} \mbox{Common of Holy Men: One Saint:} \textit{Office of Readings and Vespers,~no.~\ref*{common:hm-rv-obligatory-memorials}; Lauds,~no.~\ref*{common:hm-l-obligatory-memorials}.}}
 
 \tocless{\section[The Most Holy Name of Mary]}{{\normalfont\normalsize\itshape September 12}\\ The Most Holy Name of Mary\\ {\normalfont\small Optional Memorial}}
 
@@ -1556,7 +1575,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Hildegard of Bingen]}{{\normalfont\normalsize\itshape September 17}\\ St.~Hildegard of Bingen, Virgin~and~Doctor~of~the~Church\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Doctors of the Church:} \textit{Office of Readings and Vespers,~no.~\ref*{common:doc-rv-optional-memorials}; Lauds,~no.~\ref*{common:doc-l-memorials}.}}
+\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Doctors of the Church:} \textit{Office of Readings and Vespers,~no.~\ref*{common:doc-rv-optional-memorials}; Lauds,~no.~\ref*{common:doc-l-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
 
 \tocless{\section[St. John Macías]}{{\normalfont\normalsize\itshape September 18}\\ St.~John Macías, Religious\\ {\normalfont\small Optional Memorial}}
 
@@ -1586,7 +1605,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Vincent de Paul]}{{\normalfont\normalsize\itshape September 27}\\ St.~Vincent de Paul, Priest\\ {\normalfont\small Memorial}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-obligatory-memorials}.}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-obligatory-memorials}.}\\ \textit{or} \mbox{Common of Holy Men: One Saint:} \textit{Office of Readings and Vespers,~no.~\ref*{common:hm-rv-obligatory-memorials}; Lauds,~no.~\ref*{common:hm-l-obligatory-memorials}.}}
 
 \tocless{\section[St. Wenceslaus]}{{\normalfont\normalsize\itshape September 28}\\ St.~Wenceslaus, Martyr\\ {\normalfont\small Optional Memorial}}
 
@@ -1660,7 +1679,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. John Leonardi]}{{\normalfont\normalsize\itshape October 9}\\ St.~John Leonardi, Priest\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Holy Men: One Saint:} \textit{Office of Readings and Vespers,~no.~\ref*{common:hm-rv-optional-memorials}; Lauds,~no.~\ref*{common:hm-l-optional-memorials}.}}
 
 \tocless{\section[St. Louis Bertrand]}{{\normalfont\normalsize\itshape October 9}\\ St.~Louis Bertrand, Priest\\ {\normalfont\small Optional Memorial}}
 
@@ -1692,7 +1711,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Margaret Mary Alacoque]}{{\normalfont\normalsize\itshape October 16}\\ St.~Margaret Mary Alacoque, Virgin\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}}
+\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
 
 \tocless{\section[St. Ignatius of Antioch]}{{\normalfont\normalsize\itshape October 17}\\ St.~Ignatius of Antioch, Bishop~and~Martyr\\ {\normalfont\small Memorial}}
 
@@ -1706,11 +1725,11 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[Sts. John de Brébeuf, Isaac Jogues, and Companions]}{{\normalfont\normalsize\itshape October 19}\\ Sts.~John de Brébeuf and Isaac Jogues, Priests, and Companions,~Martyrs\\ {\normalfont\small Optional Memorial (Memorial in the U.S.A.)}}
 
-\commonref{\mbox{Common of Several Martyrs:} \textit{Office of Readings,~no.~\ref*{common:mm-r-obligatory-memorials}; Lauds,~no.~\ref*{common:mm-l-obligatory-memorials}; Vespers,~no.~\ref*{common:mm-v-memorials}.}}
+\commonref{\mbox{Common of Several Martyrs:} \textit{Office of Readings,~no.~\ref*{common:mm-r-obligatory-memorials}; Lauds,~no.~\ref*{common:mm-l-obligatory-memorials}; Vespers,~no.~\ref*{common:mm-v-memorials}.}\\ \textit{or} \mbox{Common of Several Pastors:} \textit{Office of Readings,~no.~\ref*{common:sp-r-memorials}; Lauds,~no.~\ref*{common:sp-l-memorials}; Vespers,~no.~\ref*{common:sp-v-obligatory-memorials}.}}
 
 \tocless{\section[St. Paul of the Cross]}{{\normalfont\normalsize\itshape October 20}\\ St.~Paul of the Cross, Priest\\ {\normalfont\small Optional Memorial (October 19 outside the U.S.A.)}}
 
-\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}}
+\commonref{\mbox{Common of One Pastor:} \textit{Office of Readings,~no.~\ref*{common:op-r-memorials}; Lauds,~no.~\ref*{common:op-l-memorials}; Vespers,~no.~\ref*{common:op-v-optional-memorials}.}\\ \textit{or} \mbox{Common of Religious:} \textit{Office of Readings and Vespers,~no.~\ref*{common:rel-rv-optional-memorials}; Lauds,~no.~\ref*{common:rel-l-memorials}.}}
 
 \tocless{\section[The Dedication of a Church]}{{\normalfont\normalsize\itshape October 22}\\ The Dedication of a Church\\ {\normalfont\small Solemnity}}
 
@@ -1786,7 +1805,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Frances Xavier Cabrini]}{{\normalfont\normalsize\itshape November 13}\\ St.~Frances Xavier Cabrini, Virgin\\ {\normalfont\small Memorial (U.S.A.)}}
 
-\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-obligatory-memorials}; Lauds,~no.~\ref*{common:ov-l-obligatory-memorials}; Vespers,~no.~\ref*{common:ov-v-obligatory-memorials}.}}
+\commonref{\mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-obligatory-memorials}; Lauds,~no.~\ref*{common:ov-l-obligatory-memorials}; Vespers,~no.~\ref*{common:ov-v-obligatory-memorials}.}\\ \textit{or} \mbox{Common of Holy Women: One Saint:} \textit{Office of Readings,~no.~\ref*{common:hw-r-obligatory-memorials}; Lauds,~no.~\ref*{common:hw-l-memorials}; Vespers,~no.~\ref*{common:hw-v-obligatory-memorials}.}}
 
 \tocless{\section[St. Albert the Great]}{{\normalfont\normalsize\itshape November 15}\\ St.~Albert the Great, Bishop~and~Doctor~of~the~Church\\ {\normalfont\small Memorial}}
 
@@ -1824,7 +1843,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Cecilia]}{{\normalfont\normalsize\itshape November 22}\\ St.~Cecilia, Virgin~and~Martyr\\ {\normalfont\small Memorial}}
 
-\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-obligatory-memorials}; Lauds,~no.~\ref*{common:vm-l-obligatory-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}}
+\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-obligatory-memorials}; Lauds,~no.~\ref*{common:vm-l-obligatory-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}\\ \textit{or} \mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-obligatory-memorials}; Lauds,~no.~\ref*{common:ov-l-obligatory-memorials}; Vespers,~no.~\ref*{common:ov-v-obligatory-memorials}.}}
 
 \tocless{\section[St. Clement I]}{{\normalfont\normalsize\itshape November 23}\\ St.~Clement I, Pope~and~Martyr\\ {\normalfont\small Optional Memorial}}
 
@@ -1844,7 +1863,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Catherine of Alexandria]}{{\normalfont\normalsize\itshape November 25}\\ St.~Catherine of Alexandria, Virgin~and~Martyr\\ {\normalfont\small Optional Memorial}}
 
-\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-optional-memorials}; Lauds,~no.~\ref*{common:vm-l-optional-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}}
+\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-optional-memorials}; Lauds,~no.~\ref*{common:vm-l-optional-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}\\ \textit{or} \mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-optional-memorials}; Lauds,~no.~\ref*{common:ov-l-optional-memorials}; Vespers,~no.~\ref*{common:ov-v-optional-memorials}.}}
 
 \section[\tocdate{November 30}St. Andrew]{{\normalfont\normalsize\itshape November 30}\\ St.~Andrew, Apostle\\ {\normalfont\small Feast}}
 
@@ -1898,7 +1917,7 @@ item_1 "\n    \\par\\nobreak\\subitem "
 
 \tocless{\section[St. Lucy]}{{\normalfont\normalsize\itshape December 13}\\ St.~Lucy, Virgin~and~Martyr\\ {\normalfont\small Memorial}}
 
-\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-obligatory-memorials}; Lauds,~no.~\ref*{common:vm-l-obligatory-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}}
+\commonref{\mbox{Common of Virgin Martyrs:} \textit{Office of Readings,~no.~\ref*{common:vm-r-obligatory-memorials}; Lauds,~no.~\ref*{common:vm-l-obligatory-memorials}; Vespers,~no.~\ref*{common:vm-v-memorials}.}\\ \textit{or} \mbox{Common of One Virgin:} \textit{Office of Readings,~no.~\ref*{common:ov-r-obligatory-memorials}; Lauds,~no.~\ref*{common:ov-l-obligatory-memorials}; Vespers,~no.~\ref*{common:ov-v-obligatory-memorials}.}}
 
 \tocless{\section[St. John of the Cross]}{{\normalfont\normalsize\itshape December 14}\\ St.~John of the Cross, Priest~and~Doctor~of~the~Church\\ {\normalfont\small Memorial}}
 
@@ -2161,6 +2180,8 @@ item_1 "\n    \\par\\nobreak\\subitem "
 \subsection{Lauds (Memorials)}\greannotation{VIII}\label{common:doc-l-memorials}\nopagebreak\index[hymns-index]{christ we revere you@Christ, we revere you!03@\textit{Memorials}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.4cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--Christ_we_revere_you--memorials}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Doctor æternus}, Anselmo Lentini, O.S.B., 1901–1989. \mbox{\textsc{Melody 64} (11.11.11.5).}}
 
 \section{Common of Several Virgins}
+
+\commonref{\textit{Lauds and Vespers:} \mbox{O Crown of Virgins, Jesus Lord}, \textit{beginning at no.~\ref*{common:ov-v-solemnities}.}}
 
 \subsection{Office of Readings (Solemnities)}\greannotation{VII}\label{common:sv-r-solemnities}\nopagebreak\index[hymns-index]{with joy we celebrate the feast@With joy we celebrate the feast!01@\textit{Solemnities}}\nopagebreak\gresetinitiallines{1}\grechangestyle{initial}{\fontsize{36}{36}\selectfont}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{spaceabovelines}{0.5cm}{scalable}\gresetlyriccentering{syllable}\gregorioscore{chants/english--hymn--With_joy_we_celebrate_the_feast--solemnities}\nopagebreak\vspace{5pt}\nopagebreak \attribution{\textit{Gaudentes festum}, 16th c. \mbox{\textsc{Melody 59} (8.8.8.8).}}
 

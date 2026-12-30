@@ -4,7 +4,8 @@ import keys
 from keys import R,TK,SH,ACC,clef,notes
 s=open(keys.SRC,encoding='utf-8').read()
 # the chant master numbers its hymns itself; here the numbers are set by the builder
-s=re.sub(r'%% hymn numbers: counted automatically.*?\\modeannotation\{#1\}\}\n\n','',s,flags=re.S).replace('{\\hourheading}','{}').replace('\\hymnnumber','').replace('no.~\\ref*{','p.~\\pageref*{')
+HOUR=re.search(r'\\newdimen\\hourheadingwidth\n.*?(?=\\newcommand\{\\hymnnumberbox\})',s,re.S)[0].replace('\\global\\hymnnumberedfalse','').replace('\\newif\\ifhymnnumbered\n','')+'\\makeatother\n\n'   # headings too wide for the number beside them go on two lines, as in the chant edition
+s=re.sub(r'%% hymn numbers: counted automatically.*?\\modeannotation\{#1\}\}\n\n',lambda m:HOUR,s,flags=re.S).replace('\\hymnnumber','').replace('no.~\\ref*{','p.~\\pageref*{')
 s=re.sub(r'%% an hour that has only a cross-reference.*?\\makeatother\n\n','',s,flags=re.S)
 L=s.split('\n')
 KEY,_=keys.table()
@@ -354,7 +355,7 @@ if __name__=='__main__':
     out=[];crowd={};stat={};ms={};before={};after={};body={}
     for i in num:
         k=num[i]; f=re.search(r'gregorioscore\{chants/([^}]*)\}',L[i])[1]; mel=re.search(r'\\textsc\{([^}]*)\}',L[i])[1]; sub,rest,at=parts(i)
-        up=bool(sub) and (324-sz[k][0])/2>36            # is there room for the number beside the heading?
+        up=bool(sub) and ((324-sz[k][0])/2>36 or ' (' in sub)            # is there room for the number beside the heading?
         ex=(0 if up else 19)+(13 if '<alt>' in open(R+'chants/'+f+'.gabc',encoding='utf-8').read() else 0); tail=sz[k][1]+5.5
         tk=TUCK.get(k,0)
         if tk:
@@ -412,7 +413,7 @@ if __name__=='__main__':
 \newcommand{\BL}[1]{\par\nointerlineskip\vbox{\hsize=324pt\parindent=17pt\relax#1}}
 \renewcommand{\bottomtitlespace}{.07\textheight}
 \newcommand{\HU}[1]{\par\write-1{HYMN #1 \the\c@page}\dimen0=\prevdepth\dimen2=\lastskip\ifdim\dimen0<0pt \dimen4=0pt \else\dimen4=\dimen0 \fi\nobreak\nointerlineskip % number beside the heading
-  \vbox to 0pt{\vss\hbox{\fontsize{13}{13}\selectfont\textbf{#1}}\kern\dimexpr\dimen2+\dimen4+4.7pt\relax}\nobreak\prevdepth=\dimen0 }
+  \vbox to 0pt{\vss\hbox{\fontsize{13}{13}\selectfont\textbf{#1}}\kern\dimexpr\dimen2+\dimen4+4.7pt\ifhourtwolines+14pt\fi\relax}\nobreak\prevdepth=\dimen0 }
 \newcommand{\FACING}[1]{\clearpage\ifodd\c@page\typeout{BLANK \the\c@page\space #1}\hbox{}\thispagestyle{empty}\newpage\fi}  % two-page hymns begin on the left
 \newcommand{\NEED}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1pt \newpage\fi}
 \newcommand{\AT}[1]{\nointerlineskip\vskip5pt #1}

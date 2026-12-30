@@ -209,6 +209,7 @@ local function sortkey(s)
   s = s:gsub('\\%a+', ''):gsub('[%z\1-\127\194-\244][\128-\191]*', PLAIN):lower()
   return trim((s:gsub('~', ' '):gsub('[^%a%d ,]', ''):gsub(', ', ' !'):gsub(',', '')))
 end
+local function linekey(s) return (sortkey(s):gsub('!', '')) end   -- first lines: punctuation is ignored, as in the Index of First Lines
 
 -- credit -> author, dates, manner of attribution; or nil and the century
 local function author(c)
@@ -264,7 +265,7 @@ function C.authors()
     end
   end
   local function lines(t)
-    table.sort(t, function(a, b) local x, y = sortkey(a), sortkey(b); if x == y then return a < b end; return x < y end)
+    table.sort(t, function(a, b) local x, y = linekey(a), linekey(b); if x == y then return a < b end; return x < y end)
     for _, k in ipairs(t) do tex.print('\\authorhymn{' .. k .. '}{' .. ranges(t[k]) .. '}') end
   end
   table.sort(list, function(a, b) return a.sort < b.sort end)
@@ -278,7 +279,7 @@ function C.authors()
   end
   local function when(s)               -- centuries in order: “before 6th c.” before “6th c.” before “6–7th c.”; “c. 1795” with the 18th
     local y = s:match('%d%d%d%d'); if y then return tonumber(y) / 100 + 1 end
-    local a, b = s:match('(%d+)–(%d+)'); if a then return tonumber(a) + .5 end
+    local a, b = s:match('(%d+)–(%d+)'); if a then return tonumber(a) + .5 + tonumber(b) / 1000 end
     a = s:match('%d+'); if not a then return 99 end
     return tonumber(a) - (s:find('before') and .1 or 0)
   end

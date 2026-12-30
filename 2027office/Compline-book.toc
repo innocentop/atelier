@@ -136,14 +136,14 @@
 \contentsline {subsubsection}{Blessing}{84}{subsubsection*.136}%
 \contentsline {chapter}{Seasonal and Festal Hymns}{85}{chapter*.137}%
 \contentsline {section}{Advent}{86}{section*.138}%
-\contentsline {subsubsection}{Sundays in Advent}{86}{subsubsection*.139}%
-\contentsline {subsubsection}{Sundays in Advent}{87}{subsubsection*.141}%
+\contentsline {subsubsection}{Sundays of Advent}{86}{subsubsection*.139}%
+\contentsline {subsubsection}{Sundays of Advent}{87}{subsubsection*.141}%
 \contentsline {section}{Christmas to Epiphany}{88}{section*.142}%
 \contentsline {subsubsection}{Daily from Christmas to Epiphany}{88}{subsubsection*.143}%
 \contentsline {subsubsection}{Daily from Christmas to Epiphany}{90}{subsubsection*.145}%
 \contentsline {section}{Lent}{92}{section*.146}%
-\contentsline {subsubsection}{Sundays and Weekdays in Lent}{92}{subsubsection*.147}%
-\contentsline {subsubsection}{Sundays and Weekdays in Lent}{94}{subsubsection*.149}%
+\contentsline {subsubsection}{Sundays and Weekdays of Lent}{92}{subsubsection*.147}%
+\contentsline {subsubsection}{Sundays and Weekdays of Lent}{94}{subsubsection*.149}%
 \contentsline {section}{Easter Season}{96}{section*.150}%
 \contentsline {subsubsection}{Throughout the Easter Season}{96}{subsubsection*.151}%
 \contentsline {subsubsection}{Throughout the Easter Season}{99}{subsubsection*.153}%
@@ -164,7 +164,7 @@
 \contentsline {subsubsection}{{\normalfont \normalsize \itshape January 28}\\St. Thomas Aquinas, O.P.,\\Priest and Doctor of the Church}{112}{subsubsection*.168}%
 \contentsline {subsubsection}{{\normalfont \normalsize \itshape June 4}\\St. Peter of Verona, O.P., Priest and Martyr}{112}{subsubsection*.169}%
 \contentsline {subsubsection}{{\normalfont \normalsize \itshape July 22}\\St. Mary Magdalene}{113}{subsubsection*.170}%
-\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 6}\\Transfiguration of the Lord}{114}{subsubsection*.171}%
+\contentsline {subsubsection}{{\normalfont \normalsize \itshape August 6}\\The Transfiguration of the Lord}{114}{subsubsection*.171}%
 \contentsline {subsubsection}{{\normalfont \normalsize \itshape August 8}\\Our Holy Father Dominic, O.P., Priest}{115}{subsubsection*.172}%
 \contentsline {subsubsection}{{\normalfont \normalsize \itshape August 17}\\St. Hyacinth of Poland, O.P., Priest}{116}{subsubsection*.173}%
 \contentsline {subsubsection}{{\normalfont \normalsize \itshape August 28}\\Our Holy Father Augustine,\\Bishop and Doctor of the Church}{117}{subsubsection*.174}%
@@ -266,15 +266,15 @@
 \contentsline {subsection}{Ordinary Time}{167}{subsection*.272}%
 \contentsline {subsubsection}{Antiphona}{167}{subsubsection*.273}%
 \contentsline {subsection}{Advent and Christmas}{168}{subsection*.274}%
-\contentsline {subsubsection}{Antiphona Solemnis}{168}{subsubsection*.275}%
+\contentsline {subsubsection}{Antiphona Sollemnis}{168}{subsubsection*.275}%
 \contentsline {subsection}{Advent and Christmas}{169}{subsection*.276}%
 \contentsline {subsubsection}{Antiphona Simplex}{169}{subsubsection*.277}%
 \contentsline {subsection}{Lent}{170}{subsection*.278}%
-\contentsline {subsubsection}{Antiphona Solemnis}{170}{subsubsection*.279}%
+\contentsline {subsubsection}{Antiphona Sollemnis}{170}{subsubsection*.279}%
 \contentsline {subsection}{Lent}{171}{subsection*.280}%
 \contentsline {subsubsection}{Antiphona Simplex}{171}{subsubsection*.281}%
 \contentsline {subsection}{Easter}{172}{subsection*.282}%
-\contentsline {subsubsection}{Antiphona Solemnis}{172}{subsubsection*.283}%
+\contentsline {subsubsection}{Antiphona Sollemnis}{172}{subsubsection*.283}%
 \contentsline {subsection}{Easter}{173}{subsection*.284}%
 \contentsline {subsubsection}{Antiphona Simplex}{173}{subsubsection*.285}%
 \contentsline {subsection}{Ad libitum Marian Antiphon}{174}{subsection*.286}%

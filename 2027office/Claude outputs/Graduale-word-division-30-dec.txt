@@ -1,0 +1,555 @@
+Graduale Novum: Latin word division after the Liturgia Horarum (30 December 2026)
+957 places in 552 files of graduale-chants. No notes or words changed.
+
+al--adorabo--dominican--id_5217.gabc: san-ctum > sanc-tum
+al--antoninus--dominican--id_5453.gabc: lé-ctus > léc-tus; do-ctor > doc-tor
+al--ascendens_christus--dominican--id_5526.gabc: ca-ptí > cap-tí; ca-pti > cap-ti
+al--assumpta_est--vatican.gabc: súm-pta > súmp-ta
+al--ave_maria--vatican.gabc: dí-cta > díc-ta
+al--averte_faciem--dominican--id_4930.gabc: o-mnes > om-nes; flí-ctus, > flíc-tus,
+al--benedictus_es--dominican--id_5989.gabc: dí-ctus > díc-tus
+al--benedictus_qui_venit--solesmes_1974.gabc: dí-ctus > díc-tus
+al--confitemini_quoniam_sab_sancto--dominican--id_5407--with--laudate_dominum-tract.gabc: o-mnes > om-nes
+al--de_quacumque--dominican--id_6599.gabc: té-ctor > téc-tor
+al--dedisti--dominican--id_6336.gabc: te-cti > tec-ti
+al--deus_qui_sedes--vatican-op.gabc: es-to > e-sto
+al--dies_sanctificatus--dominican--id_6593.gabc: san-cti > sanc-ti
+al--disposui_testamentum--dominican--id_6571.gabc: lé-ctis > léc-tis
+al--domine_deus_salutis--dominican--id_5460.gabc: no-cte > noc-te
+al--domine_refugium--dominican--id_5977.gabc: fa-ctus > fac-tus
+al--dominus_in_sinai--dominican--id_6865.gabc: san-cto: > sanc-to:
+al--ego_vos_elegi--vatican-op.gabc: fru-ctum > fruc-tum; fru-ctus > fruc-tus
+al--factus_est_repente--dominican--id_5665.gabc: fa-ctus > fac-tus
+al--felix_ex_fructu--dominican--id_5207.gabc: fru-ctu > fruc-tu; san-cto > sanc-to
+al--fortitudo_mea--dominican--id_4870.gabc: fa-ctus > fac-tus
+al--gaudete_iusti--dominican.gabc: ius-ti > iu-sti
+al--gloriose_pater--dominican--id_5072.gabc: cun-ctis > cunc-tis
+al--hic_martinus--dominican--id_7980.gabc: lés-ti > lé-sti
+al--in_conspectu_tibi_domine--dominican--id_5176.gabc: spé-ctu > spéc-tu
+al--in_die--dominican--id_5632.gabc: re-cti > rec-ti
+al--inveni_david--dominican--id_6785.gabc: san-cto > sanc-to
+al--ioseph_fili_david--dominican--id_6110.gabc: san-cto > sanc-to
+al--ipse_est_directus--dominican--id_6733.gabc: ré-ctus > réc-tus
+al--isti_sunt_duae_olivae--dominican--id_6911.gabc: fa-ctæ > fac-tæ
+al--iubilate_deo--dominican--id_5892.gabc: o-mnis > om-nis; spé-ctu > spéc-tu
+al--iudicabunt_sancti--dominican.gabc: san-cti > sanc-ti
+al--iusti_epulentur--dominican--id_9871.gabc: spé-ctu > spéc-tu; le-ctén > lec-tén
+al--laetabitur--dominican--id_6582.gabc: re-cti > rec-ti
+al--laetatus_sum--dominican--id_6365.gabc: di-cta > dic-ta
+al--laudate_deum--dominican--id_6780.gabc: o-mnes > om-nes
+al--laudate_dominum--dominican--id_6552.gabc: o-mnes > om-nes
+al--magnus_sanctus_paulus--dominican--id_5497.gabc: san-ctus > sanc-tus; le-cti > lec-ti
+al--mirabilis_dominus--dominican--id_9856.gabc: san-ctis > sanc-tis
+al--mittat_vobis--dominican--id_5742.gabc: san-cto: > sanc-to:
+al--non_vos_me_elegistis--dominican--id_9878.gabc: fru-ctum > fruc-tum; fru-ctus > fruc-tus
+al--o_beata_agnes--dominican--id_5039.gabc: iun-cta: > iunc-ta:
+al--paraclitus_spiritus--dominican--id_6095.gabc: san-ctus, > sanc-tus,
+al--post_dies_octo--dominican--id_5461.gabc: o-cto, > oc-to,
+al--posui_adiutorium--dominican--id_6959.gabc: lé-ctum > léc-tum
+al--qui_timent_dominum--dominican--id_6493.gabc: té-ctor > téc-tor
+al--quinque_prudentes--vatican-op.gabc: no-cte > noc-te
+al--regina_caeli--dominican--id_4579.gabc: ís-ti > í-sti
+al--repleti_fructu--dominican--id_6558.gabc: fru-ctu > fruc-tu
+al--repleti_sumus--dominican--id_6183.gabc: le-ctá > lec-tá
+al--sacerdos_sit--dominican--id_5057.gabc: san-ctus, > sanc-tus,; san-ctus > sanc-tus; san-ctí > sanc-tí
+al--sancti_et_justi--dominican--id_5648.gabc: san-cti > sanc-ti
+al--sancti_tui--dominican--id_6943.gabc: san-cti > sanc-ti
+al--sideribus_cunctis--dominican--id_5405.gabc: cun-ctis > cunc-tis
+al--spiritus_sanctus_procedens--dominican--id_7233.gabc: san-ctus > sanc-tus; pé-cto > péc-to
+al--te_decet_hymnus--dominican--id_6617.gabc: hy-mnus > hym-nus
+al--usque_modo--dominican--id_5323.gabc: u-sque > us-que
+al--veni_electa_mea--dominican--id_5685.gabc: lé-cta > léc-ta
+al--veni_sancte_spiritus--dominican--id_6443.gabc: san-cte > sanc-te
+al--venite_ad_me--vatican-op.gabc: o-mnes > om-nes
+an--adorna_thalamum--dominican.gabc: plé-cte > pléc-te
+an--asperges_me--dominican--id_7347.gabc: as-pér > a-spér; mu-ndá > mun-dá; cú-ndum > cún-dum; sa-ncto. > sanc-to.; se-mper, > sem-per,; as-pér > a-spér; cú-ndum > cún-dum; as-pér > a-spér
+an--ave_gratia_plena--dominican.gabc: re-cti > rec-ti
+an--ave_rex_noster--dominican--id_4606.gabc: sa-lva > sal-va; sa-ncti > sanc-ti
+an--clementissime.gabc: cun-cta > cunc-ta
+an--coeperunt--dominican--id_4800.gabc: dí-ctus > díc-tus
+an--crucem_tuam--dominican--id_5371.gabc: san-ctam > sanc-tam; re-cti > rec-ti
+an--dominus_iesus--dominican.gabc: nos-tri, > no-stri,; nos-tri. > no-stri.
+an--ego_sum_resurrectio--dominican--id_5581-graduale.gabc: ré-cti > réc-ti; o-mnis, > om-nis,
+an--exaudi_nos--dominican--id_4802.gabc: san-cto. > sanc-to.
+an--hodie_beata_virgo_nunc_dimitis.gabc: san-cto > sanc-to
+an--hosanna_filio_david--dominican--id_5587-with-psalm.gabc: dí-ctus > díc-tus; fa-ctus > fac-tus; fa-ctum > fac-tum
+an--hosanna_filio_david--dominican--id_5587.gabc: dí-ctus > díc-tus
+an--in_hoc_cognoscent--dominican.gabc: le-cti > lec-ti
+an--lumen_ad_revelationem.gabc: san-cto. > sanc-to.
+an--occurunt--dominican--id_5518.gabc: vi-ctó > vic-tó
+an--pueri_hebraeorum_vestimenta--dominican--id_6173.gabc: dí-ctus > díc-tus
+an--responsum--dominican.gabc: san-cto, > sanc-to,
+an--si_ego_dominus--dominican.gabc: gís-ter > gí-ster; ves-ter > ve-ster
+an--turba_multa--dominican--id_7036.gabc: dí-ctus > díc-tus
+an--ubi_est_caritas--dominican.gabc: lé-cti > léc-ti; san-ctó > sanc-tó
+an--vidi_aquam--dominican--id_7348--confitemini.gabc: fa-cti > fac-ti; san-cto. > sanc-to.; san-cto. > sanc-to.; san-cto. > sanc-to.
+an--vidi_aquam--dominican--id_7348--emite_spiritum.gabc: fa-cti > fac-ti; san-cto. > sanc-to.
+an--vidi_aquam--dominican--id_7348--haec_est_dies.gabc: fa-cti > fac-ti; san-cto. > sanc-to.
+an--vidi_aquam--dominican--id_7348.gabc: fa-cti > fac-ti; san-cto. > sanc-to.
+co--adoramus_te--dominican.gabc: chris-te, > chri-ste,; mís-ti > mí-sti
+co--amen_dico_vobis_quod_uni--ofm.gabc: cís-tis, > cí-stis,; cís-tis: > cí-stis:
+co--amen_dico_vobis_quod_uni--op.gabc: cís-tis, > cí-stis,; cís-tis: > cí-stis:
+co--amen_dico_vobis_quod_uni--vatican.gabc: cís-tis, > cí-stis,; cís-tis: > cí-stis:; dí-cti > díc-ti
+co--beatam_me_dicent--solesmes-op.gabc: o-mnes > om-nes
+co--benedic_anima_mea--dominican--id_5873.gabc: san-cto > sanc-to
+co--benedicite_omnes_angeli--dominican--id_5241.gabc: hy-mnum > hym-num
+co--benedicta--dominican--id_4820.gabc: dí-cta > díc-ta
+co--christus_semel--dominican--id_5189.gabc: spe-ctán > spec-tán
+co--comedite_pinguia--dominican--id_6323.gabc: san-ctus > sanc-tus; nos-tra. > no-stra.
+co--contra_spem--dominican--id_6090.gabc: di-ctum > dic-tum
+co--data_est_mihi--dominican--id_7085.gabc: o-mnes > om-nes; san-cti, > sanc-ti,
+co--de_fructu--dominican--id_6806.gabc: fru-ctu > fruc-tu
+co--dicit_dominus--dominican--id_5103.gabc: fa-ctam, > fac-tam,
+co--dilectus_meus--dominican--id_6929.gabc: lé-ctus > léc-tus
+co--dilexisti--vatican-op.gabc: pro-ptér > prop-tér
+co--domine_memorabor--dominican--id_6241.gabc: u-sque > us-que; né-ctam > néc-tam
+co--domine_quis_habitabit--dominican--id_5994.gabc: san-cto > sanc-to
+co--dominus_dabit--dominican--id_6204.gabc: fru-ctum > fruc-tum
+co--dominus_regit_me--dominican--id_5335.gabc: fe-cti > fec-ti
+co--ecce_dominus_veniet--dominican--id_6607.gabc: o-mnes > om-nes; san-cti > sanc-ti
+co--ecce_quomodo--dominican--id_6790.gabc: san-ctos > sanc-tos
+co--ego_dilecto_meo--dominican--id_6658.gabc: lé-cto > léc-to; lé-ctus > léc-tus
+co--ego_sum_vitis--dominican--id_7015--outside_paschal_time.gabc: fru-ctum > fruc-tum
+co--ego_sum_vitis--dominican--id_7015.gabc: fru-ctum > fruc-tum
+co--ego_vos_elegi--dominican--id_4728.gabc: fru-ctum > fruc-tum; fru-ctus > fruc-tus
+co--ego_vos_elegi_alleluia--dominican--id_5178.gabc: fru-ctum > fruc-tum; fru-ctus > fruc-tus
+co--erubescant_et_conturbentur--dominican--id_6145.gabc: o-mnes > om-nes
+co--exsulta_filia--dominican--id_6171.gabc: san-ctus, > sanc-tus,
+co--factus_est_repente--dominican--id_7482.gabc: fa-ctus > fac-tus; san-cto, > sanc-to,
+co--fili_quid_fecisti.gabc: cís-ti > cí-sti
+co--frumentum--vatican-op.gabc: bes-ti > be-sti
+co--gaudete_iusti__alleluia--dominican.gabc: re-ctos > rec-tos
+co--gloriosa--dominican.gabc: di-cta > dic-ta
+co--in_splendoribus--dominican--id_7236.gabc: san-ctó > sanc-tó
+co--laetabitur_iustus--dominican--id_6576.gabc: o-mnes > om-nes; re-cti > rec-ti
+co--laudate_dominum--dominican--id_4900.gabc: o-mnes > om-nes; o-mnes > om-nes
+co--lux_aeterna--dominican--id_6519--extra-verses.gabc: san-ctis > sanc-tis; té-cti > téc-ti; no-ctem. > noc-tem.
+co--lux_aeterna--dominican--id_6519.gabc: san-ctis > sanc-tis
+co--mirabantur_omnes--dominican--id_7227.gabc: o-mnes > om-nes
+co--miserere_mei--dominican--id_6829.gabc: flí-ctus > flíc-tus
+co--nemo_te_condemnavit--dominican--id_7175.gabc: de-mná > dem-ná
+co--o_quam_speciosa--dominican--id_7067.gabc: fa-cta > fac-ta; san-cta > sanc-ta
+co--omnes_qui_in_christo--dominican--id_5705.gabc: o-mnes, > om-nes,; es-tis, > e-stis,
+co--optimam_partem--vatican-op.gabc: o-pti > op-ti
+co--panem_de_caelo--dominican--id_6151.gabc: le-cta > lec-ta
+co--per_lignum--dominican--id_4990--good-friday.gabc: fa-cti > fac-ti; san-ctam > sanc-tam; fru-ctus > fruc-tus
+co--per_lignum--dominican--id_4990.gabc: fa-cti > fac-ti; san-ctam > sanc-tam; fru-ctus > fruc-tus
+co--petite--dominican--id_5618.gabc: o-mnis > om-nis
+co--posuerunt--dominican--id_6440.gabc: san-ctó > sanc-tó
+co--quae_est_ista--dominican--id_7228.gabc: lé-cta > léc-ta
+co--qui_me_dignatus_est--dominican--id_6300.gabc: pé-cto > péc-to
+co--qui_meditabitur--dominican--id_6589.gabc: no-cte, > noc-te,; fru-ctum > fruc-tum
+co--quinque_prudentes--dominican--id_6027.gabc: no-cte > noc-te; fa-ctus > fac-tus
+co--quod_dico_vobis--vatican-op--no-alleluia.gabc: te-cta. > tec-ta.
+co--quod_dico_vobis--vatican-op.gabc: te-cta. > tec-ta.
+co--responsum--dominican--id_6009.gabc: san-cto, > sanc-to,
+co--revelabitur--dominican--id_7068.gabc: o-mnis > om-nis
+co--salvator_mundi--dominican.gabc: mís-ti > mí-sti; nos-ter. > no-ster.
+co--semel_iuravi--dominican--id_5851.gabc: san-cto > sanc-to; spé-ctu > spéc-tu; fé-cta > féc-ta
+co--spiritus_sanctus--dominican--id_4850.gabc: san-ctus > sanc-tus
+co--tolle_puerum--dominican--id_6020--tp--alleluia.gabc: fún-cti > fúnc-ti
+co--tolle_puerum--dominican--id_6020.gabc: fún-cti > fúnc-ti
+co--tollite_hostias--dominican--id_7153.gabc: san-cta > sanc-ta
+co--tu_dominaris--dominican--id_6637.gabc: flú-ctu > flúc-tu
+co--veste_sancta--dominican--id_7048.gabc: san-cta > sanc-ta; san-ctu > sanc-tu
+co--viderunt_omnes--dominican--id_5158.gabc: o-mnes > om-nes
+co--voce_mea--dominican--id_6687.gabc: san-cto > sanc-to
+co--vovete--dominican--id_4748.gabc: o-mnes > om-nes; o-mnes > om-nes
+gr--ab_occultis_meis--dominican--id_7082.gabc: lí-cto > líc-to
+gr--adiuvabit_eam--dominican--id_5531.gabc: san-cti > sanc-ti
+gr--beata_gens--dominican--id_7138.gabc: o-mnis > om-nis
+gr--benedicite_dominum--dominican--id_6214.gabc: o-mnes > om-nes; ó-mni > óm-ni; san-ctum > sanc-tum
+gr--benedicta_es--dominican.gabc: dí-cta > díc-ta
+gr--benedicta_et_venerabilis--dominican--id_6984.gabc: dí-cta > díc-ta; ta-ctu > tac-tu; fa-ctus > fac-tus
+gr--benedictus_dominus_deus--dominican.gabc: ius-tí > iu-stí
+gr--benedictus_es--dominican--id_5268.gabc: dí-ctus > díc-tus
+gr--benedictus_qui_venit--dominican--id_5124.gabc: dí-ctus > díc-tus; fa-ctum > fac-tum
+gr--bonum_est_confiteri--dominican--id_6112.gabc: no-ctem. > noc-tem.
+gr--christus_factus_est--dominican--id_6737.gabc: fa-ctus > fac-tus; o-mne > om-ne
+gr--clamaverunt--vatican.gabc: ius-ti, > iu-sti,
+gr--constitues_eos--dominican--id_9858.gabc: o-mnem > om-nem
+gr--convertere--dominican--id_6922.gabc: fa-ctus > fac-tus
+gr--deus_sanguinem--dominican--id_5724.gabc: dí-ctam > díc-tam
+gr--deus_vitam_meam--dominican--id_9850.gabc: spé-ctu > spéc-tu
+gr--diffusa_est--vatican.gabc: pro-pté > prop-té; pro-pter > prop-ter
+gr--dirigatur_oratio_mea--dominican--id_5920.gabc: spé-ctu > spéc-tu
+gr--dispersit--dominican--id_5366.gabc: re-ctó > rec-tó
+gr--dominabitur--dominican--id_7398.gabc: o-mnes > om-nes
+gr--domine_praevenisti--dominican--id_7142.gabc: di-cti > dic-ti
+gr--domine_refugium--dominican--id_6881.gabc: fa-ctus > fac-tus
+gr--dulcis_et_rectus--dominican--id_5058.gabc: re-ctus > rec-tus
+gr--ecce_sacerdos_v_inventus.gabc: fa-ctus > fac-tus
+gr--esto_mihi--dominican--id_5683.gabc: te-ctó > tec-tó
+gr--ex_sion_species--dominican--id_6456.gabc: san-ctos > sanc-tos
+gr--exaltabo_te--dominican--id_5837.gabc: le-ctá > lec-tá
+gr--exsultabit_cor_meum--dominican--id_6605.gabc: o-mni > om-ni
+gr--exsultabunt_sancti--dominican--id_6720.gabc: san-cti > sanc-ti; san-ctó > sanc-tó
+gr--exsurge_domine_non_praevaleat--dominican--id_6941.gabc: spé-ctu > spéc-tu
+gr--fuit_homo--dominican.gabc: fé-ctam. > féc-tam.
+gr--gloriosus_deus--dominican--id_9869.gabc: san-ctis > sanc-tis
+gr--haec_dies_v_benedictus--dominican--id_6051.gabc: dí-ctus > díc-tus
+gr--haec_dies_v_lapidem--dominican--id_6450.gabc: fa-ctus > fac-tus; fa-ctum > fac-tum
+gr--iacta_cogitatum--dominican--id_6299.gabc: ia-cta > iac-ta
+gr--in_omnem_terram--dominican--id_6831.gabc: o-mnem > om-nem
+gr--inveni_david--dominican--id_6727.gabc: san-cto > sanc-to
+gr--iustus_non_conturbabitur--dominican.gabc: di-cti > dic-ti
+gr--iustus_ut_palma--dominican--id_6266.gabc: no-ctem. > noc-tem.
+gr--laetatus_sum--dominican--id_4906.gabc: di-cta > dic-ta
+gr--laudate_pueri--dominican--id_5092.gabc: dí-ctum, > díc-tum,
+gr--locus_iste--dominican--id_6283.gabc: fa-ctus > fac-tus
+gr--oculi_omnium--dominican--id_5738.gabc: o-mne > om-ne; di-cti > dic-ti
+gr--omnes_de_saba--dominican--id_7014.gabc: o-mnes > om-nes
+gr--probasti_domine--dominican--id_6885.gabc: no-cte. > noc-te.
+gr--prope_est_dominus--dominican--id_6717.gabc: o-mnis > om-nis; san-ctum > sanc-tum
+gr--protector_noster--dominican--id_5564.gabc: té-ctor > téc-tor
+gr--speciosus_forma--dominican--id_6753.gabc: ru-ctá > ruc-tá
+gr--tecum_principium--dominican--id_6602.gabc: san-ctó > sanc-tó
+gr--tenuisti_manum--dominican--id_4872.gabc: re-ctis > rec-tis
+gr--timebunt_gentes--dominican--id_4967.gabc: o-mnes > om-nes
+gr--timete_dominum--op.gabc: o-mnes > om-nes; san-cti > sanc-ti
+gr--tollite_hostias--dominican--id_6741.gabc: san-cta > sanc-ta
+gr--tollite_portas--dominican--id_5441.gabc: san-cto > sanc-to
+gr--unam_petii_v_ut_videam--protegar--dominican--id_5760.gabc: san-cto > sanc-to
+gr--universi--dominican--id_5146.gabc: spé-ctant, > spéc-tant,
+gr--viderunt_omnes--dominican--id_5602.gabc: o-mnes > om-nes; o-mnis > om-nis; spé-ctum > spéc-tum
+hy--gloria_laus_et_honor-no-rubrics.gabc: chris-te > chri-ste
+hy--gloria_laus_et_honor.gabc: chris-te > chri-ste; chris-te, > chri-ste,
+in--accipite--dominican--id_6064.gabc: san-cto. > sanc-to.
+in--ad_te_levavi--dominican--id_5367.gabc: spé-ctant, > spéc-tant,; san-cto. > sanc-to.
+in--adeamus_ps_erucvtavit--dominican--id_5195.gabc: ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--adeamus_ps_levavi--dominican--id_7070.gabc: san-cto. > sanc-to.
+in--adjutor--dominican--id_5757.gabc: té-ctor > téc-tor; san-cto > sanc-to; san-cto. > sanc-to.
+in--adorate_deum--dominican--id_5980.gabc: o-mnes > om-nes; san-cto. > sanc-to.
+in--audivit_dominus--dominican--id_5731.gabc: fa-ctus > fac-tus; le-ctá > lec-tá; san-cto. > sanc-to.
+in--benedicite_domino--dominican--id_6138.gabc: san-cto > sanc-to; san-cto. > sanc-to.
+in--benedicta_sit--dominican--id_6120.gabc: di-cta > dic-ta; san-cta > sanc-ta; san-cto > sanc-to; san-cto. > sanc-to.
+in--cantate_domino--dominican--id_6037.gabc: spé-ctum > spéc-tum; san-ctum > sanc-tum; san-cto. > sanc-to.
+in--caritas_dei_nostris_alleluia--dominican--id_6242.gabc: no-cte > noc-te; san-cto. > sanc-to.
+in--caritas_dei_nostris_per--dominican--id_5033.gabc: san-cto > sanc-to; san-cto. > sanc-to.
+in--cibavit_eos_frumenti--dominican--id_4726.gabc: san-cto. > sanc-to.
+in--cibavit_eos_frumenti_alleluia--dominican--id_5062--drop-cap.gabc: san-cto. > sanc-to.
+in--cibavit_eos_frumenti_alleluia--dominican--id_5062.gabc: san-cto. > sanc-to.
+in--circumdederunt_me--dominican--id_7148.gabc: san-cto > sanc-to; san-cto. > sanc-to.
+in--cogitationes_cordis--dominican--id_5162.gabc: re-ctos > rec-tos; san-cto. > sanc-to.
+in--confessio--dominican--id_5471.gabc: spé-ctu > spéc-tu; sán-cti > sánc-ti; san-cti > sanc-ti; o-mnis > om-nis; san-cto. > sanc-to.
+in--convertisti_planctum--dominican--id_21136.gabc: plan-ctum > planc-tum; le-ctá > lec-tá; san-cto. > sanc-to.
+in--da_pacem--dominican--id_4275.gabc: di-cta > dic-ta; san-cto. > sanc-to.
+in--de_necessitatibus--dominican--id_6706.gabc: san-cto. > sanc-to.
+in--de_ventre--dominican.gabc: lé-ctam. > léc-tam.; san-cto. > sanc-to.
+in--dedit_illi--dominican--id_5331.gabc: san-cto. > sanc-to.
+in--deus_dum_egredereris--dominican--id_6664.gabc: san-cto. > sanc-to.
+in--deus_in_adiutorium--dominican--id_6354.gabc: san-cto. > sanc-to.
+in--deus_in_loco--dominican--id_5659.gabc: san-cto > sanc-to; san-cto. > sanc-to.
+in--deus_in_nomine--dominican--id_5739.gabc: san-cto. > sanc-to.
+in--deus_israel--dominican--id_4300.gabc: san-cto. > sanc-to.
+in--deus_misereatur--dominican--id_7034.gabc: san-cto. > sanc-to.
+in--dicit_dominus_ego--dominican--id_7204.gabc: fli-cti > flic-ti; cun-ctis > cunc-tis; san-cto. > sanc-to.
+in--dicit_dominus_petro--dominican--id_6111.gabc: san-cto. > sanc-to.
+in--dicit_dominus_sermones--dominican--id_4299.gabc: san-cto. > sanc-to.
+in--dignus_est_agnus--dominican--id_7395.gabc: san-cto. > sanc-to.
+in--dilexisti--dominican--id_5384.gabc: ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--dispersit--dominican--id_6304.gabc: san-cto. > sanc-to.
+in--domine_in_tua_misericordia--vatican.gabc: san-cto. > sanc-to.
+in--domine_ne_longe--dominican--id_6256.gabc: san-cto. > sanc-to.
+in--domine_refugium--dominican--id_4894.gabc: fa-ctus > fac-tus; san-cto. > sanc-to.
+in--dominus_dixit--dominican--id_6135-verses-only.gabc: póst-u > pó-stu; san-cto. > sanc-to.
+in--dominus_dixit--dominican--id_6135.gabc: san-cto. > sanc-to.
+in--dominus_fortitudo--dominican--id_7152.gabc: té-ctor > téc-tor; san-cto. > sanc-to.
+in--dominus_illuminatio--dominican--id_5221.gabc: san-cto. > sanc-to.
+in--dominus_secus_mare--dominican--id_4298-TP-alleluia.gabc: pis-ca > pi-sca; lí-ctis > líc-tis; san-cto. > sanc-to.
+in--dominus_secus_mare--dominican--id_4298.gabc: pis-ca > pi-sca; lí-ctis > líc-tis; san-cto. > sanc-to.
+in--dum_clamarem--dominican--id_6050.gabc: ia-cta > iac-ta; san-cto. > sanc-to.
+in--dum_medium--dominican--id_5312.gabc: o-mní > om-ní; san-cto. > sanc-to.
+in--dum_sanctificatus--dominican--id_5545.gabc: san-cti > sanc-ti; san-cto. > sanc-to.
+in--dum_sanctificatus--vatican-op.gabc: ves-tris: > ve-stris:; san-cto. > sanc-to.
+in--ecce_advenit--dominican--id_5006--verses.gabc: san-cto. > sanc-to.
+in--ecce_advenit--dominican--id_5006.gabc: san-cto. > sanc-to.
+in--ecce_deus--dominican--id_6270.gabc: té-ctor > téc-tor; san-cto. > sanc-to.
+in--ecce_oculi--vatican.gabc: té-ctor > téc-tor; re-ctos > rec-tos; san-cto. > sanc-to.
+in--eduxit_dominus--dominican--id_5227.gabc: lé-ctos > léc-tos; san-cto. > sanc-to.
+in--eduxit_eos--dominican--id_5722.gabc: san-cto. > sanc-to.
+in--effusum_est--dominican--id_5983.gabc: la-ctens > lac-tens; san-cto. > sanc-to.
+in--ego_autem_cum_iustitia--dominican--id_4297.gabc: spé-ctu > spéc-tu; san-cto. > sanc-to.
+in--ego_autem_in_domino--dominican--id_4296.gabc: san-cto. > sanc-to.
+in--ego_autem_sicut_oliva--dominican--id_21131.gabc: fru-cti > fruc-ti; spe-ctá > spec-tá; spé-ctum > spéc-tum; san-ctó > sanc-tó; san-cto. > sanc-to.
+in--ego_clamavi--dominican--id_6294.gabc: san-cto. > sanc-to.
+in--emisi_vos--dominican--id_6370.gabc: lu-ctu > luc-tu; san-ctis > sanc-tis; san-cto. > sanc-to.
+in--esto_mihi--dominican--id_4916.gabc: te-ctó > tec-tó; san-cto. > sanc-to.
+in--ex_ore_infantium--dominican--id_5996.gabc: la-ctén > lac-tén; san-cto. > sanc-to.
+in--exaudi_deus--dominican--id_5065.gabc: san-cto. > sanc-to.
+in--exaudi_domine__adiutor--dominican--id_5565.gabc: san-cto. > sanc-to.
+in--exaudi_domine__tibi--dominican--id_4295.gabc: san-cto. > sanc-to.
+in--exaudivit--dominican--id_5645.gabc: san-cto > sanc-to; spé-ctu > spéc-tu; san-cto. > sanc-to.
+in--exclamaverunt_ad_te--dominican--id_4274.gabc: fli-cti > flic-ti; re-ctos > rec-tos; san-cto. > sanc-to.
+in--exspecta_dominum--dominican--id_6466.gabc: spé-cta > spéc-ta; spe-cta. > spec-ta.
+in--exsultat_gaudio--dominican--id_6877.gabc: lé-cta > léc-ta; san-cto. > sanc-to.
+in--exsultate_deo--dominican--id_6539.gabc: san-cto. > sanc-to.
+in--exsurge--dominican--id_4294.gabc: a-dhǽ > ad-hǽ; san-cto. > sanc-to.
+in--fac_mecum--dominican--id_6860.gabc: san-cto. > sanc-to.
+in--factus_est--dominican--id_4293.gabc: fa-ctus > fac-tus; té-ctor > téc-tor; san-cto. > sanc-to.
+in--gaudeamus_assumptione--dominican--id_4289 copy.gabc: ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--gaudeamus_assumptione--dominican--id_4289.gabc: sum-pti > sump-ti; ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--gaudeamus_beatae_n--dominican--id_4291.gabc: ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--gaudeamus_beati_francisci--dominican--id_4292.gabc: re-ctos > rec-tos; san-cto. > sanc-to.
+in--gaudeamus_coronae_domini--dominican--id_4290.gabc: san-cto. > sanc-to.
+in--gaudeamus_nativitate--dominican.gabc: ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--gaudeamus_praesentatio--dominican.gabc: ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--gaudeamus_sanctorum_omnium--dominican--id_4288-antiphon-only.gabc: san-ctó > sanc-tó
+in--gaudeamus_sanctorum_omnium--dominican--id_4288-verses-only.gabc: re-ctos > rec-tos; san-cto. > sanc-to.
+in--gaudeamus_sanctorum_omnium--dominican--id_4288.gabc: san-ctó > sanc-tó; re-ctos > rec-tos; san-cto. > sanc-to.
+in--gaudeamus_solemnitate--dominican.gabc: ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--gaudeamus_visitatione--dominican.gabc: ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--gaudens_gaudebo--dominican.gabc: le-ctá > lec-tá; san-cto. > sanc-to.
+in--gaudete_in_domino--dominican--id_4287.gabc: tés-cant > té-scant; san-cto. > sanc-to.
+in--hodie_scietis--dominican--id_4286.gabc: san-cto. > sanc-to.
+in--humiliavit--dominican--id_5822.gabc: u-sque > us-que; o-mne > om-ne; san-cto. > sanc-to.
+in--in_deo_laudabo--dominican--id_5209.gabc: san-cto. > sanc-to.
+in--in_ecclesiis--dominican--id_9883.gabc: le-ctó > lec-tó; dí-ctos > díc-tos; san-cto. > sanc-to.
+in--in_medio--dominican--id_6549.gabc: lé-ctus: > léc-tus:; san-cto. > sanc-to.
+in--in_medio--dominican--no_alleluia--two-line-initial.gabc: lé-ctus: > léc-tus:; san-cto. > sanc-to.
+in--in_medio--dominican--no_alleluia.gabc: lé-ctus: > léc-tus:; san-cto. > sanc-to.
+in--in_nomine_domini--dominican.gabc: fle-ctá > flec-tá; fa-ctus > fac-tus; san-cto. > sanc-to.
+in--in_nomine_jesu_ps_domine--dominican--id_7108.gabc: fle-ctá > flec-tá; fa-ctus > fac-tus; u-sque > us-que
+in--in_nomine_jesu_ps_laudate--dominican--id_5934.gabc: fle-ctá > flec-tá; san-cto. > sanc-to.
+in--in_virtute_tua--dominican--id_6794.gabc: di-cti > dic-ti; san-cto. > sanc-to.
+in--in_voluntate_tua--dominican--id_6357.gabc: san-cto. > sanc-to.
+in--inclina_domine--dominican--id_4285.gabc: san-cto. > sanc-to.
+in--intret_in_conspectu--dominican--id_6735.gabc: spé-ctu > spéc-tu; san-ctó > sanc-tó; san-ctum > sanc-tum; san-cto. > sanc-to.
+in--intret_oratio--dominican--id_5682.gabc: spé-ctu > spéc-tu; no-cte > noc-te; san-cto. > sanc-to.
+in--introduxit_vos--dominican--id_7049.gabc: san-cto. > sanc-to.
+in--invocavit_dominum--dominican--id_4980.gabc: san-cto. > sanc-to.
+in--invocavit_me--dominican--id_5614.gabc: te-cti > tec-ti; san-cto. > sanc-to.
+in--iubilate_deo--dominican--id_6146.gabc: o-mnis > om-nis; san-cto. > sanc-to.
+in--iudica_domine--dominican--id_6958.gabc: san-cto. > sanc-to.
+in--iudica_me--dominican--id_6158.gabc: san-cta: > sanc-ta:; san-ctum > sanc-tum; san-cto. > sanc-to.
+in--iuravit--dominican--id_7010.gabc: san-cto. > sanc-to.
+in--iusti_decantaverunt--dominican--id_6424.gabc: san-ctum > sanc-tum; vi-ctrí > vic-trí; san-cto. > sanc-to.
+in--iusti_epulentur--dominican--id_5505.gabc: spé-ctu > spéc-tu; le-ctén > lec-tén; san-cto. > sanc-to.
+in--iustus_es_domine--dominican--id_4284.gabc: re-ctum > rec-tum; san-cto. > sanc-to.
+in--iustus_ut_palma--dominican--id_4283.gabc: san-cto. > sanc-to.
+in--laetabitur_iustus--dominican--id_6411.gabc: re-cti > rec-ti; san-cto. > sanc-to.
+in--laetare_ierusalem--dominican--id_5261.gabc: di-cta > dic-ta; san-cto. > sanc-to.
+in--laetemur--dominican--id_5438.gabc: o-mnes > om-nes; re-cti > rec-ti; san-cto. > sanc-to.
+in--laetetur_cor--dominican--id_6129.gabc: san-cto. > sanc-to.
+in--laudate_pueri--dominican--id_6659.gabc: dí-ctum, > díc-tum,; san-cto. > sanc-to.
+in--lex_domini--dominican--id_4282.gabc: san-cto. > sanc-to.
+in--lex_veritatis--dominican--id_6167.gabc: san-cto. > sanc-to.
+in--loquebar--dominican.gabc: tes-ti > te-sti; san-cto. > sanc-to.
+in--loquetur_dominus--dominican--id_9857.gabc: san-ctos > sanc-tos; san-cto. > sanc-to.
+in--lux_fulgebit--dominican--id_6395.gabc: san-cto. > sanc-to.
+in--me_exspectaverunt--dominican--id_5273.gabc: spe-cta > spec-ta; o-mnis > om-nis; san-cto. > sanc-to.
+in--meditatio_cordi--dominican--id_4281.gabc: spé-ctu > spéc-tu; ém-ptor > émp-tor; san-cto. > sanc-to.
+in--memento_nostri--dominican--id_4280.gabc: le-ctó > lec-tó; san-cto. > sanc-to.
+in--mihi_adhaere_deo--dominican--id_7243.gabc: re-cto > rec-to; san-cto. > sanc-to.
+in--mihi_autem_absit_v_vivo_ego--dominican--id_6267.gabc: san-cto. > sanc-to.
+in--mihi_autem_nimis--dominican--id_4899.gabc: re-cti > rec-ti; san-cto. > sanc-to.
+in--miserere_mihi_quoniam_ad_te--dominican--id_5620.gabc: san-cto. > sanc-to.
+in--misereris_omnium--dominican--id_4279.gabc: san-cto. > sanc-to.
+in--misericordia_domini--dominican--id_7213.gabc: re-ctos > rec-tos; san-cto. > sanc-to.
+in--multae_tribulationes--dominican--id_5050.gabc: san-cto. > sanc-to.
+in--ne_derelinquas_me--dominican--id_6841.gabc: san-cto. > sanc-to.
+in--ne_timeas--dominican--id_9875.gabc: san-cto > sanc-to; san-cto. > sanc-to.
+in--nos_autem--dominican--id_6834--extra-verses.gabc: ré-cti > réc-ti; ó-mni > óm-ni; o-mnes. > om-nes.
+in--nos_autem--dominican--id_6834-two-line.gabc: ré-cti > réc-ti
+in--nos_autem--dominican--id_6834.gabc: ré-cti > réc-ti
+in--nos_autem_all_all--dominican--id_7245.gabc: ré-cti > réc-ti; san-cto. > sanc-to.
+in--nunc_scio--dominican--id_6534.gabc: spe-cta > spec-ta; re-cti > rec-ti; san-cto. > sanc-to.
+in--oculi_mei--dominican--id_7217.gabc: san-cto. > sanc-to.
+in--omnes_gentes--dominican--id_5326--vigilia-ascensionis.gabc: o-mnes > om-nes; san-cto. > sanc-to.
+in--omnes_gentes--dominican--id_5326.gabc: o-mnes > om-nes; san-cto. > sanc-to.
+in--omnia_quae_fecisti--dominican--id_6970.gabc: san-cto. > sanc-to.
+in--omnis_terra--dominican--id_5228.gabc: o-mnis > om-nis; o-mnis > om-nis; san-cto. > sanc-to.
+in--os_iusti--dominican--id_5885.gabc: san-cto. > sanc-to.
+in--populus_sion--dominican--id_4278.gabc: san-cto. > sanc-to.
+in--prope_es_tu--dominican--id_4277.gabc: san-cto. > sanc-to.
+in--protector_noster--dominican--id_6928.gabc: té-ctor > téc-tor; lé-cta > léc-ta; san-cto. > sanc-to.
+in--protexisti_me--dominican--id_4864.gabc: san-cto. > sanc-to.
+in--puer_natus_est--dominican--id_5324.gabc: san-cto. > sanc-to.
+in--quasi_modo--dominican--id_5508.gabc: san-cto. > sanc-to.
+in--recordare--dominican--id_5337.gabc: san-cto. > sanc-to.
+in--redemisti_nos--dominican--id_7096.gabc: san-cto. > sanc-to.
+in--redime_me--dominican--id_6261.gabc: re-cta: > rec-ta:; san-cto. > sanc-to.
+in--reminiscere--dominican--id_5181.gabc: san-cto. > sanc-to.
+in--repleatur_os_meum--dominican--id_6170.gabc: san-cto. > sanc-to.
+in--requiem--dominican--id_6527--extra-verses.gabc: hy-mnus > hym-nus; o-mnis > om-nis; san-ctum > sanc-tum
+in--requiem--dominican--id_6527.gabc: hy-mnus > hym-nus; o-mnis > om-nis
+in--respice_domine--dominican--id_5000.gabc: san-cto. > sanc-to.
+in--respice_in_me--dominican--id_5226.gabc: san-cto. > sanc-to.
+in--resurrexi--dominican--id_6541.gabc: fa-cta > fac-ta; re-cti > rec-ti; san-cto. > sanc-to.
+in--rorate--dominican--id_5489.gabc: san-cto. > sanc-to.
+in--sacerdotes_dei--dominican--id_5778.gabc: san-cti > sanc-ti; san-cto. > sanc-to.
+in--sacerdotes_tui--dominican--id_5925.gabc: san-cti > sanc-ti; o-mnis > om-nis; san-cto. > sanc-to.
+in--salus_autem--dominican--id_4889.gabc: té-ctor > téc-tor; san-cto. > sanc-to.
+in--salus_populi--dominican--id_5388.gabc: san-cto. > sanc-to.
+in--salve_radix_sancta--dominican--id_6011.gabc: san-cta, > sanc-ta,; san-cta > sanc-ta; san-cto. > sanc-to.
+in--salve_sancta_parens--dominican--id_6966--alleluia.gabc: san-cto. > sanc-to.
+in--salve_sancta_parens--dominican--id_6966.gabc: san-cto. > sanc-to.
+in--salvos_nos_fac--dominican--id_6476.gabc: san-cto > sanc-to; san-cto. > sanc-to.
+in--sancti_tui--dominican--id_6578.gabc: san-cti > sanc-ti; san-cto. > sanc-to.
+in--sapientiam--dominican--id_5872.gabc: san-ctó > sanc-tó; re-ctos > rec-tos; san-cto. > sanc-to.
+in--scio_cui_credidi--dominican--id_6636.gabc: san-cto. > sanc-to.
+in--sederunt--dominican--id_4969.gabc: san-cto. > sanc-to.
+in--sermo_meus--dominican--id_5436.gabc: san-cto. > sanc-to.
+in--si_iniquitates--dominican--id_6130.gabc: san-cto. > sanc-to.
+in--sicut_oculi--dominican--id_5313.gabc: san-cto. > sanc-to.
+in--sitientes--dominican--id_6049.gabc: san-cto. > sanc-to.
+in--sitivit--dominican--id_5197.gabc: no-cte, > noc-te,; san-cto. > sanc-to.
+in--spiritus_domini_replevit_all_all--dominican--id_4707.gabc: san-cto. > sanc-to.
+in--spiritus_domini_replevit_all_all_all--dominican--id_6767.gabc: san-cto. > sanc-to.
+in--spiritus_super_me--dominican--id_6022.gabc: san-cto. > sanc-to.
+in--stabant--dominican--id_6514.gabc: san-cto. > sanc-to.
+in--statuit--dominican--id_5417.gabc: san-cto. > sanc-to.
+in--suscepimus--dominican--id_5439--two-line.gabc: san-cto > sanc-to; san-cto. > sanc-to.
+in--suscepimus--dominican--id_5439.gabc: san-cto > sanc-to; san-cto. > sanc-to.
+in--suscitabo--dominican--id_5064.gabc: cun-ctis > cunc-tis; o-mnis > om-nis; san-cto. > sanc-to.
+in--tenuisti--dominican--id_5773.gabc: re-cto > rec-to; san-cto. > sanc-to.
+in--terribilis_est--dominican--id_6221.gabc: lé-cta > léc-ta; san-cto. > sanc-to.
+in--tibi_dixit--dominican--id_5182.gabc: san-cto. > sanc-to.
+in--veni_et_ostende--dominican--id_4276.gabc: san-cto. > sanc-to.
+in--venite_adoremus--dominican--id_5307.gabc: san-cto. > sanc-to.
+in--venite_audite--dominican--id_6161.gabc: o-mnes > om-nes; o-mnis > om-nis; san-cto. > sanc-to.
+in--venite_benedicti--dominican--id_6897.gabc: dí-cti > díc-ti; san-cto. > sanc-to.
+in--verba_mea--dominican--id_5005.gabc: san-cto. > sanc-to.
+in--victricem_manum--dominican--id_6528.gabc: vi-ctrí > vic-trí; san-cto. > sanc-to.
+in--viderunt_ingressus--dominican--id_5113.gabc: san-cto. > sanc-to.; san-cto. > sanc-to.
+in--vidi_civitatem--dominican--id_5357.gabc: san-ctam, > sanc-tam,; ru-ctá > ruc-tá; san-cto. > sanc-to.
+in--viri_galilaei--dominican--id_6603.gabc: san-cto. > sanc-to.
+in--vocem_iucunditatis--dominican--id_6200.gabc: san-cto. > sanc-to.
+ky--ad_evangelium--dominican--id_7341.gabc: san-cti > sanc-ti
+ky--agnus_i--dominican--id_7296.gabc: mu-ndi, > mun-di,; mu-ndi, > mun-di,; mu-ndi: > mun-di:
+ky--credo--dominican--id_7294.gabc: té-ntem, > tén-tem,; fa-ctó > fac-tó; a-nte > an-te; fa-ctum, > fac-tum,; fa-cta > fac-ta; pro-pter > prop-ter; pro-pter > prop-ter; san-cto > sanc-to; fa-ctus > fac-tus; pó-nti > pón-ti; scri-ptú > scrip-tú; scé-ndit > scén-dit; dé-xte > déx-te; ve-ntú > ven-tú; san-ctum, > sanc-tum,; san-ctam, > sanc-tam,; ba-ptí > bap-tí; spé-cto > spéc-to; re-cti > rec-ti
+ky--credo_ii--dominican--id_7480.gabc: fa-ctó > fac-tó; fa-ctum, > fac-tum,; fa-cta > fac-ta; san-cto > sanc-to; fa-ctus > fac-tus; san-ctum, > sanc-tum,; san-ctam, > sanc-tam,; spé-cto > spéc-to; re-cti > rec-ti
+ky--gloria_i--dominican--id_7293.gabc: pro-pter > prop-ter; mu-ndi, > mun-di,; mu-ndi, > mun-di,; dé-xte > déx-te; san-ctus. > sanc-tus.; san-cto > sanc-to
+ky--gloria_ii--dominican--id_7300.gabc: pro-pter > prop-ter; san-ctus. > sanc-tus.; san-cto > sanc-to
+ky--gloria_iii--dominican--id_7305.gabc: mag-nam > ma-gnam; lés-tis, > lé-stis,; nos-tram. > no-stram.; san-cto > sanc-to
+ky--gloria_v--dominican--id_7315.gabc: mag-nam > ma-gnam
+ky--gloria_vi--dominican--id_7320.gabc: pro-pter > prop-ter; lés-tis, > lé-stis,; dé-xte > déx-te; san-ctus. > sanc-tus.; san-cto > sanc-to
+ky--gloria_xi--dominican--id_7311.gabc: mag-nam > ma-gnam; ag-nus > a-gnus; dep-re > de-pre; chris-te. > chri-ste.
+ky--sanctus_i--dominican--id_7295.gabc: san-ctus, > sanc-tus,; san-ctus, > sanc-tus,; san-ctus > sanc-tus; dí-ctus > díc-tus
+ky--sanctus_ii--dominican--id_7301.gabc: san-ctus, > sanc-tus,; san-ctus, > sanc-tus,; san-ctus > sanc-tus; dí-ctus, > díc-tus,
+ky--sanctus_iii--dominican--id_7306.gabc: san-ctus, > sanc-tus,; san-ctus, > sanc-tus,; san-ctus > sanc-tus; dí-ctus, > díc-tus,
+ky--sanctus_requiem.gabc: san-ctus, > sanc-tus,; san-ctus, > sanc-tus,; san-ctus > sanc-tus; dí-ctus > díc-tus
+ky--sanctus_v--dominican--id_7316.gabc: san-ctus, > sanc-tus,; san-ctus, > sanc-tus,; san-ctus > sanc-tus
+ky--sanctus_xiv--dominican--id_7322.gabc: san-ctus, > sanc-tus,; san-ctus, > sanc-tus,; san-ctus > sanc-tus
+of--ad_te_domine_levavi--dominican--id_4301.gabc: spé-ctant, > spéc-tant,
+of--adducam_eos--dominican--id_5763.gabc: san-ctum > sanc-tum; ví-cti > víc-ti
+of--afferte--dominican--id_6547.gabc: san-cto > sanc-to
+of--anima_mea--dominican--id_6570.gabc: no-cte: > noc-te:
+of--ave_gratia_plena--dominican--id_6507.gabc: dí-cta > díc-ta
+of--ave_maria--dominican.gabc: dí-cta > díc-ta
+of--ave_maria_et_benedictus--dominican--id_4781.gabc: dí-cta > díc-ta; dí-ctus > díc-tus; fru-ctus > fruc-tus
+of--benedic_anima_mea--dominican--id_4303.gabc: o-mnes > om-nes
+of--benedicam_dominum--dominican--id_5686.gabc: lé-ctum: > léc-tum:; spé-ctu > spéc-tu
+of--benedicite_gentes--dominican--id_6100.gabc: dí-ctus > díc-tus
+of--benedictus_es_et_non_tradas--dominican--id_5675.gabc: dí-ctus > díc-tus
+of--benedictus_es_in_labiis--dominican--id_6310.gabc: dí-ctus > díc-tus
+of--benedictus_qui_venit--dominican--id_6857.gabc: dí-ctus > díc-tus
+of--benedictus_sit--dominican--id_5149.gabc: dí-ctus > díc-tus; san-ctus > sanc-tus
+of--calix_benedictionis--dominican--id_4955.gabc: di-cti > dic-ti
+of--christus--dominican--id_5292.gabc: san-cti > sanc-ti
+of--confessio--dominican--id_4708.gabc: spé-ctu > spéc-tu; sán-cti > sánc-ti; san-cti > sanc-ti
+of--confitebor_tibi__in_toto--dominican.gabc: cus-tó > cu-stó
+of--confitebuntur--dominican--id_5269.gabc: san-ctó > sanc-tó
+of--de_necessitatibus--dominican--id_4929.gabc: flu-ctus > fluc-tus
+of--deus_tu_convertens--dominican--id_4305.gabc: os-tén > o-stén
+of--doctrinam--dominican--id_5922.gabc: do-ctrí > doc-trí; u-sque > us-que
+of--domine_ad_adjuvandum--dominican--id_5835.gabc: o-mnes, > om-nes,
+of--domine_deus_salutis--dominican--id_5134.gabc: no-cte > noc-te; spé-ctu > spéc-tu
+of--domine_iesu_christe--dominican--id_6575.gabc: fun-ctó > func-tó; san-ctus > sanc-tus; san-ctam: > sanc-tam:
+of--domine_quis_habitabit--dominican--id_5993.gabc: san-cto > sanc-to
+of--ego_dilecto--dominican--id_4880.gabc: lé-cto > léc-to; lé-ctus > léc-tus
+of--exaltabo_te--dominican--id_7207.gabc: le-ctá > lec-tá
+of--exspectans--dominican--id_5958.gabc: spé-ctans > spéc-tans; spe-ctá > spec-tá; hy-mnum > hym-num
+of--exsulta_satis--dominican--id_6555.gabc: san-ctus, > sanc-tus,
+of--exsultabunt_sancti--dominican--id_21112.gabc: san-cti > sanc-ti
+of--factus_est_dominus--dominican--id_5008.gabc: fa-ctus > fac-tus
+of--gloriabuntur--dominican--id_5512.gabc: o-mnes, > om-nes,
+of--gressus_meos--dominican--id_5995.gabc: o-mnis > om-nis
+of--improperium_simul_contristaretur--dominican--id_5089.gabc: spe-ctá > spec-tá
+of--improperium_simul_mecum--dominican--id_5334.gabc: spe-ctá > spec-tá
+of--in_conspectu_angelorum--dominican--id_6990.gabc: spé-ctu > spéc-tu; san-ctum > sanc-tum
+of--in_odorem--dominican--id_5935.gabc: san-cti > sanc-ti
+of--introibo_in_domum--dominican--id_4770.gabc: san-ctum > sanc-tum
+of--inveni_david--dominican--id_5070.gabc: san-cto > sanc-to
+of--iubilate_deo_omnis_terra--dominican--id_6611.gabc: o-mnis > om-nis; spé-ctu > spéc-tu
+of--iubilate_deo_universa--dominican--id_4862.gabc: o-mnes > om-nes
+of--iustitiae_domini--dominican--id_6109.gabc: re-ctæ, > rec-tæ,
+of--laetamini--dominican--id_5126.gabc: o-mnes > om-nes; re-cti > rec-ti
+of--levabo_oculos--dominican--id_6420.gabc: lé-ctum, > léc-tum,
+of--mirabilis_deus--dominican--id_4790.gabc: san-ctis > sanc-tis; dí-ctus > díc-tus
+of--non_participentur--dominican--id_4988.gabc: san-cta, > sanc-ta,
+of--obaudite_me.gabc: fru-ctus, > fruc-tus,; fru-cti > fruc-ti
+of--oravi_deum--dominican--id_6545.gabc: san-ctu > sanc-tu
+of--precatus_est--dominican--id_5655.gabc: spé-ctu > spéc-tu; fa-ctus > fac-tus
+of--protege_domine--dominican--id_4811.gabc: san-ctæ > sanc-tæ; ce-ptá > cep-tá
+of--quando_orabas--dominican--id_6675.gabc: no-cte > noc-te
+of--recordare_mei--dominican--id_5756.gabc: re-ctum > rec-tum; spé-ctu > spéc-tu
+of--recordare_virgo--dominican--id_5119.gabc: spé-ctu > spéc-tu
+of--reges_tharsis--dominican--id_6426.gabc: o-mnes > om-nes; o-mnes > om-nes
+of--repleti--dominican--id_5938.gabc: le-ctá > lec-tá
+of--sacerdotes_domini--dominican--id_6619.gabc: san-cti > sanc-ti
+of--sanctificavit--dominican--id_5082.gabc: san-cti > sanc-ti; ví-cti > víc-ti; spé-ctu > spéc-tu
+of--sicut_in_holocaustum--dominican--id_5001--tp-alleluia.gabc: spé-ctu > spéc-tu
+of--sicut_in_holocaustum--dominican--id_5001.gabc: spé-ctu > spéc-tu
+of--sperent_in_te--dominican--id_6410.gabc: o-mnes > om-nes
+of--stetit_angelus--dominican--id_5330.gabc: spé-ctu > spéc-tu
+of--vir_erat--dominican--id_7582.gabc: re-ctus, > rec-tus,
+of--vir_erat--vatican.gabc-id=3434.gabc: tés-tas > té-stas
+or--gloria_patri_-_iv--dominican--id_7410.gabc: san-cto. > sanc-to.
+or--gloria_patri_-_vi--dominican--id_7409.gabc: san-cto. > sanc-to.
+ps--109-mode6-psalmtone.gabc: san-ctó > sanc-tó; san-cto. > sanc-to.
+re--cives_apostolorum--dominican.gabc: san-cto. > sanc-to.
+re--emendemus_in_melius--dominican--id_5915.gabc: san-cto. > sanc-to.
+re--libera_me_domine--dominican--omitting--verses.gabc: más-ti, > má-sti,; mís-ti, > mí-sti,; trés-cat > tré-scat
+re--libera_me_domine--dominican.gabc: chris-te, > chri-ste,; nís-ti > ní-sti; más-ti, > má-sti,; mís-ti, > mí-sti,; trés-cat > tré-scat
+se--dies_irae--dominican--id_6704.gabc: cun-cta > cunc-ta; stri-cte > stric-te; o-mnes > om-nes; di-ctú > dic-tú; dí-ctis, > díc-tis,; dí-ctis, > díc-tis,; dí-ctis. > díc-tis.
+se--in_caelesti_hierarchia--dominican--id_5838.gabc: du-cta > duc-ta; au-ctor > auc-tor; tés-tans > té-stans; fún-ctis > fúnc-tis; lí-cti > líc-ti
+se--laetabundus_1950_version--dominican--id_4214.gabc: tá-ctæ > tác-tæ; sum-pta. > sump-ta.; dí-cta. > díc-ta.
+se--laetabundus_1985_version--dominican--id_4215.gabc: tá-ctæ > tác-tæ; sum-pta. > sump-ta.; dí-cta. > díc-ta.
+se--lauda_sion--dominican--id_4211.gabc: no-ctem > noc-tem; do-cti > doc-ti; frá-ctus, > frác-tus,; sum-ptus > sump-tus; sum-pti > sump-ti; fra-cto > frac-to; fra-ctú > frac-tú; fa-ctus > fac-tus; cun-cta > cunc-ta; san-ctó > sanc-tó
+se--lauda_sion_forma_breviore--dominican--id_4212.gabc: fa-ctus > fac-tus; cun-cta > cunc-ta; san-ctó > sanc-tó
+se--stabat_mater--dominican--id_5877.gabc: flí-cta > flíc-ta; dí-cta > díc-ta; san-cta > sanc-ta; plan-ctu > planc-tu; vi-ctó > vic-tó
+se--veni_sancte_spiritus--dominican--id_4213.gabc: san-cte > sanc-te; fle-cte > flec-te
+se--victimae_paschali_laudes--dominican.gabc: ví-cti > víc-ti; vi-ctor > vic-tor
+tr--ab_ortu_solis--dominican.gabc: o-mni > om-ni
+tr--ab_ortu_solis--vatican-op.gabc: u-sque > us-que; o-mni > om-ni
+tr--absolve--dominican--id_6367.gabc: fun-ctó > func-tó; lí-ctó > líc-tó
+tr--attende_caelum--dominican--id_4813.gabc: spe-cté > spec-té; san-ctus > sanc-tus
+tr--ave_maria--dominican--id_6982.gabc: dí-cta > díc-ta; dí-ctus > díc-tus; fru-ctus > fruc-tus; san-ctus > sanc-tus; san-ctum, > sanc-tum,
+tr--beatus_vir--dominican--id_7125.gabc: re-ctó > rec-tó
+tr--benedicant_te--dominican--id_6647.gabc: o-mnes > om-nes; san-cti > sanc-ti; dí-ctum > díc-tum; san-ctum, > sanc-tum,
+tr--caeli_distillaverunt--dominican--id_4729.gabc: san-cte > sanc-te
+tr--cantemus_domino--dominican--id_5971.gabc: té-ctor > téc-tor; fa-ctus > fac-tus
+tr--commovisti--dominican--id_5242.gabc: lé-cti > léc-ti
+tr--confitemini--dominican--id_4695.gabc: o-mnes > om-nes
+tr--de_necessitatibus--dominican--id_7055.gabc: spé-ctant, > spéc-tant,; o-mnes > om-nes
+tr--defecit_caro_mea--dominican--id_6801.gabc: fá-cta > fác-ta; lé-ctus > léc-tus
+tr--desiderium--dominican--id_6463.gabc: di-cti > dic-ti
+tr--deus_deus_meus--dominican.gabc: li-ctó > lic-tó; no-cte, > noc-te,; san-cto > sanc-to; fa-cti > fac-ti; ié-cti > iéc-ti; o-mnes > om-nes
+tr--domine_audivi--dominican--id_5694.gabc: san-ctus > sanc-tus
+tr--domine_non_secundum--dominican--id_6453.gabc: fa-cti > fac-ti
+tr--domus_mea--dominican--id_6154.gabc: o-mnis, > om-nis,
+tr--eripe_me--dominican--id_7143.gabc: re-cti > rec-ti
+tr--exsurge_domine--dominican--id_6708.gabc: lí-ctus > líc-tus
+tr--factus_es_spes_mea--dominican--id_6325.gabc: fa-ctus > fac-tus
+tr--gaude_maria--dominican--id_6067.gabc: cun-ctas > cunc-tas; di-ctis > dic-tis
+tr--jubilate_deo--dominican--id_6495.gabc: o-mnis > om-nis; spé-ctu > spéc-tu
+tr--laudabo--dominican--id_4836.gabc: san-ctum > sanc-tum
+tr--laudate--dominican--id_7201.gabc: o-mnes > om-nes
+tr--notus_in_judaea--dominican--id_7069.gabc: fa-ctus > fac-tus
+tr--parasti--dominican--id_6025.gabc: spé-ctu > spéc-tu
+tr--qui_confidunt--dominican--id_6057.gabc: u-sque > us-que
+tr--qui_habitat--dominican--id_5592.gabc: te-cti > tec-ti; no-ctúr > noc-túr
+tr--qui_regis_israel--dominican--id_5251.gabc: i-sra > is-ra
+tr--sicut_cervus--dominican--id_7107.gabc: no-cte: > noc-te:
+tr--stabat_sancta_maria--dominican--id_5406.gabc: san-cta > sanc-ta
+tr--surge_domine--dominican--id_4829.gabc: san-cti > sanc-ti; san-cti > sanc-ti
+tr--tu_es_vas_electionis--dominican--id_5125.gabc: le-cti > lec-ti; san-cte > sanc-te; do-ctor > doc-tor
+tr--tuam_crucem--dominican--id_5465.gabc: dí-cta, > díc-ta,
+tr--vinea_facta_est--dominican--id_6418.gabc: fa-cta > fac-ta; lé-cto > léc-to
+va--inviolata--dominican--id_4581.gabc: cas-ta > ca-sta; chris-ti > chri-sti; nos-tra > no-stra
+va--inviolata_prosa--dominican--id_5127.gabc: tá-cta, > tác-ta,; fé-cta > féc-ta; pé-cto > péc-to
+va--libera_me--kyrie.gabc: chris-te, > chri-ste,; nos-ter. > no-ster.; és-cant > é-scant
+va--te_deum--dominican--id_4875.gabc: o-mnis > om-nis; san-ctus, > sanc-tus,; san-ctus, > sanc-tus,; san-ctus, > sanc-tus,; san-cta > sanc-ta; san-ctum > sanc-tum; ví-cto > víc-to; san-ctis > sanc-tis
+va--versus_litanici_in_cantu_feria_v__sabbato_sancto--dominican--id_4219.gabc: fa-ctus > fac-tus; fa-ctus > fac-tus; fa-ctus > fac-tus
+va--versus_litanici_in_cantu_feria_vi--dominican--id_4220.gabc: fa-ctus > fac-tus; fa-ctus > fac-tus; fa-ctus > fac-tus

@@ -111,6 +111,27 @@
 
 
 
+% Psalm tones after an antiphon: the dagger and asterisk stand exactly under the bar.
+% Only where the notes before the bar have no words; the asterisk within an antiphon is unchanged.
+\makeatletter
+\newif\iftonesign
+\let\tonesign@barsyllable\GreBarSyllable
+\def\GreBarSyllable{\ifdim\wd\gre@box@syllabletext=0pt\relax\tonesigntrue\else\tonesignfalse\fi\tonesign@barsyllable}
+\let\GreNoNoteSyllable\GreBarSyllable
+\let\tonesign@barposition\gre@calculate@barposition
+\def\gre@calculate@barposition#1#2{%
+  \iftonesign
+    \let\tonesign@left\gre@space@dimen@maxbaroffsettextleft
+    \let\tonesign@right\gre@space@dimen@maxbaroffsettextright
+    \def\gre@space@dimen@maxbaroffsettextleft{0pt}%
+    \def\gre@space@dimen@maxbaroffsettextright{0pt}%
+    \tonesign@barposition{#1}{#2}%
+    \let\gre@space@dimen@maxbaroffsettextleft\tonesign@left
+    \let\gre@space@dimen@maxbaroffsettextright\tonesign@right
+  \else
+    \tonesign@barposition{#1}{#2}%
+  \fi}
+\makeatother
 \begin{document}
 
 
@@ -136,7 +157,7 @@
 \subsubsection{Responsorium breve}  \greannotation{IV} \index[Responsorium breve]{In you, O Lord, I take refuge} \label{In you, O Lord, I take refuge (Responsorium breve)} \grecommentary[5pt]{Cf. Ps 70:1; Ps 30:8} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/english--rb--in_you_o_lord-mode4}    \newpage
 \subsubsection{Responsorium breve} \textit{Pro pluribus defunctis} \greannotation{VI} \index[Responsorium breve]{In your mercy, O Lord} \label{In your mercy, O Lord (Responsorium breve)} \grecommentary[5pt]{} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/english--rb--in_your_mercy-mode6}    \newpage
 \subsubsection{Antiphona ad Magnificat}  \greannotation{II} \index[Antiphona ad Magnificat]{Magnificat} \label{Magnificat (Antiphona ad Magnificat)} \grecommentary[5pt]{Apc 10:4; 14:13} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/an--audivi_vocem_de_caelo--dominican} \vspace{5pt} \textit{I heard a voice from heaven saying: `Blessed are the dead who die in the Lord.''}
-\subsubsection{Canticum Evangelicum}  \greannotation{II} \index[Canticum Evangelicum]{} \label{ (Canticum Evangelicum)} \grecommentary[5pt]{Lc 1:46-55} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/english--magnificat-mode2}    
+\subsubsection{Canticum Evangelicum}  \greannotation{II} \index[Canticum Evangelicum]{} \label{ (Canticum Evangelicum)} \grecommentary[5pt]{Lc 1:46-55} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/english--magnificat--Mode2}    
 
 
 

@@ -162,6 +162,27 @@
 
 
 
+% Psalm tones after an antiphon: the dagger and asterisk stand exactly under the bar.
+% Only where the notes before the bar have no words; the asterisk within an antiphon is unchanged.
+\makeatletter
+\newif\iftonesign
+\let\tonesign@barsyllable\GreBarSyllable
+\def\GreBarSyllable{\ifdim\wd\gre@box@syllabletext=0pt\relax\tonesigntrue\else\tonesignfalse\fi\tonesign@barsyllable}
+\let\GreNoNoteSyllable\GreBarSyllable
+\let\tonesign@barposition\gre@calculate@barposition
+\def\gre@calculate@barposition#1#2{%
+  \iftonesign
+    \let\tonesign@left\gre@space@dimen@maxbaroffsettextleft
+    \let\tonesign@right\gre@space@dimen@maxbaroffsettextright
+    \def\gre@space@dimen@maxbaroffsettextleft{0pt}%
+    \def\gre@space@dimen@maxbaroffsettextright{0pt}%
+    \tonesign@barposition{#1}{#2}%
+    \let\gre@space@dimen@maxbaroffsettextleft\tonesign@left
+    \let\gre@space@dimen@maxbaroffsettextright\tonesign@right
+  \else
+    \tonesign@barposition{#1}{#2}%
+  \fi}
+\makeatother
 \begin{document}
 
 

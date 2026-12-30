@@ -111,6 +111,27 @@
 
 
 
+% Psalm tones after an antiphon: the dagger and asterisk stand exactly under the bar.
+% Only where the notes before the bar have no words; the asterisk within an antiphon is unchanged.
+\makeatletter
+\newif\iftonesign
+\let\tonesign@barsyllable\GreBarSyllable
+\def\GreBarSyllable{\ifdim\wd\gre@box@syllabletext=0pt\relax\tonesigntrue\else\tonesignfalse\fi\tonesign@barsyllable}
+\let\GreNoNoteSyllable\GreBarSyllable
+\let\tonesign@barposition\gre@calculate@barposition
+\def\gre@calculate@barposition#1#2{%
+  \iftonesign
+    \let\tonesign@left\gre@space@dimen@maxbaroffsettextleft
+    \let\tonesign@right\gre@space@dimen@maxbaroffsettextright
+    \def\gre@space@dimen@maxbaroffsettextleft{0pt}%
+    \def\gre@space@dimen@maxbaroffsettextright{0pt}%
+    \tonesign@barposition{#1}{#2}%
+    \let\gre@space@dimen@maxbaroffsettextleft\tonesign@left
+    \let\gre@space@dimen@maxbaroffsettextright\tonesign@right
+  \else
+    \tonesign@barposition{#1}{#2}%
+  \fi}
+\makeatother
 \begin{document}
 
 
@@ -135,7 +156,7 @@
 \subsubsection{Antiphona}  \greannotation{VII a} \index[Antiphona]{Omnis spiritus} \label{Omnis spiritus (Antiphona)} \grecommentary[5pt]{Ps 150:6} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/an--omnis_spiritus--dominican} \vspace{5pt} \textit{Let everything that breathes praise the Lord.}   \newpage
 \subsubsection{Responsorium breve}  \greannotation{IV} \index[Responsorium breve]{I will extol you} \label{I will extol you (Responsorium breve)} \grecommentary[5pt]{Ps 29:2, 12} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/english--rb--i_will_extol-mode4}    \newpage
 \subsubsection{Antiphona ad Benedictus}  \greannotation{II} \index[Antiphona ad Benedictus]{Ego sum resurrectio} \label{Ego sum resurrectio (Antiphona ad Benedictus)} \grecommentary[5pt]{Io 11:25–26} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{vowel}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/an--ego_sum_resurrectio--dominican} \vspace{5pt} \textit{I am the Resurrection and the Life. Whoever believes in me, even though he dies, will live, and everyone who lives and believes in me will never die.}
-\subsubsection{Canticum Evangelicum}  \greannotation{II} \index[Canticum Evangelicum]{Benedictus} \label{Benedictus (Canticum Evangelicum)} \grecommentary[5pt]{Lc 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/english--benedictus-mode2}    \newpage
+\subsubsection{Canticum Evangelicum}  \greannotation{II} \index[Canticum Evangelicum]{Benedictus} \label{Benedictus (Canticum Evangelicum)} \grecommentary[5pt]{Lc 1:68–79} \gresetinitiallines{1} \grechangestyle{initial}{\fontsize{36}{36}\selectfont} \grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable} \grechangedim{spaceabovelines}{0.5cm}{scalable} \gresetlyriccentering{syllable}  \grechangedim{maxbaroffsettextleft}{0 cm}{scalable} \grechangedim{spaceabovelines}{0.5 cm}{scalable} \gregorioscore{chants/english--benedictus--Mode2}    \newpage
 
 
   \end{document}

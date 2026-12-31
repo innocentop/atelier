@@ -79,7 +79,7 @@
 
 %%Index (rev. December 11, 2013)
 \usepackage[nonewpage]{imakeidx}
-\ifdefined\canticlesnotebynote\newcommand{\indexset}{--modern-notes}\else\newcommand{\indexset}{--modern}\fi
+\ifdefined\canticlesinchartform\newcommand{\indexset}{--modern-chart}\else\newcommand{\indexset}{--modern}\fi
 
 \makeindex[name=Antiphons\indexset,title=Antiphons,columns=1]
 \makeindex[name=Canticles\indexset,title=Canticles,columns=1]
@@ -227,8 +227,8 @@
 %% scores: \chant{file}, \modernhymn{file}; the notes are in Compline-book--Modern-Notation--scores.tex
 \newcommand{\score}[2]{\expandafter\gdef\csname score@#1\endcsname{#2}}
 \newcommand{\showscore}[1]{\par\nopagebreak{\parindent=17pt\relax\@ifundefined{score@#1}{\errmessage{No score #1}}{\csname score@#1\endcsname}}\par}
-\newif\ifchartcanticles\chartcanticlestrue          % the Nunc dimittis in chart form
-\ifdefined\canticlesnotebynote\chartcanticlesfalse\fi
+\newif\ifchartcanticles          % the Nunc dimittis note by note, as in the chant
+\ifdefined\canticlesinchartform\chartcanticlestrue\fi
 \newcommand{\chant}[1]{\ifchartcanticles\@ifundefined{score@#1@chart}{\showscore{#1}}{\showscore{#1@chart}}\else\showscore{#1}\fi}
 \newcommand{\modernhymn}[1]{\showscore{#1}}
 \newcommand{\modernhead}[2]{\par\nopagebreak\vskip2pt\noindent\hbox to \textwidth{#1\hfil#2}\par\nopagebreak\vskip1pt }  % mode and reference

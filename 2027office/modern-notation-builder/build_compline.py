@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build the modern-notation edition of the Compline book, with the Nunc dimittis in chart form.
+"""Build the modern-notation edition of the Compline book, with the Nunc dimittis note by note, as in the chant.
 
     python3 build_compline.py
-    python3 build_compline.py --note-by-note     also the version with the canticles note by note
+    python3 build_compline.py --chart     also the version with the canticles in chart form
 
 Reads   ../Compline-book.tex, ../chants/, ../psalms/, ../varia/ (and the Hymnal's chant and modern-notation files, for keys and drawing commands)
 Writes  ../Compline-book--Modern-Notation.tex, ...--scores.tex, .pdf
@@ -11,7 +11,7 @@ Page breaks and spacing that differ from the chant edition are in compline_layou
 Needs   Python 3 and a TeX installation with LuaLaTeX, Gregorio and the lilyglyphs package.
 """
 import os,re,shutil,subprocess,sys,time
-HERE=os.path.dirname(os.path.abspath(__file__)); BOOK=os.path.dirname(HERE); WORK=os.path.join(HERE,'work-compline'); N='Compline-book--Modern-Notation'; JOBS=(N,N+'--note-by-note') if '--note-by-note' in sys.argv else (N,)
+HERE=os.path.dirname(os.path.abspath(__file__)); BOOK=os.path.dirname(HERE); WORK=os.path.join(HERE,'work-compline'); N='Compline-book--Modern-Notation'; JOBS=(N,N+'--chart-canticles') if '--chart' in sys.argv else (N,)
 os.environ['PATH']=os.environ.get('PATH','')+os.pathsep+'/Library/TeX/texbin'; os.environ['TEXINPUTS']=os.pathsep.join(['.',BOOK,os.environ.get('TEXINPUTS','')])
 def stop(m): print('\nSTOPPED: '+m+'\nThe book in your folder has not been changed.'); sys.exit(1)
 def say(m): print(time.strftime('%H:%M:%S ')+m,flush=True)

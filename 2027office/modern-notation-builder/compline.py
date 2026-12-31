@@ -230,8 +230,8 @@ MAC=MAC.replace('\\makeatother\n',r'''\newsavebox{\recitingnote}\AtBeginDocument
 %% scores: \chant{file}, \modernhymn{file}; the notes are in Compline-book--Modern-Notation--scores.tex
 \newcommand{\score}[2]{\expandafter\gdef\csname score@#1\endcsname{#2}}
 \newcommand{\showscore}[1]{\par\nopagebreak{\parindent=17pt\relax\@ifundefined{score@#1}{\errmessage{No score #1}}{\csname score@#1\endcsname}}\par}
-\newif\ifchartcanticles\chartcanticlestrue          % the Nunc dimittis in chart form
-\ifdefined\canticlesnotebynote\chartcanticlesfalse\fi
+\newif\ifchartcanticles          % the Nunc dimittis note by note, as in the chant
+\ifdefined\canticlesinchartform\chartcanticlestrue\fi
 \newcommand{\chant}[1]{\ifchartcanticles\@ifundefined{score@#1@chart}{\showscore{#1}}{\showscore{#1@chart}}\else\showscore{#1}\fi}
 \newcommand{\modernhymn}[1]{\showscore{#1}}
 \newcommand{\modernhead}[2]{\par\nopagebreak\vskip2pt\noindent\hbox to \textwidth{#1\hfil#2}\par\nopagebreak\vskip1pt }  % mode and reference
@@ -256,10 +256,10 @@ def write():
     front=front.replace(z,'\\textsc{Order of Preachers}\\\\ \\vspace{12pt} \\large \\textsc{in Modern Notation}\n').replace('\\vspace*{70pt}','\\vspace*{44pt}')
     # indices of their own, so that the three books do not overwrite each other's
     pre=re.sub(r'\\makeindex\[name=(\w+),',r'\\makeindex[name=\1\\indexset,',pre); body=re.sub(r'\\(index|printindex)\[(\w+)\]',r'\\\1[\2\\indexset]',body)
-    pre=pre.replace('\\usepackage[nonewpage]{imakeidx}','\\usepackage[nonewpage]{imakeidx}\n\\ifdefined\\canticlesnotebynote\\newcommand{\\indexset}{--modern-notes}\\else\\newcommand{\\indexset}{--modern}\\fi')
+    pre=pre.replace('\\usepackage[nonewpage]{imakeidx}','\\usepackage[nonewpage]{imakeidx}\n\\ifdefined\\canticlesinchartform\\newcommand{\\indexset}{--modern-chart}\\else\\newcommand{\\indexset}{--modern}\\fi')
     open(NAME+'.tex','w',encoding='utf-8').write('% Compline O.P. 2027 in modern notation, made from Compline-book.tex by modern-notation-builder/build_compline.py.\n% Corrections belong in Compline-book.tex and the GABC files; this file is written anew each time.\n'+pre+'\n'+MAC+'\\input{%s--scores}\n\\begin{document}'%NAME+front+body)
     open(NAME+'--scores.tex','w',encoding='utf-8').write('% Notes of the modern-notation Compline book; made by modern-notation-builder/build_compline.py\n\\makeatletter\n'+H+S+'\\makeatother\n')
-    open(NAME+'--note-by-note.tex','w',encoding='utf-8').write('%% The same book with the Nunc dimittis note by note, as in the chant\n\\def\\canticlesnotebynote{}\n\\input{%s}\n'%NAME)
+    open(NAME+'--chart-canticles.tex','w',encoding='utf-8').write('%% The same book with the Nunc dimittis in chart form (verses stacked under one melody)\n\\def\\canticlesinchartform{}\n\\input{%s}\n'%NAME)
     json.dump(dict(hymns=hi,scores=st),open('stat.json','w'),indent=0)
     return hi,st
 if __name__=='__main__':

@@ -1,7 +1,0 @@
-% Modern notation (round notes) for hymns and antiphons, drawn with the Emmentaler music font (TeX Live package lilyglyphs),
-% like the choral tones of the Common Tones book.
-% \modernscore{chants/hy--round_us.lua}: draws the notes and words written in that file, as wide as the text of the page
-\newfontfamily\modernscorefont{emmentaler-20.otf}
-\newcommand{\modernscoretext}{\normalfont\fontsize{10}{11.5}\selectfont}
-\directlua{dofile(kpse.find_file("varia/modern_notation.lua","tex") or "varia/modern_notation.lua")}
-\newcommand{\modernscore}[1]{\par\noindent\directlua{ModernNotation.draw("#1",\number\textwidth)}\par}

@@ -1,0 +1,234 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{Ordinary}{5}{chapter*.2}%
+\contentsline {section}{Invitatory}{7}{section*.3}%
+\contentsline {subsubsection}{Invitatory Verse}{7}{subsubsection*.4}%
+\contentsline {section}{Lauds and Vespers}{7}{section*.5}%
+\contentsline {subsubsection}{Introductory Verse}{7}{subsubsection*.6}%
+\contentsline {subsubsection}{Short Reading}{8}{subsubsection*.7}%
+\contentsline {subsubsection}{Short Responsory}{8}{subsubsection*.8}%
+\contentsline {subsubsection}{Short Responsory (Ad Libitum: Advent)}{8}{subsubsection*.9}%
+\contentsline {subsubsection}{Short Responsory (Ad Libitum: Lent)}{8}{subsubsection*.10}%
+\contentsline {subsubsection}{Intercessions (ICEL Tone)}{8}{subsubsection*.11}%
+\contentsline {subsubsection}{Our Father (Roman Missal)}{8}{subsubsection*.12}%
+\contentsline {subsubsection}{Pater noster}{9}{subsubsection*.13}%
+\contentsline {subsubsection}{Collect (Solemn Tone)}{10}{subsubsection*.14}%
+\contentsline {subsubsection}{Blessing and Dismissal (Solemn Tone)}{10}{subsubsection*.15}%
+\contentsline {subsubsection}{Dismissal (In the absence of a Priest or Deacon and in individual prayer)}{10}{subsubsection*.16}%
+\contentsline {section}{Office of Readings and Midday Prayer}{11}{section*.17}%
+\contentsline {subsubsection}{Versicle and Response}{11}{subsubsection*.18}%
+\contentsline {subsubsection}{Collect (Simple Tone)}{11}{subsubsection*.19}%
+\contentsline {subsubsection}{Dismissal}{11}{subsubsection*.20}%
+\contentsline {section}{Compline}{11}{section*.21}%
+\contentsline {subsubsection}{Blessing}{11}{subsubsection*.22}%
+\contentsline {chapter}{Invitatory Psalms}{13}{chapter*.23}%
+\contentsline {section}{Psalm 95}{14}{section*.24}%
+\contentsline {subsection}{Psalm 95 (Mode I)}{14}{subsection*.25}%
+\contentsline {subsection}{Psalm 95 (Mode II)}{16}{subsection*.26}%
+\contentsline {subsection}{Psalm 95 (Mode III)}{18}{subsection*.27}%
+\contentsline {subsection}{Psalm 95 (Mode IV)}{20}{subsection*.28}%
+\contentsline {subsection}{Psalm 95 (Mode V)}{22}{subsection*.29}%
+\contentsline {subsection}{Psalm 95 (Mode VI)}{24}{subsection*.30}%
+\contentsline {subsection}{Psalm 95 (Mode VII)}{26}{subsection*.31}%
+\contentsline {subsection}{Psalm 95 (Mode VIII)}{28}{subsection*.32}%
+\contentsline {section}{Psalm 24}{30}{section*.33}%
+\contentsline {subsection}{Psalm 24 (Mode I)}{30}{subsection*.34}%
+\contentsline {subsection}{Psalm 24 (Mode II)}{32}{subsection*.35}%
+\contentsline {subsection}{Psalm 24 (Mode III)}{34}{subsection*.36}%
+\contentsline {subsection}{Psalm 24 (Mode IV)}{36}{subsection*.37}%
+\contentsline {subsection}{Psalm 24 (Mode V)}{38}{subsection*.38}%
+\contentsline {subsection}{Psalm 24 (Mode VI)}{40}{subsection*.39}%
+\contentsline {subsection}{Psalm 24 (Mode VII)}{42}{subsection*.40}%
+\contentsline {subsection}{Psalm 24 (Mode VIII)}{44}{subsection*.41}%
+\contentsline {section}{Psalm 67}{46}{section*.42}%
+\contentsline {subsection}{Psalm 67 (Mode I)}{46}{subsection*.43}%
+\contentsline {subsection}{Psalm 67 (Mode II)}{47}{subsection*.44}%
+\contentsline {subsection}{Psalm 67 (Mode III)}{48}{subsection*.45}%
+\contentsline {subsection}{Psalm 67 (Mode IV)}{49}{subsection*.46}%
+\contentsline {subsection}{Psalm 67 (Mode V)}{50}{subsection*.47}%
+\contentsline {subsection}{Psalm 67 (Mode VI)}{51}{subsection*.48}%
+\contentsline {subsection}{Psalm 67 (Mode VII)}{52}{subsection*.49}%
+\contentsline {subsection}{Psalm 67 (Mode VIII)}{53}{subsection*.50}%
+\contentsline {section}{Psalm 100}{54}{section*.51}%
+\contentsline {subsection}{Psalm 100 (Mode I)}{54}{subsection*.52}%
+\contentsline {subsection}{Psalm 100 (Mode II)}{55}{subsection*.53}%
+\contentsline {subsection}{Psalm 100 (Mode III)}{56}{subsection*.54}%
+\contentsline {subsection}{Psalm 100 (Mode IV)}{57}{subsection*.55}%
+\contentsline {subsection}{Psalm 100 (Mode V)}{58}{subsection*.56}%
+\contentsline {subsection}{Psalm 100 (Mode VI)}{59}{subsection*.57}%
+\contentsline {subsection}{Psalm 100 (Mode VII)}{60}{subsection*.58}%
+\contentsline {subsection}{Psalm 100 (Mode VIII)}{61}{subsection*.59}%
+\contentsline {chapter}{Invitatory Antiphons}{63}{chapter*.60}%
+\contentsline {section}{Proper of Time (Lent and Easter)}{64}{section*.61}%
+\contentsline {subsection}{Lent. Until Saturday of the Fifth Week}{64}{subsection*.62}%
+\contentsline {paragraph}{Alternative}{64}{paragraph*.63}%
+\contentsline {subsection}{Holy Week}{65}{subsection*.64}%
+\contentsline {subsection}{Friday of the Passion of the Lord (Good Friday)}{65}{subsection*.65}%
+\contentsline {subsection}{Holy Saturday}{65}{subsection*.66}%
+\contentsline {subsection}{Easter. Up to the Ascension of the Lord}{66}{subsection*.67}%
+\contentsline {paragraph}{Alternative}{66}{paragraph*.68}%
+\contentsline {subsection}{The Ascension of the Lord}{66}{subsection*.69}%
+\contentsline {subsection}{Sixth Week of Easter}{67}{subsection*.70}%
+\contentsline {subsection}{Pentecost Sunday}{67}{subsection*.71}%
+\contentsline {section}{Proper of Saints}{68}{section*.72}%
+\contentsline {subsection}{The Chair of Saint Peter the Apostle}{68}{subsection*.73}%
+\contentsline {subsection}{Saint Joseph, Spouse of the Blessed Virgin Mary}{68}{subsection*.74}%
+\contentsline {paragraph}{Lent}{68}{paragraph*.75}%
+\contentsline {paragraph}{Easter Time}{68}{paragraph*.76}%
+\contentsline {subsection}{The Annunciation of the Lord}{69}{subsection*.77}%
+\contentsline {paragraph}{Lent}{69}{paragraph*.78}%
+\contentsline {paragraph}{Easter Time}{69}{paragraph*.79}%
+\contentsline {subsection}{Saint Mark, Evangelist}{69}{subsection*.80}%
+\contentsline {subsection}{Saint Joseph the Worker}{70}{subsection*.81}%
+\contentsline {subsection}{The Visitation of the Blessed Virgin Mary}{70}{subsection*.82}%
+\contentsline {subsection}{Saint Barnabas, Apostle}{70}{subsection*.83}%
+\contentsline {section}{Commons}{71}{section*.84}%
+\contentsline {subsection}{Common of the Dedication of a Church}{71}{subsection*.85}%
+\contentsline {paragraph}{Outside of Easter Time}{71}{paragraph*.86}%
+\contentsline {paragraph}{Easter Time}{71}{paragraph*.87}%
+\contentsline {paragraph}{Alternative (Outside of Easter Time)}{71}{paragraph*.88}%
+\contentsline {paragraph}{Alternative (Easter Time)}{71}{paragraph*.89}%
+\contentsline {subsection}{Common of the Blessed Virgin Mary}{72}{subsection*.90}%
+\contentsline {paragraph}{Outside of Easter Time}{72}{paragraph*.91}%
+\contentsline {paragraph}{Easter Time}{72}{paragraph*.92}%
+\contentsline {paragraph}{Alternative (Outside of Easter Time)}{73}{paragraph*.93}%
+\contentsline {paragraph}{Alternative (Easter Time)}{73}{paragraph*.94}%
+\contentsline {subsection}{Common of Apostles}{74}{subsection*.95}%
+\contentsline {paragraph}{Outside of Easter Time}{74}{paragraph*.96}%
+\contentsline {paragraph}{Easter Time}{74}{paragraph*.97}%
+\contentsline {subsection}{For Several Martyrs}{74}{subsection*.98}%
+\contentsline {paragraph}{Outside of Easter Time}{74}{paragraph*.99}%
+\contentsline {paragraph}{Easter Time}{74}{paragraph*.100}%
+\contentsline {subsection}{For One Martyr}{75}{subsection*.101}%
+\contentsline {paragraph}{Outside of Easter Time}{75}{paragraph*.102}%
+\contentsline {paragraph}{Easter Time}{75}{paragraph*.103}%
+\contentsline {subsection}{Common of Pastors}{75}{subsection*.104}%
+\contentsline {paragraph}{Outside of Easter Time}{75}{paragraph*.105}%
+\contentsline {paragraph}{Easter Time}{75}{paragraph*.106}%
+\contentsline {subsection}{Common of Doctors of the Church}{76}{subsection*.107}%
+\contentsline {paragraph}{Outside of Easter Time}{76}{paragraph*.108}%
+\contentsline {paragraph}{Easter Time}{76}{paragraph*.109}%
+\contentsline {subsection}{Common of Virgins}{77}{subsection*.110}%
+\contentsline {paragraph}{Outside of Easter Time}{77}{paragraph*.111}%
+\contentsline {paragraph}{Easter Time}{77}{paragraph*.112}%
+\contentsline {paragraph}{Alternative (Outside of Easter Time)}{77}{paragraph*.113}%
+\contentsline {paragraph}{Alternative (Easter Time)}{77}{paragraph*.114}%
+\contentsline {subsection}{Common of Holy Men}{78}{subsection*.115}%
+\contentsline {paragraph}{Outside of Easter Time}{78}{paragraph*.116}%
+\contentsline {paragraph}{Easter Time}{78}{paragraph*.117}%
+\contentsline {paragraph}{Alternative (Outside of Easter Time)}{78}{paragraph*.118}%
+\contentsline {paragraph}{Alternative (Easter Time)}{78}{paragraph*.119}%
+\contentsline {subsection}{Common of Holy Women}{79}{subsection*.120}%
+\contentsline {paragraph}{Outside of Easter Time}{79}{paragraph*.121}%
+\contentsline {paragraph}{Easter Time}{79}{paragraph*.122}%
+\contentsline {paragraph}{Alternative (Outside of Easter Time)}{79}{paragraph*.123}%
+\contentsline {paragraph}{Alternative (Easter Time)}{79}{paragraph*.124}%
+\contentsline {subsection}{For Religious}{80}{subsection*.125}%
+\contentsline {paragraph}{Outside of Easter Time}{80}{paragraph*.126}%
+\contentsline {paragraph}{Easter Time}{80}{paragraph*.127}%
+\contentsline {paragraph}{Alternative (Outside of Easter Time)}{80}{paragraph*.128}%
+\contentsline {paragraph}{Alternative (Easter Time)}{80}{paragraph*.129}%
+\contentsline {section}{Office for the Dead}{81}{section*.130}%
+\contentsline {chapter}{Te Deum}{83}{chapter*.131}%
+\contentsline {section}{Te Deum (Chant Tone)}{84}{section*.132}%
+\contentsline {section}{Te Deum (Choral Tone)}{86}{section*.133}%
+\contentsline {chapter}{Psalm Tones}{87}{chapter*.134}%
+\contentsline {subsubsection}{Mode I}{88}{subsubsection*.135}%
+\contentsline {subsubsection}{Mode II}{88}{subsubsection*.136}%
+\contentsline {subsubsection}{Mode III}{88}{subsubsection*.137}%
+\contentsline {subsubsection}{Mode IV}{88}{subsubsection*.138}%
+\contentsline {subsubsection}{Mode V}{88}{subsubsection*.139}%
+\contentsline {subsubsection}{Mode VI}{88}{subsubsection*.140}%
+\contentsline {subsubsection}{Mode VII}{88}{subsubsection*.141}%
+\contentsline {subsubsection}{Mode VIII}{88}{subsubsection*.142}%
+\contentsline {subsubsection}{Tonus Peregrinus}{88}{subsubsection*.143}%
+\contentsline {chapter}{Suggested Psalm Tones}{89}{chapter*.144}%
+\contentsline {section}{Advent}{89}{section*.145}%
+\contentsline {section}{Christmas}{93}{section*.146}%
+\contentsline {section}{Lent}{97}{section*.147}%
+\contentsline {section}{Easter}{104}{section*.148}%
+\contentsline {section}{Ordinary Time}{111}{section*.149}%
+\newpage 
+\contentsline {chapter}{Benedictus (Chant Tone)}{115}{chapter*.150}%
+\contentsline {section}{Mode I}{116}{section*.151}%
+\contentsline {subsubsection}{Antiphon}{116}{subsubsection*.152}%
+\contentsline {subsubsection}{Canticle}{116}{subsubsection*.153}%
+\contentsline {section}{Mode II}{118}{section*.154}%
+\contentsline {subsubsection}{Antiphon}{118}{subsubsection*.155}%
+\contentsline {subsubsection}{Canticle}{118}{subsubsection*.156}%
+\contentsline {section}{Mode III}{120}{section*.157}%
+\contentsline {subsubsection}{Antiphon}{120}{subsubsection*.158}%
+\contentsline {subsubsection}{Canticle}{120}{subsubsection*.159}%
+\contentsline {section}{Mode IV}{122}{section*.160}%
+\contentsline {subsubsection}{Antiphon}{122}{subsubsection*.161}%
+\contentsline {subsubsection}{Canticle}{122}{subsubsection*.162}%
+\contentsline {section}{Mode V}{124}{section*.163}%
+\contentsline {subsubsection}{Antiphon}{124}{subsubsection*.164}%
+\contentsline {subsubsection}{Canticle}{124}{subsubsection*.165}%
+\contentsline {section}{Mode VI}{126}{section*.166}%
+\contentsline {subsubsection}{Antiphon}{126}{subsubsection*.167}%
+\contentsline {subsubsection}{Canticle}{126}{subsubsection*.168}%
+\contentsline {section}{Mode VII}{128}{section*.169}%
+\contentsline {subsubsection}{Antiphon}{128}{subsubsection*.170}%
+\contentsline {subsubsection}{Canticle}{128}{subsubsection*.171}%
+\contentsline {section}{Mode VIII}{130}{section*.172}%
+\contentsline {subsubsection}{Antiphon}{130}{subsubsection*.173}%
+\contentsline {subsubsection}{Canticle}{130}{subsubsection*.174}%
+\contentsline {chapter}{Benedictus (Choral Tone)}{133}{chapter*.175}%
+\contentsline {section}{Mode I}{134}{section*.176}%
+\contentsline {subsubsection}{TTBB Harmony}{135}{subsubsection*.177}%
+\contentsline {section}{Mode II}{136}{section*.178}%
+\contentsline {subsubsection}{TTBB Harmony}{137}{subsubsection*.179}%
+\contentsline {section}{Mode III}{138}{section*.180}%
+\contentsline {subsubsection}{TTBB Harmony}{139}{subsubsection*.181}%
+\contentsline {section}{Mode IV}{140}{section*.182}%
+\contentsline {subsubsection}{TTBB Harmony}{141}{subsubsection*.183}%
+\contentsline {section}{Mode V}{142}{section*.184}%
+\contentsline {subsubsection}{TTBB Harmony}{143}{subsubsection*.185}%
+\contentsline {section}{Mode VI}{144}{section*.186}%
+\contentsline {subsubsection}{TTBB Harmony}{145}{subsubsection*.187}%
+\contentsline {section}{Mode VII}{146}{section*.188}%
+\contentsline {subsubsection}{TTBB Harmony}{147}{subsubsection*.189}%
+\contentsline {section}{Mode VIII}{148}{section*.190}%
+\contentsline {subsubsection}{TTBB Harmony}{149}{subsubsection*.191}%
+\contentsline {chapter}{Magnificat (Chant Tone)}{151}{chapter*.192}%
+\contentsline {section}{Mode I}{152}{section*.193}%
+\contentsline {subsubsection}{Antiphon}{152}{subsubsection*.194}%
+\contentsline {subsubsection}{Canticle}{152}{subsubsection*.195}%
+\contentsline {section}{Mode II}{154}{section*.196}%
+\contentsline {subsubsection}{Antiphon}{154}{subsubsection*.197}%
+\contentsline {subsubsection}{Canticle}{154}{subsubsection*.198}%
+\contentsline {section}{Mode III}{156}{section*.199}%
+\contentsline {subsubsection}{Antiphon}{156}{subsubsection*.200}%
+\contentsline {subsubsection}{Canticle}{156}{subsubsection*.201}%
+\contentsline {section}{Mode IV}{158}{section*.202}%
+\contentsline {subsubsection}{Antiphon}{158}{subsubsection*.203}%
+\contentsline {subsubsection}{Canticle}{158}{subsubsection*.204}%
+\contentsline {section}{Mode V}{160}{section*.205}%
+\contentsline {subsubsection}{Antiphon}{160}{subsubsection*.206}%
+\contentsline {subsubsection}{Canticle}{160}{subsubsection*.207}%
+\contentsline {section}{Mode VI}{162}{section*.208}%
+\contentsline {subsubsection}{Antiphon}{162}{subsubsection*.209}%
+\contentsline {subsubsection}{Canticle}{162}{subsubsection*.210}%
+\contentsline {section}{Mode VII}{164}{section*.211}%
+\contentsline {subsubsection}{Antiphon}{164}{subsubsection*.212}%
+\contentsline {subsubsection}{Canticle}{164}{subsubsection*.213}%
+\contentsline {section}{Mode VIII}{166}{section*.214}%
+\contentsline {subsubsection}{Antiphon}{166}{subsubsection*.215}%
+\contentsline {subsubsection}{Canticle}{166}{subsubsection*.216}%
+\contentsline {chapter}{Magnificat (Choral Tone)}{169}{chapter*.217}%
+\contentsline {section}{Mode I}{170}{section*.218}%
+\contentsline {subsubsection}{TTBB Harmony}{170}{subsubsection*.219}%
+\contentsline {section}{Mode II}{171}{section*.220}%
+\contentsline {subsubsection}{TTBB Harmony}{171}{subsubsection*.221}%
+\contentsline {section}{Mode III}{172}{section*.222}%
+\contentsline {subsubsection}{TTBB Harmony}{172}{subsubsection*.223}%
+\contentsline {section}{Mode IV}{173}{section*.224}%
+\contentsline {subsubsection}{TTBB Harmony}{173}{subsubsection*.225}%
+\contentsline {section}{Mode V}{174}{section*.226}%
+\contentsline {subsubsection}{TTBB Harmony}{174}{subsubsection*.227}%
+\contentsline {section}{Mode VI}{175}{section*.228}%
+\contentsline {subsubsection}{TTBB Harmony}{175}{subsubsection*.229}%
+\contentsline {section}{Mode VII}{176}{section*.230}%
+\contentsline {subsubsection}{TTBB Harmony}{176}{subsubsection*.231}%
+\contentsline {section}{Mode VIII}{177}{section*.232}%
+\contentsline {subsubsection}{TTBB Harmony}{177}{subsubsection*.233}%

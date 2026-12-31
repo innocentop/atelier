@@ -251,7 +251,7 @@
 \contentsline {subsubsection}{Antiphona ad Nunc dimittis}{155}{subsubsection*.257}%
 \contentsline {subsubsection}{Canticum Evangelicum}{155}{subsubsection*.258}%
 \contentsline {paragraph}{Christus lumen gentium et gloria Israel}{155}{paragraph*.259}%
-\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{157}{subsubsection*.260}%
+\contentsline {subsubsection}{Antiphona ad Nunc dimittis}{156}{subsubsection*.260}%
 \contentsline {subsubsection}{Canticum Evangelicum}{157}{subsubsection*.261}%
 \contentsline {paragraph}{Christus lumen gentium et gloria Israel}{157}{paragraph*.262}%
 \contentsline {chapter}{Final Antiphons}{159}{chapter*.263}%

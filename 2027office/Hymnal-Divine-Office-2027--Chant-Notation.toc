@@ -13,7 +13,7 @@
 \contentsline {subsection}{None (Weekdays)}{15}{subsection*.13}%
 \contentsline {section}{Advent from December 17}{15}{section*.14}%
 \contentsline {subsection}{Vespers}{15}{subsection*.15}%
-\contentsline {subsection}{Compline}{16}{subsection*.16}%
+\contentsline {subsection}{Compline}{17}{subsection*.16}%
 \contentsline {subsection}{Office of Readings}{18}{subsection*.17}%
 \contentsline {subsection}{Lauds}{20}{subsection*.18}%
 \contentsline {subsection}{Terce (Sundays)}{21}{subsection*.19}%
@@ -26,604 +26,595 @@
 \contentsline {subsection}{Vespers}{25}{subsection*.26}%
 \contentsline {subsection}{Compline}{27}{subsection*.27}%
 \contentsline {subsection}{Office of Readings}{28}{subsection*.28}%
-\contentsline {subsection}{Lauds}{29}{subsection*.29}%
+\contentsline {subsection}{Lauds}{30}{subsection*.29}%
 \contentsline {subsection}{Terce}{32}{subsection*.30}%
 \contentsline {subsection}{Sext}{33}{subsection*.31}%
 \contentsline {subsection}{None}{34}{subsection*.32}%
 \contentsline {section}{The Holy Family of Jesus, Mary and Joseph}{35}{section*.33}%
 \contentsline {subsection}{Vespers}{35}{subsection*.34}%
-\contentsline {subsection}{Office of Readings}{36}{subsection*.35}%
+\contentsline {subsection}{Office of Readings}{37}{subsection*.35}%
 \contentsline {subsection}{Lauds}{38}{subsection*.36}%
-\contentsline {section}{Solemnity of Mary, the Holy Mother of God}{39}{section*.37}%
-\contentsline {subsection}{Vespers}{39}{subsection*.38}%
-\contentsline {subsection}{Office of Readings}{41}{subsection*.39}%
-\contentsline {subsection}{Lauds}{42}{subsection*.40}%
+\contentsline {section}{Solemnity of Mary, the Holy Mother of God}{40}{section*.37}%
+\contentsline {subsection}{Vespers}{40}{subsection*.38}%
+\contentsline {subsection}{Office of Readings}{42}{subsection*.39}%
+\contentsline {subsection}{Lauds}{43}{subsection*.40}%
 \contentsline {section}{Epiphany to Baptism of the Lord}{44}{section*.41}%
 \contentsline {subsection}{Vespers}{44}{subsection*.42}%
-\contentsline {subsection}{Compline}{45}{subsection*.43}%
-\contentsline {subsection}{Office of Readings}{45}{subsection*.44}%
-\contentsline {subsection}{Lauds}{47}{subsection*.45}%
-\contentsline {subsection}{Terce}{49}{subsection*.46}%
-\contentsline {subsection}{Sext}{50}{subsection*.47}%
-\contentsline {subsection}{None}{51}{subsection*.48}%
-\contentsline {section}{The Baptism of the Lord}{52}{section*.49}%
-\contentsline {subsection}{First Vespers}{52}{subsection*.50}%
-\contentsline {subsection}{Office of Readings and Second Vespers}{54}{subsection*.51}%
-\contentsline {subsection}{Lauds}{55}{subsection*.52}%
-\contentsline {section}{Lent until Saturday of Week V}{57}{section*.53}%
-\contentsline {subsection}{Vespers}{57}{subsection*.54}%
-\contentsline {subsection}{Vespers (Optional Use on Weekdays)}{58}{subsection*.55}%
-\contentsline {subsection}{Compline (Weeks I, III, and V)}{59}{subsection*.56}%
-\contentsline {subsection}{Compline (before Week I, Weeks II and IV, and Holy Week)}{60}{subsection*.57}%
-\contentsline {subsection}{Office of Readings}{62}{subsection*.58}%
-\contentsline {subsection}{Office of Readings (Optional Use on Weekdays)}{63}{subsection*.59}%
-\contentsline {subsection}{Lauds}{64}{subsection*.60}%
-\contentsline {subsection}{Lauds (Optional Use on Weekdays)}{66}{subsection*.61}%
-\contentsline {subsection}{Terce (Sundays)}{67}{subsection*.62}%
-\contentsline {subsection}{Terce (Weekdays)}{68}{subsection*.63}%
-\contentsline {subsection}{Sext (Sundays)}{69}{subsection*.64}%
-\contentsline {subsection}{Sext (Weekdays)}{70}{subsection*.65}%
-\contentsline {subsection}{None (Sundays)}{71}{subsection*.66}%
-\contentsline {subsection}{None (Weekdays)}{72}{subsection*.67}%
-\contentsline {section}{Holy Week}{74}{section*.68}%
-\contentsline {subsection}{Vespers}{74}{subsection*.69}%
-\contentsline {subsection}{Office of Readings}{76}{subsection*.70}%
-\contentsline {subsection}{Lauds}{78}{subsection*.71}%
-\contentsline {subsection}{Daytime Prayer}{79}{subsection*.72}%
-\contentsline {section}{Holy Thursday}{81}{section*.73}%
-\contentsline {subsection}{Vespers}{81}{subsection*.74}%
-\contentsline {section}{Good Friday}{82}{section*.75}%
-\contentsline {subsection}{Terce}{82}{subsection*.76}%
-\contentsline {subsection}{Sext}{83}{subsection*.77}%
-\contentsline {subsection}{None}{84}{subsection*.78}%
-\contentsline {section}{Holy Saturday}{85}{section*.79}%
-\contentsline {subsection}{Office of Readings}{85}{subsection*.80}%
-\contentsline {subsection}{Lauds}{86}{subsection*.81}%
-\contentsline {subsection}{Vespers}{88}{subsection*.82}%
-\contentsline {section}{Easter Time before Ascension}{89}{section*.83}%
-\contentsline {subsection}{Vespers}{89}{subsection*.84}%
-\contentsline {subsection}{Vespers (Optional Use on Weekdays after the Octave of Easter)}{91}{subsection*.85}%
-\contentsline {subsection}{Compline}{93}{subsection*.86}%
-\contentsline {subsection}{Office of Readings}{94}{subsection*.87}%
-\contentsline {subsection}{Office of Readings (Optional Use on Weekdays after the Octave of Easter)}{96}{subsection*.88}%
-\contentsline {subsection}{Lauds}{98}{subsection*.89}%
-\contentsline {subsection}{Lauds (Optional Use on Weekdays after the Octave of Easter)}{99}{subsection*.90}%
-\contentsline {subsection}{Terce (Sundays)}{101}{subsection*.91}%
-\contentsline {subsection}{Terce (Weekdays)}{102}{subsection*.92}%
-\contentsline {subsection}{Sext (Sundays)}{104}{subsection*.93}%
-\contentsline {subsection}{Sext (Weekdays)}{105}{subsection*.94}%
-\contentsline {subsection}{None (Sundays)}{106}{subsection*.95}%
-\contentsline {subsection}{None (Weekdays)}{107}{subsection*.96}%
-\contentsline {section}{Ascension through Pentecost}{108}{section*.97}%
-\contentsline {subsection}{Vespers}{108}{subsection*.98}%
-\contentsline {subsection}{Vespers (Simple Melody)}{110}{subsection*.99}%
-\contentsline {subsection}{Vespers}{111}{subsection*.100}%
-\contentsline {subsection}{Vespers}{113}{subsection*.101}%
-\contentsline {subsection}{Office of Readings}{114}{subsection*.102}%
-\contentsline {subsection}{Office of Readings (Simple Melody)}{116}{subsection*.103}%
-\contentsline {subsection}{Lauds}{118}{subsection*.104}%
-\contentsline {subsection}{Lauds (Simple Melody)}{120}{subsection*.105}%
-\contentsline {subsection}{Office of Readings}{122}{subsection*.106}%
-\contentsline {subsection}{Lauds}{123}{subsection*.107}%
-\contentsline {subsection}{Terce}{125}{subsection*.108}%
-\contentsline {section}{The Most Holy Trinity}{127}{section*.109}%
-\contentsline {subsection}{Vespers}{127}{subsection*.110}%
-\contentsline {subsection}{Vespers (Simple Melody)}{128}{subsection*.111}%
-\contentsline {subsection}{Office of Readings}{130}{subsection*.112}%
-\contentsline {subsection}{Lauds}{131}{subsection*.113}%
-\contentsline {section}{The Most Holy Body and Blood of Christ (Corpus Christi)}{133}{section*.114}%
-\contentsline {subsection}{Vespers}{133}{subsection*.115}%
-\contentsline {subsection}{Office of Readings}{135}{subsection*.116}%
-\contentsline {subsection}{Lauds}{137}{subsection*.117}%
-\contentsline {subsection}{Lauds (Simple Melody)}{139}{subsection*.118}%
-\contentsline {section}{The Most Sacred Heart of Jesus}{140}{section*.119}%
-\contentsline {subsection}{Vespers}{140}{subsection*.120}%
-\contentsline {subsection}{Office of Readings}{142}{subsection*.121}%
-\contentsline {subsection}{Lauds}{144}{subsection*.122}%
-\contentsline {section}{Our Lord Jesus Christ, King of the Universe}{146}{section*.123}%
-\contentsline {subsection}{Vespers}{146}{subsection*.124}%
-\contentsline {subsection}{Office of Readings}{147}{subsection*.125}%
-\contentsline {subsection}{Lauds}{149}{subsection*.126}%
-\contentsline {section}{Thirty-Fourth Week in Ordinary Time}{151}{section*.127}%
-\contentsline {subsection}{Office of Readings}{151}{subsection*.128}%
-\contentsline {subsection}{Lauds}{152}{subsection*.129}%
-\contentsline {subsection}{Vespers}{154}{subsection*.130}%
-\contentsline {chapter}{Dominican Daily Hymns}{157}{chapter*.131}%
-\contentsline {section}{Saturday}{157}{section*.132}%
-\contentsline {subsection}{Vespers}{157}{subsection*.133}%
-\contentsline {subsection}{Compline}{157}{subsection*.134}%
-\contentsline {section}{Sunday}{158}{section*.135}%
-\contentsline {subsection}{Office of Readings}{158}{subsection*.136}%
-\contentsline {subsection}{Lauds}{159}{subsection*.137}%
-\contentsline {subsection}{Lauds (Alternate)}{160}{subsection*.138}%
-\contentsline {subsection}{Terce}{161}{subsection*.139}%
-\contentsline {subsection}{Sext}{161}{subsection*.140}%
-\contentsline {subsection}{None}{161}{subsection*.141}%
-\contentsline {subsection}{Vespers}{161}{subsection*.142}%
-\contentsline {subsection}{Compline}{161}{subsection*.143}%
-\contentsline {section}{Weekdays}{162}{section*.144}%
-\contentsline {subsection}{Office of Readings}{162}{subsection*.145}%
-\contentsline {subsection}{Lauds}{163}{subsection*.146}%
-\contentsline {subsection}{Lauds (Alternate)}{164}{subsection*.147}%
-\contentsline {subsection}{Terce}{165}{subsection*.148}%
-\contentsline {subsection}{Sext}{165}{subsection*.149}%
-\contentsline {subsection}{None}{165}{subsection*.150}%
-\contentsline {subsection}{Vespers}{165}{subsection*.151}%
-\contentsline {subsection}{Compline}{166}{subsection*.152}%
-\contentsline {chapter}{Four-Week Psalter during Ordinary Time}{167}{chapter*.153}%
-\contentsline {section}{Sunday, Weeks I and III}{167}{section*.154}%
-\contentsline {subsection}{First Vespers}{167}{subsection*.155}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{168}{subsection*.156}%
-\contentsline {subsection}{Office of Readings (Day)}{170}{subsection*.157}%
-\contentsline {subsection}{Lauds}{171}{subsection*.158}%
-\contentsline {subsection}{Second Vespers}{173}{subsection*.159}%
-\contentsline {section}{Monday, Weeks I and III}{174}{section*.160}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{174}{subsection*.161}%
-\contentsline {subsection}{Office of Readings (Day)}{176}{subsection*.162}%
-\contentsline {subsection}{Lauds}{177}{subsection*.163}%
-\contentsline {subsection}{Vespers}{179}{subsection*.164}%
-\contentsline {section}{Tuesday, Weeks I and III}{181}{section*.165}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{181}{subsection*.166}%
-\contentsline {subsection}{Office of Readings (Day)}{182}{subsection*.167}%
-\contentsline {subsection}{Lauds}{183}{subsection*.168}%
-\contentsline {subsection}{Vespers}{185}{subsection*.169}%
-\contentsline {section}{Wednesday, Weeks I and III}{186}{section*.170}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{186}{subsection*.171}%
-\contentsline {subsection}{Office of Readings (Day)}{187}{subsection*.172}%
-\contentsline {subsection}{Lauds}{188}{subsection*.173}%
-\contentsline {subsection}{Vespers}{190}{subsection*.174}%
-\contentsline {section}{Thursday, Weeks I and III}{191}{section*.175}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{191}{subsection*.176}%
-\contentsline {subsection}{Office of Readings (Day)}{193}{subsection*.177}%
-\contentsline {subsection}{Lauds}{194}{subsection*.178}%
-\contentsline {subsection}{Vespers}{196}{subsection*.179}%
-\contentsline {section}{Friday, Weeks I and III}{197}{section*.180}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{197}{subsection*.181}%
-\contentsline {subsection}{Office of Readings (Day)}{198}{subsection*.182}%
-\contentsline {subsection}{Lauds}{199}{subsection*.183}%
-\contentsline {subsection}{Vespers}{201}{subsection*.184}%
-\contentsline {section}{Saturday, Weeks I and III}{202}{section*.185}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{202}{subsection*.186}%
-\contentsline {subsection}{Office of Readings (Day)}{204}{subsection*.187}%
-\contentsline {subsection}{Lauds}{205}{subsection*.188}%
-\contentsline {section}{Sunday, Weeks II and IV}{206}{section*.189}%
-\contentsline {subsection}{First Vespers}{206}{subsection*.190}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{208}{subsection*.191}%
-\contentsline {subsection}{Office of Readings (Day)}{209}{subsection*.192}%
-\contentsline {subsection}{Lauds}{212}{subsection*.193}%
-\contentsline {subsection}{Second Vespers}{213}{subsection*.194}%
-\contentsline {section}{Monday, Weeks II and IV}{214}{section*.195}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{214}{subsection*.196}%
-\contentsline {subsection}{Office of Readings (Day)}{215}{subsection*.197}%
-\contentsline {subsection}{Lauds}{216}{subsection*.198}%
-\contentsline {subsection}{Vespers}{218}{subsection*.199}%
-\contentsline {section}{Tuesday, Weeks II and IV}{219}{section*.200}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{219}{subsection*.201}%
-\contentsline {subsection}{Office of Readings (Day)}{220}{subsection*.202}%
-\contentsline {subsection}{Lauds}{221}{subsection*.203}%
-\contentsline {subsection}{Vespers}{223}{subsection*.204}%
-\contentsline {section}{Wednesday, Weeks II and IV}{224}{section*.205}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{224}{subsection*.206}%
-\contentsline {subsection}{Office of Readings (Day)}{226}{subsection*.207}%
-\contentsline {subsection}{Lauds}{227}{subsection*.208}%
-\contentsline {subsection}{Vespers}{228}{subsection*.209}%
-\contentsline {section}{Thursday, Weeks II and IV}{230}{section*.210}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{230}{subsection*.211}%
-\contentsline {subsection}{Office of Readings (Day)}{232}{subsection*.212}%
-\contentsline {subsection}{Lauds}{233}{subsection*.213}%
-\contentsline {subsection}{Vespers}{234}{subsection*.214}%
-\contentsline {section}{Friday, Weeks II and IV}{236}{section*.215}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{236}{subsection*.216}%
-\contentsline {subsection}{Office of Readings (Day)}{237}{subsection*.217}%
-\contentsline {subsection}{Lauds}{238}{subsection*.218}%
-\contentsline {subsection}{Vespers}{240}{subsection*.219}%
-\contentsline {section}{Saturday, Weeks II and IV}{241}{section*.220}%
-\contentsline {subsection}{Office of Readings (Night or Dawn)}{241}{subsection*.221}%
-\contentsline {subsection}{Office of Readings (Day)}{242}{subsection*.222}%
-\contentsline {subsection}{Lauds}{244}{subsection*.223}%
-\contentsline {chapter}{Daytime Prayer during Ordinary Time}{245}{chapter*.224}%
-\contentsline {section}{Weeks I and III}{245}{section*.225}%
-\contentsline {subsection}{Terce (Sundays)}{245}{subsection*.226}%
-\contentsline {subsection}{Terce (Weekdays)}{246}{subsection*.227}%
-\contentsline {subsection}{Sext (Sundays)}{247}{subsection*.228}%
-\contentsline {subsection}{Sext (Weekdays)}{248}{subsection*.229}%
-\contentsline {subsection}{None (Sundays)}{249}{subsection*.230}%
-\contentsline {subsection}{None (Weekdays)}{250}{subsection*.231}%
-\contentsline {section}{Weeks II and IV}{251}{section*.232}%
-\contentsline {subsection}{Terce (Sundays)}{251}{subsection*.233}%
-\contentsline {subsection}{Terce (Weekdays)}{252}{subsection*.234}%
-\contentsline {subsection}{Sext (Sundays)}{253}{subsection*.235}%
-\contentsline {subsection}{Sext (Weekdays)}{254}{subsection*.236}%
-\contentsline {subsection}{None (Sundays)}{255}{subsection*.237}%
-\contentsline {subsection}{None (Weekdays)}{256}{subsection*.238}%
-\contentsline {chapter}{Compline during Ordinary Time}{259}{chapter*.239}%
-\contentsline {subsection}{Compline (Saturdays)}{259}{subsection*.240}%
-\contentsline {subsection}{Compline (Sundays)}{260}{subsection*.241}%
-\contentsline {subsection}{Compline (Weekdays)}{261}{subsection*.242}%
-\contentsline {chapter}{Sanctoral}{263}{chapter*.243}%
-\contentsline {section}{\tocdate {January 21}St. Agnes}{265}{section*.256}%
-\contentsline {subsection}{Office of Readings}{265}{subsection*.257}%
-\contentsline {subsection}{Lauds and Vespers}{267}{subsection*.258}%
-\contentsline {section}{\tocdate {January 25}The Conversion of St. Paul the Apostle}{269}{section*.262}%
-\contentsline {subsection}{Office of Readings}{269}{subsection*.263}%
-\contentsline {subsection}{Lauds}{271}{subsection*.264}%
-\contentsline {subsection}{Vespers}{272}{subsection*.265}%
-\contentsline {section}{\tocdate {February 2}The Presentation of the Lord}{274}{section*.270}%
-\contentsline {subsection}{Office of Readings}{274}{subsection*.271}%
-\contentsline {subsection}{Lauds}{276}{subsection*.272}%
-\contentsline {subsection}{Vespers}{278}{subsection*.273}%
-\contentsline {section}{\tocdate {February 22}The Chair of St. Peter the Apostle}{282}{section*.289}%
-\contentsline {subsection}{Office of Readings}{282}{subsection*.290}%
-\contentsline {subsection}{Lauds}{283}{subsection*.291}%
-\contentsline {subsection}{Vespers}{285}{subsection*.292}%
-\contentsline {section}{\tocdate {March 19}St. Joseph}{288}{section*.302}%
-\contentsline {subsection}{Vespers}{288}{subsection*.303}%
-\contentsline {subsection}{Office of Readings}{290}{subsection*.304}%
-\contentsline {subsection}{Lauds}{292}{subsection*.305}%
-\contentsline {section}{\tocdate {March 25}The Annunciation of the Lord}{294}{section*.307}%
-\contentsline {subsection}{First Vespers}{294}{subsection*.308}%
-\contentsline {subsection}{Office of Readings}{295}{subsection*.309}%
-\contentsline {subsection}{Lauds}{297}{subsection*.310}%
-\contentsline {subsection}{Second Vespers}{298}{subsection*.311}%
-\contentsline {section}{\tocdate {April 25}St. Mark}{301}{section*.322}%
-\contentsline {subsection}{Office of Readings}{301}{subsection*.323}%
-\contentsline {subsection}{Lauds and Vespers}{302}{subsection*.324}%
-\contentsline {section}{\tocdate {April 29}St. Catherine of Siena}{305}{section*.327}%
-\contentsline {subsection}{Office of Readings}{305}{subsection*.328}%
-\contentsline {subsection}{Lauds and Vespers}{306}{subsection*.329}%
-\contentsline {section}{\tocdate {May 1}St. Joseph the Worker}{308}{section*.331}%
-\contentsline {subsection}{Office of Readings}{308}{subsection*.332}%
-\contentsline {subsection}{Lauds}{310}{subsection*.333}%
-\contentsline {subsection}{Vespers}{311}{subsection*.334}%
-\contentsline {section}{\tocdate {May 3}Sts. Philip and James}{311}{section*.336}%
-\contentsline {subsection}{Office of Readings}{312}{subsection*.337}%
-\contentsline {section}{\tocdate {May 14}St. Matthias}{315}{section*.345}%
-\contentsline {subsection}{Office of Readings (Easter Time)}{315}{subsection*.346}%
-\contentsline {subsection}{Lauds (Ordinary Time)}{316}{subsection*.347}%
-\contentsline {section}{\tocdate {May 31}The Visitation of the Blessed Virgin Mary}{321}{section*.361}%
-\contentsline {subsection}{Office of Readings}{321}{subsection*.362}%
-\contentsline {subsection}{Lauds}{322}{subsection*.363}%
-\contentsline {subsection}{Vespers}{324}{subsection*.364}%
-\contentsline {section}{\tocdate {}The Blessed Virgin Mary, Mother of the Church\toctime {Monday after Pentecost}}{325}{section*.365}%
-\contentsline {subsection}{Office of Readings}{325}{subsection*.366}%
-\contentsline {subsection}{Lauds}{327}{subsection*.367}%
-\contentsline {subsection}{Vespers}{328}{subsection*.368}%
-\contentsline {section}{\tocdate {June 11}St. Barnabas}{332}{section*.378}%
-\contentsline {subsection}{Office of Readings}{332}{subsection*.379}%
-\contentsline {subsection}{Lauds and Vespers}{334}{subsection*.380}%
-\contentsline {section}{\tocdate {June 24}The Nativity of St. John the Baptist}{337}{section*.386}%
-\contentsline {subsection}{Vespers}{337}{subsection*.387}%
-\contentsline {subsection}{Office of Readings}{338}{subsection*.388}%
-\contentsline {subsection}{Lauds}{340}{subsection*.389}%
-\contentsline {section}{\tocdate {June 29}Sts. Peter and Paul}{342}{section*.392}%
-\contentsline {subsection}{First Vespers}{342}{subsection*.393}%
-\contentsline {subsection}{Office of Readings}{344}{subsection*.394}%
-\contentsline {subsection}{Lauds}{345}{subsection*.395}%
-\contentsline {subsection}{Second Vespers}{347}{subsection*.396}%
-\contentsline {section}{\tocdate {July 3}St. Thomas}{349}{section*.399}%
-\contentsline {subsection}{Lauds}{349}{subsection*.400}%
-\contentsline {section}{\tocdate {July 11}St. Benedict}{352}{section*.407}%
-\contentsline {subsection}{Office of Readings and Vespers}{352}{subsection*.408}%
-\contentsline {subsection}{Lauds}{354}{subsection*.409}%
-\contentsline {section}{\tocdate {July 22}St. Mary Magdalene}{357}{section*.417}%
-\contentsline {subsection}{Office of Readings and Vespers}{357}{subsection*.418}%
-\contentsline {subsection}{Lauds}{359}{subsection*.419}%
-\contentsline {section}{\tocdate {July 25}St. James}{361}{section*.422}%
-\contentsline {subsection}{Lauds}{361}{subsection*.423}%
-\contentsline {section}{\tocdate {July 26}Sts. Joachim and Anne}{363}{section*.424}%
-\contentsline {subsection}{Office of Readings and Vespers}{363}{subsection*.425}%
-\contentsline {subsection}{Lauds}{364}{subsection*.426}%
-\contentsline {section}{\tocdate {July 29}Sts. Martha, Mary, and Lazarus}{365}{section*.427}%
-\contentsline {subsection}{Office of Readings and Vespers}{365}{subsection*.428}%
-\contentsline {subsection}{Lauds}{367}{subsection*.429}%
-\contentsline {section}{\tocdate {July 31}St. Ignatius of Loyola}{369}{section*.431}%
-\contentsline {subsection}{Lauds and Vespers}{369}{subsection*.432}%
-\contentsline {section}{\tocdate {August 6}The Transfiguration of the Lord}{372}{section*.439}%
-\contentsline {subsection}{Office of Readings}{372}{subsection*.440}%
-\contentsline {subsection}{Lauds}{374}{subsection*.441}%
-\contentsline {subsection}{Vespers}{375}{subsection*.442}%
-\contentsline {section}{\tocdate {August 8}St. Dominic}{377}{section*.445}%
-\contentsline {subsection}{First and Second Vespers}{377}{subsection*.446}%
-\contentsline {subsection}{Office of Readings}{379}{subsection*.447}%
-\contentsline {subsection}{Lauds}{380}{subsection*.448}%
-\contentsline {section}{\tocdate {August 10}St. Lawrence}{382}{section*.450}%
-\contentsline {subsection}{Office of Readings and Vespers}{382}{subsection*.451}%
-\contentsline {subsection}{Lauds}{384}{subsection*.452}%
-\contentsline {section}{\tocdate {August 15}The Assumption of the Blessed Virgin Mary}{386}{section*.457}%
-\contentsline {subsection}{Vespers}{386}{subsection*.458}%
-\contentsline {subsection}{Office of Readings}{387}{subsection*.459}%
-\contentsline {subsection}{Lauds}{389}{subsection*.460}%
-\contentsline {section}{\tocdate {August 20}St. Bernard}{391}{section*.465}%
-\contentsline {subsection}{Lauds and Vespers}{391}{subsection*.466}%
-\contentsline {section}{\tocdate {August 22}The Queenship of the Blessed Virgin Mary}{393}{section*.468}%
-\contentsline {subsection}{Office of Readings}{393}{subsection*.469}%
-\contentsline {subsection}{Lauds}{395}{subsection*.470}%
-\contentsline {subsection}{Vespers}{396}{subsection*.471}%
-\contentsline {section}{\tocdate {August 24}St. Bartholomew}{398}{section*.473}%
-\contentsline {subsection}{Lauds}{398}{subsection*.474}%
-\contentsline {section}{\tocdate {August 28}St. Augustine}{400}{section*.478}%
-\contentsline {subsection}{Lauds and Vespers}{401}{subsection*.479}%
-\contentsline {section}{\tocdate {August 29}The Passion of St. John the Baptist}{402}{section*.480}%
-\contentsline {subsection}{Office of Readings and Vespers}{402}{subsection*.481}%
-\contentsline {section}{\tocdate {September 3}St. Gregory the Great}{404}{section*.482}%
-\contentsline {subsection}{Lauds and Vespers}{404}{subsection*.483}%
-\contentsline {section}{\tocdate {September 8}The Nativity of the Blessed Virgin Mary}{406}{section*.486}%
-\contentsline {subsection}{Office of Readings and Vespers}{406}{subsection*.487}%
-\contentsline {subsection}{Lauds}{407}{subsection*.488}%
-\contentsline {section}{\tocdate {September 13}St. John Chrysostom}{409}{section*.491}%
-\contentsline {subsection}{Lauds and Vespers}{409}{subsection*.492}%
-\contentsline {section}{\tocdate {September 14}The Exaltation of the Holy Cross}{411}{section*.493}%
-\contentsline {subsection}{Office of Readings}{411}{subsection*.494}%
-\contentsline {subsection}{Lauds}{412}{subsection*.495}%
-\contentsline {subsection}{Vespers}{414}{subsection*.496}%
-\contentsline {section}{\tocdate {September 15}Our Lady of Sorrows}{416}{section*.497}%
-\contentsline {subsection}{Office of Readings}{416}{subsection*.498}%
-\contentsline {subsection}{Lauds}{417}{subsection*.499}%
-\contentsline {subsection}{Vespers}{419}{subsection*.500}%
-\contentsline {section}{\tocdate {September 21}St. Matthew}{421}{section*.507}%
-\contentsline {subsection}{Lauds}{421}{subsection*.508}%
-\contentsline {section}{\tocdate {September 29}Sts. Michael, Gabriel, and Raphael, Archangels}{424}{section*.514}%
-\contentsline {subsection}{Office of Readings}{424}{subsection*.515}%
-\contentsline {subsection}{Lauds}{426}{subsection*.516}%
-\contentsline {subsection}{Vespers}{427}{subsection*.517}%
-\contentsline {section}{\tocdate {September 30}St. Jerome}{428}{section*.518}%
-\contentsline {subsection}{Lauds and Vespers}{429}{subsection*.519}%
-\contentsline {section}{\tocdate {October 2}The Holy Guardian Angels}{431}{section*.521}%
-\contentsline {subsection}{Office of Readings}{431}{subsection*.522}%
-\contentsline {subsection}{Lauds}{433}{subsection*.523}%
-\contentsline {subsection}{Vespers}{434}{subsection*.524}%
-\contentsline {section}{\tocdate {October 4}St. Francis of Assisi}{436}{section*.525}%
-\contentsline {subsection}{Lauds and Vespers}{436}{subsection*.526}%
-\contentsline {section}{\tocdate {October 7}Our Lady of the Rosary}{439}{section*.532}%
-\contentsline {subsection}{Lauds and Vespers}{439}{subsection*.533}%
-\contentsline {section}{\tocdate {October 15}St. Teresa of Jesus}{442}{section*.540}%
-\contentsline {subsection}{Lauds}{442}{subsection*.541}%
-\contentsline {subsection}{Vespers}{443}{subsection*.542}%
-\contentsline {section}{\tocdate {October 18}St. Luke}{445}{section*.546}%
-\contentsline {subsection}{Office of Readings}{445}{subsection*.547}%
-\contentsline {subsection}{Lauds and Vespers}{446}{subsection*.548}%
-\contentsline {section}{\tocdate {October 28}Sts. Simon and Jude}{449}{section*.555}%
-\contentsline {subsection}{Lauds}{449}{subsection*.556}%
-\contentsline {section}{\tocdate {November 1}All Saints}{451}{section*.557}%
-\contentsline {subsection}{Vespers}{451}{subsection*.558}%
-\contentsline {subsection}{Office of Readings}{452}{subsection*.559}%
-\contentsline {subsection}{Lauds}{454}{subsection*.560}%
-\contentsline {section}{\tocdate {November 11}St. Martin of Tours}{457}{section*.569}%
-\contentsline {subsection}{Office of Readings and Vespers}{457}{subsection*.570}%
-\contentsline {subsection}{Lauds}{458}{subsection*.571}%
-\contentsline {section}{\tocdate {November 18}The Dedication of the Basilicas of Sts. Peter and Paul}{461}{section*.578}%
-\contentsline {subsection}{Lauds and Vespers}{461}{subsection*.579}%
-\contentsline {section}{\tocdate {November 21}The Presentation of the Blessed Virgin Mary}{462}{section*.581}%
-\contentsline {subsection}{Office of Readings}{463}{subsection*.582}%
-\contentsline {subsection}{Lauds}{464}{subsection*.583}%
-\contentsline {section}{\tocdate {November 30}St. Andrew}{466}{section*.590}%
-\contentsline {subsection}{Lauds}{467}{subsection*.591}%
-\contentsline {section}{\tocdate {December 7}St. Ambrose}{469}{section*.595}%
-\contentsline {subsection}{Lauds}{469}{subsection*.596}%
-\contentsline {section}{\tocdate {December 8}The Immaculate Conception of the Blessed Virgin Mary}{471}{section*.597}%
-\contentsline {subsection}{Vespers}{471}{subsection*.598}%
-\contentsline {subsection}{Office of Readings}{472}{subsection*.599}%
-\contentsline {subsection}{Lauds}{474}{subsection*.600}%
-\contentsline {section}{\tocdate {December 12}Our Lady of Guadalupe}{476}{section*.604}%
-\contentsline {subsection}{Office of Readings and Lauds}{476}{subsection*.605}%
-\contentsline {subsection}{Vespers}{478}{subsection*.606}%
-\contentsline {section}{\tocdate {December 26}St. Stephen}{480}{section*.611}%
-\contentsline {subsection}{Office of Readings}{480}{subsection*.612}%
-\contentsline {subsection}{Lauds}{481}{subsection*.613}%
-\contentsline {section}{\tocdate {December 27}St. John}{483}{section*.614}%
-\contentsline {subsection}{Office of Readings}{483}{subsection*.615}%
-\contentsline {subsection}{Lauds}{484}{subsection*.616}%
-\contentsline {section}{\tocdate {December 28}The Holy Innocents}{486}{section*.617}%
-\contentsline {subsection}{Office of Readings}{486}{subsection*.618}%
-\contentsline {subsection}{Lauds}{488}{subsection*.619}%
-\contentsline {chapter}{Commons}{491}{chapter*.622}%
-\contentsline {section}{Common of the Dedication of a Church}{491}{section*.623}%
-\contentsline {subsection}{Office of Readings}{491}{subsection*.624}%
-\contentsline {subsection}{Lauds}{492}{subsection*.625}%
-\contentsline {subsection}{Vespers}{494}{subsection*.626}%
-\contentsline {section}{Common of the Blessed Virgin Mary}{496}{section*.627}%
-\contentsline {subsection}{First Vespers}{496}{subsection*.628}%
-\contentsline {subsection}{Office of Readings}{498}{subsection*.629}%
-\contentsline {subsection}{Lauds}{499}{subsection*.630}%
-\contentsline {subsection}{Second Vespers}{500}{subsection*.631}%
-\contentsline {subsection}{Second Vespers}{502}{subsection*.632}%
-\contentsline {section}{Blessed Virgin Mary on Saturday}{503}{section*.633}%
-\contentsline {subsection}{Office of Readings}{503}{subsection*.634}%
-\contentsline {subsection}{Office of Readings}{505}{subsection*.635}%
-\contentsline {subsection}{Lauds}{506}{subsection*.636}%
-\contentsline {subsection}{Lauds}{508}{subsection*.637}%
-\contentsline {section}{Common of Apostles}{509}{section*.638}%
-\contentsline {subsection}{Office of Readings and Lauds (Solemnities)}{509}{subsection*.639}%
-\contentsline {subsection}{Office of Readings and Lauds (Feasts)}{511}{subsection*.640}%
-\contentsline {subsection}{Office of Readings (Easter Time)}{512}{subsection*.641}%
-\contentsline {subsection}{Lauds (Easter Time)}{514}{subsection*.642}%
-\contentsline {subsection}{Vespers (Solemnities)}{515}{subsection*.643}%
-\contentsline {subsection}{Vespers (Feasts)}{517}{subsection*.644}%
-\contentsline {subsection}{Vespers (Easter Time)}{519}{subsection*.645}%
-\contentsline {section}{Common of Several Martyrs}{520}{section*.646}%
-\contentsline {subsection}{Office of Readings (Solemnities)}{520}{subsection*.647}%
-\contentsline {subsection}{Office of Readings (Feasts)}{521}{subsection*.648}%
-\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{523}{subsection*.649}%
-\contentsline {subsection}{Office of Readings (Optional Memorials)}{524}{subsection*.650}%
-\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{525}{subsection*.651}%
-\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{526}{subsection*.652}%
-\contentsline {subsection}{Lauds (Solemnities)}{527}{subsection*.653}%
-\contentsline {subsection}{Lauds (Feasts)}{529}{subsection*.654}%
-\contentsline {subsection}{Lauds (Obligatory Memorials)}{531}{subsection*.655}%
-\contentsline {subsection}{Lauds (Optional Memorials)}{533}{subsection*.656}%
-\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{535}{subsection*.657}%
-\contentsline {subsection}{Lauds (Memorials in Easter Time)}{537}{subsection*.658}%
-\contentsline {subsection}{Vespers (Solemnities and Feasts)}{539}{subsection*.659}%
-\contentsline {subsection}{Vespers (Memorials)}{541}{subsection*.660}%
-\contentsline {section}{Common of One Martyr}{543}{section*.661}%
-\contentsline {subsection}{Office of Readings (Solemnities)}{543}{subsection*.662}%
-\contentsline {subsection}{Office of Readings (Feasts)}{544}{subsection*.663}%
-\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{546}{subsection*.664}%
-\contentsline {subsection}{Office of Readings (Optional Memorials)}{548}{subsection*.665}%
-\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{549}{subsection*.666}%
-\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{551}{subsection*.667}%
-\contentsline {subsection}{Lauds (Solemnities)}{553}{subsection*.668}%
-\contentsline {subsection}{Lauds (Feasts)}{554}{subsection*.669}%
-\contentsline {subsection}{Lauds (Obligatory Memorials)}{555}{subsection*.670}%
-\contentsline {subsection}{Lauds (Optional Memorials)}{556}{subsection*.671}%
-\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{557}{subsection*.672}%
-\contentsline {subsection}{Lauds (Memorials in Easter Time)}{558}{subsection*.673}%
-\contentsline {subsection}{Vespers (Solemnities)}{559}{subsection*.674}%
-\contentsline {subsection}{Vespers (Feasts)}{561}{subsection*.675}%
-\contentsline {subsection}{Vespers (Obligatory Memorials)}{563}{subsection*.676}%
-\contentsline {subsection}{Vespers (Optional Memorials)}{565}{subsection*.677}%
-\contentsline {subsection}{Vespers (Solemnities and Feasts in Easter Time)}{567}{subsection*.678}%
-\contentsline {subsection}{Vespers (Memorials in Easter Time)}{569}{subsection*.679}%
-\contentsline {section}{Common of Virgin Martyrs}{571}{section*.680}%
-\contentsline {subsection}{Office of Readings (Solemnities)}{571}{subsection*.681}%
-\contentsline {subsection}{Office of Readings (Feasts)}{573}{subsection*.682}%
-\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{574}{subsection*.683}%
-\contentsline {subsection}{Office of Readings (Optional Memorials)}{575}{subsection*.684}%
-\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{577}{subsection*.685}%
-\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{578}{subsection*.686}%
-\contentsline {subsection}{Lauds (Solemnities)}{579}{subsection*.687}%
-\contentsline {subsection}{Lauds (Feasts)}{581}{subsection*.688}%
-\contentsline {subsection}{Lauds (Obligatory Memorials)}{583}{subsection*.689}%
-\contentsline {subsection}{Lauds (Optional Memorials)}{584}{subsection*.690}%
-\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{586}{subsection*.691}%
-\contentsline {subsection}{Lauds (Memorials in Easter Time)}{587}{subsection*.692}%
-\contentsline {subsection}{Vespers (Solemnities)}{589}{subsection*.693}%
-\contentsline {subsection}{Vespers (Feasts)}{590}{subsection*.694}%
-\contentsline {subsection}{Vespers (Memorials)}{591}{subsection*.695}%
-\contentsline {section}{Common of Several Pastors}{593}{section*.696}%
-\contentsline {subsection}{Office of Readings (Solemnities)}{593}{subsection*.697}%
-\contentsline {subsection}{Office of Readings (Feasts)}{594}{subsection*.698}%
-\contentsline {subsection}{Office of Readings (Memorials)}{596}{subsection*.699}%
-\contentsline {subsection}{Lauds (Solemnities)}{597}{subsection*.700}%
-\contentsline {subsection}{Lauds (Feasts)}{599}{subsection*.701}%
-\contentsline {subsection}{Lauds (Memorials)}{600}{subsection*.702}%
-\contentsline {subsection}{Vespers (Solemnities)}{601}{subsection*.703}%
-\contentsline {subsection}{Vespers (Feasts)}{603}{subsection*.704}%
-\contentsline {subsection}{Vespers (Obligatory Memorials)}{604}{subsection*.705}%
-\contentsline {subsection}{Vespers (Optional Memorials)}{606}{subsection*.706}%
-\contentsline {subsection}{Vespers (Solemnities and Feasts in Easter Time)}{607}{subsection*.707}%
-\contentsline {subsection}{Vespers (Memorials in Easter Time)}{608}{subsection*.708}%
-\contentsline {section}{Common of One Pastor}{610}{section*.709}%
-\contentsline {subsection}{Office of Readings (Solemnities)}{610}{subsection*.710}%
-\contentsline {subsection}{Office of Readings (Feasts)}{612}{subsection*.711}%
-\contentsline {subsection}{Office of Readings (Memorials)}{615}{subsection*.712}%
-\contentsline {subsection}{Lauds (Solemnities)}{617}{subsection*.713}%
-\contentsline {subsection}{Lauds (Feasts)}{619}{subsection*.714}%
-\contentsline {subsection}{Lauds (Memorials)}{621}{subsection*.715}%
-\contentsline {subsection}{Vespers (Solemnities)}{623}{subsection*.716}%
-\contentsline {subsection}{Vespers (Feasts)}{626}{subsection*.717}%
-\contentsline {subsection}{Vespers (Obligatory Memorials)}{628}{subsection*.718}%
-\contentsline {subsection}{Vespers (Optional Memorials)}{630}{subsection*.719}%
-\contentsline {subsection}{Vespers (Solemnities and Feasts in Easter Time)}{633}{subsection*.720}%
-\contentsline {subsection}{Vespers (Memorials in Easter Time)}{635}{subsection*.721}%
-\contentsline {section}{Common of Doctors of the Church}{638}{section*.722}%
-\contentsline {subsection}{Office of Readings and Vespers (Solemnities)}{638}{subsection*.723}%
-\contentsline {subsection}{Office of Readings and Vespers (Feasts)}{640}{subsection*.724}%
-\contentsline {subsection}{Office of Readings and Vespers (Obligatory Memorials)}{641}{subsection*.725}%
-\contentsline {subsection}{Office of Readings and Vespers (Optional Memorials)}{643}{subsection*.726}%
-\contentsline {subsection}{Office of Readings and Vespers (Solemnities and Feasts in Easter Time)}{645}{subsection*.727}%
-\contentsline {subsection}{Office of Readings and Vespers (Memorials in Easter Time)}{646}{subsection*.728}%
-\contentsline {subsection}{Lauds (Solemnities)}{648}{subsection*.729}%
-\contentsline {subsection}{Lauds (Feasts)}{650}{subsection*.730}%
-\contentsline {subsection}{Lauds (Memorials)}{651}{subsection*.731}%
-\contentsline {section}{Common of Several Virgins}{653}{section*.732}%
-\contentsline {subsection}{Office of Readings (Solemnities)}{653}{subsection*.733}%
-\contentsline {subsection}{Office of Readings (Feasts)}{654}{subsection*.734}%
-\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{655}{subsection*.735}%
-\contentsline {subsection}{Office of Readings (Optional Memorials)}{657}{subsection*.736}%
-\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{658}{subsection*.737}%
-\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{660}{subsection*.738}%
-\contentsline {section}{Common of One Virgin}{661}{section*.739}%
-\contentsline {subsection}{Office of Readings (Solemnities)}{661}{subsection*.740}%
-\contentsline {subsection}{Office of Readings (Feasts)}{662}{subsection*.741}%
-\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{664}{subsection*.742}%
-\contentsline {subsection}{Office of Readings (Optional Memorials)}{665}{subsection*.743}%
-\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{666}{subsection*.744}%
-\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{668}{subsection*.745}%
-\contentsline {subsection}{Lauds (Solemnities)}{669}{subsection*.746}%
-\contentsline {subsection}{Lauds (Feasts)}{671}{subsection*.747}%
-\contentsline {subsection}{Lauds (Obligatory Memorials)}{672}{subsection*.748}%
-\contentsline {subsection}{Lauds (Optional Memorials)}{673}{subsection*.749}%
-\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{675}{subsection*.750}%
-\contentsline {subsection}{Lauds (Memorials in Easter Time)}{676}{subsection*.751}%
-\contentsline {subsection}{Vespers (Solemnities)}{677}{subsection*.752}%
-\contentsline {subsection}{Vespers (Feasts)}{679}{subsection*.753}%
-\contentsline {subsection}{Vespers (Obligatory Memorials)}{680}{subsection*.754}%
-\contentsline {subsection}{Vespers (Optional Memorials)}{682}{subsection*.755}%
-\contentsline {subsection}{Vespers (Solemnities and Feasts in Easter Time)}{683}{subsection*.756}%
-\contentsline {subsection}{Vespers (Memorials in Easter Time)}{684}{subsection*.757}%
-\contentsline {section}{Common of Holy Men: Several Saints}{686}{section*.758}%
-\contentsline {subsection}{Office of Readings and Vespers (Solemnities)}{686}{subsection*.759}%
-\contentsline {subsection}{Office of Readings and Vespers (Feasts)}{688}{subsection*.760}%
-\contentsline {subsection}{Office of Readings and Vespers (Memorials)}{689}{subsection*.761}%
-\contentsline {subsection}{Lauds (Solemnities)}{691}{subsection*.762}%
-\contentsline {subsection}{Lauds (Feasts)}{692}{subsection*.763}%
-\contentsline {subsection}{Lauds (Obligatory Memorials)}{694}{subsection*.764}%
-\contentsline {subsection}{Lauds (Optional Memorials)}{696}{subsection*.765}%
-\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{697}{subsection*.766}%
-\contentsline {subsection}{Lauds (Memorials in Easter Time)}{699}{subsection*.767}%
-\contentsline {section}{Common of Holy Men: One Saint}{700}{section*.768}%
-\contentsline {subsection}{Office of Readings and Vespers (Solemnities)}{700}{subsection*.769}%
-\contentsline {subsection}{Office of Readings and Vespers (Feasts)}{702}{subsection*.770}%
-\contentsline {subsection}{Office of Readings and Vespers (Obligatory Memorials)}{703}{subsection*.771}%
-\contentsline {subsection}{Office of Readings and Vespers (Optional Memorials)}{705}{subsection*.772}%
-\contentsline {subsection}{Office of Readings and Vespers (Solemnities and Feasts in Easter Time)}{707}{subsection*.773}%
-\contentsline {subsection}{Office of Readings and Vespers (Memorials in Easter Time)}{708}{subsection*.774}%
-\contentsline {subsection}{Lauds (Solemnities)}{710}{subsection*.775}%
-\contentsline {subsection}{Lauds (Feasts)}{712}{subsection*.776}%
-\contentsline {subsection}{Lauds (Obligatory Memorials)}{713}{subsection*.777}%
-\contentsline {subsection}{Lauds (Optional Memorials)}{715}{subsection*.778}%
-\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{717}{subsection*.779}%
-\contentsline {subsection}{Lauds (Memorials in Easter Time)}{718}{subsection*.780}%
-\contentsline {section}{Common of Holy Women: Several Saints}{720}{section*.781}%
-\contentsline {subsection}{Office of Readings (Solemnities)}{720}{subsection*.782}%
-\contentsline {subsection}{Office of Readings (Feasts)}{721}{subsection*.783}%
-\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{723}{subsection*.784}%
-\contentsline {subsection}{Office of Readings (Optional Memorials)}{724}{subsection*.785}%
-\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{725}{subsection*.786}%
-\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{727}{subsection*.787}%
-\contentsline {subsection}{Lauds (Solemnities)}{728}{subsection*.788}%
-\contentsline {subsection}{Lauds (Feasts)}{729}{subsection*.789}%
-\contentsline {subsection}{Lauds (Memorials)}{731}{subsection*.790}%
-\contentsline {subsection}{Vespers (Solemnities)}{732}{subsection*.791}%
-\contentsline {subsection}{Vespers (Feasts)}{733}{subsection*.792}%
-\contentsline {subsection}{Vespers (Memorials)}{734}{subsection*.793}%
-\contentsline {section}{Common of Holy Women: One Saint}{736}{section*.794}%
-\contentsline {subsection}{Office of Readings (Solemnities)}{736}{subsection*.795}%
-\contentsline {subsection}{Office of Readings (Feasts)}{737}{subsection*.796}%
-\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{738}{subsection*.797}%
-\contentsline {subsection}{Office of Readings (Optional Memorials)}{740}{subsection*.798}%
-\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{741}{subsection*.799}%
-\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{743}{subsection*.800}%
-\contentsline {subsection}{Lauds (Solemnities)}{744}{subsection*.801}%
-\contentsline {subsection}{Lauds (Feasts)}{745}{subsection*.802}%
-\contentsline {subsection}{Lauds (Memorials)}{747}{subsection*.803}%
-\contentsline {subsection}{Vespers (Solemnities)}{748}{subsection*.804}%
-\contentsline {subsection}{Vespers (Feasts)}{749}{subsection*.805}%
-\contentsline {subsection}{Vespers (Obligatory Memorials)}{751}{subsection*.806}%
-\contentsline {subsection}{Vespers (Optional Memorials)}{752}{subsection*.807}%
-\contentsline {subsection}{Vespers (Solemnities and Feasts in Easter Time)}{753}{subsection*.808}%
-\contentsline {subsection}{Vespers (Memorials in Easter Time)}{755}{subsection*.809}%
-\contentsline {section}{Common of Religious}{756}{section*.810}%
-\contentsline {subsection}{Office of Readings and Vespers (Solemnities)}{756}{subsection*.811}%
-\contentsline {subsection}{Office of Readings and Vespers (Feasts)}{758}{subsection*.812}%
-\contentsline {subsection}{Office of Readings and Vespers (Obligatory Memorials)}{759}{subsection*.813}%
-\contentsline {subsection}{Office of Readings and Vespers (Optional Memorials)}{761}{subsection*.814}%
-\contentsline {subsection}{Office of Readings and Vespers (Solemnities and Feasts in Easter Time)}{763}{subsection*.815}%
-\contentsline {subsection}{Office of Readings and Vespers (Memorials in Easter Time)}{765}{subsection*.816}%
-\contentsline {subsection}{Lauds (Solemnities)}{766}{subsection*.817}%
-\contentsline {subsection}{Lauds (Feasts)}{769}{subsection*.818}%
-\contentsline {subsection}{Lauds (Memorials)}{771}{subsection*.819}%
-\contentsline {chapter}{Office for the Dead}{775}{chapter*.820}%
-\contentsline {subsection}{Office of Readings}{775}{subsection*.821}%
-\contentsline {subsection}{Lauds}{777}{subsection*.822}%
-\contentsline {subsection}{Daytime Prayer}{779}{subsection*.823}%
-\contentsline {subsection}{Vespers}{782}{subsection*.824}%
-\contentsline {chapter}{Appendix}{785}{chapter*.825}%
-\contentsline {section}{Our Lord Jesus Christ, the Eternal High Priest}{785}{section*.826}%
-\contentsline {subsection}{Office of Readings}{785}{subsection*.827}%
-\contentsline {subsection}{Lauds}{786}{subsection*.828}%
-\contentsline {subsection}{Vespers}{788}{subsection*.829}%
-\contentsline {chapter}{Melody Catalog}{791}{chapter*.830}%
-\contentsline {chapter}{Index of Authors}{811}{chapter*.831}%
-\contentsline {chapter}{Index of First Lines}{819}{chapter*.832}%
+\contentsline {subsection}{Compline}{46}{subsection*.43}%
+\contentsline {subsection}{Office of Readings}{46}{subsection*.44}%
+\contentsline {subsection}{Lauds}{48}{subsection*.45}%
+\contentsline {subsection}{Terce}{50}{subsection*.46}%
+\contentsline {subsection}{Sext}{51}{subsection*.47}%
+\contentsline {subsection}{None}{52}{subsection*.48}%
+\contentsline {section}{The Baptism of the Lord}{53}{section*.49}%
+\contentsline {subsection}{First Vespers}{53}{subsection*.50}%
+\contentsline {subsection}{Office of Readings and Second Vespers}{55}{subsection*.51}%
+\contentsline {subsection}{Lauds}{56}{subsection*.52}%
+\contentsline {section}{Lent until Saturday of Week V}{58}{section*.53}%
+\contentsline {subsection}{Vespers}{58}{subsection*.54}%
+\contentsline {subsection}{Vespers (Optional Use on Weekdays)}{59}{subsection*.55}%
+\contentsline {subsection}{Compline (Weeks I, III, and V)}{60}{subsection*.56}%
+\contentsline {subsection}{Compline (before Week I, Weeks II and IV, and Holy Week)}{62}{subsection*.57}%
+\contentsline {subsection}{Office of Readings}{63}{subsection*.58}%
+\contentsline {subsection}{Office of Readings (Optional Use on Weekdays)}{64}{subsection*.59}%
+\contentsline {subsection}{Lauds}{65}{subsection*.60}%
+\contentsline {subsection}{Lauds (Optional Use on Weekdays)}{67}{subsection*.61}%
+\contentsline {subsection}{Terce (Sundays)}{68}{subsection*.62}%
+\contentsline {subsection}{Terce (Weekdays)}{69}{subsection*.63}%
+\contentsline {subsection}{Sext (Sundays)}{70}{subsection*.64}%
+\contentsline {subsection}{Sext (Weekdays)}{71}{subsection*.65}%
+\contentsline {subsection}{None (Sundays)}{72}{subsection*.66}%
+\contentsline {subsection}{None (Weekdays)}{73}{subsection*.67}%
+\contentsline {section}{Holy Week}{75}{section*.68}%
+\contentsline {subsection}{Vespers}{75}{subsection*.69}%
+\contentsline {subsection}{Office of Readings}{77}{subsection*.70}%
+\contentsline {subsection}{Lauds}{79}{subsection*.71}%
+\contentsline {subsection}{Daytime Prayer (Palm Sunday)}{80}{subsection*.72}%
+\contentsline {subsection}{Terce, Sext, and None}{81}{subsection*.73}%
+\contentsline {section}{Holy Thursday}{82}{section*.74}%
+\contentsline {subsection}{Vespers}{82}{subsection*.75}%
+\contentsline {section}{Good Friday}{83}{section*.76}%
+\contentsline {subsection}{Terce}{83}{subsection*.77}%
+\contentsline {subsection}{Sext}{84}{subsection*.78}%
+\contentsline {subsection}{None}{85}{subsection*.79}%
+\contentsline {section}{Holy Saturday}{86}{section*.80}%
+\contentsline {subsection}{Office of Readings}{86}{subsection*.81}%
+\contentsline {subsection}{Lauds}{87}{subsection*.82}%
+\contentsline {subsection}{Vespers}{89}{subsection*.83}%
+\contentsline {section}{Easter Time before Ascension}{90}{section*.84}%
+\contentsline {subsection}{Vespers}{90}{subsection*.85}%
+\contentsline {subsection}{Vespers (Optional Use on Weekdays after the Octave of Easter)}{92}{subsection*.86}%
+\contentsline {subsection}{Compline}{94}{subsection*.87}%
+\contentsline {subsection}{Office of Readings}{95}{subsection*.88}%
+\contentsline {subsection}{Office of Readings (Optional Use on Weekdays after the Octave of Easter)}{97}{subsection*.89}%
+\contentsline {subsection}{Lauds}{99}{subsection*.90}%
+\contentsline {subsection}{Lauds (Optional Use on Weekdays after the Octave of Easter)}{101}{subsection*.91}%
+\contentsline {subsection}{Terce (Sundays)}{103}{subsection*.92}%
+\contentsline {subsection}{Terce (Weekdays)}{104}{subsection*.93}%
+\contentsline {subsection}{Sext (Sundays)}{105}{subsection*.94}%
+\contentsline {subsection}{Sext (Weekdays)}{106}{subsection*.95}%
+\contentsline {subsection}{None (Sundays)}{107}{subsection*.96}%
+\contentsline {subsection}{None (Weekdays)}{108}{subsection*.97}%
+\contentsline {section}{Ascension through Pentecost}{110}{section*.98}%
+\contentsline {subsection}{Vespers (Ascension)}{110}{subsection*.99}%
+\contentsline {subsection}{Vespers (Ascension, Simple Melody)}{111}{subsection*.100}%
+\contentsline {subsection}{Vespers (After Ascension and on Pentecost)}{112}{subsection*.101}%
+\contentsline {subsection}{Vespers (After Ascension and on Pentecost)}{114}{subsection*.102}%
+\contentsline {subsection}{Office of Readings}{115}{subsection*.103}%
+\contentsline {subsection}{Office of Readings (Simple Melody)}{117}{subsection*.104}%
+\contentsline {subsection}{Lauds}{119}{subsection*.105}%
+\contentsline {subsection}{Lauds (Simple Melody)}{121}{subsection*.106}%
+\contentsline {subsection}{Office of Readings (Pentecost Sunday)}{123}{subsection*.107}%
+\contentsline {subsection}{Lauds (Pentecost Sunday)}{125}{subsection*.108}%
+\contentsline {subsection}{Terce (Pentecost Sunday)}{127}{subsection*.109}%
+\contentsline {section}{The Most Holy Trinity}{128}{section*.110}%
+\contentsline {subsection}{Vespers}{128}{subsection*.111}%
+\contentsline {subsection}{Vespers (Simple Melody)}{130}{subsection*.112}%
+\contentsline {subsection}{Office of Readings}{131}{subsection*.113}%
+\contentsline {subsection}{Lauds}{132}{subsection*.114}%
+\contentsline {section}{The Most Holy Body and Blood of Christ (Corpus Christi)}{134}{section*.115}%
+\contentsline {subsection}{Vespers}{134}{subsection*.116}%
+\contentsline {subsection}{Office of Readings}{136}{subsection*.117}%
+\contentsline {subsection}{Lauds}{138}{subsection*.118}%
+\contentsline {subsection}{Lauds (Simple Melody)}{140}{subsection*.119}%
+\contentsline {section}{The Most Sacred Heart of Jesus}{142}{section*.120}%
+\contentsline {subsection}{Vespers}{142}{subsection*.121}%
+\contentsline {subsection}{Office of Readings}{143}{subsection*.122}%
+\contentsline {subsection}{Lauds}{145}{subsection*.123}%
+\contentsline {section}{Our Lord Jesus Christ, King of the Universe}{147}{section*.124}%
+\contentsline {subsection}{Vespers}{147}{subsection*.125}%
+\contentsline {subsection}{Office of Readings}{149}{subsection*.126}%
+\contentsline {subsection}{Lauds}{150}{subsection*.127}%
+\contentsline {section}{Thirty-Fourth Week in Ordinary Time}{152}{section*.128}%
+\contentsline {subsection}{Office of Readings}{152}{subsection*.129}%
+\contentsline {subsection}{Lauds}{154}{subsection*.130}%
+\contentsline {subsection}{Vespers}{155}{subsection*.131}%
+\contentsline {chapter}{Dominican Daily Hymns}{159}{chapter*.132}%
+\contentsline {section}{Saturday}{159}{section*.133}%
+\contentsline {subsection}{Vespers}{159}{subsection*.134}%
+\contentsline {subsection}{Compline}{159}{subsection*.135}%
+\contentsline {section}{Sunday}{160}{section*.136}%
+\contentsline {subsection}{Office of Readings}{160}{subsection*.137}%
+\contentsline {subsection}{Lauds}{161}{subsection*.138}%
+\contentsline {subsection}{Lauds (Alternate)}{162}{subsection*.139}%
+\contentsline {subsection}{Terce}{163}{subsection*.140}%
+\contentsline {subsection}{Sext}{163}{subsection*.141}%
+\contentsline {subsection}{None}{163}{subsection*.142}%
+\contentsline {subsection}{Vespers}{163}{subsection*.143}%
+\contentsline {subsection}{Compline}{163}{subsection*.144}%
+\contentsline {section}{Weekdays}{164}{section*.145}%
+\contentsline {subsection}{Office of Readings}{164}{subsection*.146}%
+\contentsline {subsection}{Lauds}{165}{subsection*.147}%
+\contentsline {subsection}{Lauds (Alternate)}{166}{subsection*.148}%
+\contentsline {subsection}{Terce}{167}{subsection*.149}%
+\contentsline {subsection}{Sext}{167}{subsection*.150}%
+\contentsline {subsection}{None}{167}{subsection*.151}%
+\contentsline {subsection}{Vespers}{167}{subsection*.152}%
+\contentsline {subsection}{Compline}{168}{subsection*.153}%
+\contentsline {chapter}{Four-Week Psalter during Ordinary Time}{169}{chapter*.154}%
+\contentsline {section}{Sunday, Weeks I and III}{169}{section*.155}%
+\contentsline {subsection}{First Vespers}{169}{subsection*.156}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{170}{subsection*.157}%
+\contentsline {subsection}{Office of Readings (Day)}{172}{subsection*.158}%
+\contentsline {subsection}{Lauds}{173}{subsection*.159}%
+\contentsline {subsection}{Second Vespers}{175}{subsection*.160}%
+\contentsline {section}{Monday, Weeks I and III}{176}{section*.161}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{176}{subsection*.162}%
+\contentsline {subsection}{Office of Readings (Day)}{178}{subsection*.163}%
+\contentsline {subsection}{Lauds}{179}{subsection*.164}%
+\contentsline {subsection}{Vespers}{181}{subsection*.165}%
+\contentsline {section}{Tuesday, Weeks I and III}{183}{section*.166}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{183}{subsection*.167}%
+\contentsline {subsection}{Office of Readings (Day)}{184}{subsection*.168}%
+\contentsline {subsection}{Lauds}{185}{subsection*.169}%
+\contentsline {subsection}{Vespers}{187}{subsection*.170}%
+\contentsline {section}{Wednesday, Weeks I and III}{188}{section*.171}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{188}{subsection*.172}%
+\contentsline {subsection}{Office of Readings (Day)}{189}{subsection*.173}%
+\contentsline {subsection}{Lauds}{190}{subsection*.174}%
+\contentsline {subsection}{Vespers}{192}{subsection*.175}%
+\contentsline {section}{Thursday, Weeks I and III}{193}{section*.176}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{193}{subsection*.177}%
+\contentsline {subsection}{Office of Readings (Day)}{195}{subsection*.178}%
+\contentsline {subsection}{Lauds}{196}{subsection*.179}%
+\contentsline {subsection}{Vespers}{198}{subsection*.180}%
+\contentsline {section}{Friday, Weeks I and III}{199}{section*.181}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{199}{subsection*.182}%
+\contentsline {subsection}{Office of Readings (Day)}{200}{subsection*.183}%
+\contentsline {subsection}{Lauds}{201}{subsection*.184}%
+\contentsline {subsection}{Vespers}{203}{subsection*.185}%
+\contentsline {section}{Saturday, Weeks I and III}{204}{section*.186}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{204}{subsection*.187}%
+\contentsline {subsection}{Office of Readings (Day)}{206}{subsection*.188}%
+\contentsline {subsection}{Lauds}{207}{subsection*.189}%
+\contentsline {section}{Sunday, Weeks II and IV}{208}{section*.190}%
+\contentsline {subsection}{First Vespers}{208}{subsection*.191}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{210}{subsection*.192}%
+\contentsline {subsection}{Office of Readings (Day)}{211}{subsection*.193}%
+\contentsline {subsection}{Lauds}{214}{subsection*.194}%
+\contentsline {subsection}{Second Vespers}{215}{subsection*.195}%
+\contentsline {section}{Monday, Weeks II and IV}{216}{section*.196}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{216}{subsection*.197}%
+\contentsline {subsection}{Office of Readings (Day)}{217}{subsection*.198}%
+\contentsline {subsection}{Lauds}{218}{subsection*.199}%
+\contentsline {subsection}{Vespers}{220}{subsection*.200}%
+\contentsline {section}{Tuesday, Weeks II and IV}{221}{section*.201}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{221}{subsection*.202}%
+\contentsline {subsection}{Office of Readings (Day)}{222}{subsection*.203}%
+\contentsline {subsection}{Lauds}{223}{subsection*.204}%
+\contentsline {subsection}{Vespers}{225}{subsection*.205}%
+\contentsline {section}{Wednesday, Weeks II and IV}{226}{section*.206}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{226}{subsection*.207}%
+\contentsline {subsection}{Office of Readings (Day)}{228}{subsection*.208}%
+\contentsline {subsection}{Lauds}{229}{subsection*.209}%
+\contentsline {subsection}{Vespers}{231}{subsection*.210}%
+\contentsline {section}{Thursday, Weeks II and IV}{232}{section*.211}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{232}{subsection*.212}%
+\contentsline {subsection}{Office of Readings (Day)}{234}{subsection*.213}%
+\contentsline {subsection}{Lauds}{235}{subsection*.214}%
+\contentsline {subsection}{Vespers}{236}{subsection*.215}%
+\contentsline {section}{Friday, Weeks II and IV}{238}{section*.216}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{238}{subsection*.217}%
+\contentsline {subsection}{Office of Readings (Day)}{239}{subsection*.218}%
+\contentsline {subsection}{Lauds}{240}{subsection*.219}%
+\contentsline {subsection}{Vespers}{242}{subsection*.220}%
+\contentsline {section}{Saturday, Weeks II and IV}{243}{section*.221}%
+\contentsline {subsection}{Office of Readings (Night or Dawn)}{243}{subsection*.222}%
+\contentsline {subsection}{Office of Readings (Day)}{244}{subsection*.223}%
+\contentsline {subsection}{Lauds}{246}{subsection*.224}%
+\contentsline {chapter}{Daytime Prayer during Ordinary Time}{247}{chapter*.225}%
+\contentsline {section}{Weeks I and III}{247}{section*.226}%
+\contentsline {subsection}{Terce (Sundays)}{247}{subsection*.227}%
+\contentsline {subsection}{Terce (Weekdays)}{248}{subsection*.228}%
+\contentsline {subsection}{Sext (Sundays)}{249}{subsection*.229}%
+\contentsline {subsection}{Sext (Weekdays)}{250}{subsection*.230}%
+\contentsline {subsection}{None (Sundays)}{251}{subsection*.231}%
+\contentsline {subsection}{None (Weekdays)}{252}{subsection*.232}%
+\contentsline {section}{Weeks II and IV}{253}{section*.233}%
+\contentsline {subsection}{Terce (Sundays)}{253}{subsection*.234}%
+\contentsline {subsection}{Terce (Weekdays)}{254}{subsection*.235}%
+\contentsline {subsection}{Sext (Sundays)}{255}{subsection*.236}%
+\contentsline {subsection}{Sext (Weekdays)}{256}{subsection*.237}%
+\contentsline {subsection}{None (Sundays)}{257}{subsection*.238}%
+\contentsline {subsection}{None (Weekdays)}{258}{subsection*.239}%
+\contentsline {chapter}{Compline during Ordinary Time}{261}{chapter*.240}%
+\contentsline {subsection}{Compline (Saturdays)}{261}{subsection*.241}%
+\contentsline {subsection}{Compline (Sundays)}{262}{subsection*.242}%
+\contentsline {subsection}{Compline (Weekdays)}{263}{subsection*.243}%
+\contentsline {chapter}{Sanctoral}{265}{chapter*.244}%
+\contentsline {section}{\tocdate {January 21}St. Agnes}{267}{section*.257}%
+\contentsline {subsection}{Office of Readings}{267}{subsection*.258}%
+\contentsline {subsection}{Lauds and Vespers}{269}{subsection*.259}%
+\contentsline {section}{\tocdate {January 25}The Conversion of St. Paul the Apostle}{271}{section*.263}%
+\contentsline {subsection}{Office of Readings}{271}{subsection*.264}%
+\contentsline {subsection}{Lauds}{273}{subsection*.265}%
+\contentsline {subsection}{Vespers}{274}{subsection*.266}%
+\contentsline {section}{\tocdate {February 2}The Presentation of the Lord}{276}{section*.271}%
+\contentsline {subsection}{Office of Readings}{276}{subsection*.272}%
+\contentsline {subsection}{Lauds}{278}{subsection*.273}%
+\contentsline {subsection}{Vespers}{280}{subsection*.274}%
+\contentsline {section}{\tocdate {February 22}The Chair of St. Peter the Apostle}{284}{section*.290}%
+\contentsline {subsection}{Office of Readings}{284}{subsection*.291}%
+\contentsline {subsection}{Lauds}{285}{subsection*.292}%
+\contentsline {subsection}{Vespers}{287}{subsection*.293}%
+\contentsline {section}{\tocdate {March 19}St. Joseph}{291}{section*.303}%
+\contentsline {subsection}{Vespers}{291}{subsection*.304}%
+\contentsline {subsection}{Office of Readings}{293}{subsection*.305}%
+\contentsline {subsection}{Lauds}{294}{subsection*.306}%
+\contentsline {section}{\tocdate {March 25}The Annunciation of the Lord}{296}{section*.308}%
+\contentsline {subsection}{First Vespers}{296}{subsection*.309}%
+\contentsline {subsection}{Office of Readings}{297}{subsection*.310}%
+\contentsline {subsection}{Lauds}{299}{subsection*.311}%
+\contentsline {subsection}{Second Vespers}{301}{subsection*.312}%
+\contentsline {section}{\tocdate {April 25}St. Mark}{303}{section*.323}%
+\contentsline {subsection}{Office of Readings}{303}{subsection*.324}%
+\contentsline {subsection}{Lauds and Vespers}{305}{subsection*.325}%
+\contentsline {section}{\tocdate {April 29}St. Catherine of Siena}{307}{section*.328}%
+\contentsline {subsection}{Office of Readings}{307}{subsection*.329}%
+\contentsline {subsection}{Lauds and Vespers}{308}{subsection*.330}%
+\contentsline {section}{\tocdate {May 1}St. Joseph the Worker}{310}{section*.332}%
+\contentsline {subsection}{Office of Readings}{310}{subsection*.333}%
+\contentsline {subsection}{Lauds}{312}{subsection*.334}%
+\contentsline {subsection}{Vespers}{313}{subsection*.335}%
+\contentsline {section}{\tocdate {May 3}Sts. Philip and James}{313}{section*.337}%
+\contentsline {subsection}{Office of Readings}{314}{subsection*.338}%
+\contentsline {section}{\tocdate {May 14}St. Matthias}{317}{section*.346}%
+\contentsline {subsection}{Office of Readings (Easter Time)}{317}{subsection*.347}%
+\contentsline {subsection}{Office of Readings and Lauds (Ordinary Time)}{318}{subsection*.348}%
+\contentsline {section}{\tocdate {May 31}The Visitation of the Blessed Virgin Mary}{323}{section*.362}%
+\contentsline {subsection}{Office of Readings}{323}{subsection*.363}%
+\contentsline {subsection}{Lauds}{325}{subsection*.364}%
+\contentsline {subsection}{Vespers}{326}{subsection*.365}%
+\contentsline {section}{\tocdate {}The Blessed Virgin Mary, Mother of the Church\toctime {Monday after Pentecost}}{328}{section*.366}%
+\contentsline {subsection}{Office of Readings}{328}{subsection*.367}%
+\contentsline {subsection}{Lauds}{329}{subsection*.368}%
+\contentsline {subsection}{Vespers}{331}{subsection*.369}%
+\contentsline {section}{\tocdate {June 11}St. Barnabas}{335}{section*.379}%
+\contentsline {subsection}{Office of Readings}{335}{subsection*.380}%
+\contentsline {subsection}{Lauds and Vespers}{336}{subsection*.381}%
+\contentsline {section}{\tocdate {June 24}The Nativity of St. John the Baptist}{339}{section*.387}%
+\contentsline {subsection}{Vespers}{339}{subsection*.388}%
+\contentsline {subsection}{Office of Readings}{341}{subsection*.389}%
+\contentsline {subsection}{Lauds}{342}{subsection*.390}%
+\contentsline {section}{\tocdate {June 29}Sts. Peter and Paul}{344}{section*.393}%
+\contentsline {subsection}{First Vespers}{344}{subsection*.394}%
+\contentsline {subsection}{Office of Readings}{346}{subsection*.395}%
+\contentsline {subsection}{Lauds}{348}{subsection*.396}%
+\contentsline {subsection}{Second Vespers}{350}{subsection*.397}%
+\contentsline {section}{\tocdate {July 3}St. Thomas}{352}{section*.400}%
+\contentsline {subsection}{Lauds}{352}{subsection*.401}%
+\contentsline {section}{\tocdate {July 11}St. Benedict}{355}{section*.408}%
+\contentsline {subsection}{Office of Readings and Vespers}{355}{subsection*.409}%
+\contentsline {subsection}{Lauds}{357}{subsection*.410}%
+\contentsline {section}{\tocdate {July 22}St. Mary Magdalene}{360}{section*.418}%
+\contentsline {subsection}{Office of Readings and Vespers}{360}{subsection*.419}%
+\contentsline {subsection}{Lauds}{362}{subsection*.420}%
+\contentsline {section}{\tocdate {July 25}St. James}{364}{section*.423}%
+\contentsline {subsection}{Lauds}{364}{subsection*.424}%
+\contentsline {section}{\tocdate {July 26}Sts. Joachim and Anne}{366}{section*.425}%
+\contentsline {subsection}{Office of Readings and Vespers}{366}{subsection*.426}%
+\contentsline {subsection}{Lauds}{367}{subsection*.427}%
+\contentsline {section}{\tocdate {July 29}Sts. Martha, Mary, and Lazarus}{368}{section*.428}%
+\contentsline {subsection}{Office of Readings and Vespers}{368}{subsection*.429}%
+\contentsline {subsection}{Lauds}{370}{subsection*.430}%
+\contentsline {section}{\tocdate {July 31}St. Ignatius of Loyola}{372}{section*.432}%
+\contentsline {subsection}{Lauds and Vespers}{372}{subsection*.433}%
+\contentsline {section}{\tocdate {August 6}The Transfiguration of the Lord}{375}{section*.440}%
+\contentsline {subsection}{Office of Readings}{375}{subsection*.441}%
+\contentsline {subsection}{Lauds}{377}{subsection*.442}%
+\contentsline {subsection}{Vespers}{378}{subsection*.443}%
+\contentsline {section}{\tocdate {August 8}St. Dominic}{380}{section*.446}%
+\contentsline {subsection}{First and Second Vespers}{380}{subsection*.447}%
+\contentsline {subsection}{Office of Readings}{382}{subsection*.448}%
+\contentsline {subsection}{Lauds}{383}{subsection*.449}%
+\contentsline {section}{\tocdate {August 10}St. Lawrence}{385}{section*.451}%
+\contentsline {subsection}{Office of Readings and Vespers}{385}{subsection*.452}%
+\contentsline {subsection}{Lauds}{387}{subsection*.453}%
+\contentsline {section}{\tocdate {August 15}The Assumption of the Blessed Virgin Mary}{389}{section*.458}%
+\contentsline {subsection}{Vespers}{389}{subsection*.459}%
+\contentsline {subsection}{Office of Readings}{391}{subsection*.460}%
+\contentsline {subsection}{Lauds}{392}{subsection*.461}%
+\contentsline {section}{\tocdate {August 20}St. Bernard}{395}{section*.466}%
+\contentsline {subsection}{Lauds and Vespers}{395}{subsection*.467}%
+\contentsline {section}{\tocdate {August 22}The Queenship of the Blessed Virgin Mary}{397}{section*.469}%
+\contentsline {subsection}{Office of Readings}{397}{subsection*.470}%
+\contentsline {subsection}{Lauds}{398}{subsection*.471}%
+\contentsline {subsection}{Vespers}{400}{subsection*.472}%
+\contentsline {section}{\tocdate {August 24}St. Bartholomew}{401}{section*.474}%
+\contentsline {subsection}{Lauds}{402}{subsection*.475}%
+\contentsline {section}{\tocdate {August 28}St. Augustine}{404}{section*.479}%
+\contentsline {subsection}{Lauds and Vespers}{404}{subsection*.480}%
+\contentsline {section}{\tocdate {August 29}The Passion of St. John the Baptist}{405}{section*.481}%
+\contentsline {subsection}{Office of Readings and Vespers}{406}{subsection*.482}%
+\contentsline {section}{\tocdate {September 3}St. Gregory the Great}{407}{section*.483}%
+\contentsline {subsection}{Lauds and Vespers}{407}{subsection*.484}%
+\contentsline {section}{\tocdate {September 8}The Nativity of the Blessed Virgin Mary}{409}{section*.487}%
+\contentsline {subsection}{Office of Readings and Vespers}{409}{subsection*.488}%
+\contentsline {subsection}{Lauds}{411}{subsection*.489}%
+\contentsline {section}{\tocdate {September 13}St. John Chrysostom}{413}{section*.492}%
+\contentsline {subsection}{Lauds and Vespers}{413}{subsection*.493}%
+\contentsline {section}{\tocdate {September 14}The Exaltation of the Holy Cross}{415}{section*.494}%
+\contentsline {subsection}{Office of Readings}{415}{subsection*.495}%
+\contentsline {subsection}{Lauds}{416}{subsection*.496}%
+\contentsline {subsection}{Vespers}{417}{subsection*.497}%
+\contentsline {section}{\tocdate {September 15}Our Lady of Sorrows}{419}{section*.498}%
+\contentsline {subsection}{Office of Readings}{419}{subsection*.499}%
+\contentsline {subsection}{Lauds}{421}{subsection*.500}%
+\contentsline {subsection}{Vespers}{422}{subsection*.501}%
+\contentsline {section}{\tocdate {September 21}St. Matthew}{425}{section*.508}%
+\contentsline {subsection}{Lauds}{425}{subsection*.509}%
+\contentsline {section}{\tocdate {September 29}Sts. Michael, Gabriel, and Raphael, Archangels}{428}{section*.515}%
+\contentsline {subsection}{Office of Readings}{428}{subsection*.516}%
+\contentsline {subsection}{Lauds}{430}{subsection*.517}%
+\contentsline {subsection}{Vespers}{431}{subsection*.518}%
+\contentsline {section}{\tocdate {September 30}St. Jerome}{433}{section*.519}%
+\contentsline {subsection}{Lauds and Vespers}{433}{subsection*.520}%
+\contentsline {section}{\tocdate {October 2}The Holy Guardian Angels}{435}{section*.522}%
+\contentsline {subsection}{Office of Readings}{435}{subsection*.523}%
+\contentsline {subsection}{Lauds}{437}{subsection*.524}%
+\contentsline {subsection}{Vespers}{439}{subsection*.525}%
+\contentsline {section}{\tocdate {October 4}St. Francis of Assisi}{440}{section*.526}%
+\contentsline {subsection}{Lauds and Vespers}{440}{subsection*.527}%
+\contentsline {section}{\tocdate {October 7}Our Lady of the Rosary}{443}{section*.533}%
+\contentsline {subsection}{Lauds and Vespers}{443}{subsection*.534}%
+\contentsline {section}{\tocdate {October 15}St. Teresa of Jesus}{446}{section*.541}%
+\contentsline {subsection}{Lauds}{446}{subsection*.542}%
+\contentsline {subsection}{Vespers}{447}{subsection*.543}%
+\contentsline {section}{\tocdate {October 18}St. Luke}{449}{section*.547}%
+\contentsline {subsection}{Office of Readings}{449}{subsection*.548}%
+\contentsline {subsection}{Lauds and Vespers}{450}{subsection*.549}%
+\contentsline {section}{\tocdate {October 28}Sts. Simon and Jude}{453}{section*.556}%
+\contentsline {subsection}{Lauds}{453}{subsection*.557}%
+\contentsline {section}{\tocdate {November 1}All Saints}{455}{section*.558}%
+\contentsline {subsection}{Vespers}{455}{subsection*.559}%
+\contentsline {subsection}{Office of Readings}{457}{subsection*.560}%
+\contentsline {subsection}{Lauds}{458}{subsection*.561}%
+\contentsline {section}{\tocdate {November 11}St. Martin of Tours}{461}{section*.570}%
+\contentsline {subsection}{Office of Readings and Vespers}{461}{subsection*.571}%
+\contentsline {subsection}{Lauds}{463}{subsection*.572}%
+\contentsline {section}{\tocdate {November 18}The Dedication of the Basilicas of Sts. Peter and Paul}{465}{section*.579}%
+\contentsline {subsection}{Lauds and Vespers}{466}{subsection*.580}%
+\contentsline {section}{\tocdate {November 21}The Presentation of the Blessed Virgin Mary}{467}{section*.582}%
+\contentsline {subsection}{Office of Readings}{467}{subsection*.583}%
+\contentsline {subsection}{Lauds}{468}{subsection*.584}%
+\contentsline {section}{\tocdate {November 30}St. Andrew}{471}{section*.591}%
+\contentsline {subsection}{Lauds}{472}{subsection*.592}%
+\contentsline {section}{\tocdate {December 7}St. Ambrose}{474}{section*.596}%
+\contentsline {subsection}{Lauds}{474}{subsection*.597}%
+\contentsline {section}{\tocdate {December 8}The Immaculate Conception of the Blessed Virgin Mary}{476}{section*.598}%
+\contentsline {subsection}{Vespers}{476}{subsection*.599}%
+\contentsline {subsection}{Office of Readings}{477}{subsection*.600}%
+\contentsline {subsection}{Lauds}{479}{subsection*.601}%
+\contentsline {section}{\tocdate {December 12}Our Lady of Guadalupe}{481}{section*.605}%
+\contentsline {subsection}{Office of Readings and Lauds}{481}{subsection*.606}%
+\contentsline {subsection}{Vespers}{483}{subsection*.607}%
+\contentsline {section}{\tocdate {December 26}St. Stephen}{485}{section*.612}%
+\contentsline {subsection}{Office of Readings}{485}{subsection*.613}%
+\contentsline {subsection}{Lauds}{486}{subsection*.614}%
+\contentsline {section}{\tocdate {December 27}St. John}{488}{section*.615}%
+\contentsline {subsection}{Office of Readings}{488}{subsection*.616}%
+\contentsline {subsection}{Lauds}{489}{subsection*.617}%
+\contentsline {section}{\tocdate {December 28}The Holy Innocents}{491}{section*.618}%
+\contentsline {subsection}{Office of Readings}{491}{subsection*.619}%
+\contentsline {subsection}{Lauds}{493}{subsection*.620}%
+\contentsline {chapter}{Commons}{497}{chapter*.623}%
+\contentsline {section}{Common of the Dedication of a Church}{497}{section*.624}%
+\contentsline {subsection}{Office of Readings}{497}{subsection*.625}%
+\contentsline {subsection}{Lauds}{498}{subsection*.626}%
+\contentsline {subsection}{Vespers}{500}{subsection*.627}%
+\contentsline {section}{Common of the Blessed Virgin Mary}{502}{section*.628}%
+\contentsline {subsection}{First Vespers}{502}{subsection*.629}%
+\contentsline {subsection}{Office of Readings}{504}{subsection*.630}%
+\contentsline {subsection}{Lauds}{505}{subsection*.631}%
+\contentsline {subsection}{Second Vespers}{506}{subsection*.632}%
+\contentsline {subsection}{Second Vespers}{508}{subsection*.633}%
+\contentsline {section}{Blessed Virgin Mary on Saturday}{509}{section*.634}%
+\contentsline {subsection}{Office of Readings}{509}{subsection*.635}%
+\contentsline {subsection}{Office of Readings}{511}{subsection*.636}%
+\contentsline {subsection}{Lauds}{512}{subsection*.637}%
+\contentsline {subsection}{Lauds}{514}{subsection*.638}%
+\contentsline {section}{Common of Apostles}{515}{section*.639}%
+\contentsline {subsection}{Office of Readings and Lauds (Solemnities)}{515}{subsection*.640}%
+\contentsline {subsection}{Office of Readings and Lauds (Feasts)}{517}{subsection*.641}%
+\contentsline {subsection}{Office of Readings (Easter Time)}{519}{subsection*.642}%
+\contentsline {subsection}{Lauds (Easter Time)}{520}{subsection*.643}%
+\contentsline {subsection}{Vespers (Solemnities)}{522}{subsection*.644}%
+\contentsline {subsection}{Vespers (Feasts)}{524}{subsection*.645}%
+\contentsline {subsection}{Vespers (Easter Time)}{525}{subsection*.646}%
+\contentsline {section}{Common of Several Martyrs}{527}{section*.647}%
+\contentsline {subsection}{Office of Readings (Solemnities)}{527}{subsection*.648}%
+\contentsline {subsection}{Office of Readings (Feasts)}{528}{subsection*.649}%
+\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{529}{subsection*.650}%
+\contentsline {subsection}{Office of Readings (Optional Memorials)}{530}{subsection*.651}%
+\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{531}{subsection*.652}%
+\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{533}{subsection*.653}%
+\contentsline {subsection}{Lauds (Solemnities)}{534}{subsection*.654}%
+\contentsline {subsection}{Lauds (Feasts)}{536}{subsection*.655}%
+\contentsline {subsection}{Lauds (Obligatory Memorials)}{538}{subsection*.656}%
+\contentsline {subsection}{Lauds (Optional Memorials)}{540}{subsection*.657}%
+\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{542}{subsection*.658}%
+\contentsline {subsection}{Lauds (Memorials in Easter Time)}{544}{subsection*.659}%
+\contentsline {subsection}{Vespers (Solemnities and Feasts)}{546}{subsection*.660}%
+\contentsline {subsection}{Vespers (Memorials)}{548}{subsection*.661}%
+\contentsline {section}{Common of One Martyr}{550}{section*.662}%
+\contentsline {subsection}{Office of Readings (Solemnities)}{550}{subsection*.663}%
+\contentsline {subsection}{Office of Readings (Feasts)}{552}{subsection*.664}%
+\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{554}{subsection*.665}%
+\contentsline {subsection}{Office of Readings (Optional Memorials)}{555}{subsection*.666}%
+\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{557}{subsection*.667}%
+\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{559}{subsection*.668}%
+\contentsline {subsection}{Lauds (Solemnities)}{560}{subsection*.669}%
+\contentsline {subsection}{Lauds (Feasts)}{561}{subsection*.670}%
+\contentsline {subsection}{Lauds (Obligatory Memorials)}{563}{subsection*.671}%
+\contentsline {subsection}{Lauds (Optional Memorials)}{564}{subsection*.672}%
+\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{565}{subsection*.673}%
+\contentsline {subsection}{Lauds (Memorials in Easter Time)}{566}{subsection*.674}%
+\contentsline {subsection}{Vespers (Solemnities)}{567}{subsection*.675}%
+\contentsline {subsection}{Vespers (Feasts)}{569}{subsection*.676}%
+\contentsline {subsection}{Vespers (Obligatory Memorials)}{571}{subsection*.677}%
+\contentsline {subsection}{Vespers (Optional Memorials)}{573}{subsection*.678}%
+\contentsline {subsection}{Vespers (Solemnities and Feasts in Easter Time)}{575}{subsection*.679}%
+\contentsline {subsection}{Vespers (Memorials in Easter Time)}{577}{subsection*.680}%
+\contentsline {section}{Common of Virgin Martyrs}{579}{section*.681}%
+\contentsline {subsection}{Office of Readings (Solemnities)}{579}{subsection*.682}%
+\contentsline {subsection}{Office of Readings (Feasts)}{581}{subsection*.683}%
+\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{582}{subsection*.684}%
+\contentsline {subsection}{Office of Readings (Optional Memorials)}{583}{subsection*.685}%
+\contentsline {subsection}{Lauds (Solemnities)}{585}{subsection*.686}%
+\contentsline {subsection}{Lauds (Feasts)}{586}{subsection*.687}%
+\contentsline {subsection}{Lauds (Obligatory Memorials)}{588}{subsection*.688}%
+\contentsline {subsection}{Lauds (Optional Memorials)}{590}{subsection*.689}%
+\contentsline {subsection}{Vespers (Solemnities)}{591}{subsection*.690}%
+\contentsline {subsection}{Vespers (Feasts)}{593}{subsection*.691}%
+\contentsline {subsection}{Vespers (Memorials)}{594}{subsection*.692}%
+\contentsline {section}{Common of Several Pastors}{595}{section*.693}%
+\contentsline {subsection}{Office of Readings (Solemnities)}{595}{subsection*.694}%
+\contentsline {subsection}{Office of Readings (Feasts)}{597}{subsection*.695}%
+\contentsline {subsection}{Office of Readings (Memorials)}{599}{subsection*.696}%
+\contentsline {subsection}{Lauds (Solemnities)}{600}{subsection*.697}%
+\contentsline {subsection}{Lauds (Feasts)}{602}{subsection*.698}%
+\contentsline {subsection}{Lauds (Memorials)}{603}{subsection*.699}%
+\contentsline {subsection}{Vespers (Solemnities)}{604}{subsection*.700}%
+\contentsline {subsection}{Vespers (Feasts)}{606}{subsection*.701}%
+\contentsline {subsection}{Vespers (Obligatory Memorials)}{607}{subsection*.702}%
+\contentsline {subsection}{Vespers (Optional Memorials)}{608}{subsection*.703}%
+\contentsline {section}{Common of One Pastor}{610}{section*.704}%
+\contentsline {subsection}{Office of Readings (Solemnities)}{610}{subsection*.705}%
+\contentsline {subsection}{Office of Readings (Feasts)}{612}{subsection*.706}%
+\contentsline {subsection}{Office of Readings (Memorials)}{614}{subsection*.707}%
+\contentsline {subsection}{Lauds (Solemnities)}{617}{subsection*.708}%
+\contentsline {subsection}{Lauds (Feasts)}{619}{subsection*.709}%
+\contentsline {subsection}{Lauds (Memorials)}{621}{subsection*.710}%
+\contentsline {subsection}{Vespers (Solemnities)}{623}{subsection*.711}%
+\contentsline {subsection}{Vespers (Feasts)}{625}{subsection*.712}%
+\contentsline {subsection}{Vespers (Obligatory Memorials)}{628}{subsection*.713}%
+\contentsline {subsection}{Vespers (Optional Memorials)}{630}{subsection*.714}%
+\contentsline {subsection}{Vespers (Solemnities and Feasts in Easter Time)}{633}{subsection*.715}%
+\contentsline {subsection}{Vespers (Memorials in Easter Time)}{635}{subsection*.716}%
+\contentsline {section}{Common of Doctors of the Church}{638}{section*.717}%
+\contentsline {subsection}{Office of Readings and Vespers (Solemnities)}{638}{subsection*.718}%
+\contentsline {subsection}{Office of Readings and Vespers (Feasts)}{639}{subsection*.719}%
+\contentsline {subsection}{Office of Readings and Vespers (Obligatory Memorials)}{641}{subsection*.720}%
+\contentsline {subsection}{Office of Readings and Vespers (Optional Memorials)}{643}{subsection*.721}%
+\contentsline {subsection}{Office of Readings and Vespers (Solemnities and Feasts in Easter Time)}{645}{subsection*.722}%
+\contentsline {subsection}{Office of Readings and Vespers (Memorials in Easter Time)}{646}{subsection*.723}%
+\contentsline {subsection}{Lauds (Solemnities)}{648}{subsection*.724}%
+\contentsline {subsection}{Lauds (Feasts)}{650}{subsection*.725}%
+\contentsline {subsection}{Lauds (Memorials)}{651}{subsection*.726}%
+\contentsline {section}{Common of Several Virgins}{653}{section*.727}%
+\contentsline {subsection}{Office of Readings (Solemnities)}{653}{subsection*.728}%
+\contentsline {subsection}{Office of Readings (Feasts)}{654}{subsection*.729}%
+\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{655}{subsection*.730}%
+\contentsline {subsection}{Office of Readings (Optional Memorials)}{657}{subsection*.731}%
+\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{658}{subsection*.732}%
+\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{660}{subsection*.733}%
+\contentsline {section}{Common of One Virgin}{661}{section*.734}%
+\contentsline {subsection}{Office of Readings (Solemnities)}{661}{subsection*.735}%
+\contentsline {subsection}{Office of Readings (Feasts)}{662}{subsection*.736}%
+\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{664}{subsection*.737}%
+\contentsline {subsection}{Office of Readings (Optional Memorials)}{665}{subsection*.738}%
+\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{666}{subsection*.739}%
+\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{668}{subsection*.740}%
+\contentsline {subsection}{Lauds (Solemnities)}{669}{subsection*.741}%
+\contentsline {subsection}{Lauds (Feasts)}{671}{subsection*.742}%
+\contentsline {subsection}{Lauds (Obligatory Memorials)}{672}{subsection*.743}%
+\contentsline {subsection}{Lauds (Optional Memorials)}{673}{subsection*.744}%
+\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{675}{subsection*.745}%
+\contentsline {subsection}{Lauds (Memorials in Easter Time)}{676}{subsection*.746}%
+\contentsline {subsection}{Vespers (Solemnities)}{677}{subsection*.747}%
+\contentsline {subsection}{Vespers (Feasts)}{679}{subsection*.748}%
+\contentsline {subsection}{Vespers (Obligatory Memorials)}{680}{subsection*.749}%
+\contentsline {subsection}{Vespers (Optional Memorials)}{682}{subsection*.750}%
+\contentsline {subsection}{Vespers (Solemnities and Feasts in Easter Time)}{683}{subsection*.751}%
+\contentsline {subsection}{Vespers (Memorials in Easter Time)}{685}{subsection*.752}%
+\contentsline {section}{Common of Holy Men: Several Saints}{686}{section*.753}%
+\contentsline {subsection}{Office of Readings and Vespers (Solemnities)}{686}{subsection*.754}%
+\contentsline {subsection}{Office of Readings and Vespers (Feasts)}{688}{subsection*.755}%
+\contentsline {subsection}{Office of Readings and Vespers (Memorials)}{690}{subsection*.756}%
+\contentsline {subsection}{Lauds (Solemnities)}{691}{subsection*.757}%
+\contentsline {subsection}{Lauds (Feasts)}{693}{subsection*.758}%
+\contentsline {subsection}{Lauds (Obligatory Memorials)}{695}{subsection*.759}%
+\contentsline {subsection}{Lauds (Optional Memorials)}{696}{subsection*.760}%
+\contentsline {section}{Common of Holy Men: One Saint}{698}{section*.761}%
+\contentsline {subsection}{Office of Readings and Vespers (Solemnities)}{698}{subsection*.762}%
+\contentsline {subsection}{Office of Readings and Vespers (Feasts)}{700}{subsection*.763}%
+\contentsline {subsection}{Office of Readings and Vespers (Obligatory Memorials)}{701}{subsection*.764}%
+\contentsline {subsection}{Office of Readings and Vespers (Optional Memorials)}{703}{subsection*.765}%
+\contentsline {subsection}{Office of Readings and Vespers (Solemnities and Feasts in Easter Time)}{705}{subsection*.766}%
+\contentsline {subsection}{Office of Readings and Vespers (Memorials in Easter Time)}{706}{subsection*.767}%
+\contentsline {subsection}{Lauds (Solemnities)}{708}{subsection*.768}%
+\contentsline {subsection}{Lauds (Feasts)}{710}{subsection*.769}%
+\contentsline {subsection}{Lauds (Obligatory Memorials)}{711}{subsection*.770}%
+\contentsline {subsection}{Lauds (Optional Memorials)}{713}{subsection*.771}%
+\contentsline {subsection}{Lauds (Solemnities and Feasts in Easter Time)}{715}{subsection*.772}%
+\contentsline {subsection}{Lauds (Memorials in Easter Time)}{716}{subsection*.773}%
+\contentsline {section}{Common of Holy Women: Several Saints}{718}{section*.774}%
+\contentsline {subsection}{Office of Readings (Solemnities)}{718}{subsection*.775}%
+\contentsline {subsection}{Office of Readings (Feasts)}{719}{subsection*.776}%
+\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{721}{subsection*.777}%
+\contentsline {subsection}{Office of Readings (Optional Memorials)}{722}{subsection*.778}%
+\contentsline {subsection}{Lauds (Solemnities)}{723}{subsection*.779}%
+\contentsline {subsection}{Lauds (Feasts)}{725}{subsection*.780}%
+\contentsline {subsection}{Lauds (Memorials)}{726}{subsection*.781}%
+\contentsline {subsection}{Vespers (Solemnities)}{727}{subsection*.782}%
+\contentsline {subsection}{Vespers (Feasts)}{729}{subsection*.783}%
+\contentsline {subsection}{Vespers (Memorials)}{730}{subsection*.784}%
+\contentsline {section}{Common of Holy Women: One Saint}{731}{section*.785}%
+\contentsline {subsection}{Office of Readings (Solemnities)}{731}{subsection*.786}%
+\contentsline {subsection}{Office of Readings (Feasts)}{733}{subsection*.787}%
+\contentsline {subsection}{Office of Readings (Obligatory Memorials)}{734}{subsection*.788}%
+\contentsline {subsection}{Office of Readings (Optional Memorials)}{735}{subsection*.789}%
+\contentsline {subsection}{Office of Readings (Solemnities and Feasts in Easter Time)}{737}{subsection*.790}%
+\contentsline {subsection}{Office of Readings (Memorials in Easter Time)}{738}{subsection*.791}%
+\contentsline {subsection}{Lauds (Solemnities)}{739}{subsection*.792}%
+\contentsline {subsection}{Lauds (Feasts)}{741}{subsection*.793}%
+\contentsline {subsection}{Lauds (Memorials)}{742}{subsection*.794}%
+\contentsline {subsection}{Vespers (Solemnities)}{743}{subsection*.795}%
+\contentsline {subsection}{Vespers (Feasts)}{745}{subsection*.796}%
+\contentsline {subsection}{Vespers (Obligatory Memorials)}{746}{subsection*.797}%
+\contentsline {subsection}{Vespers (Optional Memorials)}{747}{subsection*.798}%
+\contentsline {subsection}{Vespers (Solemnities and Feasts in Easter Time)}{749}{subsection*.799}%
+\contentsline {subsection}{Vespers (Memorials in Easter Time)}{750}{subsection*.800}%
+\contentsline {section}{Common of Religious}{751}{section*.801}%
+\contentsline {subsection}{Office of Readings and Vespers (Solemnities)}{751}{subsection*.802}%
+\contentsline {subsection}{Office of Readings and Vespers (Feasts)}{753}{subsection*.803}%
+\contentsline {subsection}{Office of Readings and Vespers (Obligatory Memorials)}{755}{subsection*.804}%
+\contentsline {subsection}{Office of Readings and Vespers (Optional Memorials)}{757}{subsection*.805}%
+\contentsline {subsection}{Office of Readings and Vespers (Solemnities and Feasts in Easter Time)}{758}{subsection*.806}%
+\contentsline {subsection}{Office of Readings and Vespers (Memorials in Easter Time)}{760}{subsection*.807}%
+\contentsline {subsection}{Lauds (Solemnities)}{762}{subsection*.808}%
+\contentsline {subsection}{Lauds (Feasts)}{764}{subsection*.809}%
+\contentsline {subsection}{Lauds (Memorials)}{767}{subsection*.810}%
+\contentsline {chapter}{Office for the Dead}{771}{chapter*.811}%
+\contentsline {subsection}{Office of Readings}{771}{subsection*.812}%
+\contentsline {subsection}{Lauds}{773}{subsection*.813}%
+\contentsline {subsection}{Daytime Prayer}{775}{subsection*.814}%
+\contentsline {subsection}{Vespers}{778}{subsection*.815}%
+\contentsline {chapter}{Appendix}{781}{chapter*.816}%
+\contentsline {section}{Our Lord Jesus Christ, the Eternal High Priest}{781}{section*.817}%
+\contentsline {subsection}{Office of Readings}{781}{subsection*.818}%
+\contentsline {subsection}{Lauds}{782}{subsection*.819}%
+\contentsline {subsection}{Vespers}{784}{subsection*.820}%
+\contentsline {chapter}{Melody Catalog}{787}{chapter*.821}%
+\contentsline {chapter}{Index of Authors}{807}{chapter*.822}%
+\contentsline {chapter}{Index of First Lines}{815}{chapter*.823}%

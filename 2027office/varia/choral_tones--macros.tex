@@ -1,6 +1,6 @@
 \makeatletter
 % Choral tones: modern notation drawn with the Emmentaler music font (TeX Live package lilyglyphs)
-% \choralmelody{tone 1-8, 9 = Te Deum}{width}{staff space}      one staff, treble clef
+% \choralmelody{tone 1-8, 9 = Te Deum}{width}{staff space}     one staff, treble clef
 % \choralttbb{tone 1-8}{width}{staff space}                     two staves, bass clef, TTBB
 % whole=true: whole notes for the first (small) chord of the TTBB, as in the original of Mode VIII; everywhere else double whole notes
 % \choralaccent{..}: accented syllable (second and third notes); \choralflex{..}: the flex
@@ -38,7 +38,7 @@ local function staff(key,ev,clef,W,sp,y0,whole)
   if clef=="G" then gl(0.5*sp,y0+sp,4*sp,"clefs.G") pos={b={4,7},s={8,5}} else gl(0.5*sp,y0+3*sp,4*sp,"clefs.F") pos={b={2,5},s={6,3}} end
   local kx=3.9*sp
   for i=1,string.len(key) do local k=string.sub(key,i,i) gl(kx,y0+pos[k][i]*sp/2,4*sp,(k=="b") and "accidentals.flat" or "accidentals.sharp") kx=kx+((k=="b") and 0.95 or 1.1)*sp end
-  local a=6.9*sp local R=W-a
+  local a=(string.len(key)>0) and kx+1.75*sp or 5.0*sp local R=W-a
   for i,ch in ipairs(ev) do
     local small=(i<3) local sc=small and 0.72 or 1 local x=a+FR[i]*R
     local br=(i==1 or i==3 or i==6)
@@ -68,7 +68,7 @@ function CT.ttbb(n,W,sp,gap) local t=CT.tones[n] local y=4*sp+gap
   dag(a,R,sp,y+6.3*sp) end
 }
 \newcommand{\choralmelody}[3]{\leavevmode\directlua{CT.mel(#1,\number\dimexpr#2\relax/65536,\number\dimexpr#3\relax/65536)}\choralbox{\strip@pt\dimexpr#2\relax}{\strip@pt\dimexpr6.6\dimexpr#3\relax\relax}{\strip@pt\dimexpr1.6\dimexpr#3\relax\relax}}
-\newcommand{\choralttbb}[4]{\leavevmode\directlua{CT.ttbb(#1,\number\dimexpr#2\relax/65536,\number\dimexpr#3\relax/65536,\number\dimexpr#4\relax/65536)}\choralbox{\strip@pt\dimexpr#2\relax}{\strip@pt\dimexpr16.0\dimexpr#3\relax+#4-1.5\dimexpr#3\relax\relax}{\strip@pt\dimexpr1.6\dimexpr#3\relax\relax}}
+\newcommand{\choralttbb}[4]{\leavevmode\directlua{CT.ttbb(#1,\number\dimexpr#2\relax/65536,\number\dimexpr#3\relax/65536,\number\dimexpr#4\relax/65536)}\choralbox{\strip@pt\dimexpr#2\relax}{\strip@pt\dimexpr12.6\dimexpr#3\relax+#4\relax}{\strip@pt\dimexpr1.6\dimexpr#3\relax\relax}}
 % text of a canticle: first lines at the margin, following lines indented
 \newcommand{\cl}[1]{\par\noindent\hangindent=30pt #1}
 \newcommand{\cll}[1]{\par\noindent\hskip15pt\hangindent=30pt #1}
@@ -76,9 +76,15 @@ function CT.ttbb(n,W,sp,gap) local t=CT.tones[n] local y=4*sp+gap
 \newlength{\choralstanzaskip}\setlength{\choralstanzaskip}{5pt}
 % in the book: heading of a mode
 \newcommand{\choralsection}[1]{\section{#1}}
-% \choralnotation{1-8}: melody and TTBB of a mode; \choralnotation{9}: melody of the Te Deum
-\newcommand{\choralnotation}[1]{\ifnum#1=9 \vspace{2pt}\noindent\choralmelody{9}{\textwidth}{4.2pt}\par\vspace{8pt}\else\vspace{-2pt}\noindent\choralmelody{#1}{\textwidth}{4pt}\par\nointerlineskip\vspace{2pt}\noindent\choralttbb{#1}{\textwidth}{4pt}{14pt}\par\vspace{6pt}\fi}
-% slightly smaller text, so that the Benedictus fits on one page; \choralnormaltext returns to the size of the book
-\newcommand{\choralsmalltext}{\fontsize{10.5}{12.6}\selectfont\setlength{\choralstanzaskip}{3.5pt}}
+% \choralnotation{1-8}: melody of a mode, above the text; \choralnotation{9}: melody of the Te Deum
+\newcommand{\choralnotation}[1]{\noindent\choralmelody{#1}{\textwidth}{5pt}\par\vspace{8pt}}
+% \choralharmony{1-8}: heading and TTBB of a mode, at the foot of the right-hand page
+\newcommand{\choralharmony}[1]{\par\vfill{\renewcommand{\bottomtitlespace}{0pt}\subsubsection{TTBB Harmony}}\noindent\choralttbb{#1}{\textwidth}{5pt}{27pt}\par}
+% text of the canticles: open lines; \choralnormaltext returns to the spacing of the book
+\newcommand{\choralopentext}{\fontsize{11}{15}\selectfont\setlength{\choralstanzaskip}{8pt}}
 \newcommand{\choralnormaltext}{\normalsize\setlength{\choralstanzaskip}{5pt}}
+% the Magnificat: closer lines, so that a mode fits on one page with the harmony at the foot
+\newcommand{\choralcompacttext}{\fontsize{11}{13.6}\selectfont\setlength{\choralstanzaskip}{5pt}}
+% the text goes on to the facing page
+\newcommand{\choralturn}{\par\newpage}
 \makeatother

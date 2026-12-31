@@ -1,0 +1,16 @@
+\input{pre}
+\usepackage[normalem]{ulem}\setlength{\ULdepth}{2.2pt}
+\input{choral2t}
+\input{chant_tones--macros}
+\hypersetup{pdfpagelayout=TwoPageRight,pdftitle={Chant Tones (Common Tones for the Divine Office, excerpt)}}
+\begin{document}
+\setcounter{page}{1}
+\thispagestyle{empty}\vspace*{190pt}{\centering\normalfont\fontsize{24}{33}\selectfont\scshape Chant Tones\par\vspace{6pt}\fontsize{14}{20}\selectfont Benedictus and Magnificat\par\vspace{2pt}\normalfont\normalsize\textit{Modern Notation}\par}\vfill{\centering\textit{Excerpt from}\par\vspace{4pt}\textsc{Common Tones for the Divine Office}\par\vspace{4pt}\textit{Provisional version (December 30, 2026)}\par}\clearpage
+% the eight tones on one page
+\newcommand{\tonerow}[2]{\noindent\hbox{\vbox{\hsize=\textwidth\noindent\small\textsc{Mode #1}\par\nointerlineskip\vspace{5pt}\noindent\canticletone{#2}{\textwidth}{5pt}}}\par}
+\newcommand{\eighttones}{\tonerow{I}{1}\vfill\tonerow{II}{2}\vfill\tonerow{III}{3}\vfill\tonerow{IV}{4}\vfill\tonerow{V}{5}\vfill\tonerow{VI}{6}\vfill\tonerow{VII}{7}\vfill\tonerow{VIII}{8}}
+\newcommand{\canticlespread}[3]{\clearpage\markboth{#1 (Chant Tone)}{#1 (Chant Tone)}\section*{Chant Tones}\vspace{4pt}\eighttones
+\clearpage\section*{\makebox[0pt][c]{#1}\makebox[0pt][l]{\hspace*{0.5\textwidth}\llap{\normalfont\small\textit{#2}}}}\vspace{4pt}{\fontsize{11}{15}\selectfont\setlength{\choralstanzaskip}{8pt}\input{#3}}}
+\canticlespread{Benedictus}{Luke 1:68–79}{chant_text--benedictus}
+\canticlespread{Magnificat}{Luke 1:46–55}{chant_text--magnificat}
+\end{document}

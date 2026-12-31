@@ -1,0 +1,10 @@
+% 6 x 9 in. print version of Compline-book.pdf (enlarged to 105.88%).
+% Typeset Compline-book.tex first, then this file once with LuaLaTeX.
+\documentclass[twoside]{book}
+\usepackage[papersize={6in,9in},margin=0in]{geometry}
+\usepackage{pdfpages}
+\begin{document}
+% offset: extra width goes to the binding side (0in to center), and the page is raised 0.025 in.
+% so that the lowest lines stay 0.25 in. from the trim
+\includepdf[pages=-,noautoscale,scale=1.0588,offset=0.0885in 0.025in]{Compline-book.pdf}
+\end{document}

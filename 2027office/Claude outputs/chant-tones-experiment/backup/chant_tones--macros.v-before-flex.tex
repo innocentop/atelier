@@ -1,0 +1,73 @@
+\makeatletter
+% Chant tones for the Gospel canticles in modern notation (needs choral_tones--macros.tex for the font and \choralput, \choralglyph)
+% \canticletone{1-8}{width}{staff space}
+% notes: d = reciting note, q = black note, h = white note; then the position (0 = lowest line); true = with a sharp
+% slurs: number of the first note, above the staff?, broken?
+\directlua{
+CH={}
+CH.tones={
+  {key="b",bar=12,n={{"q",1},{"q",2},{"q",3},{"d",3},{"q",2},{"q",4},{"q",3},{"q",3},{"q",2},{"h",2},{"h",3},{"d",3},{"q",2},{"q",1},{"q",2},{"q",1},{"h",-1}},sl={{2,false,false},{5,true,false},{8,false,true},{10,false,false},{15,false,true}}},
+  {key="bb",bar=10,n={{"q",1},{"q",2},{"q",4},{"d",4},{"q",3},{"q",4},{"q",5},{"q",4},{"h",4},{"d",4},{"q",4},{"q",3},{"q",1},{"q",2},{"h",2}},sl={{2,true,false},{7,true,true},{13,false,true}}},
+  {key="bb",bar=12,n={{"q",1},{"q",2},{"q",4},{"d",4},{"q",4},{"q",5},{"q",4},{"q",3},{"q",2},{"h",2},{"h",4},{"d",4},{"q",2},{"q",4},{"q",3},{"q",2},{"h",2}},sl={{2,true,false},{5,true,false},{8,false,true},{10,true,false},{15,false,true}}},
+  {key="",bar=10,n={{"q",3},{"q",2},{"q",3},{"d",3},{"q",2},{"q",3},{"q",4},{"q",3},{"h",3},{"d",3},{"q",2},{"q",3},{"q",4},{"q",2},{"h",0}},sl={{2,false,false},{7,true,true},{13,true,true}}},
+  {key="ss",bar=10,n={{"q",-1},{"q",1},{"q",3},{"d",3},{"q",1},{"q",3},{"q",4},{"q",3},{"h",3},{"d",3},{"q",4},{"q",2,true},{"q",3},{"q",1},{"h",1}},sl={{2,false,false},{7,true,true},{13,false,true}}},
+  {key="b",bar=12,n={{"q",1},{"q",2},{"q",3},{"d",3},{"q",2},{"q",4},{"q",3},{"q",3},{"q",2},{"h",2},{"h",3},{"d",3},{"q",1},{"q",3},{"q",2},{"q",1},{"h",1}},sl={{2,false,false},{5,true,false},{8,false,true},{10,false,false},{15,false,true}}},
+  {key="s",bar=12,n={{"q",2},{"q",2},{"q",3},{"d",3},{"q",3},{"q",5},{"q",4},{"q",4},{"q",3},{"h",3},{"h",4},{"d",3},{"q",4},{"q",2},{"q",4},{"q",3},{"h",3}},sl={{2,false,false},{5,true,false},{8,true,true},{10,true,false},{15,true,true}}},
+  {key="bb",bar=10,n={{"q",1},{"q",2},{"q",4},{"d",4},{"q",3},{"q",4},{"q",5},{"q",4},{"h",4},{"d",4},{"q",3},{"q",4},{"q",2},{"q",1},{"h",1}},sl={{2,true,false},{7,true,true},{13,false,true}}},
+}
+local out={}
+local function r(v) return math.floor(v*1000+0.5)/1000 end
+local function put(x,y,s) table.insert(out,"\string\\choralput{"..r(x).."}{"..r(y).."}{"..s.."}") end
+function CH.flush() local s=table.concat(out) out={} tex.sprint(s) end
+local function rule(x,y,w,h) put(x,y,"\string\\vrule width "..r(w).."pt height "..r(h).."pt depth 0pt") end
+local function gl(x,y,size,name) put(x,y,"\string\\choralglyph{"..r(size).."}{"..name.."}") end
+local head={d="noteheads.sM1",q="noteheads.s2",h="noteheads.s1"}
+local half={d=1.2,q=0.65,h=0.69}
+local weight={d=2.15,q=1,h=1.15}
+local function slur(x0,y0,x1,y1,up,broken,sp)
+  local s=up and 1 or -1 local bp=0.99626
+  local h=s*0.95*sp local w=x1-x0
+  local function c(x,y) return r(x*bp).." "..r(y*bp).." " end
+  local cx0,cx1=x0+0.25*w,x1-0.25*w
+  local cy0,cy1=y0+0.25*(y1-y0)+h,y1-0.25*(y1-y0)+h
+  local t=s*0.17*sp
+  local d
+  if broken then d="q 1 J "..r(0.11*sp).." w ["..r(0.34*sp).." "..r(0.44*sp).."] 0 d "..c(x0,y0).."m "..c(cx0,cy0)..c(cx1,cy1)..c(x1,y1).."c S Q"
+  else d="q 1 j "..r(0.05*sp).." w "..c(x0,y0).."m "..c(cx0,cy0)..c(cx1,cy1)..c(x1,y1).."c "..c(cx1,cy1+t)..c(cx0,cy0+t)..c(x0,y0).."c b Q" end
+  put(0,0,"\string\\pdfextension literal{"..d.."}")
+end
+function CH.tone(n,W,sp)
+  local t=CH.tones[n]
+  for i=0,4 do rule(0,i*sp-0.045*sp,W,0.09*sp) end
+  gl(0.5*sp,sp,4*sp,"clefs.G")
+  local kx=3.9*sp local pos={b={4,7},s={8,5}}
+  for i=1,string.len(t.key) do local k=string.sub(t.key,i,i) gl(kx,pos[k][i]*sp/2,4*sp,(k=="b") and "accidentals.flat" or "accidentals.sharp") kx=kx+((k=="b") and 0.95 or 1.1)*sp end
+  local a=(string.len(t.key)>0) and kx+1.3*sp or 4.6*sp
+  local B=0.605*W
+  local X={}
+  local function run(i,j,x0,x1)
+    local u=0 for k=i,j do u=u+weight[t.n[k][1]]+(t.n[k][3] and 0.35 or 0) end
+    local x=x0
+    for k=i,j do if t.n[k][3] then x=x+0.35*(x1-x0)/u end X[k]=x x=x+weight[t.n[k][1]]*(x1-x0)/u end
+  end
+  local last=0 for _ in ipairs(t.n) do last=last+1 end
+  run(1,t.bar-1,a,B-0.1*sp) run(t.bar,last,B+1.0*sp,W-1.3*sp)
+  for k,v in ipairs(t.n) do
+    local x,y=X[k],v[2]*sp/2
+    if v[1]=="d" then gl(x+0.2*sp,y,4*sp,head.d) else gl(x,y,4*sp,head[v[1]]) end
+    if v[3] then gl(x-1.35*sp,y,4*sp,"accidentals.sharp") end
+    if v[2]<-1 then rule(x-0.35*sp,-sp-0.065*sp,2.1*sp,0.13*sp) end
+  end
+  for _,s in ipairs(t.sl) do
+    local i=s[1] local d=(s[2] and 1 or -1)*0.95*sp
+    local p,q=t.n[i],t.n[i+1]
+    slur(X[i]+half[p[1]]*sp,p[2]*sp/2+d,X[i+1]+half[q[1]]*sp,q[2]*sp/2+d,s[2],s[3],sp)
+  end
+  rule(B-0.065*sp,0,0.13*sp,4*sp) rule(W-0.5*sp,0,0.5*sp,4*sp) rule(W-1.1*sp,0,0.13*sp,4*sp)
+end
+}
+\newcommand{\canticletone}[3]{\leavevmode\directlua{CH.tone(#1,\number\dimexpr#2\relax/65536,\number\dimexpr#3\relax/65536)}\hbox to #2{\vrule width 0pt height 5.6\dimexpr#3\relax depth 1.8\dimexpr#3\relax\relax\directlua{CH.flush()}\hss}}
+% pointing: \chantcadence{..} = first syllable of the cadence (underlined); \chantslur{..} = syllable with two notes (italic)
+\newcommand{\chantcadence}[1]{\uline{#1}}
+\newcommand{\chantslur}[1]{\textit{#1}}
+\makeatother

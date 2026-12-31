@@ -1,0 +1,28 @@
+\input{pre-chant}
+\input{choral2t}
+\input{chant_tones--macros}
+\hypersetup{pdfpagelayout=TwoPageRight,pdftitle={Chant Tones, chant notation (Common Tones for the Divine Office, excerpt)}}
+\makeatletter
+% slurs of these scores: above the staff and broken, for two notes that are slurred only when a syllable takes both (as in Michael's sheet in modern notation)
+\newcommand{\brokenslurs}{%
+	% every slur level and above the staff: at 13 (just above the top line), or higher when a slurred note is higher
+	\let\oldGreSlur\GreSlur
+	\def\GreSlur##1##2##3##4##5##6{\begingroup\count@=13 \ifnum##1>\count@ \count@=##1 \fi\ifnum##6>\count@ \count@=##6 \fi
+		\edef\x{\endgroup\noexpand\oldGreSlur{\the\count@}{1}{##3}{\unexpanded{##4}}{}{\the\count@}}\x}%
+	\def\gre@draw@slur##1##2##3{\gre@metapost{%
+	\grebracemetapostpreamble{\directlua{gregoriotex.hypotenuse([[##1]],[[##2]])}}
+	transform t; t = identity scaled scale; t := t xscaled width; t := t rotated \directlua{gregoriotex.rotation([[##1]],[[##2]])};
+	beginfig(0); draw ((0,0) .. controls (0.25,##3*0.27) and (0.75,##3*0.27) .. (1,0)) transformed t withpen pencircle scaled 0.55 dashed dashpattern(on 1.5 off 1.7); endfig;}}}
+\makeatother
+\begin{document}
+\raggedbottom
+\setcounter{page}{1}
+\thispagestyle{empty}\vspace*{190pt}{\centering\normalfont\fontsize{24}{33}\selectfont\scshape Chant Tones\par\vspace{6pt}\fontsize{14}{20}\selectfont Benedictus and Magnificat\par\vspace{2pt}\normalfont\normalsize\textit{Chant Notation}\par}\vfill{\centering\textit{Excerpt from}\par\vspace{4pt}\textsc{Common Tones for the Divine Office}\par\vspace{4pt}\textit{Provisional version (December 30, 2026)}\par}\clearpage
+% the eight tones on one page
+\newcommand{\tonerow}[2]{\noindent\begin{minipage}{\textwidth}\noindent\small\textsc{Mode #1}\par\vspace{-4pt}\normalsize\gregorioscore{gabc/english--gospel_canticle_tone--Mode#2}\end{minipage}\par}
+\newcommand{\eighttones}{{\brokenslurs\gresetlastline{justified}\gresetinitiallines{0}\grechangedim{interwordspacenotes}{0.265cm plus 1cm}{scalable}\grechangedim{interwordspacenotes@alteration}{0.22cm plus 1cm}{scalable}\grechangedim{interwordspacetext}{0.1cm plus 1cm}{scalable}\grechangedim{spacelinestext}{2.7ex}{fixed}\grechangedim{overslurshift}{0.09cm}{scalable}\grechangedim{underslurshift}{-0.05cm}{scalable}\grechangedim{maxbaroffsettextleft@nobar}{12 cm}{scalable}\grechangedim{maxbaroffsettextleft}{0 cm}{scalable}\grechangedim{spaceabovelines}{0.05cm}{scalable}\gresetlyriccentering{syllable}\tonerow{I}{1}\vfill\tonerow{II}{2}\vfill\tonerow{III}{3}\vfill\tonerow{IV}{4}\vfill\tonerow{V}{5}\vfill\tonerow{VI}{6}\vfill\tonerow{VII}{7}\vfill\tonerow{VIII}{8}}}
+\newcommand{\canticlespread}[3]{\clearpage\markboth{#1 (Chant Tone)}{#1 (Chant Tone)}\section*{Chant Tones}\vspace{4pt}\eighttones
+\clearpage\section*{\makebox[0pt][c]{#1}\makebox[0pt][l]{\hspace*{0.5\textwidth}\llap{\normalfont\small\textit{#2}}}}\vspace{4pt}{\fontsize{11}{15}\selectfont\setlength{\choralstanzaskip}{8pt}\input{#3}}}
+\canticlespread{Benedictus}{Luke 1:68–79}{chant_text--benedictus}
+\canticlespread{Magnificat}{Luke 1:46–55}{chant_text--magnificat}
+\end{document}

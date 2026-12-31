@@ -558,14 +558,10 @@ INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_lily_of_the_vale--solemnities
 INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_lily_of_the_vale--feasts-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_lily_of_the_vale--obligatory_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_lily_of_the_vale--optional_memorials-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_lily_of_the_vale--easter_solemnities_and_feasts-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_lily_of_the_vale--easter_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_Martyrs_strength_and_crown--solemnities-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_Martyrs_strength_and_crown--feasts-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_Martyrs_strength_and_crown--obligatory_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_Martyrs_strength_and_crown--optional_memorials-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_Martyrs_strength_and_crown--easter_solemnities_and_feasts-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--O_Christ_the_Martyrs_strength_and_crown--easter_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Child_of_the_Virgin--solemnities-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Child_of_the_Virgin--feasts-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Child_of_the_Virgin--memorials-6_2_0.gtex
@@ -579,8 +575,6 @@ INPUT ./tmp-gre/chants/english--hymn--This_yearly_feast_brings_solemn_joy--solem
 INPUT ./tmp-gre/chants/english--hymn--This_yearly_feast_brings_solemn_joy--feasts-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--This_yearly_feast_brings_solemn_joy--obligatory_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--This_yearly_feast_brings_solemn_joy--optional_memorials-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--This_yearly_feast_brings_solemn_joy--easter_solemnities_and_feasts-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--This_yearly_feast_brings_solemn_joy--easter_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Christ_Prince_of_Pastors--solemnities-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Christ_Prince_of_Pastors--feasts-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Christ_Prince_of_Pastors--memorials-6_2_0.gtex
@@ -633,8 +627,6 @@ INPUT ./tmp-gre/chants/english--hymn--O_faithful_Saints_who_follow_Christ--solem
 INPUT ./tmp-gre/chants/english--hymn--O_faithful_Saints_who_follow_Christ--feasts-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--O_faithful_Saints_who_follow_Christ--obligatory_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--O_faithful_Saints_who_follow_Christ--optional_memorials-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--O_faithful_Saints_who_follow_Christ--easter_solemnities_and_feasts-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--O_faithful_Saints_who_follow_Christ--easter_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Jesus_Redeemer_of_us_all--solemnities-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Jesus_Redeemer_of_us_all--feasts-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Jesus_Redeemer_of_us_all--obligatory_memorials-6_2_0.gtex
@@ -651,8 +643,6 @@ INPUT ./tmp-gre/chants/english--hymn--These_women_who_deserve_our_praise--solemn
 INPUT ./tmp-gre/chants/english--hymn--These_women_who_deserve_our_praise--feasts-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--These_women_who_deserve_our_praise--obligatory_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--These_women_who_deserve_our_praise--optional_memorials-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--These_women_who_deserve_our_praise--easter_solemnities_and_feasts-6_2_0.gtex
-INPUT ./tmp-gre/chants/english--hymn--These_women_who_deserve_our_praise--easter_memorials-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Raising_our_voices--several_saints--solemnities-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Raising_our_voices--several_saints--feasts-6_2_0.gtex
 INPUT ./tmp-gre/chants/english--hymn--Raising_our_voices--several_saints--memorials-6_2_0.gtex
